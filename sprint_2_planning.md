@@ -1,0 +1,2 @@
+ATENCION:
+El proyecto no se sostiene a este ritmo, no tiene sentido que faltando dos meses tengamos hecho una gran mayoria. Por favor ajustaros a los sprints. Hay que hacer una mejor distribucion del trabajo, pues Rodrigo y yo nos hemos quedado sin mas trabajo que reorganizar el proyecto y preparar la diapositivas,
