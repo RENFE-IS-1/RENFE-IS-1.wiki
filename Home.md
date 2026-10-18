@@ -42,7 +42,7 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 
 | Integrante | Rol | GitHub |
 |---|---|---|
-| Rodrigo Antequera Díaz | Rol | [@usuario](https://github.com/rodanteq) |
+| Rodrigo Antequera Díaz | Rol | [@rodanteq](https://github.com/rodanteq) |
 | Sergio Vazquez Fernandez | Rol | [@usuario](https://github.com/usuario) |
 | Pedro Vicente Polo | Rol | [@usuario](https://github.com/usuario) |
 | Iñigo Cueto Diaz| | |
