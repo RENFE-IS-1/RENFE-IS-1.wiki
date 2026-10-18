@@ -31,7 +31,7 @@ Fuera de alcance en este sprint: retrasos y cancelaciones en tiempo real, y esta
 
 
 
-\## 2. Decisiones Técnicas
+## 2. Decisiones Técnicas
 
 Explicación de por qué se han tomado ciertas decisiones (por ejemplo, justificar la elección del formato de los datos o de las estructuras de datos utilizadas para almacenar las estaciones).
 
