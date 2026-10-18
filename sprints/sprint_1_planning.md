@@ -2,9 +2,9 @@
 
 
 
-\*\*Fecha de inicio:\*\* \[02/10/2026]
+**Fecha de inicio:** 02/10/2026
 
-\*\*Fecha de fin:\*\* \[16/10/2026]
+**Fecha de fin:** 16/10/2026
 
 
 
@@ -16,9 +16,9 @@ Establecer la estructura base del proyecto, configurar el entorno de desarrollo 
 
 ## Historias de Usuario Seleccionadas
 
-* \*\*US-003\*\*: Obtener datos de servicios externos de transporte.
+**US-003**: Obtener datos de servicios externos de transporte.
 
-* \*\*US-001\*\*: Encontrar una ruta entre dos ubicaciones (fase inicial: solo identificar estaciones).
+**US-001**: Encontrar una ruta entre dos ubicaciones (fase inicial: solo identificar estaciones).
 
 
 
