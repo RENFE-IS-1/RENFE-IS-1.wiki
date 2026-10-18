@@ -14,3 +14,10 @@
 - [Sprint 3](sprint_3_planning)
 
 </details>
+<details>
+<summary><b>Diapositivas</b></summary>
+
+- [Diapositivas 1](diapositivas_1)
+- [Diapositivas 2](diapositivas_2)
+
+</details>
