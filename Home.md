@@ -42,10 +42,11 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 
 | Integrante | Rol | GitHub |
 |---|---|---|
-| **Nombre Apellido** | Rol | [@usuario](https://github.com/usuario) |
-| **Nombre Apellido** | Rol | [@usuario](https://github.com/usuario) |
-| **Nombre Apellido** | Rol | [@usuario](https://github.com/usuario) |
-
+| Rodrigo Antequera Díaz | Rol | rellenadlo eso si quereis |
+| Sergio Vazquez Fernandez | Rol | [@usuario](https://github.com/usuario) |
+| Pedro Vicente Polo | Rol | [@usuario](https://github.com/usuario) |
+| Iñigo Cueto Diaz| | |
+|Diego Bañares| | |
 ---
 
 ## 🧰 Tecnologías utilizadas
