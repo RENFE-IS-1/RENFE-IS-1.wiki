@@ -1,1 +1,59 @@
-![Portada](https://cadenaser.com/resizer/AuT5wnQNJkzoYwmOyXwZqDhmcCU=/arc-photo-prisaradio/eu-central-1-prod/public/URAELDU2NRH27DGCJYUX2T3XHM.jpg)  # 🚆 RENFE · Optimización de Rutas  ### Planificación de trayectos ferroviarios según el criterio que más importa  ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Ingeniería del Software](https://img.shields.io/badge/Ingenier%C3%ADa%20del%20Software%20I-8C0F5E?style=for-the-badge)  ---  ## 🎯 Descripción del proyecto  Este proyecto tiene como objetivo **calcular y comparar distintas rutas ferroviarias** entre dos estaciones, de modo que el usuario pueda elegir el trayecto más adecuado en función del **parámetro que desee optimizar**: tiempo de viaje, distancia recorrida, número de transbordos o coste.  La wiki recoge la documentación del sistema: historias de usuario, memoria y planificación de los sprints.  | ![Rutas comparadas](https://github.com/RENFE-IS-1/RENFE-IS-1/raw/main/docs/Trayecto%20Fuenlabrada-T4.jpg) | | --- | | *Diferentes rutas para un viaje según el parámetro a optimizar* |  ---  ## 📚 Índice de contenidos  | | Sección | Descripción | |:-:|---|---| | 📝 | [Historias de usuario](historiasdeusuario) | Requisitos del sistema expresados desde el punto de vista del usuario | | 🚉 | [Horarios de Cercanías](horarios%20cercanias%20que%20hacer) | Tratamiento de los horarios de Cercanías | | 📄 | [Memoria](memoria) | Memoria del proyecto | | 🏃 | [Sprint 1](sprint_1_planning) | Planificación del primer sprint | | 🏃 | [Sprint 2](sprint_2_planning) | Planificación del segundo sprint | | 🏃 | [Sprint 3](sprint_3_planning) | Planificación del tercer sprint | | 👥 | [Equipo](#-equipo) | Integrantes y responsabilidades |  ---  ## 👥 Equipo  | Integrante | Rol | GitHub | |---|---|---| | **Nombre Apellido** | Rol | [@usuario](https://github.com/usuario) | | **Nombre Apellido** | Rol | [@usuario](https://github.com/usuario) | | **Nombre Apellido** | Rol | [@usuario](https://github.com/usuario) |  ---  ## 🧰 Tecnologías utilizadas  - ☕ **Java**: lenguaje de programación principal - 🌑 **Eclipse**: entorno de desarrollo - 🔀 **Git y GitHub**: control de versiones y trabajo colaborativo  ---  *Proyecto desarrollado para la asignatura de Ingeniería del Software I · Curso 2026/2027*
+![Portada](https://cadenaser.com/resizer/AuT5wnQNJkzoYwmOyXwZqDhmcCU=/arc-photo-prisaradio/eu-central-1-prod/public/URAELDU2NRH27DGCJYUX2T3XHM.jpg)
+
+# 🚆 RENFE · Optimización de Rutas
+
+### Planificación de trayectos ferroviarios según el criterio que más importa
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Ingeniería del Software](https://img.shields.io/badge/Ingenier%C3%ADa%20del%20Software%20I-8C0F5E?style=for-the-badge)
+
+---
+
+## 🎯 Descripción del proyecto
+
+Este proyecto tiene como objetivo **calcular y comparar distintas rutas ferroviarias** entre dos estaciones, de modo que el usuario pueda elegir el trayecto más adecuado en función del **parámetro que desee optimizar**: tiempo de viaje, distancia recorrida, número de transbordos o coste.
+
+La wiki recoge la documentación del sistema: historias de usuario, memoria y planificación de los sprints.
+
+| ![Rutas comparadas](https://github.com/RENFE-IS-1/RENFE-IS-1/raw/main/docs/Trayecto%20Fuenlabrada-T4.jpg) |
+| --- |
+| *Diferentes rutas para un viaje según el parámetro a optimizar* |
+
+---
+
+## 📚 Índice de contenidos
+
+| | Sección | Descripción |
+|:-:|---|---|
+| 📝 | [Historias de usuario](historiasdeusuario) | Requisitos del sistema expresados desde el punto de vista del usuario |
+| 🚉 | [Horarios de Cercanías](horarios%20cercanias%20que%20hacer) | Tratamiento de los horarios de Cercanías |
+| 📄 | [Memoria](memoria) | Memoria del proyecto |
+| 🏃 | [Sprint 1](sprint_1_planning) | Planificación del primer sprint |
+| 🏃 | [Sprint 2](sprint_2_planning) | Planificación del segundo sprint |
+| 🏃 | [Sprint 3](sprint_3_planning) | Planificación del tercer sprint |
+| 👥 | [Equipo](#-equipo) | Integrantes y responsabilidades |
+
+---
+
+## 👥 Equipo
+
+| Integrante | Rol | GitHub |
+|---|---|---|
+| **Nombre Apellido** | Rol | [@usuario](https://github.com/usuario) |
+| **Nombre Apellido** | Rol | [@usuario](https://github.com/usuario) |
+| **Nombre Apellido** | Rol | [@usuario](https://github.com/usuario) |
+
+---
+
+## 🧰 Tecnologías utilizadas
+
+- ☕ **Java**: lenguaje de programación principal
+- 🌑 **Eclipse**: entorno de desarrollo
+- 🔀 **Git y GitHub**: control de versiones y trabajo colaborativo
+
+---
+
+*Proyecto desarrollado para la asignatura de Ingeniería del Software I · Curso 2026/2027*
