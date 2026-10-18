@@ -2,9 +2,9 @@
 
 
 
-**Fecha de inicio:** [02/10/2026]
+**Fecha de inicio:** 02/10/2026
 
-**Fecha de fin:** [16/10/2026]
+**Fecha de fin:** 16/10/2026
 
 
 
