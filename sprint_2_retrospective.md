@@ -7,7 +7,7 @@
 - *Se superó el objetivo del sprint.* Se pedía leer los datos de estaciones y mostrarlos por terminal. Al final del sprint hay consultas de llegadas y un buscador de rutas con trenes reales.
 - *Los errores se detectaron y corrigieron rápido.* El primer buscador no encontraba rutas con dos o más transbordos (por ejemplo, Puerto de Navacerrada → Humanes). Se detectó y se corrigió el mismo día (07/10).
 - *Se comprobaron los resultados con los datos reales.* Las llegadas y las rutas se contrastaron con cálculos independientes sobre los archivos GTFS, no solo a ojo.
-- *Se documentó lo hecho.* Hay apartado en la memoria para US-004, README con los pasos de instalación y, desde el 18/10, la wiki y los datos en el repositorio con Git LFS.
+- *Se documentó lo hecho.* README con los pasos de instalación y, desde el 18/10, la wiki y los datos en el repositorio con Git LFS.
 
 ## Qué ha fallado
 
