@@ -16,7 +16,7 @@ El porcentaje es la parte de los criterios de aceptación cumplidos (un criterio
 
 | Historia | Estado | Hecho |
 |---|---|---|
-| US-001 Encontrar una ruta entre dos ubicaciones (fase inicial: identificar estaciones) | Fase inicial terminada | 55 % de la historia completa |
+| US-001 Encontrar una ruta entre dos ubicaciones (fase inicial: identificar estaciones) | Fase inicial terminada | 55 % |
 | US-003 Obtener datos de servicios externos | No terminada | 50 % |
 | US-004 Consultar las próximas llegadas a una estación | Terminada salvo el criterio 5 | 90 % |
 | US-002 Comparar rutas alternativas | En curso | 60 % |
