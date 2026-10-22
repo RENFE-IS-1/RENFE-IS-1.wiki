@@ -57,6 +57,6 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 
 ---
 
-![Imagen](https://es.wikipedia.org/wiki/Historia_del_ferrocarril_en_Espa%C3%B1a#/media/Archivo:Loccomotora_confederacion.jpg)
+![Imagen](https://www.museodelferrocarril.org/img/ColeccionPermanente/ColVapor/images/ColVapor_09.jpg)
 
 *Proyecto desarrollado para la asignatura de Ingeniería del Software I · Curso 2026/2027*
