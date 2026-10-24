@@ -31,6 +31,7 @@ No se presupone que todas las fuentes de datos necesarias estén disponibles ni 
 - **EP-07:** Seguimiento en tiempo real.
 - **EP-08:** Cuentas de usuario.
 - **EP-09:** Alertas de incidencias.
+- **EP-10:** Interfaz web para consultar y utilizar la información de movilidad.
 
 ---
 
@@ -471,6 +472,199 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes sufra
 - ¿Se agruparán en un solo email varias incidencias simultáneas?
 
 **Dependencias:** US-016, US-017.
+
+---
+
+## EP-10 — Interfaz web de la aplicación
+
+### US-019 — Acceder a una pantalla principal estructurada
+
+**Historia de usuario**
+
+Como viajero, quiero acceder a una pantalla principal con las funciones de movilidad claramente organizadas para saber dónde buscar una ruta, consultar una estación o abrir el mapa.
+
+**Criterios de aceptación iniciales**
+
+1. La pantalla principal ofrece accesos visibles a la búsqueda de rutas, el mapa de la red y la consulta de estaciones o llegadas.
+2. Cada función tiene un nombre y un icono comprensibles, sin depender únicamente del color o de un icono sin texto.
+3. La acción principal de buscar una ruta se distingue visualmente del resto de acciones.
+4. La navegación mantiene una estructura coherente al pasar entre la pantalla principal, el mapa, la búsqueda y el detalle de una estación.
+5. El usuario puede volver a la pantalla principal desde cualquier vista sin perder innecesariamente los datos que ya haya introducido.
+6. La distribución se adapta a pantallas de ordenador, tableta y móvil sin ocultar las funciones principales.
+
+**Cuestiones pendientes**
+
+- ¿La pantalla inicial mostrará también las incidencias activas y las estaciones favoritas?
+- ¿Se utilizará una barra de navegación fija, un menú lateral o una combinación de ambos?
+- ¿Qué función debe aparecer como acción principal cuando el usuario no ha iniciado sesión?
+
+### US-020 — Buscar estaciones, paradas y ubicaciones
+
+**Historia de usuario**
+
+Como viajero, quiero buscar una estación, una parada o una dirección mediante un campo de búsqueda con sugerencias para seleccionar rápidamente el lugar que necesito.
+
+**Criterios de aceptación iniciales**
+
+1. El usuario puede buscar estaciones, paradas y ubicaciones escribiendo parte de su nombre o dirección.
+2. Mientras escribe, se muestran sugerencias ordenadas por relevancia y se identifica el tipo de cada resultado.
+3. Cuando una estación pertenece a varias líneas, la sugerencia muestra información suficiente para distinguirla de otras estaciones con nombres parecidos.
+4. El usuario puede seleccionar una sugerencia con el ratón, mediante una pantalla táctil o utilizando el teclado.
+5. El sistema informa de forma clara cuando no hay resultados y permite modificar la búsqueda sin abandonar la pantalla.
+6. El campo de búsqueda permite borrar o sustituir fácilmente el valor seleccionado.
+7. La misma interacción puede reutilizarse para seleccionar origen, destino, estación de consulta y ubicación del mapa.
+
+**Cuestiones pendientes**
+
+- ¿Se mostrarán primero los resultados de Renfe, Metro y EMT conjuntamente o agrupados por operador?
+- ¿Se ofrecerá la ubicación actual del dispositivo como sugerencia si el usuario concede permiso?
+- ¿Se guardarán búsquedas recientes? En caso afirmativo, ¿se asociarán a la cuenta o se almacenarán de forma local?
+
+**Dependencias:** US-001, US-003.
+
+### US-021 — Configurar y lanzar una búsqueda de ruta
+
+**Historia de usuario**
+
+Como viajero, quiero configurar una búsqueda de ruta desde un formulario claro para indicar origen, destino, hora y preferencias antes de solicitar el itinerario.
+
+**Criterios de aceptación iniciales**
+
+1. El formulario diferencia visualmente los campos de origen y destino y permite intercambiarlos con una acción directa.
+2. El usuario puede indicar si quiere salir a partir de una hora o llegar antes de una hora determinada.
+3. Se pueden modificar la fecha, la hora y las preferencias disponibles sin tener que volver a la pantalla principal.
+4. Antes de enviar la consulta, se validan los campos obligatorios y se indica junto al campo correspondiente qué debe corregirse.
+5. Mientras se calcula la ruta, la interfaz muestra que la solicitud está en curso y evita enviar accidentalmente varias consultas iguales.
+6. Si la consulta se completa, el usuario pasa a una vista de resultados que conserva los criterios introducidos.
+7. Si la consulta falla, el formulario conserva los datos válidos para que el usuario pueda reintentarlo o modificarlos.
+
+**Cuestiones pendientes**
+
+- ¿Qué preferencias se mostrarán inicialmente: menos tiempo, menos transbordos, menos tramo a pie o un modo de transporte concreto?
+- ¿Se permitirá seleccionar el origen y el destino directamente sobre el mapa?
+- ¿Se conservarán los criterios al cambiar entre los resultados y el mapa?
+
+**Dependencias:** US-001, US-010, US-011, US-020.
+
+### US-022 — Consultar los resultados de una ruta de forma comprensible
+
+**Historia de usuario**
+
+Como viajero, quiero consultar una ruta en una vista ordenada y fácil de leer para entender los pasos del trayecto, sus tiempos y sus transbordos.
+
+**Criterios de aceptación iniciales**
+
+1. El resultado muestra el origen, el destino, la hora de salida o llegada solicitada y la duración total estimada.
+2. Cada itinerario presenta sus tramos en orden, incluyendo desplazamientos a pie, estaciones, líneas, sentidos y transbordos cuando proceda.
+3. La interfaz diferencia visualmente los medios de transporte y los tramos a pie sin depender únicamente del color.
+4. Cuando hay alternativas, se muestran sus diferencias principales, como duración, número de transbordos y distancia a pie.
+5. Se distingue la información planificada, estimada y recibida en tiempo real, junto con la hora de actualización cuando esté disponible.
+6. El usuario puede abrir el detalle de cada tramo sin perder la visión general del itinerario.
+7. Si no existe una ruta válida, se explica el motivo conocido y se ofrecen acciones para modificar la búsqueda.
+
+**Cuestiones pendientes**
+
+- ¿Los resultados se mostrarán como lista, como línea temporal o mediante una combinación de ambas?
+- ¿Qué información debe permanecer visible al desplazar la pantalla por un itinerario largo?
+- ¿Se podrá centrar cada tramo en el mapa desde su detalle?
+
+**Dependencias:** US-001, US-002, US-011, US-021.
+
+### US-023 — Explorar la red de transporte en un mapa interactivo
+
+**Historia de usuario**
+
+Como viajero, quiero explorar la red de transporte en un mapa interactivo para localizar estaciones, líneas y conexiones antes de elegir una ruta.
+
+**Criterios de aceptación iniciales**
+
+1. El mapa representa las líneas y estaciones disponibles con una leyenda que permite identificar cada operador o tipo de servicio.
+2. El usuario puede acercar, alejar, desplazar y volver a centrar el mapa mediante controles visibles y gestos habituales.
+3. Al seleccionar una estación, se muestra su nombre, las líneas asociadas y un acceso a sus próximas llegadas cuando exista información.
+4. El usuario puede buscar una estación desde el mapa sin tener que recorrer manualmente toda la red.
+5. Se pueden activar o desactivar capas o filtros de líneas para reducir la información visible.
+6. Las estaciones con incidencias o información desactualizada se identifican de forma comprensible y accesible.
+7. El mapa conserva un rendimiento y una legibilidad razonables cuando se muestra una zona amplia de la red.
+
+**Cuestiones pendientes**
+
+- ¿Se utilizará un mapa geográfico, un esquema de la red o ambos según el nivel de zoom?
+- ¿Qué biblioteca de mapas y qué proveedor de cartografía se utilizarán?
+- ¿Qué capas estarán activadas por defecto?
+
+**Dependencias:** US-003, US-004, US-012, US-020.
+
+### US-024 — Visualizar los trenes en tiempo real sobre el mapa
+
+**Historia de usuario**
+
+Como viajero, quiero ver la posición de los trenes en tiempo real sobre el mapa para comprender cómo se está moviendo el servicio y decidir cuándo dirigirme a una estación.
+
+**Criterios de aceptación iniciales**
+
+1. Los trenes con una posición disponible aparecen sobre la línea que están recorriendo y se distinguen de las estaciones.
+2. Cada representación indica, cuando esté disponible, la línea, el sentido y el destino del tren.
+3. Las posiciones se actualizan automáticamente sin recargar la página y la interfaz muestra la hora de la última actualización.
+4. Si los datos están desactualizados, la interfaz muestra un aviso visible y evita presentar la posición como actual.
+5. El usuario puede seleccionar un tren para consultar su información disponible, como próxima parada, destino o retraso.
+6. El usuario puede ocultar o mostrar la capa de trenes en tiempo real para consultar mejor el resto del mapa.
+7. Cuando una línea no ofrece posiciones en tiempo real, la interfaz lo indica en la leyenda o en el detalle de la línea.
+
+**Cuestiones pendientes**
+
+- ¿Qué nivel de precisión tendrá la posición mostrada y cómo se representará la incertidumbre?
+- ¿Se animará el movimiento de los trenes o se actualizará su posición directamente?
+- ¿Qué debe ocurrir si la conexión se pierde mientras el usuario está consultando el mapa?
+
+**Dependencias:** US-012, US-017, US-023.
+
+### US-025 — Consultar el detalle de una estación y sus próximas llegadas
+
+**Historia de usuario**
+
+Como viajero, quiero abrir el detalle de una estación desde la búsqueda o el mapa para consultar sus líneas, próximas llegadas e incidencias en un mismo lugar.
+
+**Criterios de aceptación iniciales**
+
+1. La vista de detalle muestra el nombre de la estación, su ubicación y las líneas o servicios que pasan por ella.
+2. Se muestran las próximas llegadas agrupadas por línea o sentido cuando la información lo permita.
+3. Cada llegada indica si procede de datos en tiempo real o de un horario planificado.
+4. La vista muestra la hora de actualización y permite solicitar una actualización manual cuando sea posible.
+5. Las incidencias que afectan a la estación o a sus líneas aparecen claramente diferenciadas de la información habitual.
+6. Desde el detalle se puede abrir la estación en el mapa, iniciar una búsqueda de ruta o marcarla como favorita si corresponde.
+7. Si no hay llegadas disponibles, se explica si el problema se debe a la ausencia de servicio, a la falta de datos o a una incidencia técnica.
+
+**Cuestiones pendientes**
+
+- ¿Se mostrará la información de accesibilidad, andenes, entradas y correspondencias de cada estación?
+- ¿La actualización manual tendrá un límite para evitar demasiadas consultas?
+- ¿Se priorizarán las llegadas en tiempo real frente a los horarios planificados cuando existan ambas?
+
+**Dependencias:** US-004, US-014, US-020, US-023.
+
+### US-026 — Utilizar la interfaz desde distintos dispositivos y con ayudas de accesibilidad
+
+**Historia de usuario**
+
+Como usuario de la aplicación, quiero poder utilizar sus funciones principales desde mi dispositivo y con distintas necesidades de accesibilidad para consultar la red sin barreras innecesarias.
+
+**Criterios de aceptación iniciales**
+
+1. Las funciones principales se pueden utilizar en pantallas pequeñas, medianas y grandes sin desplazamiento horizontal no justificado.
+2. Todos los controles interactivos se pueden utilizar con teclado y tienen un orden de foco lógico.
+3. Los formularios, mensajes, resultados y controles del mapa tienen nombres accesibles para lectores de pantalla cuando sea aplicable.
+4. El contraste, el tamaño del texto y los estados de foco permiten distinguir la información y las acciones principales.
+5. La interfaz no depende exclusivamente del color para comunicar líneas, incidencias, errores o estados de actualización.
+6. La aplicación proporciona alternativas textuales para la información esencial representada visualmente en el mapa.
+7. Las operaciones habituales siguen siendo utilizables con una conexión lenta y en dispositivos táctiles.
+
+**Cuestiones pendientes**
+
+- ¿Qué nivel de conformidad con WCAG se adoptará como objetivo del proyecto?
+- ¿Qué alternativa detallada se ofrecerá a las funciones que dependen de la interacción con el mapa?
+- ¿Qué navegadores y tamaños de pantalla se considerarán compatibles en la primera versión?
+
+**Dependencias:** US-019, US-020, US-022, US-023, US-025.
 
 ---
 
