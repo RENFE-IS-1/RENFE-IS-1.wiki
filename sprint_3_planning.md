@@ -1,130 +1,181 @@
 # Sprint Planning 3
 
-**Objetivo:** dar prioridad al frontend, ampliar el backend y corregir la organización del proyecto, las pruebas y la documentación.
+**Objetivo:** integrar la API con datos reales de transporte y entregar una primera versión del frontend que permita buscar rutas, consultar la red y visualizar el estado del servicio de forma clara y agradable.
 
-**Duración propuesta:** 10 días laborables  
-**Equipo:** 5 personas  
-**Documento local:** este planning se revisa antes de copiar nada a la wiki.
-
----
-
-## 1. Historias seleccionadas
-
-Las prioridades, tamaños y tiempos deben aparecer en `historiasdeusuario.md`, no desarrollarse en este documento.
-
-### Historias existentes del producto
-
-- **US-001:** búsqueda de una ruta entre origen y destino.
-- **US-002:** comparación de rutas alternativas.
-- **US-004:** consulta de próximas llegadas.
-- **US-010:** cálculo de rutas según horarios.
-- **US-011:** planificación de un viaje a una hora determinada.
-
-### Nuevas historias de usuario del frontend
-
-Estas historias deben añadirse a `historiasdeusuario.md` y recibir allí prioridad, tamaño y tiempo:
-
-- **HU-FE-001:** como viajero, quiero introducir origen y destino en el frontend y ver el resultado de la ruta de forma clara.
-- **HU-FE-002:** como viajero, quiero comparar rutas desde el frontend por tiempo, precio o transbordos.
-- **HU-FE-003:** como viajero, quiero consultar las próximas llegadas de una estación desde el frontend y filtrar por línea.
-- **HU-FE-004:** como viajero, quiero indicar una fecha y hora para planificar cuándo salir o llegar.
-
-### Compromiso del sprint
-
-Se trabajará en las historias existentes y frontend que permitan completar estos flujos:
-
-1. Buscar una ruta.
-2. Comparar alternativas.
-3. Consultar próximas llegadas.
-4. Planificar por fecha y hora.
-5. Probar y corregir los errores de esos flujos.
-
-No se comprometen en este sprint las funcionalidades de cuentas, favoritos, tiempo real, incidencias, análisis avanzado ni integración completa con nuevas fuentes externas.
+**Duración propuesta:** 10 días laborables
+**Equipo:** Sergio, Íñigo, Diego, Rodrigo y Pit
+**Documento relacionado:** `historiasdeusuario.md`
 
 ---
 
-## 2. Reparto del trabajo
+## 1. Objetivo del sprint
 
-El reparto combina código, pruebas y documentación. Nadie queda asignado únicamente a documentos.
+### Sprint Goal
 
-| Persona | Trabajo principal | Trabajo compartido |
-|---|---|---|
-| **Persona 1** | HU-FE-001 y conexión del formulario con `/api/rutas` | Pruebas del flujo de búsqueda y documentación de su contrato |
-| **Persona 2** | US-010: horarios, calendarios y transbordos | Pruebas unitarias del cálculo de rutas |
-| **Persona 3** | HU-FE-002 y US-002: comparación visual de rutas | Pruebas de caja negra de rutas y revisión de usabilidad |
-| **Persona 4** | HU-FE-003, US-004 y errores de la API | Pruebas de llegadas y corrección de respuestas HTTP |
-| **Persona 5** | HU-FE-004, US-011 e integración frontend-backend | Regresión, organización local y apoyo a la presentación |
+> Una persona usuaria debe poder abrir la web, buscar una ruta, consultar sus resultados sobre datos reales y explorar la red con información de llegadas y posiciones en tiempo real cuando la fuente lo permita.
 
-### Reglas del reparto
+El énfasis será aproximadamente:
 
-- Cada persona debe tener al menos una tarea de código y una tarea de pruebas.
-- Cada persona documenta su propio trabajo.
-- Las tareas se pueden dividir o intercambiar en la reunión de planning.
-- Si una persona termina antes, ayuda con pruebas o integración, no empieza una historia nueva sin acordarlo.
-- Se hará una integración conjunta a mitad del sprint.
+- **Frontend:** 39 puntos, el 60 % del tamaño total.
+- **Backend e integración de datos:** 26 puntos, el 40 % del tamaño total.
+- **Total comprometido:** 65 puntos.
+
+Las prioridades y tamaños tienen como fuente de verdad `historiasdeusuario.md`. Se repiten aquí únicamente para dejar claro el alcance de este sprint.
 
 ---
 
-## 3. Tareas obligatorias del sprint
+## 2. Historias seleccionadas
 
-### Historias y backlog
+### Frontend: 39 puntos
 
-- [ ] Añadir las nuevas historias frontend a `historiasdeusuario.md`.
-- [ ] Poner en `historiasdeusuario.md` prioridad, tamaño y tiempo estimado de todas las historias.
-- [ ] Dejar claro en ese documento qué historias están propuestas, en progreso o terminadas.
-- [ ] Mantener actualizado el **product backlog**.
-- [ ] Mantener actualizado este **sprint backlog**.
-- [ ] Indicar expresamente en la sprint review qué historias se han hecho y cuáles no.
+| Historia | Prioridad | Tamaño | Objetivo dentro del sprint |
+|---|---:|---:|---|
+| **US-020** Buscar estaciones, paradas y ubicaciones | P0 | 5 | Introducir origen, destino o estación con sugerencias claras. |
+| **US-021** Configurar y lanzar una búsqueda de ruta | P0 | 5 | Crear el formulario principal y conectarlo con la API. |
+| **US-022** Consultar los resultados de una ruta | P0 | 5 | Mostrar itinerarios, tiempos, transbordos y estados de forma comprensible. |
+| **US-023** Explorar la red en un mapa interactivo | P1 | 8 | Mostrar líneas, estaciones, filtros y acceso al detalle. |
+| **US-024** Visualizar trenes en tiempo real sobre el mapa | P1 | 8 | Representar posiciones reales, actualización y antigüedad de los datos. |
+| **US-026** Utilizar la interfaz desde distintos dispositivos y con accesibilidad | P0 | 8 | Asegurar una interfaz responsive, usable y accesible. |
 
-### Desarrollo y pruebas
+La pantalla inicial y la navegación común se tratarán como parte de la implementación de US-020, US-021 y US-022. No se añade US-019 como compromiso independiente para no duplicar capacidad en este sprint.
 
-- [ ] Priorizar el frontend de búsqueda, comparación, llegadas y planificación por hora.
-- [ ] Ampliar el backend necesario para soportar esos flujos.
-- [ ] Corregir errores encontrados durante la integración.
-- [ ] Hacer pruebas unitarias como mínimo.
-- [ ] Hacer pruebas de caja negra de los endpoints principales si el tiempo lo permite.
-- [ ] Hacer pruebas de caja blanca de las ramas críticas si el tiempo lo permite.
+### Backend e integración de datos: 26 puntos
 
-### Documentación y gestión
+| Historia | Prioridad | Tamaño | Objetivo dentro del sprint |
+|---|---:|---:|---|
+| **US-003** Obtener datos de servicios externos de transporte | P0 | 8 | Conectar la aplicación con fuentes reales y normalizar los datos recibidos. |
+| **US-004** Consultar las próximas llegadas a una estación | P1 | 5 | Servir llegadas reales, líneas, sentidos y hora de actualización. |
+| **US-010** Calcular rutas según los horarios del servicio | P0 | 13 | Hacer que el cálculo use calendarios y horarios reales, respetando transbordos. |
 
-- [ ] Redactar correctamente este sprint planning antes de comenzar.
-- [ ] Preparar la sprint review como texto, no solo como exposición oral.
-- [ ] Preparar la presentación de revisión y organizar quién explica cada parte.
-- [ ] Crear o actualizar una gestión de riesgos breve y útil.
-- [ ] Organizar los archivos en local sin borrar información.
-- [ ] Mantener una copia local antes de modificar la wiki.
-- [ ] No borrar páginas de la wiki para reorganizarlas.
-- [ ] Apuntar en la sprint review las pruebas, decisiones, problemas y trabajo pendiente.
-- [ ] Dejar preparada la retrospective con hechos concretos del sprint.
+US-010 tiene tamaño 13, por lo que se dividirá internamente en tareas técnicas durante el sprint, sin cambiar el tamaño de la HU:
+
+1. Integrar horarios y calendarios reales.
+2. Conectar el cálculo de rutas con esos horarios.
+3. Validar transbordos y resultados con trayectos conocidos.
+
+### Funcionalidades fuera del compromiso principal
+
+- **US-013:** registrarse e iniciar sesión.
+- **US-014:** guardar estaciones favoritas.
+- **US-019:** pantalla principal como historia independiente.
+- **US-025:** detalle completo de estación.
+
+No se incluyen cuentas ni favoritos porque, con un reparto exacto de 65 puntos, no queda capacidad segura sin poner en riesgo la integración de la API y el frontend principal. Podrán entrar en el siguiente sprint.
+
+US-001, US-002 y US-011 se consideran dependencias funcionales del flujo. Se validará que la implementación existente responda correctamente a través de la API, pero no se contabilizan como historias nuevas adicionales en este sprint.
 
 ---
 
-## 4. Gestión de riesgos mínima
+## 3. Reparto del trabajo
+
+Cada persona tiene una carga de **13 puntos de historias**, para un total equilibrado de 65 puntos.
+
+| Persona | Historias asignadas | Tamaño | Responsabilidad principal |
+|---|---|---:|---|
+| **Sergio** | US-010 | **13** | Horarios, calendarios, cálculo de rutas con datos reales y validación de transbordos. |
+| **Íñigo** | US-003, US-004 | **13** | Fuentes externas, normalización de datos, llegadas reales y contrato de la API. |
+| **Diego** | US-023, US-020 | **13** | Mapa interactivo, búsqueda de estaciones y filtros de la red. |
+| **Rodrigo** | US-024, US-021 | **13** | Capa de trenes en tiempo real, formulario de ruta e integración de las consultas frontend. |
+| **Pit** | US-026, US-022 | **13** | Accesibilidad, responsive, presentación de resultados y estados visuales. |
+
+### Trabajo compartido
+
+El trabajo compartido no modifica la suma de 13 puntos por persona. Forma parte de la realización de cada historia asignada:
+
+- Revisar el contrato de la API antes de conectar cada pantalla.
+- Probar el flujo completo con datos reales.
+- Revisar errores, cargas, ausencia de datos y datos desactualizados.
+- Hacer revisión cruzada del código de otra persona.
+- Actualizar la documentación de la parte realizada.
+- Preparar evidencias para la sprint review.
+
+---
+
+## 4. Tareas obligatorias del sprint
+
+### Integración de datos reales y API
+
+- [ ] Identificar y configurar las fuentes reales disponibles para horarios, llegadas y posiciones.
+- [ ] Evitar que el flujo principal del frontend dependa de datos ideales o introducidos manualmente.
+- [ ] Normalizar las respuestas externas al modelo interno de la aplicación.
+- [ ] Mantener visible la hora de actualización y distinguir datos reales, planificados y estimados.
+- [ ] Gestionar errores de conexión, respuestas vacías, datos inválidos y fuentes no disponibles.
+- [ ] Acordar y documentar el contrato de los endpoints antes de conectar todas las pantallas.
+- [ ] Probar la API con datos reales y con respuestas de error controladas.
+
+### Frontend
+
+- [ ] Crear una navegación y una estructura visual coherentes.
+- [ ] Conectar el formulario de US-021 con la API de rutas.
+- [ ] Mostrar resultados de ruta sin datos simulados en el flujo principal.
+- [ ] Añadir estados de carga, error, ausencia de resultados y datos desactualizados.
+- [ ] Implementar búsqueda de estaciones y ubicaciones con sugerencias.
+- [ ] Mostrar el mapa con líneas, estaciones, filtros y leyenda.
+- [ ] Representar los trenes en tiempo real cuando la fuente proporcione posiciones.
+- [ ] Hacer que la web sea usable en móvil, tableta y ordenador.
+- [ ] Revisar accesibilidad de teclado, foco, contraste, textos y alternativas al mapa.
+
+### Pruebas
+
+- [ ] Probar el flujo completo origen-destino desde el frontend hasta la API.
+- [ ] Validar rutas conocidas con horarios reales.
+- [ ] Probar llegadas, líneas, sentidos y ausencia de datos.
+- [ ] Probar datos desactualizados y caída de una fuente externa.
+- [ ] Comprobar que el mapa no muestra posiciones como actuales cuando están obsoletas.
+- [ ] Realizar pruebas unitarias de las partes nuevas o modificadas.
+- [ ] Realizar pruebas de caja negra de los endpoints principales.
+- [ ] Realizar una revisión visual y responsive en varias resoluciones.
+
+### Documentación y seguimiento
+
+- [ ] Mantener actualizado el sprint backlog.
+- [ ] Registrar bloqueos y decisiones técnicas durante el sprint.
+- [ ] Documentar las fuentes reales utilizadas y sus limitaciones.
+- [ ] Preparar la sprint review con historias terminadas, parcialmente terminadas y pendientes.
+- [ ] Registrar las pruebas realizadas y sus resultados.
+- [ ] Preparar la retrospective con hechos concretos del sprint.
+
+---
+
+## 5. Criterios de terminado
+
+Una historia solo se considera terminada cuando:
+
+1. Se cumplen sus criterios de aceptación.
+2. Está conectada al flujo real correspondiente, sin depender de datos simulados en la funcionalidad principal.
+3. Se han probado los casos normales y los errores relevantes.
+4. La interfaz informa correctamente de la antigüedad y el origen de los datos.
+5. El código ha sido revisado por otra persona del equipo.
+6. La documentación y las evidencias de la sprint review están actualizadas.
+
+El sprint no se considerará terminado si solo existe código sin integración, pruebas o evidencia de funcionamiento.
+
+---
+
+## 6. Riesgos y medidas
 
 | Riesgo | Medida |
 |---|---|
-| Se intenta hacer demasiado | Mantener solo las historias seleccionadas y registrar lo que quede fuera |
-| Frontend y backend se desincronizan | Acordar los endpoints antes de integrar y probarlos conjuntamente |
-| Se dejan pruebas o documentación para el final | Incluirlas dentro de cada tarea, no como tarea aislada del último día |
-| Se borra información al ordenar archivos o wiki | Trabajar primero en local y conservar copias antes de publicar |
-| Una persona queda bloqueada | Revisar bloqueos a mitad del sprint y reasignar apoyo |
-| La presentación no refleja el trabajo real | Prepararla con evidencias y separar terminado, parcial y pendiente |
+| La fuente real no ofrece posiciones o llegadas para todos los servicios | Mostrar claramente qué datos están disponibles y cuáles son planificados o no disponibles. |
+| La API y el frontend usan formatos distintos | Acordar ejemplos de respuestas antes de integrar y mantener un contrato documentado. |
+| US-010 resulta demasiado grande | Dividirlo en tareas técnicas y priorizar primero horarios, calendarios y transbordos esenciales. |
+| El mapa consume demasiados recursos | Limitar capas visibles, actualizar con una frecuencia controlada y probar en móvil. |
+| Se dedica demasiado tiempo a la apariencia | Priorizar primero los flujos de búsqueda y resultados, y después pulir estilos sin romper la funcionalidad. |
+| Una persona queda bloqueada por otra parte | Hacer una integración conjunta a mitad del sprint y utilizar respuestas de prueba solo para desbloquear desarrollo local, no como resultado final. |
+| No queda tiempo para cuentas o favoritos | Mantener US-013 y US-014 fuera del compromiso y llevarlas al siguiente sprint. |
 
 ---
 
-## 5. Entregables del sprint
+## 7. Entregables del sprint
 
-Al finalizar deben existir:
+1. API integrada con las fuentes reales disponibles.
+2. Flujo frontend de búsqueda de ruta conectado a la API.
+3. Resultados de ruta claros y utilizables.
+4. Mapa interactivo con líneas, estaciones y filtros.
+5. Visualización de trenes en tiempo real cuando exista el dato.
+6. Interfaz responsive y con las comprobaciones básicas de accesibilidad.
+7. Pruebas de API, rutas, llegadas, errores y estados de actualización.
+8. Sprint review redactada con evidencias.
+9. Lista de trabajo pendiente, incluyendo cuentas y estaciones favoritas.
 
-1. Historias frontend añadidas y estimadas en `historiasdeusuario.md`.
-2. Product backlog y sprint backlog actualizados.
-3. Frontend conectado con los flujos seleccionados.
-4. Backend ampliado y corregido donde sea necesario.
-5. Pruebas unitarias y, si es posible, de caja negra y caja blanca.
-6. Sprint review redactada como texto.
-7. Presentación de revisión organizada.
-8. Gestión de riesgos actualizada.
-9. Archivos locales ordenados sin borrar información.
-10. Copia local de la documentación antes de actualizar la wiki.
-
-**Criterio principal:** no se considera terminada una historia solo porque exista código. Debe estar probada, documentada y marcada claramente en la sprint review.
+**Criterio principal:** el resultado del sprint debe poder demostrarse ejecutando la web y realizando consultas con datos reales, no solo mostrando código o pantallas aisladas.
