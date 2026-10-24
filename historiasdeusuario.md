@@ -43,6 +43,10 @@ No se presupone que todas las fuentes de datos necesarias estén disponibles ni 
 
 Como viajero, quiero indicar un origen y un destino para conocer cómo desplazarme entre ambos utilizando los medios de transporte registrados en la aplicación.
 
+**Prioridad:** P0
+
+**Tamaño:** 8 puntos
+
 **Criterios de aceptación iniciales**
 
 1. El usuario puede seleccionar o introducir un origen y un destino.
@@ -66,6 +70,10 @@ Como viajero, quiero indicar un origen y un destino para conocer cómo desplazar
 
 Como viajero, quiero comparar distintas rutas entre un origen y un destino para elegir la que mejor se adapte a mis necesidades.
 
+**Prioridad:** P1
+
+**Tamaño:** 5 puntos
+
 **Criterios de aceptación iniciales**
 
 1. El sistema puede mostrar varias alternativas cuando existan y sus respectivas ventajas(solo utiliza metro, solo tren, no hay que moverse caminando entre paradas, menos intercambios, menor precio).
@@ -86,6 +94,10 @@ Como viajero, quiero comparar distintas rutas entre un origen y un destino para 
 **Historia de usuario**
 
 Como responsable del desarrollo, quiero un algoritmo de cálculo de rutas que tenga en cuenta los horarios planificados de cada servicio para obtener viajes realizables a una hora concreta, y no solo tiempos medios.
+
+**Prioridad:** P0
+
+**Tamaño:** 13 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -110,6 +122,10 @@ Como responsable del desarrollo, quiero un algoritmo de cálculo de rutas que te
 **Historia de usuario**
 
 Como viajero, quiero indicar a qué hora quiero salir o llegar para saber qué servicios concretos debo coger.
+
+**Prioridad:** P1
+
+**Tamaño:** 5 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -139,6 +155,10 @@ Como viajero, quiero indicar a qué hora quiero salir o llegar para saber qué s
 
 Como responsable del desarrollo, quiero obtener información de las API y otras fuentes de datos de transporte para utilizarla en la planificación de rutas y en las consultas de servicio.
 
+**Prioridad:** P0
+
+**Tamaño:** 8 puntos
+
 **Criterios de aceptación iniciales**
 
 1. La aplicación puede consultar las fuentes externas que se hayan identificado y cuya utilización esté permitida.
@@ -166,6 +186,10 @@ Como responsable del desarrollo, quiero obtener información de las API y otras 
 
 Como viajero, quiero consultar cuándo llegan los próximos trenes o metros a una estación para decidir cuándo desplazarme y qué servicio utilizar.
 
+**Prioridad:** P1
+
+**Tamaño:** 5 puntos
+
 **Criterios de aceptación iniciales**
 
 1. El usuario puede seleccionar una estación o parada.
@@ -192,6 +216,10 @@ Como viajero, quiero consultar cuándo llegan los próximos trenes o metros a un
 
 Como gestor de la red, quiero añadir líneas y estaciones a la base de datos para representar nuevos servicios o ampliar la red existente.
 
+**Prioridad:** P2
+
+**Tamaño:** 5 puntos
+
 **Criterios de aceptación iniciales**
 
 1. Los usuarios autorizados pueden crear líneas y estaciones.
@@ -212,6 +240,10 @@ Como gestor de la red, quiero añadir líneas y estaciones a la base de datos pa
 **Historia de usuario**
 
 Como gestor de la red, quiero añadir, modificar y relacionar paradas para mantener actualizado el modelo de la red de transporte.
+
+**Prioridad:** P2
+
+**Tamaño:** 8 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -237,6 +269,10 @@ Como gestor de la red, quiero añadir, modificar y relacionar paradas para mante
 **Historia de usuario**
 
 Como analista de movilidad, quiero conocer entre qué zonas se desplazan las personas y cuánto tardan en realizar sus viajes para comprender los patrones de movilidad.
+
+**Prioridad:** P2
+
+**Tamaño:** 8 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -265,6 +301,10 @@ Como analista de movilidad, quiero conocer entre qué zonas se desplazan las per
 
 Como analista de movilidad, quiero identificar zonas con pocas opciones de transporte público o con tiempos de acceso y desplazamiento elevados para estudiar posibles mejoras de conectividad.
 
+**Prioridad:** P3
+
+**Tamaño:** 8 puntos
+
 **Criterios de aceptación iniciales**
 
 1. El sistema permite analizar una zona geográfica o un conjunto de ubicaciones.
@@ -287,6 +327,10 @@ Como analista de movilidad, quiero identificar zonas con pocas opciones de trans
 **Historia de usuario**
 
 Como analista de movilidad, quiero estudiar posibles nuevas paradas o líneas para evaluar si podrían reducir los tiempos de desplazamiento y mejorar la accesibilidad.
+
+**Prioridad:** P3
+
+**Tamaño:** 13 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -314,6 +358,10 @@ Como analista de movilidad, quiero estudiar posibles nuevas paradas o líneas pa
 **Historia de usuario**
 
 Como viajero, quiero ver en un mapa la red de transporte y la posición actual de los trenes para saber si me da tiempo a llegar a la estación y cómo está funcionando el servicio.
+
+**Prioridad:** P1
+
+**Tamaño:** 8 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -344,6 +392,10 @@ Como viajero, quiero ver en un mapa la red de transporte y la posición actual d
 
 Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos y preferencias entre sesiones.
 
+**Prioridad:** P2
+
+**Tamaño:** 8 puntos
+
 **Criterios de aceptación iniciales**
 
 1. El usuario puede registrarse con un email no registrado previamente y una contraseña de al menos 8 caracteres.
@@ -370,6 +422,10 @@ Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos
 
 Como viajero, quiero marcar estaciones o paradas como favoritas para consultar sus próximas llegadas rápidamente.
 
+**Prioridad:** P2
+
+**Tamaño:** 3 puntos
+
 **Criterios de aceptación iniciales**
 
 1. Con la sesión iniciada, el usuario puede marcar una estación o parada como favorita desde su ficha o desde el mapa.
@@ -390,6 +446,10 @@ Como viajero, quiero marcar estaciones o paradas como favoritas para consultar s
 **Historia de usuario**
 
 Como viajero, quiero guardar las rutas que hago habitualmente para no tener que introducirlas cada vez.
+
+**Prioridad:** P2
+
+**Tamaño:** 5 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -415,6 +475,10 @@ Como viajero, quiero guardar las rutas que hago habitualmente para no tener que 
 
 Como viajero, quiero indicar qué líneas utilizo con frecuencia para recibir avisos solo de las incidencias que me afectan.
 
+**Prioridad:** P2
+
+**Tamaño:** 5 puntos
+
 **Criterios de aceptación iniciales**
 
 1. Con la sesión iniciada, el usuario puede seleccionar una o varias líneas como frecuentes.
@@ -434,6 +498,10 @@ Como viajero, quiero indicar qué líneas utilizo con frecuencia para recibir av
 **Historia de usuario**
 
 Como responsable del desarrollo, quiero detectar automáticamente las incidencias de cada línea para poder notificarlas a los usuarios afectados.
+
+**Prioridad:** P1
+
+**Tamaño:** 8 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -456,6 +524,10 @@ Como responsable del desarrollo, quiero detectar automáticamente las incidencia
 **Historia de usuario**
 
 Como viajero, quiero recibir un email cuando una de mis líneas frecuentes sufra una incidencia para buscar alternativas a tiempo.
+
+**Prioridad:** P2
+
+**Tamaño:** 5 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -483,6 +555,10 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes sufra
 
 Como viajero, quiero acceder a una pantalla principal con las funciones de movilidad claramente organizadas para saber dónde buscar una ruta, consultar una estación o abrir el mapa.
 
+**Prioridad:** P0
+
+**Tamaño:** 3 puntos
+
 **Criterios de aceptación iniciales**
 
 1. La pantalla principal ofrece accesos visibles a la búsqueda de rutas, el mapa de la red y la consulta de estaciones o llegadas.
@@ -503,6 +579,10 @@ Como viajero, quiero acceder a una pantalla principal con las funciones de movil
 **Historia de usuario**
 
 Como viajero, quiero buscar una estación, una parada o una dirección mediante un campo de búsqueda con sugerencias para seleccionar rápidamente el lugar que necesito.
+
+**Prioridad:** P0
+
+**Tamaño:** 5 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -528,6 +608,10 @@ Como viajero, quiero buscar una estación, una parada o una dirección mediante 
 
 Como viajero, quiero configurar una búsqueda de ruta desde un formulario claro para indicar origen, destino, hora y preferencias antes de solicitar el itinerario.
 
+**Prioridad:** P0
+
+**Tamaño:** 5 puntos
+
 **Criterios de aceptación iniciales**
 
 1. El formulario diferencia visualmente los campos de origen y destino y permite intercambiarlos con una acción directa.
@@ -551,6 +635,10 @@ Como viajero, quiero configurar una búsqueda de ruta desde un formulario claro 
 **Historia de usuario**
 
 Como viajero, quiero consultar una ruta en una vista ordenada y fácil de leer para entender los pasos del trayecto, sus tiempos y sus transbordos.
+
+**Prioridad:** P0
+
+**Tamaño:** 5 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -576,6 +664,10 @@ Como viajero, quiero consultar una ruta en una vista ordenada y fácil de leer p
 
 Como viajero, quiero explorar la red de transporte en un mapa interactivo para localizar estaciones, líneas y conexiones antes de elegir una ruta.
 
+**Prioridad:** P1
+
+**Tamaño:** 8 puntos
+
 **Criterios de aceptación iniciales**
 
 1. El mapa representa las líneas y estaciones disponibles con una leyenda que permite identificar cada operador o tipo de servicio.
@@ -599,6 +691,10 @@ Como viajero, quiero explorar la red de transporte en un mapa interactivo para l
 **Historia de usuario**
 
 Como viajero, quiero ver la posición de los trenes en tiempo real sobre el mapa para comprender cómo se está moviendo el servicio y decidir cuándo dirigirme a una estación.
+
+**Prioridad:** P1
+
+**Tamaño:** 8 puntos
 
 **Criterios de aceptación iniciales**
 
@@ -624,6 +720,10 @@ Como viajero, quiero ver la posición de los trenes en tiempo real sobre el mapa
 
 Como viajero, quiero abrir el detalle de una estación desde la búsqueda o el mapa para consultar sus líneas, próximas llegadas e incidencias en un mismo lugar.
 
+**Prioridad:** P1
+
+**Tamaño:** 5 puntos
+
 **Criterios de aceptación iniciales**
 
 1. La vista de detalle muestra el nombre de la estación, su ubicación y las líneas o servicios que pasan por ella.
@@ -647,6 +747,10 @@ Como viajero, quiero abrir el detalle de una estación desde la búsqueda o el m
 **Historia de usuario**
 
 Como usuario de la aplicación, quiero poder utilizar sus funciones principales desde mi dispositivo y con distintas necesidades de accesibilidad para consultar la red sin barreras innecesarias.
+
+**Prioridad:** P0
+
+**Tamaño:** 8 puntos
 
 **Criterios de aceptación iniciales**
 
