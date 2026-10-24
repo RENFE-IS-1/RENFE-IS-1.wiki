@@ -8,7 +8,7 @@
 
 [Memoria](memoria)
 
-[Diario](diario)
+[Diario](diario_de_trabajo)
 
 <details>
 <summary><b>Sprints</b></summary>
