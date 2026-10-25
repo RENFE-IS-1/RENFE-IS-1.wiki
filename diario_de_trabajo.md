@@ -74,6 +74,10 @@ Las asociaciones entre commits e historias de usuario son orientativas cuando el
 - **Sergio:** Añadió la **EP-10** de frontend con las historias **US-019 a US-026**.
 - **Sergio:** Añadió la prioridad `P0-P3` y el tamaño relativo a las historias **US-001 a US-026**.
 
+## 24/10/2026
+
+- **Sergio:** Comenzo la US-23, incorporando un mapa interactivo provisional (desactualizado).
+
 ---
 
 ## Observaciones
