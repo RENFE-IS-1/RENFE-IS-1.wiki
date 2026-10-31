@@ -78,6 +78,9 @@ Las asociaciones entre commits e historias de usuario son orientativas cuando el
 
 - **Sergio:** Comenzo la US-23, incorporando un mapa interactivo provisional (desactualizado).
 
+## 31/10/2026
+
+- **Pedro:** Implementación de los tests sobre funciones básicas.
 ---
 
 ## Observaciones
