@@ -2,33 +2,29 @@
 
 
 
-**Fecha de inicio:** 02/10/2026
+**Fecha de inicio:** 17/09/2026
 
-**Fecha de fin:** 16/10/2026
+**Fecha de fin:** 02/10/2026
 
 
 
 ## Objetivo del Sprint
 
-Establecer la estructura base del proyecto, configurar el entorno de desarrollo y lograr procesar el archivo de datos de estaciones para mostrar su contenido por terminal.
+Crear el Product Backlog y comenzar a dar forma al proyecto en mente, así como elegir un proyecto definitivo y los grupos de trabajo.
 
 
 
 ## Historias de Usuario Seleccionadas
 
-**US-003**: Obtener datos de servicios externos de transporte.
-
-**US-001**: Encontrar una ruta entre dos ubicaciones (fase inicial: solo identificar estaciones).
+Ninguna, el primer Sprint ha sido para adaptarnos al funcionamiento de Scrum
 
 
 
 ## Tareas y Asignación
 
-* Estructura de carpetas.
+* Historias de usuario
 
-* Redacción del README inicial, memoria y wiki.
+* Product Backlog
 
-* Descarga y limpieza del archivo de datos de estaciones.
-
-* Implementación de la función de lectura del archivo.
+* Creacion del repositorio
 
