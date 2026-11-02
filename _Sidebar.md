@@ -1,6 +1,8 @@
 [Home](Home)
 
+[Product Goal](product_goal)
 
+[Product Backlog](product_backlog)
 
 [Historias de usuario](historiasdeusuario)
 
@@ -9,6 +11,8 @@
 [Diario](diario_de_trabajo)
 
 [Gestión de riesgos](gestion_de_riesgos)
+
+[Pruebas del producto](tests)
 
 <details>
 <summary><b>Sprints</b></summary>
