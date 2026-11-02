@@ -28,10 +28,12 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 
 | | Sección | Descripción |
 |:-:|---|---|
+| 🚉 | [Product Goal](product_goal) | Objetivo del proyecto |
+| 📝 | [Product Backlog](product_backlog) | Conjunto de requisitos generales del producto |
 | 📝 | [Historias de usuario](historiasdeusuario) | Requisitos del sistema expresados desde el punto de vista del usuario |
-| 🚉 | [Horarios de Cercanías](horarios%20cercanias%20que%20hacer) | Tratamiento de los horarios de Cercanías |
-| 📄 | [Memoria](memoria) | Memoria del proyecto |
+| 👥 | [Diario](diario_de_trabajo) | Diario del proyecto con los cambios realizados |
 | ⚠️ | [Gestión de riesgos](gestion_de_riesgos) | Plan de reducción, supervisión y gestión del riesgo (RSGR) |
+| ⚠️ | [Pruebas del producto](tests) | Pruebas realizadas en el proyecto para probar su correcto funcionamiento |
 | 🏃 | [Sprint 1](sprint_1_planning) | Planificación del primer sprint |
 | 🏃 | [Sprint 2](sprint_2_planning) | Planificación del segundo sprint |
 | 🏃 | [Sprint 3](sprint_3_planning) | Planificación del tercer sprint |
