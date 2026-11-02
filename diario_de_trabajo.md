@@ -81,6 +81,14 @@ Las asociaciones entre commits e historias de usuario son orientativas cuando el
 ## 31/10/2026
 
 - **Pedro:** Implementación de los tests sobre funciones básicas.
+## 01/11/2026
+
+- **Pedro:** Añadió pruebas del cargador GTFS y del buscador de rutas.
+- **Pedro:** Hizo más robusto el cargador GTFS: lectura en UTF-8, campos entre comillas y columnas localizadas por la cabecera. **US-003**.
+
+## 02/11/2026
+
+- **Íñigo:** Redactó el plan de gestión de riesgos del proyecto y lo enlazó desde el menú y la portada de la wiki.
 ---
 
 ## Observaciones
