@@ -1,1 +1,1 @@
-.
+Yo que se bro una app de trenes, pero que sirva para mejorar el servicio mediante sistemas de reclamaciones de los usuarios y análiticas de datos para los gestores.
