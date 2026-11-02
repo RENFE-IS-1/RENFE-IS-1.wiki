@@ -1,24 +1,22 @@
 # Historias de usuario — Plataforma de movilidad de Madrid
 
-**Versión:** 0.2  
-**Estado:** Borrador inicial  
-**Fecha:** 2026-09-29
+**Versión:** 1.0
+**Estado:** Primera versión
+**Fecha:** 2026-11-02
 
 ## 1. Objetivo del documento
 
-Este documento recoge las primeras ideas de funcionalidades para una aplicación de planificación de rutas y análisis de la movilidad en Madrid.
+Este documento recoge las funcionalidades para una aplicación de planificación de rutas y análisis de la movilidad en Madrid.
 
-El alcance del proyecto todavía no está definido. Las historias de usuario son propuestas iniciales que podrán modificarse, dividirse, eliminarse o ampliarse durante el desarrollo.
+Las historias de usuario son propuestas iniciales que podrán modificarse, dividirse, eliminarse o ampliarse durante el desarrollo.
 
 No se presupone que todas las fuentes de datos necesarias estén disponibles ni que todas las funcionalidades sean técnicamente viables en su forma actual.
 
 ## 2. Actores principales
 
 - **Viajero:** persona que consulta rutas y horarios para desplazarse.
-- **Gestor de la red:** persona autorizada para añadir o modificar líneas, estaciones y paradas.
 - **Analista de movilidad:** persona que estudia los desplazamientos y evalúa posibles mejoras de la red.
-- **Sistema externo:** API o fuente de datos que proporciona información sobre la red y el servicio de transporte.
-  // en cuanto a sistemas externos yo queria incluir la API de la EMT y si pudiesemos añadir algo similar a maps para que puedas elegir destinos que no sean necesariamente estaciones y el sistema encuentre la estacion mas cercana.
+- **Gestor de la red:** persona que administra los servicios y que ejecuta cambios en la infraestructura o la aplicación.
 
 ## 3. Épicas
 
@@ -778,3 +776,4 @@ Como usuario de la aplicación, quiero poder utilizar sus funciones principales 
 |---|---|---|
 | 0.1 | 2026-09-29 | Creación del borrador inicial |
 | 0.2 | 2026-09-29 | Añadidas US-010 a US-018 y las épicas EP-07 a EP-09: planificación por hora, mapa en tiempo real, cuentas de usuario y alertas de incidencias |
+| 1.0 | 2026-11-02 | Proposición de mejoras |
