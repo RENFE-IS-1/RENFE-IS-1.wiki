@@ -1,7 +1,9 @@
 # Historias de usuario — Plataforma de movilidad de Madrid
 
 **Versión:** 1.0
+
 **Estado:** Primera versión
+
 **Fecha:** 2026-11-02
 
 ## 1. Objetivo del documento
