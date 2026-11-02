@@ -10,6 +10,8 @@
 
 [Diario](diario_de_trabajo)
 
+[Gestión de riesgos](gestion_de_riesgos)
+
 <details>
 <summary><b>Sprints</b></summary>
 
