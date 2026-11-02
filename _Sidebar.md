@@ -4,8 +4,6 @@
 
 [Historias de usuario](historiasdeusuario)
 
-[Horarios cercanías que hacer](horarios%20cercanias%20que%20hacer)
-
 [Memoria](memoria)
 
 [Diario](diario_de_trabajo)
