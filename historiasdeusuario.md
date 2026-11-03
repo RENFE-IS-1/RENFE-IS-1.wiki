@@ -1,10 +1,10 @@
 # Historias de usuario — Plataforma de movilidad de Madrid
 
-**Versión:** 1.0
+**Versión:** 1.1
 
-**Estado:** Primera versión
+**Estado:** Revisión
 
-**Fecha:** 2026-11-02
+**Fecha:** 2026-11-03
 
 ## 1. Objetivo del documento
 
@@ -465,6 +465,36 @@ Como viajero, quiero guardar las rutas que hago habitualmente para no tener que 
 
 **Dependencias:** US-001, US-013.
 
+### US-027 - Indicar la tarjeta y el ámbito de validez del título
+
+**Historia de usuario**
+
+Como viajero, quiero indicar en mi cuenta qué tipo de tarjeta y título de transporte utilizo y qué zonas o trayecto cubren para que la aplicación compruebe si mis rutas están cubiertas y me avise cuando necesite otro título o me salga de su zona de validez.
+
+**Prioridad:** P1
+
+**Tamaño:** 8 puntos
+
+**Criterios de aceptación iniciales**
+
+1. Con la sesión iniciada, el usuario puede añadir, modificar o eliminar la tarjeta o el título de transporte que utiliza.
+2. El formulario distingue la modalidad de la tarjeta soporte, como +Renfe & Tú personalizada o no personalizada, del título cargado, como un billete de ida o regreso, Bonotren, multiviaje o abono, cuando corresponda.
+3. El usuario puede indicar el ámbito de validez del título mediante sus zonas, estaciones o trayecto de origen y destino, así como su periodo de validez cuando sea necesario.
+4. Al calcular una ruta, el sistema compara las zonas y los tramos del itinerario con el ámbito de validez indicado por el usuario.
+5. Si una ruta queda fuera de la zona o del trayecto cubierto, se muestra un aviso claro antes de iniciar el viaje y se identifica el tramo que no está cubierto.
+6. Cuando exista información tarifaria suficiente, el sistema utiliza el título indicado para mostrar el coste estimado y los descuentos o condiciones aplicables.
+7. El usuario puede consultar desde su cuenta la información guardada y desactivar los avisos relacionados con la validez de su título.
+8. Si el título está caducado, no tiene una zona configurada o la información tarifaria no está disponible, el sistema lo indica y no presenta la ruta como completamente cubierta.
+
+**Cuestiones pendientes**
+
+- ¿Se comprobará únicamente la validez zonal de Cercanías de Madrid o también la de otros núcleos y títulos integrados?
+- ¿El aviso se mostrará solo en la pantalla de resultados o también se enviará mediante email o notificación push?
+- ¿Cómo se tratarán los títulos no zonales, los billetes de ida y regreso, los Bonotren y los títulos multiviaje?
+- ¿Se permitirá guardar varias tarjetas o títulos para que el usuario elija uno distinto en cada consulta?
+
+**Dependencias:** US-001, US-011, US-013, US-022.
+
 ---
 
 ## EP-09 — Alertas de incidencias
@@ -778,4 +808,4 @@ Como usuario de la aplicación, quiero poder utilizar sus funciones principales 
 |---|---|---|
 | 0.1 | 2026-09-29 | Creación del borrador inicial |
 | 0.2 | 2026-09-29 | Añadidas US-010 a US-018 y las épicas EP-07 a EP-09: planificación por hora, mapa en tiempo real, cuentas de usuario y alertas de incidencias |
-| 1.0 | 2026-11-02 | Proposición de mejoras |
+| 1.1 | 2026-11-03 | Añadida US-027 para registrar la tarjeta o el título de transporte y comprobar la validez zonal de las rutas |
