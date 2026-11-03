@@ -37,34 +37,6 @@ Además del trabajo en las historias, se hicieron estas tareas técnicas:
   - reorganización del repositorio y Git LFS para los horarios;
   - documentación en la wiki: diario de trabajo, prioridad y tamaño de las historias, plan de gestión de riesgos y página de pruebas.
 
-*Qué falta en las historias empezadas:*
-
-- *US-019:* revisar que la distribución se adapta bien a móvil y tableta (6).
-- *US-020:*
-  - buscar direcciones y ubicaciones, no solo estaciones (1);
-  - mostrar sugerencias mientras se escribe en los campos de origen y destino (2). Ahora solo aparecen cuando el nombre es ambiguo.
-- *US-021:*
-  - elegir fecha y hora de salida y el modo «llegar antes de» (2, 3). La API ya acepta la hora de salida, pero la web todavía no la pide;
-  - indicar junto a cada campo qué falta o qué hay que corregir (4).
-- *US-022:*
-  - distinguir la información planificada de la de tiempo real (5);
-  - mostrar los tramos a pie (2);
-  - explicar el motivo cuando no hay ruta (7).
-- *US-025:*
-  - indicar que las llegadas son horarios planificados y mostrar la hora de actualización (3, 4). La web titula ahora el panel «en tiempo real», y no es correcto;
-  - acceder al mapa o a una búsqueda de ruta desde la estación (6).
-- *US-023:*
-  - controles de zoom y desplazamiento (2);
-  - buscar una estación desde el mapa (4);
-  - filtros de líneas (5);
-  - que C8a y C8b se puedan seleccionar también desde el mapa general.
-- *US-002:* indicar la ventaja de cada alternativa (1), tener en cuenta incidencias (4) y avisar de qué es estimado (6).
-- *US-003:*
-  - conectar fuentes en tiempo real (1);
-  - documentar qué da cada fuente (2);
-  - registrar la fecha de actualización (5);
-  - seguir con datos locales si una fuente falla (7).
-
 ## Problemas e impedimentos
 
 - *Los horarios caducan el 21/11/2026.* Los datos actuales cubren del 23/10 al 21/11. Hay que descargar los nuevos antes del 14/11.
