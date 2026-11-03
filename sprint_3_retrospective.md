@@ -13,7 +13,6 @@
 
 ## Qué ha fallado
 
-- *La planificación no se acordó en grupo.* La primera planificación del sprint la escribió una sola persona y se centraba en el tiempo real, que nadie llegó a trabajar. Hubo que rehacerla al final para que reflejara lo que se hizo.
 - *Faltó coordinación al trabajar todos sobre `main`.*
   - Se reescribió el historial sin que todos actualizaran su copia.
   - Un `pull` desde una copia antigua acabó en un merge con conflictos sin resolver que rompió la web.
