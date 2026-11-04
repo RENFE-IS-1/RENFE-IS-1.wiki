@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Recursos](recursos)
+
 [Product Goal](product_goal)
 
 [Product Backlog](product_backlog)
