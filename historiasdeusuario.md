@@ -22,20 +22,15 @@ No se presupone que todas las fuentes de datos necesarias estén disponibles ni 
 
 ## 3. Épicas
 
-- **EP-01:** Planificación de rutas entre ubicaciones.
-- **EP-02:** Integración con fuentes externas de transporte.
-- **EP-03:** Consulta de llegadas y horarios.
+- **EP-01:** Planificación de viajes y consulta de horarios (integra las antiguas EP-01 y EP-03).
 - **EP-04:** Administración de la red de transporte.
-- **EP-05:** Análisis de los patrones de movilidad.
-- **EP-06:** Evaluación de mejoras y zonas mal comunicadas.
-- **EP-07:** Seguimiento en tiempo real.
-- **EP-08:** Cuentas de usuario.
-- **EP-09:** Alertas de incidencias.
-- **EP-10:** Interfaz web para consultar y utilizar la información de movilidad.
+- **EP-05:** Análisis y mejora de la movilidad (integra el análisis de patrones, la evaluación de zonas mal comunicadas y el estudio de escenarios de mejora; reúne las antiguas EP-05 y EP-06).
+- **EP-07:** Interfaz de movilidad y seguimiento en tiempo real (integra las antiguas EP-07 y EP-10; reúne mapa, información en tiempo real, navegación, usabilidad y accesibilidad).
+- **EP-08:** Cuentas, personalización y alertas (integra las antiguas EP-08 y EP-09; reúne la gestión de cuenta, preferencias y avisos personales).
 
 ---
 
-## EP-01 — Planificación de rutas
+## EP-01 — Planificación de viajes y consulta de horarios
 
 ### US-001 — Encontrar una ruta entre dos ubicaciones
 
@@ -93,7 +88,7 @@ Como viajero, quiero comparar distintas rutas entre un origen y un destino para 
 
 **Historia de usuario**
 
-Como responsable del desarrollo, quiero un algoritmo de cálculo de rutas que tenga en cuenta los horarios planificados de cada servicio para obtener viajes realizables a una hora concreta, y no solo tiempos medios.
+Elemento técnico del Product Backlog: implementar un algoritmo de cálculo de rutas que tenga en cuenta los horarios planificados de cada servicio para obtener viajes realizables a una hora concreta, y no solo tiempos medios.
 
 **Prioridad:** P0
 
@@ -145,40 +140,31 @@ Como viajero, quiero indicar a qué hora quiero salir o llegar para saber qué s
 
 **Dependencias:** US-001, US-010.
 
----
-
-## EP-02 — Integración con fuentes externas
-
-### US-003 — Obtener datos de servicios externos de transporte
+### US-028 — Consultar la accesibilidad de una ruta
 
 **Historia de usuario**
 
-Como responsable del desarrollo, quiero obtener información de las API y otras fuentes de datos de transporte para utilizarla en la planificación de rutas y en las consultas de servicio.
+Como viajero, quiero indicar necesidades de accesibilidad para encontrar rutas compatibles con ellas.
 
-**Prioridad:** P0
+**Prioridad:** P1
 
-**Tamaño:** 8 puntos
+**Tamaño:** Por estimar
 
 **Criterios de aceptación iniciales**
 
-1. La aplicación puede consultar las fuentes externas que se hayan identificado y cuya utilización esté permitida.
-2. Se identifica qué información proporciona cada fuente.
-3. Los datos recibidos se transforman a un formato compatible con el modelo interno de la aplicación cuando sea necesario.
-4. Se gestionan los errores de conexión, las respuestas inválidas y la ausencia de datos.
-5. Se registra la fecha de actualización de los datos relevantes.
-6. Se distingue entre información estática, horarios planificados e información en tiempo real.
-7. La aplicación puede seguir utilizando los datos locales disponibles cuando una fuente externa no responda, indicando las limitaciones correspondientes.
+1. El usuario puede indicar necesidades relevantes, como evitar escaleras o limitar los tramos a pie.
+2. Las rutas muestran qué datos de accesibilidad se conocen y cuáles no están disponibles.
+3. Una ruta no se presenta como accesible si faltan datos necesarios para comprobarlo.
+4. Si no existe una ruta que cumpla los criterios, se informa al usuario y se pueden relajar sus preferencias.
 
 **Cuestiones pendientes**
 
-- ¿Qué API oficiales están disponibles para Metro de Madrid y Cercanías?
-- ¿La información incluye recorridos, horarios, llegadas en tiempo real, incidencias u ocupación?
-- ¿Qué condiciones de acceso, límites de uso y licencias tiene cada fuente?
-- ¿Qué información conviene almacenar localmente y cuál consultar bajo demanda?
+- ¿Qué necesidades y criterios se admitirán en la primera versión?
+- ¿Qué fuentes proporcionan datos fiables sobre ascensores, accesos y andenes?
+
+**Dependencias:** US-001, US-020, US-022.
 
 ---
-
-## EP-03 — Consulta de llegadas y horarios
 
 ### US-004 — Consultar las próximas llegadas a una estación
 
@@ -262,7 +248,7 @@ Como gestor de la red, quiero añadir, modificar y relacionar paradas para mante
 
 ---
 
-## EP-05 — Análisis de los patrones de movilidad
+## EP-05 — Análisis y mejora de la movilidad
 
 ### US-007 — Analizar los desplazamientos entre ubicaciones
 
@@ -292,8 +278,6 @@ Como analista de movilidad, quiero conocer entre qué zonas se desplazan las per
 - ¿Qué tamaño de muestra será suficiente para realizar comparaciones fiables?
 
 ---
-
-## EP-06 — Evaluación de mejoras de la red
 
 ### US-008 — Identificar zonas con mala comunicación
 
@@ -349,9 +333,58 @@ Como analista de movilidad, quiero estudiar posibles nuevas paradas o líneas pa
 - ¿Se tendrán en cuenta costes, capacidad, viabilidad técnica e impacto ambiental?
 - ¿Cómo se evitará mejorar una zona a costa de empeorar otras?
 
+### US-029 — Comparar indicadores de movilidad entre periodos
+
+**Historia de usuario**
+
+Como analista de movilidad, quiero comparar los indicadores de desplazamiento y accesibilidad entre distintos periodos para detectar cambios y evaluar tendencias.
+
+**Prioridad:** P2
+
+**Tamaño:** Por estimar
+
+**Criterios de aceptación iniciales**
+
+1. El analista puede seleccionar dos o más periodos comparables y una zona o conjunto de zonas.
+2. Se muestran los mismos indicadores y unidades para los periodos seleccionados.
+3. Se indica el tamaño y la cobertura de los datos de cada periodo.
+4. Las diferencias se presentan junto con las limitaciones y cambios en las fuentes de datos.
+5. El sistema no atribuye causalidad a una variación observada sin evidencia suficiente.
+
+**Cuestiones pendientes**
+
+- ¿Qué indicadores y granularidad temporal son prioritarios?
+- ¿Qué mínimo de cobertura de datos se exigirá para comparar periodos?
+
+**Dependencias:** US-007, US-008.
+
+### US-030 — Evaluar el impacto de una incidencia en la accesibilidad
+
+**Historia de usuario**
+
+Como analista de movilidad, quiero analizar cómo afectan las incidencias del servicio a los tiempos de viaje y a la accesibilidad para identificar las zonas y trayectos más perjudicados.
+
+**Prioridad:** P2
+
+**Tamaño:** Por estimar
+
+**Criterios de aceptación iniciales**
+
+1. Se pueden seleccionar incidencias y periodos para analizar.
+2. Se comparan los indicadores observados durante la incidencia con una referencia temporal adecuada cuando los datos lo permiten.
+3. Se muestran las zonas, líneas o trayectos afectados y la cobertura de los datos utilizados.
+4. Se distinguen resultados observados de estimaciones y se describen sus limitaciones.
+
+**Cuestiones pendientes**
+
+- ¿Qué datos históricos de incidencias y servicio estarán disponibles?
+- ¿Qué periodo de referencia permite una comparación razonable?
+
+**Dependencias:** US-007, US-008, US-017.
+
 ---
 
-## EP-07 — Seguimiento en tiempo real
+## EP-07 — Interfaz de movilidad y seguimiento en tiempo real
 
 ### US-012 — Ver la posición de los trenes en tiempo real en un mapa
 
@@ -384,13 +417,13 @@ Como viajero, quiero ver en un mapa la red de transporte y la posición actual d
 
 ---
 
-## EP-08 — Cuentas de usuario
+## EP-08 — Cuentas, personalización y alertas
 
 ### US-013 — Registrarse e iniciar sesión
 
 **Historia de usuario**
 
-Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos y preferencias entre sesiones.
+Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos, preferencias, favoritos, rutas habituales y títulos de transporte entre sesiones.
 
 **Prioridad:** P2
 
@@ -402,7 +435,7 @@ Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos
 2. La contraseña se almacena mediante un algoritmo de hash seguro, nunca en texto claro.
 3. Si las credenciales son incorrectas, se muestra un error sin indicar si falla el email o la contraseña.
 4. El usuario puede cerrar sesión, y la sesión queda invalidada.
-5. Cada cuenta tiene un rol (viajero, gestor de la red o analista de movilidad), y solo los roles autorizados acceden a las funciones de EP-04, EP-05 y EP-06.
+5. Cada cuenta tiene un rol (viajero, gestor de la red o analista de movilidad), y solo los roles autorizados acceden a las funciones de EP-04 y EP-05.
 6. Las cuentas de gestor y de analista no pueden crearse desde el registro público.
 7. Al registrarse, el usuario acepta una política de privacidad que indica qué datos se guardan y con qué finalidad.
 8. El usuario puede eliminar su cuenta junto con sus datos asociados.
@@ -497,8 +530,6 @@ Como viajero, quiero indicar en mi cuenta qué tipo de tarjeta y título de tran
 
 ---
 
-## EP-09 — Alertas de incidencias
-
 ### US-016 — Suscribirse a avisos de líneas frecuentes
 
 **Historia de usuario**
@@ -527,7 +558,7 @@ Como viajero, quiero indicar qué líneas utilizo con frecuencia para recibir av
 
 **Historia de usuario**
 
-Como responsable del desarrollo, quiero detectar automáticamente las incidencias de cada línea para poder notificarlas a los usuarios afectados.
+Elemento técnico del Product Backlog: detectar automáticamente las incidencias de cada línea para poder notificarlas a los viajeros afectados.
 
 **Prioridad:** P1
 
@@ -545,7 +576,7 @@ Como responsable del desarrollo, quiero detectar automáticamente las incidencia
 
 - ¿Qué umbrales definitivos se usarán para considerar que hay una incidencia por retraso?
 - ¿Qué fuentes publican avisos de incidencias (Renfe, Metro, EMT) y en qué formato?
-- ¿Se aprovechará el histórico de incidencias en los análisis de EP-05 y EP-06?
+- ¿Se aprovechará el histórico de incidencias en los análisis de EP-05?
 
 **Dependencias:** US-003.
 
@@ -576,8 +607,6 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes sufra
 **Dependencias:** US-016, US-017.
 
 ---
-
-## EP-10 — Interfaz web de la aplicación
 
 ### US-019 — Acceder a una pantalla principal estructurada
 
@@ -800,6 +829,56 @@ Como usuario de la aplicación, quiero poder utilizar sus funciones principales 
 
 **Dependencias:** US-019, US-020, US-022, US-023, US-025.
 
+### US-031 — Recibir avisos de incidencias dentro de la aplicación
+
+**Historia de usuario**
+
+Como viajero, quiero consultar dentro de la aplicación las incidencias que afectan a mis líneas o rutas habituales para decidir si necesito buscar una alternativa.
+
+**Prioridad:** P1
+
+**Tamaño:** Por estimar
+
+**Criterios de aceptación iniciales**
+
+1. La aplicación presenta las incidencias activas relevantes para las líneas seleccionadas por el usuario.
+2. Cada aviso muestra la línea afectada, la descripción, el inicio y la última actualización disponible.
+3. El usuario puede abrir una incidencia para consultar más detalles y volver a sus resultados de ruta.
+4. Las incidencias finalizadas se distinguen de las activas.
+5. Si no hay incidencias o no hay datos actuales, la interfaz comunica ese estado claramente.
+
+**Cuestiones pendientes**
+
+- ¿Se mostrarán avisos también a usuarios sin cuenta?
+- ¿Cómo se ordenarán y priorizarán incidencias que afecten a varias líneas?
+
+**Dependencias:** US-016, US-017, US-019.
+
+### US-032 — Consultar estados vacíos, errores y actualización de datos
+
+**Historia de usuario**
+
+Como viajero, quiero entender qué ocurre cuando una búsqueda no tiene resultados, falla o utiliza datos antiguos para decidir qué hacer a continuación.
+
+**Prioridad:** P0
+
+**Tamaño:** Por estimar
+
+**Criterios de aceptación iniciales**
+
+1. Los errores se explican con un mensaje comprensible y una acción posible, como reintentar o cambiar la búsqueda.
+2. Los valores introducidos se conservan cuando sea seguro hacerlo.
+3. La interfaz distingue la ausencia de resultados de un fallo del servicio.
+4. Cuando los datos estén desactualizados, se muestra su última hora de actualización y se evita presentarlos como actuales.
+5. Los mensajes y acciones pueden utilizarse con teclado y lectores de pantalla.
+
+**Cuestiones pendientes**
+
+- ¿Qué errores se podrán reintentar automáticamente?
+- ¿Qué antigüedad se considerará aceptable para cada tipo de dato?
+
+**Dependencias:** US-019, US-020, US-021, US-022.
+
 ---
 
 ##. Registro de cambios
@@ -809,3 +888,5 @@ Como usuario de la aplicación, quiero poder utilizar sus funciones principales 
 | 0.1 | 2026-09-29 | Creación del borrador inicial |
 | 0.2 | 2026-09-29 | Añadidas US-010 a US-018 y las épicas EP-07 a EP-09: planificación por hora, mapa en tiempo real, cuentas de usuario y alertas de incidencias |
 | 1.1 | 2026-11-03 | Añadida US-027 para registrar la tarjeta o el título de transporte y comprobar la validez zonal de las rutas |
+| 1.2 | 2026-11-05 | Revisados los actores; reclasificadas las historias técnicas como elementos del Product Backlog; unificadas EP-05 y EP-06; ampliado el alcance de EP-08 para incluir la personalización de la cuenta |
+| 1.3 | 2026-11-05 | Fusionadas EP-01 con EP-03, EP-07 con EP-10 y EP-08 con EP-09; retirada EP-02 de esta copia; añadidas historias de accesibilidad de rutas, análisis temporal e impacto de incidencias, avisos dentro de la aplicación y estados de error y actualización |
