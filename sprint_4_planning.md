@@ -1,12 +1,8 @@
-# Sprint Planning 4
+# Sprint Planning - Sprint 4
 
-**Fecha de planificación:** 4 de noviembre de 2026  
-**Inicio previsto del sprint:** 3 de noviembre de 2026  
-**Duración propuesta:** 10 días laborables  
-**Equipo:** Sergio, Íñigo, Diego, Rodrigo y Pit  
+**Inicio del sprint:** 3 de noviembre de 2026  
+**Final del sprint:** 17 de noviembre de 2026  
 **Documento relacionado:** `historiasdeusuario.md`
-
-> Este planning se formaliza el 4 de noviembre aunque el trabajo del mapa actualizado ya haya comenzado. La historia se incluye como trabajo en curso y se evaluará según su resultado final, sin presentar como pendiente una tarea que ya está iniciada.
 
 ---
 
@@ -14,91 +10,89 @@
 
 ### Sprint Goal
 
-> Una persona usuaria debe poder consultar la red de Cercanías con el mapa actualizado, recibir información de servicio en tiempo real cuando Renfe la proporcione, crear una cuenta y guardar estaciones favoritas para acceder rápidamente a sus consultas habituales.
+> Completar la integración de la fuente oficial de datos de Cercanías para que la aplicación web y la API REST consuman datos oficiales de extremo a extremo, sustituyendo los datos fijos actualmente utilizados. Integrar la información de tiempos y posiciones en tiempo real que Renfe proporcione y mostrar los trenes y el estado de actualización sobre el mapa. Permitir que los viajeros se registren, inicien y cierren sesión de forma segura, dejando preparada la estructura para ampliar las cuentas en un sprint posterior.
 
-El sprint se centra en cuatro capacidades:
+El sprint se centra en tres capacidades:
 
-1. Integrar la fuente de tiempos y posiciones en tiempo real de Renfe.
-2. Mostrar los trenes y el estado de actualización sobre el mapa.
-3. Permitir el registro, inicio y cierre de sesión de viajeros.
-4. Permitir guardar y consultar estaciones favoritas.
+1. Integrar los datos oficiales de Cercanías en el flujo de la API y la aplicación web, con transformación al modelo interno, tratamiento de errores y pruebas.
+2. Completar el mapa de Cercanías y mostrar posiciones en tiempo real únicamente cuando la fuente oficial las proporcione, indicando cuándo se actualizaron los datos.
+3. Implementar el registro, inicio y cierre de sesión para viajeros. Preparar roles seguros para gestor/administrador y analista; el registro público solo podrá crear cuentas de viajero. Favoritos y otros datos personales quedan fuera de este sprint.
 
-**Total comprometido:** 35 puntos de historia.
-
-La integración de la fuente en tiempo real y la actualización del mapa son las partes técnicas prioritarias. Las cuentas y las favoritas completan el primer flujo personalizado de la aplicación.
+La disponibilidad, el formato y las condiciones de uso de la fuente oficial deben confirmarse al inicio. El README describe actualmente horarios locales/GTFS y no documenta una API oficial de posiciones en tiempo real. Si esa fuente no ofrece un feed accesible, el equipo no presentará horarios planificados como posiciones actuales: mantendrá el mapa y los horarios disponibles, y dejará el bloqueo y el alcance alternativo documentados.
 
 ---
 
 ## 2. Historias seleccionadas
 
-| Historia | Prioridad | Tamaño | Estado inicial | Objetivo dentro del sprint |
-|---|---:|---:|---|---|
-| **US-003** Obtener datos de servicios externos de transporte | P0 | 8 | Pendiente de integración específica | Integrar la fuente de datos de Renfe, normalizar respuestas y gestionar errores o datos no disponibles. |
-| **US-024** Visualizar los trenes en tiempo real sobre el mapa | P1 | 8 | Dependiente de US-003 y US-023 | Mostrar posiciones, línea, sentido, destino, última actualización y estado de obsolescencia. |
-| **US-013** Registrarse e iniciar sesión | P2 | 8 | Pendiente | Permitir registro de viajeros, autenticación, cierre de sesión y protección de los datos personales. |
-| **US-014** Guardar estaciones favoritas | P2 | 3 | Pendiente | Permitir guardar, consultar y eliminar estaciones favoritas para usuarios autenticados. |
-| **US-023** Explorar la red de transporte en un mapa interactivo | P1 | 8 | En curso | Finalizar la incorporación del mapa actualizado de Renfe, sus capas, leyenda, estaciones y filtros. |
+Las tallas se convierten a Fibonacci según la equivalencia de `historiasdeusuario.md`: S=3, M=5, L=8 y XL=13 puntos. El tamaño de la historia completa no cambia aunque en el sprint se implemente solo un corte; los puntos de una historia parcial no se consideran terminados hasta cumplir todos sus criterios de aceptación.
+
+| Historia / trabajo | Prioridad | Talla | Fibonacci | Estado inicial | Objetivo dentro del sprint |
+|---|---:|---:|---:|---|---|
+| **T-API** Integrar fuente oficial de Cercanías *(trabajo técnico; US-003 no aparece en la versión actual de `historiasdeusuario.md`)* | Must del sprint | XL | 13 | Integración específica pendiente | Consumir datos oficiales, normalizarlos, sustituir los datos fijos/locales del flujo acordado, exponerlos mediante la API y gestionar indisponibilidad y datos inválidos. |
+| **US-023** Explorar la red de transporte en un mapa interactivo | Should | L | 8 | En curso | Integrar el mapa actualizado de Renfe; revisar líneas, estaciones, leyenda y servicios CIVIS, filtros, controles y adaptación a pantallas pequeñas. |
+| **US-024** Visualizar los trenes en tiempo real sobre el mapa | Should | L | 8 | Pendiente; depende de T-API y US-023 | Mostrar trenes cuando haya posiciones oficiales disponibles, con línea/sentido/destino cuando existan, última actualización y estado obsoleto. |
+| **US-013** Registrarse e iniciar sesión | Should | XL | 13 | Pendiente | Implementar en este sprint el corte mínimo de registro de viajeros, inicio/cierre de sesión y almacenamiento seguro. Dejar para después la eliminación de cuenta, recuperación de contraseña, favoritas, rutas y demás datos personales. |
+
+**Total estimado del alcance seleccionado:** 42 puntos Fibonacci (13 + 8 + 8 + 13). Es una estimación inicial de todo el alcance; US-013 es un corte parcial, así que sus 13 puntos no se acreditan como completados si quedan criterios de la historia sin cumplir.
+
+US-012 se solapa con el mapa y la visualización en tiempo real. Para este sprint, su representación de la red queda cubierta por US-023 y la capa de posiciones por US-024; no se suma una segunda estimación para la misma funcionalidad.
 
 ### Dependencias
 
-- **US-003** es la base de la información en tiempo real.
-- **US-024** depende de US-003 y de la capa funcional del mapa de US-023.
-- **US-014** depende de US-013 y reutiliza la consulta de próximas llegadas de US-004.
-- La consulta de rutas y llegadas sin iniciar sesión debe seguir disponible.
+- **T-API** es requisito para recibir y normalizar datos de posiciones en tiempo real; la API local actual usa los datos de `files/Java/data` según el README.
+- **US-024** depende de T-API y de la capa de mapa de US-023.
+- **US-013** puede desarrollarse en paralelo; las consultas de rutas, estaciones y llegadas deben seguir disponibles sin iniciar sesión.
+- Las cuentas de gestor/administrador y analista no se crean mediante el registro público. Su alta y autorización se preparan con un mecanismo controlado.
+
+### Fuera de este sprint
+
+- US-014 estaciones favoritas, US-015 rutas guardadas, US-027 títulos de transporte y alertas personalizadas.
+- Recuperación de contraseña, eliminación de cuenta y perfil avanzado, salvo que el equipo cierre antes el alcance imprescindible de US-013.
+- Alta pública de cuentas de gestor/administrador o analista.
+- Integración de Metro, EMT u otros operadores.
+- Análisis de movilidad (EP-05) y posiciones en tiempo real de líneas sin datos oficiales disponibles.
 
 ---
 
 ## 3. Alcance por historia
 
-### US-003: integración de la fuente de Renfe
+### T-API: integración de la fuente oficial
 
-- Identificar el formato y los endpoints disponibles para tiempos, posiciones, incidencias o actualizaciones de viaje.
-- Crear un adaptador separado del modelo interno para no acoplar el resto de la aplicación a la respuesta externa.
-- Normalizar identificadores de tren, línea, estación, destino, posición, retraso y hora de actualización.
-- Gestionar respuestas vacías, errores HTTP, datos inválidos, límites de consulta y pérdida de conexión.
-- Mantener los horarios GTFS como fallback cuando no haya datos en tiempo real.
-- Indicar siempre si un dato es planificado, estimado o recibido en tiempo real.
-- Añadir pruebas con respuestas válidas, incompletas, obsoletas y erróneas.
+- Confirmar la fuente concreta, formato, autenticación, permisos/licencia, límites y frecuencia de actualización.
+- Crear un adaptador separado del modelo interno para evitar acoplar la aplicación al formato externo.
+- Normalizar únicamente los campos realmente proporcionados: identificadores de tren, línea, estación, destino, posición y hora de actualización, cuando estén disponibles.
+- Conectar el adaptador con la API REST de Spring Boot y el recorrido de consulta en la web.
+- Gestionar respuestas vacías, errores HTTP, datos inválidos, pérdida de conexión y datos obsoletos.
+- Mantener los horarios GTFS disponibles como información planificada cuando falle o no exista el feed en tiempo real; etiquetarlos claramente como horarios planificados.
+- Añadir pruebas con respuestas válidas, incompletas, obsoletas y erróneas. Las pruebas automatizadas usarán fixtures y no dependerán de la red externa.
+
+### US-023: mapa interactivo de Cercanías
+
+- Integrar y terminar el mapa actualizado que ya está en desarrollo.
+- Verificar que las líneas, estaciones, leyenda y servicios especiales como CIVIS se muestren de forma coherente.
+- Mantener controles de zoom, desplazamiento, centrado, búsqueda/selección de estación y filtros que ya estén en el alcance.
+- Preparar la capa del mapa para que US-024 pueda superponer posiciones sin recargar toda la vista.
+- Comprobar legibilidad y funcionamiento en pantallas pequeñas; no ampliar a cartografía u operadores no disponibles.
 
 ### US-024: trenes en tiempo real sobre el mapa
 
-- Mostrar los trenes que tengan posición disponible.
-- Asociar cada tren a su línea, sentido y destino cuando esos datos existan.
-- Actualizar la capa sin recargar toda la página.
-- Mostrar la hora de la última actualización.
+- Mostrar solo las posiciones recibidas de una fuente oficial disponible.
+- Mostrar línea, sentido y destino cuando esos campos formen parte de los datos.
+- Actualizar la capa automáticamente sin recargar la página y mostrar la hora de la última actualización.
 - Marcar los datos obsoletos y evitar presentarlos como actuales.
-- Permitir ocultar y volver a mostrar la capa de trenes.
-- Informar cuando una línea no tenga posiciones disponibles.
+- Informar en la leyenda o detalle cuando una línea no ofrezca posiciones.
+- No interpolar ni inventar la posición de un tren si no la proporciona la fuente.
 
-### US-013: cuenta de usuario
+### US-013: registro e inicio de sesión de viajeros
 
-- Crear una cuenta de viajero mediante email y contraseña.
-- Validar que el email no esté registrado y que la contraseña cumpla la longitud mínima.
-- Guardar únicamente un hash seguro de la contraseña.
-- Permitir iniciar sesión, cerrar sesión y mostrar errores genéricos de autenticación.
+- Permitir registrar una cuenta de viajero con email no registrado y contraseña de al menos 8 caracteres, conforme a la historia actual.
+- Almacenar contraseñas mediante un hash seguro; nunca en texto claro.
+- Permitir iniciar y cerrar sesión, invalidando la sesión al salir.
+- Mostrar errores de autenticación genéricos que no revelen si el email o la contraseña fueron incorrectos.
 - Mantener públicas las consultas de rutas, estaciones y llegadas.
-- Proteger las funciones que guardan información personal.
-- Incluir una indicación de la política de privacidad y de los datos almacenados.
-
-El registro público solo creará cuentas de viajero. Los roles de gestor y analista quedan fuera de este sprint.
-
-### US-014: estaciones favoritas
-
-- Permitir marcar una estación como favorita desde su ficha o desde el mapa.
-- Mostrar las favoritas en el panel del usuario autenticado.
-- Abrir la consulta de próximas llegadas al seleccionar una favorita.
-- Permitir eliminar una estación de la lista.
-- Solicitar inicio de sesión si una persona intenta guardar una favorita sin autenticarse.
-- Evitar duplicados y mantener las favoritas asociadas únicamente a su propietario.
-
-### US-023: mapa actualizado de Renfe
-
-- Integrar el mapa actualizado que ya se encuentra en desarrollo.
-- Revisar que las líneas, estaciones, leyenda y servicios especiales como CIVIS sean visibles y coherentes.
-- Mantener los controles de zoom, desplazamiento, centrado y selección de estación.
-- Añadir o conservar filtros de líneas y capas.
-- Preparar la capa de trenes para que US-024 pueda reutilizarla.
-- Comprobar legibilidad, rendimiento y uso desde pantallas pequeñas.
+- Incluir la aceptación/información de privacidad necesaria para los datos que se guarden en este corte.
+- Preparar los roles de viajero, gestor/administrador y analista con autorización segura. Gestor/administrador y analista no se podrán dar de alta desde el formulario público.
+- No implementar favoritas, rutas guardadas, títulos, preferencias adicionales, recuperación de contraseña ni eliminación de cuenta en este corte.
 
 ---
 
@@ -106,79 +100,72 @@ El registro público solo creará cuentas de viajero. Los roles de gestor y anal
 
 ### Backend e integración
 
-- [ ] Documentar el contrato interno para posiciones, llegadas, retrasos y actualización.
-- [ ] Implementar el adaptador de datos de Renfe.
-- [ ] Implementar el fallback a los horarios GTFS.
-- [ ] Añadir control de antigüedad de los datos.
-- [ ] Añadir endpoints o ampliar los existentes para exponer el tiempo real.
-- [ ] Implementar el modelo de usuario y la persistencia necesaria.
-- [ ] Implementar registro, autenticación y cierre de sesión.
-- [ ] Implementar la relación usuario-estación favorita.
+- [ ] Confirmar y documentar la fuente oficial, su formato, acceso, licencia, límites y periodicidad.
+- [ ] Definir el contrato interno para datos planificados y posiciones/actualizaciones en tiempo real.
+- [ ] Implementar el adaptador/cargador de Renfe y la transformación al modelo interno.
+- [ ] Conectar la API REST existente a los datos integrados y retirar los datos fijos del flujo acordado.
+- [ ] Añadir control de antigüedad, gestión de fallos y fallback claramente etiquetado a horarios GTFS.
+- [ ] Añadir el modelo de cuenta y persistencia mínima de viajeros.
+- [ ] Implementar registro, inicio/cierre de sesión y autorización por rol; restringir el alta de roles privilegiados.
 - [ ] Añadir validación de entradas y respuestas de error.
 
 ### Frontend y mapa
 
-- [ ] Finalizar la integración del mapa actualizado de Renfe.
-- [ ] Mostrar la fecha y hora de actualización de cada tipo de dato.
-- [ ] Crear la capa visual de trenes en tiempo real.
-- [ ] Añadir estados de carga, error, desconexión y datos obsoletos.
-- [ ] Crear las pantallas o componentes de registro e inicio de sesión.
-- [ ] Crear el panel de estaciones favoritas.
-- [ ] Añadir acciones de guardar y eliminar favoritas desde el mapa y el detalle de estación.
-- [ ] Mantener accesibles las funciones públicas sin necesidad de cuenta.
+- [ ] Finalizar la integración del mapa actualizado de Cercanías.
+- [ ] Verificar estaciones, líneas, leyenda, filtros y servicios CIVIS.
+- [ ] Crear la capa de trenes en tiempo real y conectarla con los datos normalizados.
+- [ ] Mostrar hora de actualización, datos obsoletos, ausencia de feed y estados de error/desconexión.
+- [ ] Crear los formularios de registro e inicio de sesión y la acción de cierre de sesión.
+- [ ] Mantener visibles y utilizables las consultas públicas sin cuenta.
 
 ### Pruebas
 
-- [ ] Probar la integración con respuestas reales o representativas de la fuente de Renfe.
-- [ ] Probar respuestas vacías, errores, datos incompletos y datos obsoletos.
-- [ ] Comprobar que el fallback a horarios planificados funciona si falla la fuente externa.
-- [ ] Probar registro, inicio de sesión, cierre de sesión y credenciales incorrectas.
-- [ ] Comprobar que las contraseñas nunca se almacenan en texto claro.
-- [ ] Verificar que un usuario no puede consultar ni modificar favoritas de otra cuenta.
-- [ ] Probar crear, consultar y eliminar estaciones favoritas.
-- [ ] Probar el mapa actualizado y la capa de trenes en varias resoluciones.
-- [ ] Verificar que CIVIS y las demás capas del mapa siguen siendo visibles.
+- [ ] Probar la transformación de respuestas de la fuente oficial mediante fixtures representativos.
+- [ ] Probar respuestas vacías, errores, campos incompletos y posiciones obsoletas.
+- [ ] Comprobar el fallback a horarios planificados y sus etiquetas.
+- [ ] Probar el recorrido completo fuente → API → web con datos oficiales cuando el proveedor esté disponible.
+- [ ] Probar mapa y capa de trenes en resoluciones acordadas; verificar que CIVIS siga visible.
+- [ ] Probar registro, inicio/cierre de sesión, credenciales erróneas y almacenamiento de contraseñas.
+- [ ] Comprobar que las funciones de rutas/estaciones/llegadas no requieren cuenta y que los roles no viajeros no se crean públicamente.
+- [ ] Ejecutar `mvnw.cmd test` desde `files/backendAPI` con JDK 17, según el README, y registrar el resultado.
 
 ### Documentación y seguimiento
 
-- [ ] Registrar la fuente de Renfe, su formato, frecuencia y limitaciones.
-- [ ] Documentar las decisiones sobre autenticación y almacenamiento de cuentas.
-- [ ] Documentar el contrato de los endpoints nuevos o modificados.
-- [ ] Actualizar las instrucciones de ejecución y configuración local.
-- [ ] Registrar bloqueos y decisiones durante el sprint.
+- [ ] Documentar fuente, formato, limitaciones y configuración local.
+- [ ] Documentar endpoints nuevos o modificados y estados de actualización.
+- [ ] Actualizar instrucciones locales solo si cambian respecto a las del README.
+- [ ] Registrar decisiones/bloqueos de seguridad, autenticación y roles.
 - [ ] Preparar evidencias para la sprint review.
 
 ---
 
 ## 5. Reparto orientativo
 
-El reparto definitivo se ajustará según la disponibilidad y el estado del trabajo ya iniciado. La responsabilidad principal propuesta es:
+| Persona | Responsabilidad principal | Apoyo / entregable compartido |
+|---|---|---|
+| **Sergio** | Fuente oficial y adaptador T-API: investigar acceso/formato e integrar el feed en el backend. | Contrato de datos y fallback GTFS con Íñigo; dejar documentadas las limitaciones reales del feed. |
+| **Íñigo** | US-013 backend: modelo mínimo de cuenta, persistencia, hash de contraseñas, sesiones y roles. | Revisar seguridad del flujo con Pit; asegurar que las consultas públicas no quedan protegidas por error. |
+| **Diego** | US-023: integración visual del mapa actualizado, estaciones/líneas, leyenda y filtros. | Añadir formularios de registro/inicio/cierre de sesión coordinado con Íñigo. |
+| **Rodrigo** | US-024: capa de posiciones, actualización, estados de vigencia y conexión mapa/API. | Coordinar con Sergio el formato normalizado y con Diego el mapa ya iniciado. |
+| **Pit** | Pruebas automatizadas de integración, datos erróneos/obsoletos y flujos de cuenta. | Revisar accesibilidad/estados visuales, ejecutar pruebas del backend y preparar evidencias. |
 
-| Persona | Responsabilidad principal |
-|---|---|
-| **Sergio** | Integración técnica de la fuente de Renfe, modelo de datos en tiempo real y fallback GTFS. |
-| **Íñigo** | Registro, autenticación, seguridad básica y persistencia de usuarios. |
-| **Diego** | Mapa actualizado, capas, leyenda, filtros y estaciones favoritas desde la interfaz. |
-| **Rodrigo** | Capa de trenes en tiempo real, actualización automática y conexión con el frontend. |
-| **Pit** | Pruebas de integración, revisión visual, estados de error, responsive y documentación. |
-
-Las historias se revisarán conjuntamente antes de cerrarlas. El reparto no impide que una persona ayude a desbloquear otra historia.
+El mapa ya iniciado debe integrarse primero en una versión mínima funcional. El equipo revisará conjuntamente T-API y US-013 al inicio y redistribuirá trabajo si la fuente oficial requiere más esfuerzo o hay bloqueos.
 
 ---
 
 ## 6. Criterios de terminado
 
-Una historia solo se considera terminada cuando:
+Una historia o corte de trabajo se considera terminado cuando:
 
-1. Cumple todos sus criterios de aceptación.
-2. Está integrada con el resto del sistema y no solo implementada de forma aislada.
-3. Tiene pruebas para el flujo normal y los errores relevantes.
-4. Informa correctamente del origen y antigüedad de los datos.
-5. No expone contraseñas ni datos privados de otros usuarios.
-6. Ha sido revisada por otra persona del equipo.
-7. Está documentada y cuenta con evidencias para la sprint review.
+1. Cumple los criterios de aceptación correspondientes al alcance seleccionado.
+2. Está integrado con el resto del sistema, no solo implementado de forma aislada.
+3. Tiene pruebas para el flujo normal y los errores relevantes; las pruebas automatizadas no dependen de la disponibilidad del proveedor externo.
+4. Informa correctamente del origen y antigüedad de los datos y distingue tiempo real de horario planificado.
+5. No almacena contraseñas en texto claro ni permite acceso público a funciones de roles restringidos.
+6. Ha sido revisado por otra persona del equipo.
+7. Está documentado y cuenta con evidencias para la sprint review.
 
-El mapa se considerará terminado cuando el archivo actualizado esté integrado en la web, se pueda utilizar desde el flujo principal y quede preparado para superponer la información en tiempo real.
+El mapa queda terminado cuando está integrado en la web, es utilizable desde el flujo principal y puede mostrar la capa de posiciones que la fuente realmente proporcione. US-013 solo se marcará completa cuando se satisfagan todos sus criterios; si el sprint entrega únicamente el corte descrito, se registrará como trabajo parcial y se reestimará el resto.
 
 ---
 
@@ -186,26 +173,24 @@ El mapa se considerará terminado cuando el archivo actualizado esté integrado 
 
 | Riesgo | Medida |
 |---|---|
-| La fuente de Renfe requiere autenticación o cambia su formato | Encapsularla en un adaptador, documentar la configuración y conservar un fallback local. |
-| No hay posiciones disponibles para todos los trenes | Mostrar únicamente los trenes disponibles e informar de las líneas sin tiempo real. |
-| Los datos llegan con retraso o quedan obsoletos | Guardar la hora de recepción, definir un umbral de obsolescencia y mostrar un aviso. |
-| La integración del mapa ya está empezada | Tratar US-023 como trabajo en curso, cerrar primero la versión mínima integrada y después pulir detalles. |
-| La autenticación retrasa la funcionalidad principal | Mantener rutas, estaciones y horarios públicos y limitar el alcance inicial al rol viajero. |
-| Se almacenan datos personales innecesarios | Guardar solo los datos necesarios para autenticación y favoritas, con política de privacidad clara. |
-| El tiempo real provoca demasiadas peticiones | Centralizar la actualización, limitar la frecuencia y reutilizar datos recientes. |
+| La fuente de Renfe no ofrece un endpoint/feed público accesible o requiere autenticación | Confirmarlo al inicio. No asumir disponibilidad ni inventar posiciones; registrar el bloqueo y acordar un resultado alternativo con el equipo. |
+| El formato oficial difiere del modelo local | Aislarlo en un adaptador, mapear solo campos disponibles y documentar datos ausentes. |
+| Los datos llegan tarde o quedan obsoletos | Guardar hora de recepción, definir el umbral de obsolescencia y avisar claramente. |
+| Las pruebas dependen de Internet | Usar fixtures para las pruebas automáticas y separar de ellas la comprobación manual contra el proveedor. |
+| US-013 se amplía demasiado por roles y seguridad | Limitar el sprint a viajeros registrados, sesiones y protección mínima; provisionar roles privilegiados fuera del registro público. |
+| Se almacenan datos personales innecesarios | Guardar solo datos imprescindibles para autenticación; dejar favoritas y demás perfiles fuera del sprint. |
+| El backend duplica clases de `files/Java` en `files/backendAPI` | Coordinar cambios en ambos árboles cuando corresponda y verificar que la API compila y arranca. |
+| El mapa ya está en desarrollo y puede entrar en conflicto con cambios de la capa realtime | Integrar primero la versión base y acordar el contrato de la capa antes de que ambos cambios confluyan. |
 
 ---
 
 ## 8. Entregables del sprint
 
-1. Adaptador de la fuente de tiempos y posiciones en tiempo real de Renfe.
-2. API interna con datos normalizados y fallback a horarios planificados.
-3. Mapa actualizado de Renfe integrado en la aplicación.
-4. Capa de trenes en tiempo real con hora de actualización y aviso de obsolescencia.
-5. Registro, inicio y cierre de sesión para cuentas de viajeros.
-6. Panel de estaciones favoritas con acciones de guardar y eliminar.
-7. Pruebas de integración, autenticación, favoritas, mapa y datos obsoletos.
-8. Documentación de la fuente externa, configuración y decisiones técnicas.
-9. Evidencias de la sprint review y lista de trabajo pendiente.
+1. Adaptador documentado de la fuente oficial y datos normalizados para la API.
+2. Flujo acordado de datos oficiales desde el backend hasta la web; si existe feed accesible, posiciones en tiempo real con hora/estado de actualización.
+3. Mapa actualizado de Cercanías integrado, con líneas/estaciones y capas acordadas.
+4. Registro, inicio y cierre de sesión de viajeros con contraseñas protegidas y roles restringidos.
+5. Pruebas de fuente, transformación, errores, antigüedad de datos, autenticación y permisos.
+6. Documentación breve de configuración/fuente y evidencias para la sprint review.
 
-**Criterio principal:** el resultado debe poder demostrarse ejecutando la aplicación, consultando el mapa actualizado, simulando o recibiendo una actualización de Renfe, creando una cuenta y guardando una estación favorita.
+**Criterio principal:** una persona puede abrir la aplicación, consultar el mapa de Cercanías actualizado y, si la fuente oficial lo permite, ver posiciones reales con su vigencia; también puede crear una cuenta de viajero, iniciar sesión y cerrar sesión, mientras las consultas de transporte siguen disponibles públicamente.
