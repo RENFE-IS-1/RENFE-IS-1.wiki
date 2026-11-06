@@ -32,6 +32,7 @@
 - [Sprint 1 Review](sprint_1_review)
 - [Sprint 2 Review](sprint_2_review)
 - [Sprint 3 Review](sprint_3_review)
+- [Sprint 4 Review](sprint_4_review)
 
 </details>
 
@@ -41,6 +42,7 @@
 - [Sprint 1 Retrospective](sprint_1_retrospective)
 - [Sprint 2 Retrospective](sprint_2_retrospective)
 - [Sprint 3 Retrospective](sprint_3_retrospective)
+- [Sprint 4 Retrospective](sprint_4_retrospective)
 
 </details>
 
