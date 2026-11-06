@@ -29,6 +29,7 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | | Sección | Descripción |
 |:-:|---|---|
 | 🚉 | [Product Goal](product_goal) | Objetivo del proyecto |
+| 🚉 | [Recursos](recursos) | Documentación util |
 | 📝 | [Product Backlog](product_backlog) | Conjunto de requisitos generales del producto |
 | 📝 | [Historias de usuario](historiasdeusuario) | Requisitos del sistema expresados desde el punto de vista del usuario |
 | 👥 | [Diario](diario_de_trabajo) | Diario del proyecto con los cambios realizados |
@@ -37,6 +38,7 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | 🏃 | [Sprint 1](sprint_1_planning) | Planificación del primer sprint |
 | 🏃 | [Sprint 2](sprint_2_planning) | Planificación del segundo sprint |
 | 🏃 | [Sprint 3](sprint_3_planning) | Planificación del tercer sprint |
+| 🏃 | [Sprint 4](sprint_4_planning) | Planificación del cuarto sprint |
 | 👥 | [Equipo](#-equipo) | Integrantes y responsabilidades |
 
 ---
