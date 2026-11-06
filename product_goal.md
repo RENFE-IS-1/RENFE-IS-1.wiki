@@ -10,4 +10,4 @@ El producto buscará estos resultados para sus usuarios:
 - **Analista de movilidad:** explorar patrones de desplazamiento, comparar indicadores entre zonas y periodos, identificar áreas con baja accesibilidad y evaluar escenarios de mejora de la red. Los resultados deberán mostrar los datos, supuestos e incertidumbres en que se basan para apoyar el análisis sin presentar estimaciones como hechos observados.
 - **Gestor de la red:** mantener un modelo coherente de líneas, estaciones, paradas y conexiones, revisar cambios y comprender sus efectos en la información y las rutas que consulta el resto de usuarios.
 
-El alcance inicial se centra en Cercanías de Madrid, según la descripción del proyecto. La incorporación de otros operadores o de capacidades que dependan de fuentes externas queda condicionada a su disponibilidad, permisos y calidad.
+El alcance inicial se centra en Cercanías de Madrid. La incorporación de otros operadores o de capacidades que dependan de fuentes externas queda condicionada a su disponibilidad, permisos y calidad.

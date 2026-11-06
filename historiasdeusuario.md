@@ -1,10 +1,10 @@
 # Historias de usuario — Plataforma de movilidad de Madrid
 
-**Versión:** 1.1
+**Versión:** 1.3
 
-**Estado:** Revisión
+**Estado:** Revisado
 
-**Fecha:** 2026-11-03
+**Fecha:** 2026-11-05
 
 ## 1. Objetivo del documento
 
@@ -13,6 +13,15 @@ Este documento recoge las funcionalidades para una aplicación de planificación
 Las historias de usuario son propuestas iniciales que podrán modificarse, dividirse, eliminarse o ampliarse durante el desarrollo.
 
 No se presupone que todas las fuentes de datos necesarias estén disponibles ni que todas las funcionalidades sean técnicamente viables en su forma actual.
+
+Para la prioridad usaremos la escala MoSCoW y para el tamaño cambiaremos la escala de Fibonacci por las tallas de camiseta.
+Ver tabla de Kanban del progreso en las Historias de Usuario.
+Podemos hacer aproximadamente la siguiente equivalencia entre tamaños de Historias de Usuario:
+- XL: Más de 7 horas (13 puntos en la escala Fibonacci)
+- L: 5->7 horas (8 puntos en la escala Fibonacci)
+- M: 2->5 horas (5 puntos en la escala Fibonacci)
+- S: Menos de 2 horas (3 puntos en la escala Fibonacci)
+Al ser un proyecto pequeño esto será suficiente, y de esta manera si una historia supera estos requisitos es indicativo de que su tamaño excede lo debido.
 
 ## 2. Actores principales
 
@@ -38,9 +47,9 @@ No se presupone que todas las fuentes de datos necesarias estén disponibles ni 
 
 Como viajero, quiero indicar un origen y un destino para conocer cómo desplazarme entre ambos utilizando los medios de transporte registrados en la aplicación.
 
-**Prioridad:** P0
+**Prioridad:** Must
 
-**Tamaño:** 8 puntos
+**Tamaño:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -58,6 +67,7 @@ Como viajero, quiero indicar un origen y un destino para conocer cómo desplazar
 - ¿Qué distancia máxima a pie se permitirá hasta una estación?
 - ¿Se incluirán exclusivamente Metro y Cercanías o también otros transportes?
 - ¿Qué algoritmo de búsqueda de rutas se utilizará?
+- ¿Cuál es el tiempo máximo entre transbordos?
 
 ### US-002 — Comparar rutas alternativas
 
@@ -65,13 +75,13 @@ Como viajero, quiero indicar un origen y un destino para conocer cómo desplazar
 
 Como viajero, quiero comparar distintas rutas entre un origen y un destino para elegir la que mejor se adapte a mis necesidades.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** 5 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
-1. El sistema puede mostrar varias alternativas cuando existan y sus respectivas ventajas(solo utiliza metro, solo tren, no hay que moverse caminando entre paradas, menos intercambios, menor precio).
+1. El sistema puede mostrar varias alternativas cuando existan y sus respectivas ventajas(solo tren, no hay que moverse caminando entre paradas, menos intercambios, menor precio).
 2. Las alternativas incluyen una estimación de la duración total del viaje.
 3. Se muestran los transbordos y los desplazamientos a pie.
 4. Cuando los datos estén disponibles, se tienen en cuenta los tiempos de espera y las incidencias.
@@ -83,34 +93,7 @@ Como viajero, quiero comparar distintas rutas entre un origen y un destino para 
 - ¿Qué criterios de comparación son prioritarios?
 - ¿Se calculará la ruta más rápida, la que tenga menos transbordos o varias alternativas?
 - ¿Se tendrá en cuenta el coste del viaje?
-
-### US-010 — Calcular rutas según los horarios del servicio *(técnica)*
-
-**Historia de usuario**
-
-Elemento técnico del Product Backlog: implementar un algoritmo de cálculo de rutas que tenga en cuenta los horarios planificados de cada servicio para obtener viajes realizables a una hora concreta, y no solo tiempos medios.
-
-**Prioridad:** P0
-
-**Tamaño:** 13 puntos
-
-**Criterios de aceptación iniciales**
-
-1. Dados un origen, un destino y una hora de salida, el sistema devuelve el itinerario con la llegada más temprana utilizando los horarios planificados almacenados.
-2. Solo se consideran los servicios que circulan el día de la consulta, respetando los calendarios de laborables, fines de semana y festivos.
-3. Los transbordos respetan un tiempo mínimo configurable entre la llegada de un servicio y la salida del siguiente.
-4. El algoritmo puede trabajar con horarios de varias fuentes (Cercanías, Metro, EMT) cuando estén integrados en el modelo interno.
-5. El cálculo responde en menos de 2 segundos para cualquier par de estaciones de la red.
-6. Existen pruebas automáticas con al menos 5 trayectos conocidos cuyo resultado se ha verificado manualmente con los horarios oficiales.
-
-**Cuestiones pendientes**
-
-- ¿Qué algoritmo se utilizará: Connection Scan Algorithm, RAPTOR, Dijkstra dependiente del tiempo u otro?
-- ¿Cómo se integran los tramos a pie de US-001 (acceso a la primera parada y salida desde la última)?
-- ¿Qué tiempo mínimo de transbordo se usará por defecto? ¿Dependerá de la estación?
-- Metro y parte de la EMT funcionan por frecuencias más que por horarios exactos: ¿cómo se modelarán?
-
-**Dependencias:** US-003.
+- ¿Qué pasa si coinciden todos los parámetros? (Propuesto por Carlos en clase)
 
 ### US-011 — Planificar un viaje a una hora determinada
 
@@ -118,9 +101,9 @@ Elemento técnico del Product Backlog: implementar un algoritmo de cálculo de r
 
 Como viajero, quiero indicar a qué hora quiero salir o llegar para saber qué servicios concretos debo coger.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** 5 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -137,6 +120,7 @@ Como viajero, quiero indicar a qué hora quiero salir o llegar para saber qué s
 - ¿Con cuánta antelación se podrá planificar? Depende del periodo de validez de los horarios de cada fuente.
 - ¿Se incorporarán los retrasos en tiempo real a la estimación? (Relacionado con el criterio 4 de US-002.)
 - ¿La planificación por hora y la comparación de alternativas de US-002 estarán en la misma pantalla o en pantallas distintas?
+- ¿Qué pasa si para llegar a una hora concreta tengo que dormir en la estación de Cercanías (combinación irreal)?
 
 **Dependencias:** US-001, US-010.
 
@@ -146,9 +130,9 @@ Como viajero, quiero indicar a qué hora quiero salir o llegar para saber qué s
 
 Como viajero, quiero indicar necesidades de accesibilidad para encontrar rutas compatibles con ellas.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** Por estimar
+**Tamaño:** M
 
 **Criterios de aceptación iniciales**
 
@@ -172,9 +156,9 @@ Como viajero, quiero indicar necesidades de accesibilidad para encontrar rutas c
 
 Como viajero, quiero consultar cuándo llegan los próximos trenes o metros a una estación para decidir cuándo desplazarme y qué servicio utilizar.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** 5 puntos
+**Tamaño:** M
 
 **Criterios de aceptación iniciales**
 
@@ -202,9 +186,9 @@ Como viajero, quiero consultar cuándo llegan los próximos trenes o metros a un
 
 Como gestor de la red, quiero añadir líneas y estaciones a la base de datos para representar nuevos servicios o ampliar la red existente.
 
-**Prioridad:** P2
+**Prioridad:** Could
 
-**Tamaño:** 5 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -214,12 +198,14 @@ Como gestor de la red, quiero añadir líneas y estaciones a la base de datos pa
 4. Se comprueba que las referencias entre elementos sean válidas.
 5. Se detectan posibles identificadores duplicados y datos incompletos.
 6. Los cambios pueden revisarse antes de publicarse.
+7. Los gestores tienen que estar verificados.
 
 **Cuestiones pendientes**
 
 - ¿Qué atributos tendrá una línea o estación?
 - ¿Cómo se representarán las líneas con distintos ramales?
 - ¿Cómo se distinguirán una estación física, una parada de servicio y un punto de intercambio?
+- ¿Se creará una interfaz adicional?
 
 ### US-006 — Añadir y modificar paradas y conexiones
 
@@ -227,9 +213,9 @@ Como gestor de la red, quiero añadir líneas y estaciones a la base de datos pa
 
 Como gestor de la red, quiero añadir, modificar y relacionar paradas para mantener actualizado el modelo de la red de transporte.
 
-**Prioridad:** P2
+**Prioridad:** Could
 
-**Tamaño:** 8 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -256,9 +242,9 @@ Como gestor de la red, quiero añadir, modificar y relacionar paradas para mante
 
 Como analista de movilidad, quiero conocer entre qué zonas se desplazan las personas y cuánto tardan en realizar sus viajes para comprender los patrones de movilidad.
 
-**Prioridad:** P2
+**Prioridad:** Could
 
-**Tamaño:** 8 puntos
+**Tamaño:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -276,6 +262,7 @@ Como analista de movilidad, quiero conocer entre qué zonas se desplazan las per
 - ¿Los datos incluirán coordenadas, zonas agregadas, tiempos de entrada y salida u otras variables?
 - ¿Cómo se obtendrán los tiempos de viaje puerta a puerta?
 - ¿Qué tamaño de muestra será suficiente para realizar comparaciones fiables?
+- ¿Se creará una tercera interfaz adicional?
 
 ---
 
@@ -285,9 +272,9 @@ Como analista de movilidad, quiero conocer entre qué zonas se desplazan las per
 
 Como analista de movilidad, quiero identificar zonas con pocas opciones de transporte público o con tiempos de acceso y desplazamiento elevados para estudiar posibles mejoras de conectividad.
 
-**Prioridad:** P3
+**Prioridad:** Could
 
-**Tamaño:** 8 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -312,9 +299,9 @@ Como analista de movilidad, quiero identificar zonas con pocas opciones de trans
 
 Como analista de movilidad, quiero estudiar posibles nuevas paradas o líneas para evaluar si podrían reducir los tiempos de desplazamiento y mejorar la accesibilidad.
 
-**Prioridad:** P3
+**Prioridad:** Could
 
-**Tamaño:** 13 puntos
+**Tamaño:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -339,9 +326,9 @@ Como analista de movilidad, quiero estudiar posibles nuevas paradas o líneas pa
 
 Como analista de movilidad, quiero comparar los indicadores de desplazamiento y accesibilidad entre distintos periodos para detectar cambios y evaluar tendencias.
 
-**Prioridad:** P2
+**Prioridad:** Should
 
-**Tamaño:** Por estimar
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -364,9 +351,9 @@ Como analista de movilidad, quiero comparar los indicadores de desplazamiento y 
 
 Como analista de movilidad, quiero analizar cómo afectan las incidencias del servicio a los tiempos de viaje y a la accesibilidad para identificar las zonas y trayectos más perjudicados.
 
-**Prioridad:** P2
+**Prioridad:** Should
 
-**Tamaño:** Por estimar
+**Tamaño:** M
 
 **Criterios de aceptación iniciales**
 
@@ -380,7 +367,7 @@ Como analista de movilidad, quiero analizar cómo afectan las incidencias del se
 - ¿Qué datos históricos de incidencias y servicio estarán disponibles?
 - ¿Qué periodo de referencia permite una comparación razonable?
 
-**Dependencias:** US-007, US-008, US-017.
+**Dependencias:** US-007, US-008, US-017, US-029.
 
 ---
 
@@ -392,9 +379,9 @@ Como analista de movilidad, quiero analizar cómo afectan las incidencias del se
 
 Como viajero, quiero ver en un mapa la red de transporte y la posición actual de los trenes para saber si me da tiempo a llegar a la estación y cómo está funcionando el servicio.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** 8 puntos
+**Tamaño:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -425,9 +412,9 @@ Como viajero, quiero ver en un mapa la red de transporte y la posición actual d
 
 Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos, preferencias, favoritos, rutas habituales y títulos de transporte entre sesiones.
 
-**Prioridad:** P2
+**Prioridad:** Should
 
-**Tamaño:** 8 puntos
+**Tamaño:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -455,9 +442,9 @@ Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos
 
 Como viajero, quiero marcar estaciones o paradas como favoritas para consultar sus próximas llegadas rápidamente.
 
-**Prioridad:** P2
+**Prioridad:** Could
 
-**Tamaño:** 3 puntos
+**Tamaño:** S
 
 **Criterios de aceptación iniciales**
 
@@ -480,9 +467,9 @@ Como viajero, quiero marcar estaciones o paradas como favoritas para consultar s
 
 Como viajero, quiero guardar las rutas que hago habitualmente para no tener que introducirlas cada vez.
 
-**Prioridad:** P2
+**Prioridad:** Could
 
-**Tamaño:** 5 puntos
+**Tamaño:** S
 
 **Criterios de aceptación iniciales**
 
@@ -498,15 +485,16 @@ Como viajero, quiero guardar las rutas que hago habitualmente para no tener que 
 
 **Dependencias:** US-001, US-013.
 
-### US-027 - Indicar la tarjeta y el ámbito de validez del título
+### US-027 - Indicar la tarjeta y el ámbito de validez del título 
 
 **Historia de usuario**
 
 Como viajero, quiero indicar en mi cuenta qué tipo de tarjeta y título de transporte utilizo y qué zonas o trayecto cubren para que la aplicación compruebe si mis rutas están cubiertas y me avise cuando necesite otro título o me salga de su zona de validez.
+(Propuesta por Gonzalo)
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** 8 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -525,6 +513,7 @@ Como viajero, quiero indicar en mi cuenta qué tipo de tarjeta y título de tran
 - ¿El aviso se mostrará solo en la pantalla de resultados o también se enviará mediante email o notificación push?
 - ¿Cómo se tratarán los títulos no zonales, los billetes de ida y regreso, los Bonotren y los títulos multiviaje?
 - ¿Se permitirá guardar varias tarjetas o títulos para que el usuario elija uno distinto en cada consulta?
+- ¿Cómo se calculará ahora el precio del trayecto?
 
 **Dependencias:** US-001, US-011, US-013, US-022.
 
@@ -536,9 +525,9 @@ Como viajero, quiero indicar en mi cuenta qué tipo de tarjeta y título de tran
 
 Como viajero, quiero indicar qué líneas utilizo con frecuencia para recibir avisos solo de las incidencias que me afectan.
 
-**Prioridad:** P2
+**Prioridad:** Could
 
-**Tamaño:** 5 puntos
+**Tamaño:** M
 
 **Criterios de aceptación iniciales**
 
@@ -554,31 +543,6 @@ Como viajero, quiero indicar qué líneas utilizo con frecuencia para recibir av
 
 **Dependencias:** US-013.
 
-### US-017 — Detectar incidencias en las líneas *(técnica)*
-
-**Historia de usuario**
-
-Elemento técnico del Product Backlog: detectar automáticamente las incidencias de cada línea para poder notificarlas a los viajeros afectados.
-
-**Prioridad:** P1
-
-**Tamaño:** 8 puntos
-
-**Criterios de aceptación iniciales**
-
-1. Los avisos oficiales de incidencias publicados por las fuentes externas se registran como incidencias de las líneas afectadas.
-2. Cuando al menos 3 trenes de una misma línea acumulan un retraso de 10 minutos o más, se registra una incidencia por retraso.
-3. Una incidencia ya registrada que se sigue detectando no genera un registro nuevo.
-4. Cuando una incidencia deja de detectarse, se marca como finalizada con su hora de fin.
-5. Cada incidencia guarda la línea, el tipo, la descripción, el origen (aviso oficial o detección propia) y las horas de inicio y fin.
-
-**Cuestiones pendientes**
-
-- ¿Qué umbrales definitivos se usarán para considerar que hay una incidencia por retraso?
-- ¿Qué fuentes publican avisos de incidencias (Renfe, Metro, EMT) y en qué formato?
-- ¿Se aprovechará el histórico de incidencias en los análisis de EP-05?
-
-**Dependencias:** US-003.
 
 ### US-018 — Recibir un email cuando una línea frecuente tiene una incidencia
 
@@ -586,9 +550,9 @@ Elemento técnico del Product Backlog: detectar automáticamente las incidencias
 
 Como viajero, quiero recibir un email cuando una de mis líneas frecuentes sufra una incidencia para buscar alternativas a tiempo.
 
-**Prioridad:** P2
+**Prioridad:** Could
 
-**Tamaño:** 5 puntos
+**Tamaño:** M
 
 **Criterios de aceptación iniciales**
 
@@ -614,9 +578,9 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes sufra
 
 Como viajero, quiero acceder a una pantalla principal con las funciones de movilidad claramente organizadas para saber dónde buscar una ruta, consultar una estación o abrir el mapa.
 
-**Prioridad:** P0
+**Prioridad:** Must
 
-**Tamaño:** 3 puntos
+**Tamaño:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -639,9 +603,9 @@ Como viajero, quiero acceder a una pantalla principal con las funciones de movil
 
 Como viajero, quiero buscar una estación, una parada o una dirección mediante un campo de búsqueda con sugerencias para seleccionar rápidamente el lugar que necesito.
 
-**Prioridad:** P0
+**Prioridad:** Must
 
-**Tamaño:** 5 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -661,15 +625,15 @@ Como viajero, quiero buscar una estación, una parada o una dirección mediante 
 
 **Dependencias:** US-001, US-003.
 
-### US-021 — Configurar y lanzar una búsqueda de ruta
+### US-021 — Búsqueda de ruta con preferencias
 
 **Historia de usuario**
 
 Como viajero, quiero configurar una búsqueda de ruta desde un formulario claro para indicar origen, destino, hora y preferencias antes de solicitar el itinerario.
 
-**Prioridad:** P0
+**Prioridad:** Must
 
-**Tamaño:** 5 puntos
+**Tamaño:** M
 
 **Criterios de aceptación iniciales**
 
@@ -695,9 +659,9 @@ Como viajero, quiero configurar una búsqueda de ruta desde un formulario claro 
 
 Como viajero, quiero consultar una ruta en una vista ordenada y fácil de leer para entender los pasos del trayecto, sus tiempos y sus transbordos.
 
-**Prioridad:** P0
+**Prioridad:** Must
 
-**Tamaño:** 5 puntos
+**Tamaño:** M
 
 **Criterios de aceptación iniciales**
 
@@ -723,9 +687,9 @@ Como viajero, quiero consultar una ruta en una vista ordenada y fácil de leer p
 
 Como viajero, quiero explorar la red de transporte en un mapa interactivo para localizar estaciones, líneas y conexiones antes de elegir una ruta.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** 8 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -751,9 +715,9 @@ Como viajero, quiero explorar la red de transporte en un mapa interactivo para l
 
 Como viajero, quiero ver la posición de los trenes en tiempo real sobre el mapa para comprender cómo se está moviendo el servicio y decidir cuándo dirigirme a una estación.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** 8 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -779,9 +743,9 @@ Como viajero, quiero ver la posición de los trenes en tiempo real sobre el mapa
 
 Como viajero, quiero abrir el detalle de una estación desde la búsqueda o el mapa para consultar sus líneas, próximas llegadas e incidencias en un mismo lugar.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** 5 puntos
+**Tamaño:** M
 
 **Criterios de aceptación iniciales**
 
@@ -807,9 +771,9 @@ Como viajero, quiero abrir el detalle de una estación desde la búsqueda o el m
 
 Como usuario de la aplicación, quiero poder utilizar sus funciones principales desde mi dispositivo y con distintas necesidades de accesibilidad para consultar la red sin barreras innecesarias.
 
-**Prioridad:** P0
+**Prioridad:** Must
 
-**Tamaño:** 8 puntos
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -835,9 +799,9 @@ Como usuario de la aplicación, quiero poder utilizar sus funciones principales 
 
 Como viajero, quiero consultar dentro de la aplicación las incidencias que afectan a mis líneas o rutas habituales para decidir si necesito buscar una alternativa.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** Por estimar
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
@@ -860,9 +824,9 @@ Como viajero, quiero consultar dentro de la aplicación las incidencias que afec
 
 Como viajero, quiero entender qué ocurre cuando una búsqueda no tiene resultados, falla o utiliza datos antiguos para decidir qué hacer a continuación.
 
-**Prioridad:** P0
+**Prioridad:** Must
 
-**Tamaño:** Por estimar
+**Tamaño:** L
 
 **Criterios de aceptación iniciales**
 
