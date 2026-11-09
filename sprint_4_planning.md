@@ -141,15 +141,106 @@ US-012 se solapa con el mapa y la visualización en tiempo real. Para este sprin
 
 ## 5. Reparto orientativo
 
-| Persona | Responsabilidad principal | Apoyo / entregable compartido |
-|---|---|---|
-| **Sergio** | Fuente oficial y adaptador T-API: investigar acceso/formato e integrar el feed en el backend. | Contrato de datos y fallback GTFS con Íñigo; dejar documentadas las limitaciones reales del feed. |
-| **Íñigo** | US-013 backend: modelo mínimo de cuenta, persistencia, hash de contraseñas, sesiones y roles. | Revisar seguridad del flujo con Pit; asegurar que las consultas públicas no quedan protegidas por error. |
-| **Diego** | US-023: integración visual del mapa actualizado, estaciones/líneas, leyenda y filtros. | Añadir formularios de registro/inicio/cierre de sesión coordinado con Íñigo. |
-| **Rodrigo** | US-024: capa de posiciones, actualización, estados de vigencia y conexión mapa/API. | Coordinar con Sergio el formato normalizado y con Diego el mapa ya iniciado. |
-| **Pit** | Pruebas automatizadas de integración, datos erróneos/obsoletos y flujos de cuenta. | Revisar accesibilidad/estados visuales, ejecutar pruebas del backend y preparar evidencias. |
+**Sergio — Fuente de datos externos**
+Integración de datos
+Su trabajo consiste en investigar e integrar una fuente oficial de información de transporte llamada T-API.
+
+Tiene dos responsabilidades:
+1. Investigar cómo acceder a esa fuente oficial y qué formato tienen sus datos.
+2. Integrar esa información en el backend.
+Además, debe:
+- Coordinarse con Diego.
+- Definir cómo se representan los datos.
+- Preparar una alternativa utilizando los datos GTFS actuales si T-API falla.
+- Documentar las limitaciones de la fuente externa.
+En términos sencillos: Sergio intenta conseguir información de transporte actualizada desde una fuente externa y conectarla con vuestro programa.
+
+**Diego — Usuarios y autenticación**
+Backend y seguridad
+Tiene asignada la historia de usuario US-013.
+
+Su trabajo consiste en implementar el sistema de cuentas de usuario.
+
+Esto incluye:
+- Crear el modelo de cuenta.
+- Guardar usuarios en una base de datos.
+- Proteger las contraseñas mediante hash.
+- Gestionar sesiones.
+- Implementar roles y permisos.
+También debe revisar la seguridad con Pedro.
+
+Una cuestión especialmente importante es que las consultas públicas, como buscar rutas o estaciones, sigan funcionando sin necesidad de iniciar sesión.
+
+En términos sencillos: Diego se encarga de que los usuarios puedan registrarse, iniciar sesión y tener distintos permisos.
+
+**Íñigo — Interfaz gráfica y mapa**
+Frontend
+Tiene asignada la historia de usuario US-023.
+
+Su trabajo consiste en mejorar la parte visual de la aplicación.
+
+Concretamente:
+- Integrar el mapa actualizado.
+- Mostrar estaciones.
+- Mostrar líneas ferroviarias.
+- Incorporar una leyenda.
+- Añadir filtros.
+También debe implementar los formularios de:
+- Registro.
+- Inicio de sesión.
+- Cierre de sesión.
+Para esto último debe coordinarse con Diego, porque el frontend necesita comunicarse con el backend de autenticación.
+
+En términos sencillos: Íñigo se encarga de lo que ve y utiliza el usuario en la aplicación.
+
+**Rodrigo — Posiciones de trenes**
+Datos en tiempo real - PENDIENTE: ya he realizado toda la documentación, se verá si mi tarea se reparte entre los demás
+Tiene asignada la historia de usuario US-024.
+
+Su trabajo consiste en desarrollar una funcionalidad relacionada con las posiciones de los trenes.
+
+Debe implementar:
+- Una capa que represente las posiciones.
+- La actualización de esas posiciones.
+- Los estados de vigencia de los datos.
+- La conexión entre el mapa y la API.
+También necesita coordinarse con:
+- Sergio, para utilizar el formato de datos normalizado.
+- Iñigo, para integrar las posiciones en el mapa.
+En términos sencillos: Rodrigo trabaja para que el usuario pueda visualizar dónde están los trenes y si la información de posición está actualizada.
+
+**Pedro — Pruebas y calidad**
+Testing y calidad
+Su responsabilidad es comprobar que las funcionalidades desarrolladas funcionan correctamente.
+
+Tiene varias tareas:
+1. Crear pruebas automatizadas de integración.
+2. Probar datos erróneos.
+3. Comprobar qué sucede cuando los datos están obsoletos.
+4. Probar los flujos de registro e inicio de sesión.
+5. Revisar la accesibilidad y los estados visuales.
+6. Ejecutar pruebas del backend.
+7. Preparar evidencias de las pruebas realizadas.
+En términos sencillos: Pedro comprueba que lo que desarrolla el equipo funciona, es seguro y no presenta errores importantes.
 
 El mapa ya iniciado debe integrarse primero en una versión mínima funcional. El equipo revisará conjuntamente T-API y US-013 al inicio y redistribuirá trabajo si la fuente oficial requiere más esfuerzo o hay bloqueos.
+
+flowchart TD
+    A["SERGIO<br/><br/>Obtiene información de transporte<br/>de fuentes externas y define<br/>cómo se representan los datos."]
+    B["RODRIGO<br/><br/>Procesa las posiciones de los trenes,<br/>actualiza la información y<br/>la conecta con la API."]
+    C["ÍÑIGO<br/><br/>Integra las posiciones recibidas<br/>en el mapa de la aplicación."]
+    D["PEDRO<br/><br/>Comprueba que las posiciones se muestran<br/>correctamente y que los datos actualizados<br/>y obsoletos se gestionan bien."]
+    E["Diego<br/><br/>Crea los usuarios."]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+
+
+    classDef person fill:#e8f1fa,stroke:#3973a8,color:#17324d,stroke-width:2px
+    class A,B,C,D,E person
+
 
 ---
 
