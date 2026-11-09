@@ -1,6 +1,6 @@
 # Sprint Planning - Sprint 4
 
-**Inicio del sprint:** 3 de noviembre de 2026  **Final del sprint:** 17 de noviembre de 2026  
+**Inicio del sprint:** 3 de noviembre de 2026 --> **Final del sprint:** 17 de noviembre de 2026  
 
 **Documento relacionado:** `historiasdeusuario.md`
 
