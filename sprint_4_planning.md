@@ -225,21 +225,55 @@ En términos sencillos: Pedro comprueba que lo que desarrolla el equipo funciona
 
 El mapa ya iniciado debe integrarse primero en una versión mínima funcional. El equipo revisará conjuntamente T-API y US-013 al inicio y redistribuirá trabajo si la fuente oficial requiere más esfuerzo o hay bloqueos.
 
-flowchart TD
-    A["SERGIO<br/><br/>Obtiene información de transporte<br/>de fuentes externas y define<br/>cómo se representan los datos."]
-    B["RODRIGO<br/><br/>Procesa las posiciones de los trenes,<br/>actualiza la información y<br/>la conecta con la API."]
-    C["ÍÑIGO<br/><br/>Integra las posiciones recibidas<br/>en el mapa de la aplicación."]
-    D["PEDRO<br/><br/>Comprueba que las posiciones se muestran<br/>correctamente y que los datos actualizados<br/>y obsoletos se gestionan bien."]
-    E["Diego<br/><br/>Crea los usuarios."]
 
-    A --> B
-    B --> C
-    C --> D
-    D --> E
+### Proceso de trabajo
 
+┌──────────────────────────────────────────────┐
+│                   Sergio                     │
+│                                              │
+│ Obtiene información de transporte de fuentes │
+│ externas y define cómo se representan        │
+│ los datos.                                   │
+└──────────────────────────────────────────────┘
+                      │
+                      ▼
+┌──────────────────────────────────────────────┐
+│                  Rodrigo                     │
+│                                              │
+│ Procesa las posiciones de los trenes,        │
+│ actualiza la información y la conecta        │
+│ con la API.                                  │
+└──────────────────────────────────────────────┘
+                      │
+                      ▼
+┌──────────────────────────────────────────────┐
+│                   Íñigo                      │
+│                                              │
+│ Integra las posiciones recibidas             │
+│ en el mapa de la aplicación para             │
+│ mostrarlas visualmente.                      │
+└──────────────────────────────────────────────┘
+                      │
+                      ▼
+┌──────────────────────────────────────────────┐
+│                    Pedro                     │
+│                                              │
+│ Comprueba que las posiciones se muestran     │
+│ correctamente y que los datos actualizados   │
+│ y obsoletos se gestionan bien.               │
+└──────────────────────────────────────────────┘
 
-    classDef person fill:#e8f1fa,stroke:#3973a8,color:#17324d,stroke-width:2px
-    class A,B,C,D,E person
+┌──────────────────────────────────────────────┐
+│                    Diego                     │
+│                                              │
+│ Crea los usuarios e implementa               │
+│ lo necesario para poder avanzar              │
+│ correctamente el siguiente sprint.           │
+└──────────────────────────────────────────────┘
+
+### Resultado esperado
+
+El usuario podrá visualizar las posiciones de los trenes en el mapa y conocer si la información mostrada está actualizada o no.
 
 
 ---
