@@ -98,50 +98,7 @@ US-012 se solapa con el mapa y la visualización en tiempo real. Para este sprin
 
 ---
 
-## 4. Tareas principales
-
-### Backend e integración
-
-- [ ] Confirmar y documentar la fuente oficial, su formato, acceso, licencia, límites y periodicidad.
-- [ ] Definir el contrato interno para datos planificados y posiciones/actualizaciones en tiempo real.
-- [ ] Implementar el adaptador/cargador de Renfe y la transformación al modelo interno.
-- [ ] Conectar la API REST existente a los datos integrados y retirar los datos fijos del flujo acordado.
-- [ ] Añadir control de antigüedad, gestión de fallos y fallback claramente etiquetado a horarios GTFS.
-- [ ] Añadir el modelo de cuenta y persistencia mínima de viajeros.
-- [ ] Implementar registro, inicio/cierre de sesión y autorización por rol; restringir el alta de roles privilegiados.
-- [ ] Añadir validación de entradas y respuestas de error.
-
-### Frontend y mapa
-
-- [ ] Finalizar la integración del mapa actualizado de Cercanías.
-- [ ] Verificar estaciones, líneas, leyenda, filtros y servicios CIVIS.
-- [ ] Crear la capa de trenes en tiempo real y conectarla con los datos normalizados.
-- [ ] Mostrar hora de actualización, datos obsoletos, ausencia de feed y estados de error/desconexión.
-- [ ] Crear los formularios de registro e inicio de sesión y la acción de cierre de sesión.
-- [ ] Mantener visibles y utilizables las consultas públicas sin cuenta.
-
-### Pruebas
-
-- [ ] Probar la transformación de respuestas de la fuente oficial mediante fixtures representativos.
-- [ ] Probar respuestas vacías, errores, campos incompletos y posiciones obsoletas.
-- [ ] Comprobar el fallback a horarios planificados y sus etiquetas.
-- [ ] Probar el recorrido completo fuente → API → web con datos oficiales cuando el proveedor esté disponible.
-- [ ] Probar mapa y capa de trenes en resoluciones acordadas; verificar que CIVIS siga visible.
-- [ ] Probar registro, inicio/cierre de sesión, credenciales erróneas y almacenamiento de contraseñas.
-- [ ] Comprobar que las funciones de rutas/estaciones/llegadas no requieren cuenta y que los roles no viajeros no se crean públicamente.
-- [ ] Ejecutar `mvnw.cmd test` desde `files/backendAPI` con JDK 17, según el README, y registrar el resultado.
-
-### Documentación y seguimiento
-
-- [ ] Documentar fuente, formato, limitaciones y configuración local.
-- [ ] Documentar endpoints nuevos o modificados y estados de actualización.
-- [ ] Actualizar instrucciones locales solo si cambian respecto a las del README.
-- [ ] Registrar decisiones/bloqueos de seguridad, autenticación y roles.
-- [ ] Preparar evidencias para la sprint review.
-
----
-
-## 5. Reparto orientativo
+## 4. Reparto orientativo
 
 **Sergio — Fuente de datos externos**
 Integración de datos
@@ -280,7 +237,7 @@ El usuario podrá visualizar las posiciones de los trenes en el mapa y conocer s
 
 ---
 
-## 6. Criterios de terminado
+## 5. Criterios de terminado
 
 Una historia o corte de trabajo se considera terminado cuando:
 
@@ -296,7 +253,7 @@ El mapa queda terminado cuando está integrado en la web, es utilizable desde el
 
 ---
 
-## 7. Riesgos y medidas
+## 6. Riesgos y medidas
 
 | Riesgo | Medida |
 |---|---|
@@ -311,7 +268,7 @@ El mapa queda terminado cuando está integrado en la web, es utilizable desde el
 
 ---
 
-## 8. Entregables del sprint
+## 7. Entregables del sprint
 
 1. Adaptador documentado de la fuente oficial y datos normalizados para la API.
 2. Flujo acordado de datos oficiales desde el backend hasta la web; si existe feed accesible, posiciones en tiempo real con hora/estado de actualización.
