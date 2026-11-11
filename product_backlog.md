@@ -106,7 +106,7 @@ Elemento técnico del Product Backlog: detectar automáticamente las incidencias
 - JDK
 - JUnit
 
-### US-003 — Obtener datos de servicios externos de transporte
+### US-003 / T-API — Obtener datos de servicios externos de transporte
 
 **Historia de usuario**
 
