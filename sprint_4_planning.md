@@ -56,7 +56,7 @@ US-012 se solapa con el mapa y la visualización en tiempo real. Para este sprin
 
 ---
 
-## 3. Alcance por historia
+## 3. Alcance por historia (importante, ver historias de usuario y backlog para contrastar)
 
 ### T-API: integración de la fuente oficial
 
@@ -186,7 +186,7 @@ El mapa ya iniciado debe integrarse primero en una versión mínima funcional. E
 
 
 ### Proceso de trabajo
-
+```
 ┌──────────────────────────────────────────────┐
 │                   Sergio                     │
 │                                              │
@@ -229,7 +229,7 @@ El mapa ya iniciado debe integrarse primero en una versión mínima funcional. E
 │ lo necesario para poder avanzar              │
 │ correctamente el siguiente sprint.           │
 └──────────────────────────────────────────────┘
-
+```
 ### Resultado esperado
 
 El usuario podrá visualizar las posiciones de los trenes en el mapa y conocer si la información mostrada está actualizada o no.
