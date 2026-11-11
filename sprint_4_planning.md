@@ -163,10 +163,10 @@ Debe implementar:
 - Una capa que represente las posiciones.
 - La actualización de esas posiciones.
 - Los estados de vigencia de los datos.
-- La conexión entre el mapa y la API.
+- La conexión entre el mapa y la API.\
 También necesita coordinarse con:
 - Sergio, para utilizar el formato de datos normalizado.
-- Iñigo, para integrar las posiciones en el mapa.
+- Iñigo, para integrar las posiciones en el mapa.\
 En términos sencillos: Rodrigo trabaja para que el usuario pueda visualizar dónde están los trenes y si la información de posición está actualizada.
 
 **Pedro — Pruebas y calidad**
