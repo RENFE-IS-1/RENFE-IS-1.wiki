@@ -152,7 +152,7 @@ Para esto último debe coordinarse con Diego, porque el frontend necesita comuni
 
 En términos sencillos: Íñigo se encarga de lo que ve y utiliza el usuario en la aplicación.
 
-**Rodrigo — Posiciones de trenes**
+**Rodrigo — Posiciones de trenes** 
 Datos en tiempo real - PENDIENTE: ya he realizado toda la documentación, se verá si mi tarea se reparte entre los demás
 Tiene asignada la historia de usuario US-024.
 
