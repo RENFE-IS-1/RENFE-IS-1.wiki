@@ -88,3 +88,43 @@ Elemento técnico del Product Backlog: detectar automáticamente las incidencias
 - ¿Se aprovechará el histórico de incidencias en los análisis de EP-05?
 
 **Dependencias:** US-003.
+
+**CONCEPTOS - Spikes** (hacer)
+
+- Spike: historia de usuario orientada a la investigación, prueba de concepto o exploración técnica o funcional.
+- API (REST)
+- Spring Boot
+- Fallback
+- Horarios GTFS
+- Servicios CIVIS
+- Feed
+- Fixtures
+- Timestamps
+- Endpoint
+- API
+- Maven
+- JDK
+- JUnit
+
+### US-003 — Obtener datos de servicios externos de transporte
+
+**Historia de usuario**
+
+Como responsable del desarrollo, quiero obtener información de las API y otras fuentes de datos de transporte para utilizarla en la planificación de rutas y en las consultas de servicio.
+
+**Criterios de aceptación iniciales**
+
+1. La aplicación puede consultar las fuentes externas que se hayan identificado y cuya utilización esté permitida.
+2. Se identifica qué información proporciona cada fuente.
+3. Los datos recibidos se transforman a un formato compatible con el modelo interno de la aplicación cuando sea necesario.
+4. Se gestionan los errores de conexión, las respuestas inválidas y la ausencia de datos.
+5. Se registra la fecha de actualización de los datos relevantes.
+6. Se distingue entre información estática, horarios planificados e información en tiempo real.
+7. La aplicación puede seguir utilizando los datos locales disponibles cuando una fuente externa no responda, indicando las limitaciones correspondientes.
+
+**Cuestiones pendientes**
+
+- ¿Qué API oficiales están disponibles para Metro de Madrid y Cercanías?
+- ¿La información incluye recorridos, horarios, llegadas en tiempo real, incidencias u ocupación?
+- ¿Qué condiciones de acceso, límites de uso y licencias tiene cada fuente?
+- ¿Qué información conviene almacenar localmente y cuál consultar bajo demanda?
