@@ -51,5 +51,3 @@ Además del trabajo en las historias, se hicieron estas tareas técnicas:
 ## Feedback recibido en la review
 - Mirar posibilidad de implementar aplicación en dispositivos móviles.
 - Barajar uso de NFC para leer que tipo de tarjeta de transporte tiene el usuario para filtrar/avisar sobre rutas.
-
-[Completar con los comentarios del profesor y del equipo en la review del 03/11.]
