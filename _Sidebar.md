@@ -17,6 +17,16 @@
 [Pruebas del producto](tests)
 
 <details>
+<summary><b>Pruebas del producto</b></summary>
+
+- [Test 11/17/2026](test_1)
+- [Test xx/xx/2026](test_2)
+- [Test xx/xx/2026](test_3)
+- [Test xx/xx/2026](test_4)
+
+</details>
+
+<details>
 <summary><b>Sprints</b></summary>
 
 - [Sprint 1](sprint_1_planning)
