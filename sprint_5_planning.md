@@ -94,6 +94,9 @@ Para respetar las dependencias técnicas sin sobrepasar la capacidad del equipo 
 * **Implementación funcional (coordinada con Diego e Íñigo):** diseñar e implementar los modelos, endpoints y vistas correspondientes a las HU elegidas de Usuarios, Incidencias y Análisis, asegurando que cada funcionalidad se entregue con sus pruebas automáticas y con el código asistido por IA revisado y comentado.
 * **Revisión al grupo de sombras:** llevar a cabo la revisión cruzada del **grupo de sombras**, verificando sus historias de usuario, código y pruebas, y documentando el feedback resultante.
 
+### General - Memoria del proyecto para justificar las decisiones/adaptaciones y las posibles mejores
+* Ver la evolución del proyecto y tener muy en cuenta como habría sido lo óptimo según la teoría scrum para. A quien se le ocurra cualquier cosa que lo apunte, aunque sea en sucio, en la memoria. (Tener en cuenta que para el examen hay que saber que habría que haber hecho, no solo lo que hemos hecho).
+
 ---
 
 ## 4. Protocolo de calidad y revisiones cruzadas
