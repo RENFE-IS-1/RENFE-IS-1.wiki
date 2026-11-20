@@ -74,6 +74,7 @@ Para respetar las dependencias técnicas sin sobrepasar la capacidad del equipo 
 * **Revisión de Historias de Usuario:** auditar `historiasdeusuario.md` y `product_backlog.md` para asegurar coherencia entre épicas, prioridades MoSCoW, tallas, dependencias y criterios de aceptación (corrigiendo también erratas de formato como el encabezado de registro de cambios).
 * **Seguimiento continuo de riesgos:** revisar el estado de los riesgos del proyecto en **cada reunión de seguimiento**, actualizando probabilidades, impactos y medidas activas.
 * **Revisión con los otros dos grupos:** gestionar y obtener la revisión externa de los otros dos grupos sobre el proyecto, documentando sus observaciones para incorporarlas al backlog.
+* **Preparar la posible venta a RENFE:** adaptar la licencia entre otras cosas.
 
 ### Diego — Desarrollo con pruebas integradas, auditoría de código IA y revisión al grupo de estudio
 * **Desarrollo acompañado de pruebas (Test-Alongside):** implementar las funcionalidades asignadas del sprint escribiendo las pruebas unitarias y de integración (JUnit / pruebas de API con *fixtures*) junto con cada funcionalidad, sin dejar el testing para el final del sprint.
