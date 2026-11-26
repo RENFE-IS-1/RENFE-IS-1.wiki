@@ -185,51 +185,6 @@ En términos sencillos: Pedro comprueba que lo que desarrolla el equipo funciona
 
 El mapa ya iniciado debe integrarse primero en una versión mínima funcional. El equipo revisará conjuntamente T-API y US-013 al inicio y redistribuirá trabajo si la fuente oficial requiere más esfuerzo o hay bloqueos.
 
-
-### Proceso de trabajo
-```
-┌──────────────────────────────────────────────┐
-│                   Sergio                     │
-│                                              │
-│ Obtiene información de transporte de fuentes │
-│ externas y define cómo se representan        │
-│ los datos.                                   │
-└──────────────────────────────────────────────┘
-                      │
-                      ▼
-┌──────────────────────────────────────────────┐
-│                  Rodrigo                     │
-│                                              │
-│ Procesa las posiciones de los trenes,        │
-│ actualiza la información y la conecta        │
-│ con la API.                                  │
-└──────────────────────────────────────────────┘
-                      │
-                      ▼
-┌──────────────────────────────────────────────┐
-│                   Íñigo                      │
-│                                              │
-│ Integra las posiciones recibidas             │
-│ en el mapa de la aplicación para             │
-│ mostrarlas visualmente.                      │
-└──────────────────────────────────────────────┘
-                      │
-                      ▼
-┌──────────────────────────────────────────────┐
-│                    Pedro                     │
-│                                              │
-│ Comprueba que las posiciones se muestran     │
-│ correctamente y que los datos actualizados   │
-│ y obsoletos se gestionan bien.               │
-└──────────────────────────────────────────────┘
-
-┌──────────────────────────────────────────────┐
-│                    Diego                     │
-│                                              │
-│ Crea los usuarios e implementa               │
-│ lo necesario para poder avanzar              │
-│ correctamente el siguiente sprint.           │
-└──────────────────────────────────────────────┘
 ```
 ### Resultado esperado
 
