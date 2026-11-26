@@ -185,7 +185,6 @@ En términos sencillos: Pedro comprueba que lo que desarrolla el equipo funciona
 
 El mapa ya iniciado debe integrarse primero en una versión mínima funcional. El equipo revisará conjuntamente T-API y US-013 al inicio y redistribuirá trabajo si la fuente oficial requiere más esfuerzo o hay bloqueos.
 
-```
 ### Resultado esperado
 
 El usuario podrá visualizar las posiciones de los trenes en el mapa y conocer si la información mostrada está actualizada o no.
