@@ -50,8 +50,8 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | Rodrigo Antequera Díaz | Rol | [@rodanteq](https://github.com/rodanteq) |
 | Sergio Vazquez Fernandez | Rol | [@usuario](https://github.com/usuario) |
 | Pedro Vicente Polo | Rol | [@usuario](https://github.com/usuario) |
-| Iñigo Cueto Diaz| | |
-|Diego Bañares| | |
+| Iñigo Cueto Diaz| Rol | [@usuario](https://github.com/usuario) |
+|Diego Bañares Diez| Rol | [@Guito-b](https://github.com/Guito-b) |
 ---
 
 ## 🧰 Tecnologías utilizadas
