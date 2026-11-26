@@ -71,7 +71,7 @@
 <details>
 <summary><b>Actas de revisión</b></summary>
 
-- [Diapositivas 1]
+- [Grupo Apuestas](Acta_RTF_Grupo_Apuestas)
 
 
 </details>
