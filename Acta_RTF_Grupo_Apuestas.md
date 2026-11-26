@@ -24,7 +24,7 @@
 * Evitar palabras o expresiones generales como (pasos principales) y definir lo que representan. Especialmente en los criterios de aceptación para que se puedan considerar hechos o no y no sean ambiguos (que no este "parcialmente" hecho).
 * No usar palabras técnicas, como base de datos, ni en la historia de usuario ni en la descripción. Si se pueden añadir en los criterios de aceptación.
 
-### 3.2 Control de versión
+### 3.2 Control de versiones
 * El trabajo no está bien distribuido.
 * Los commits deben ser menos generales. Cada commit debe ser una historia de usuario. Por lo general, nuestros commits son de una historia de usuario, el problema viene de los errores en 3.1, que causan un tamaño excesivo en cada historia.
 
