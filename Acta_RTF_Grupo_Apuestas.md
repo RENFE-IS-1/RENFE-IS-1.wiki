@@ -62,7 +62,6 @@
 
 ## 4. Aspectos positivos
 * Estructura de paquetes coherente con el diseño planteado.
-* Mensajes de commit descriptivos y uso correcto de ramas por funcionalidad.
 * Sprint 2 y 3 bien gestionados.
 * Documentación de los tests bien estructurada y clara.
 * Buena comunicación con el servidor de Discord.
