@@ -845,7 +845,7 @@ Como viajero, quiero entender qué ocurre cuando una búsqueda no tiene resultad
 
 ---
 
-##. Registro de cambios
+## Registro de cambios
 
 | Versión | Fecha | Descripción |
 |---|---|---|
