@@ -1,4 +1,4 @@
-# Acta de Revisión - Sprint X
+# Acta de Revisión
 
 ## 1. Datos de la revisión
 * **Proyecto:** Renfe.
