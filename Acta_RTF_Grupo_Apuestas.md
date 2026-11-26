@@ -30,7 +30,7 @@
 
 ### 3.3 Backlog
 * Hay que completar y actualizar la tabla de Kanban o similar.
-* En el product backlog esta incompleto, hay que transformar cada historia de usuario en funcionalidades técnicas para guiar el desarrollo del software.
+* El product backlog esta incompleto, hay que transformar cada historia de usuario en funcionalidades técnicas para guiar el desarrollo del software.
 
 ### 3.4 Gestión de riesgos
 * Riesgos pendientes de corregir.
