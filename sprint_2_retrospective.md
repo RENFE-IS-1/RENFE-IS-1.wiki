@@ -16,6 +16,7 @@
 - **La actividad visible se concentró al principio.** El historial del repositorio actual muestra commits los días 06, 07 y 09/10 y ninguno del 10 al 17/10. El diario registra además trabajo de Sergio el 04/10 en el repositorio anterior, por lo que conviene consultar ambos registros para reconstruir el sprint.
 - **Hubo solapamiento en el buscador de rutas.** La retrospectiva registra que el 07/10 se trabajó en paralelo sobre el mismo componente con soluciones distintas y se descartó una de ellas.
 - **El entorno bloqueó la automatización.** Los problemas de configuración de Eclipse y de la carpeta `data/` llevaron a retirar pruebas JUnit, en vez de dejar una forma estable de ejecutarlas.
+- **Comprensión del código.** La retrospectiva original advierte que parte del código se generó con ayuda de IA y que el ritmo de trabajo podía dificultar que todo el equipo lo entendiera y pudiera repartirlo; no detalla qué partes ni cuánto código.
 - **La documentación no era fácil de seguir.** El planning de Sprint 2 se guardó con el título “Sprint 1” y las páginas de la review y la retrospectiva se incorporaron a la wiki después del cierre.
 
 ## Aprendizajes
