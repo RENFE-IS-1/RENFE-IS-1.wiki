@@ -18,7 +18,7 @@
 ## 3. Lista de problemas detectados
 
 ### 3.1 Historias de usuario
-* Las épicas deben tener definición formal, no simplemente ser un encabezado que agrupe varias historias de usuario. Esto permite a las HU hijas tener dependencias con la épica.
+* Las épicas deben tener definición formal, no simplemente ser un encabezado que agrupe varias historias de usuario. Esto permite a las historias de usuario hijas tener dependencias con la épica.
 * Las historias de usuario no pueden tener dependencias entre otras historias de usuario.
 * Las historias de usuario tienen que ser más pequeñas, por ejemplo dividiendo los criterios como historias de usuario independientes.
 * Evitar palabras o expresiones generales como (pasos principales) y definir lo que representan. Especialmente en los criterios de aceptación para que se puedan considerar hechos o no y no sean ambiguos (que no este "parcialmente" hecho).
