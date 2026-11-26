@@ -22,7 +22,7 @@
 * Las historias de usuario no pueden tener dependencias entre otras historias de usuario.
 * Las historias de usuario tienen que ser más pequeñas, por ejemplo dividiendo los criterios como historias de usuario independientes.
 * Evitar palabras o expresiones generales como (pasos principales) y definir lo que representan. Especialmente en los criterios de aceptación para que se puedan considerar hechos o no y no sean ambiguos (que no este "parcialmente" hecho).
-* Evitar usar palabras técnicas ni en la historia de usuario ni en la descripción. Si se pueden añadir en los criterios de aceptación.
+* Evitar usar palabras técnicas ni en la historia de usuario ni en la descripción, como base de datos. Si se pueden añadir en los criterios de aceptación.
 
 ### 3.2 Control de versión
 * El trabajo no está bien distribuido.
