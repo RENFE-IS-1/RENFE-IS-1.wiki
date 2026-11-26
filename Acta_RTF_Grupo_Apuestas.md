@@ -33,7 +33,7 @@
 * El product backlog esta incompleto, hay que transformar cada historia de usuario en funcionalidades técnicas para guiar el desarrollo del software.
 
 ### 3.4 Gestión de riesgos
-* Riesgos pendientes de corregir.
+* Riesgos pendientes de corregir. Especialmente, la repartición de trabajo.
 * En los Sprint retrospective debe haber una sección dedicada a la actualización de los riesgos.
 * Hay una proporción entre riesgos altos y bajos algo descompensada. Debería haber más riesgos menores para asemejarse a la regla de Pareto.
 
