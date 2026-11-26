@@ -32,7 +32,14 @@ El porcentaje indica la proporción de criterios de aceptación cumplidos; un cr
 | **US-010** Calcular rutas según los horarios, historia técnica | No | En curso | 55 % |
 | **US-011** Planificar un viaje a una hora determinada | No | En curso | 55 % |
 
-El alcance se amplió más allá de US-001 y US-003. Entre los criterios pendientes quedaron: admitir ubicaciones que no sean estaciones y tramos a pie; documentar y robustecer el uso de fuentes de datos; informar de ventajas y estimaciones de las rutas; y completar la selección de fecha, las esperas y los avisos sobre horarios planificados.
+Los criterios que la review original identifica como pendientes son:
+
+- **US-001:** permitir origen y destino en ubicaciones cualesquiera (criterio 2), buscar estaciones cercanas (3) y contemplar tramos a pie (5).
+- **US-003:** incorporar más de una fuente (1), documentar qué aporta cada fuente (2), tolerar datos mal formados (4) y continuar con datos locales si falla una fuente (7).
+- **US-004:** informar de la fecha de actualización/publicación de los datos (criterio 5); el GTFS disponible no incluye esa fecha y se muestra su periodo de validez.
+- **US-002:** explicar la ventaja de cada alternativa (1), considerar incidencias (4), permitir elegir el criterio de orden (5) y marcar las estimaciones (6).
+- **US-010:** hacer configurable el tiempo mínimo de transbordo (3), incorporar otras fuentes como Metro o EMT (4) y comprobar cinco trayectos con horarios oficiales (6).
+- **US-011:** elegir la fecha y el modo «llegar antes de» (criterios 1 y 4), mostrar las esperas en transbordos (5) e indicar que se trata de horarios planificados (7).
 
 ## Problemas e impedimentos
 
