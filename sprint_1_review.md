@@ -12,10 +12,10 @@
 
 ## Resultados observables
 
-- **Visión del proyecto:** la presentación v0.2 describe una plataforma de movilidad para Madrid, con planificación de rutas y análisis de conectividad. Incluye nueve épicas iniciales y cuatro tipos de actor: viajero, gestor de red, analista y sistemas proveedores de datos.
-- **Historias y backlog:** el diario registra la creación del primer documento de historias de usuario por Pedro, su revisión y reorganización por Pit y su ampliación a la versión 0.2 por Íñigo.
-- **Repositorio y documentación:** el diario registra la preparación del README y de la estructura inicial del proyecto. Íñigo actualizó el README y preparó materiales para la presentación, y Sergio reorganizó las carpetas y la documentación del sprint.
-- **Exploración de datos:** el diario registra que Diego incorporó datos iniciales de horarios y preparó un script sencillo para consultarlos o probarlos. Esto fue una exploración inicial, no una funcionalidad terminada para usuarios.
+- **Visión del proyecto:** la presentación v0.2 describe una plataforma de movilidad para Madrid, con planificación de rutas y análisis de cómo se conectan los servicios. Propone nueve grandes áreas de trabajo y cuatro perfiles implicados: viajeros, responsables de la red, analistas y sistemas que proporcionan datos.
+- **Historias y lista de trabajo:** el diario registra que Pedro creó el primer documento de historias de usuario, Pit lo revisó y reorganizó, e Íñigo lo amplió a la versión 0.2.
+- **Repositorio e instrucciones:** el diario registra la preparación del archivo de instrucciones (README) y de la estructura inicial del proyecto. Íñigo actualizó las instrucciones y preparó materiales para la presentación, y Sergio organizó las carpetas y la documentación del sprint.
+- **Exploración de datos:** el diario registra que Diego incorporó datos iniciales de horarios y preparó un programa sencillo de prueba. Fue una exploración inicial, no una funcionalidad terminada para los usuarios.
 
 ## Historias de usuario
 
