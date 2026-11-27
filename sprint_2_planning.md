@@ -8,9 +8,11 @@
 
 Establecer la estructura inicial del proyecto, preparar el entorno de desarrollo y procesar un archivo de datos de estaciones para poder consultarlo desde la terminal.
 
-### Sprint Goal
+### Sprint Goal (reconstruido a partir del objetivo original)
 
 > Dejar una primera base de la aplicación capaz de leer los datos disponibles de Cercanías y mostrarlos desde la terminal, con el repositorio y la documentación preparados para continuar el desarrollo.
+
+El planning original no formula un Sprint Goal separado; esta frase resume el objetivo y el alcance previsto, no es una cita literal.
 
 ---
 
