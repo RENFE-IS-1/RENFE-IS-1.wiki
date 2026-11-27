@@ -6,6 +6,8 @@
 
 ## Objetivo del sprint
 
+### Sprint Goal
+
 Completar el mapa de Cercanías e integrar la fuente oficial de datos en la aplicación. Mostrar posiciones de trenes solo si la fuente las proporciona y permite consultarlas. Implementar el registro, inicio y cierre de sesión de viajeros, manteniendo públicas las consultas de transporte.
 
 La disponibilidad y las condiciones de uso de la fuente debían confirmarse al inicio. Si no hubiera un feed accesible, los horarios planificados no se presentarían como posiciones en tiempo real.
@@ -38,7 +40,7 @@ La disponibilidad y las condiciones de uso de la fuente debían confirmarse al i
 
 El reparto era orientativo. El equipo debía revisar al inicio el trabajo de T-API y US-013 y redistribuirlo si aparecían bloqueos.
 
-## Criterios para considerar terminado el trabajo
+## Definition of Done (criterios de terminado)
 
 - Cumple los criterios de aceptación acordados para el alcance del sprint y está integrado en la aplicación.
 - Se han probado el flujo normal y los errores relevantes, sin depender de la conexión externa para las pruebas automáticas.
