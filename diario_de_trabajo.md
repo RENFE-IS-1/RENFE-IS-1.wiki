@@ -2,13 +2,13 @@
 
 ## Criterio del diario
 
-Este diario resume los cambios relevantes identificados en los commits visibles del proyecto. Se han consultado:
+Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **27/11/2026**. Se conservan también las entradas anteriores basadas en:
 
 - El repositorio anterior `pedrovipo2007-design/proyectoIS1`, desde el 29/09/2026.
 - El repositorio actual `RENFE-IS-1/RENFE-IS-1`, desde el 06/10/2026.
 - La wiki del proyecto, desde el 24/10/2026.
 
-Las asociaciones entre commits e historias de usuario son orientativas cuando el mensaje del commit no menciona una HU de forma explícita. Se agrupan cambios relacionados del mismo día y se omiten correcciones triviales, pruebas temporales y modificaciones puramente mecánicas.
+El diario agrupa cambios relacionados del mismo día, no enumera cada commit y omite correcciones triviales, pruebas temporales y cambios puramente mecánicos. Solo se incluyen commits visibles. No se infieren tareas o acuerdos que no aparezcan en el historial. Las asociaciones entre commits e historias de usuario son orientativas cuando el mensaje del commit no menciona una HU de forma explícita.
 
 ---
 
@@ -70,25 +70,108 @@ Las asociaciones entre commits e historias de usuario son orientativas cuando el
 ## 24/10/2026
 
 - **Rodrigo:** Organizó la documentación de la wiki, incorporando la memoria, los documentos de sprint, presentaciones y el documento de historias de usuario.
-- **Sergio:** Revisó y reorganizó la documentación del Sprint 3.
-- **Sergio:** Añadió la **EP-10** de frontend con las historias **US-019 a US-026**.
-- **Sergio:** Añadió la prioridad `P0-P3` y el tamaño relativo a las historias **US-001 a US-026**.
-
-## 24/10/2026
-
-- **Sergio:** Comenzo la US-23, incorporando un mapa interactivo provisional (desactualizado).
+- **Sergio:** Revisó y reorganizó la documentación del Sprint 3, añadió la **EP-10** de frontend con las historias **US-019 a US-026** y agregó prioridad y tamaño relativo a las historias **US-001 a US-026**.
+- **Sergio:** Comenzó una versión provisional del mapa interactivo. Trabajo relacionado con **US-023**.
 
 ## 31/10/2026
 
-- **Pedro:** Implementación de los tests sobre funciones básicas.
+- **Pedro:** Implementó pruebas sobre funciones básicas.
+
 ## 01/11/2026
 
 - **Pedro:** Añadió pruebas del cargador GTFS y del buscador de rutas.
-- **Pedro:** Hizo más robusto el cargador GTFS: lectura en UTF-8, campos entre comillas y columnas localizadas por la cabecera. **US-003**.
+- **Pedro:** Hizo más robusto el cargador GTFS: lectura en UTF-8, campos entre comillas y columnas localizadas por la cabecera. **US-003.**
 
 ## 02/11/2026
 
 - **Íñigo:** Redactó el plan de gestión de riesgos del proyecto y lo enlazó desde el menú y la portada de la wiki.
+
+## 03/11/2026
+
+- **Íñigo:** Añadió el SVG del mapa de Cercanías.
+- **Rodrigo:** Trasladó la presentación del Sprint 3 del repositorio de código a la wiki; allí se añadió el PDF y se actualizaron las diapositivas.
+
+## 04/11/2026
+
+- **Íñigo:** Corrigió el cálculo de rutas para que un tren que cambia de línea en Chamartín no se cuente como transbordo. También actualizó el mapa con estilo de plano, ramales completos y anillos de zonas tarifarias.
+- **Rodrigo y Sergio:** Actualizaron recursos gráficos del mapa y el README con información sobre ejecución de pruebas y gestión de datos.
+- **Sergio:** Creó en la wiki el planning del Sprint 4. Rodrigo añadió documentación de recursos del proyecto.
+
+## 06/11/2026
+
+- **Rodrigo:** Actualizó el README, añadió diagramas UML de clases para el backend y reorganizó historias de usuario, Product Backlog y Product Goal en la wiki.
+
+## 09/11/2026
+
+- **Íñigo:** Retiró la versión de terminal del proyecto Java y trasladó los datos GTFS al backend.
+- **Rodrigo:** Continuó actualizando el planning del Sprint 4 en la wiki.
+
+## 10/11/2026
+
+- **Sergio:** Incorporó una primera integración de GTFS-RT en el backend, con cliente de Renfe y modelos para datos de horarios, posiciones de trenes y alertas. Los commits de ese día también retiraron archivos generados de datos; esta entrada no implica que la integración quedara cerrada.
+
+## 11/11/2026
+
+- **Íñigo:** Añadió actualización periódica de datos en tiempo real con límites de espera, retrasos por parada y mejoras al mapa interactivo, incluidos zoom, selección de estaciones, filtros y capa de trenes. **US-023**.
+- **Diego:** Indicó en el commit que ya funcionaban el tiempo real y los retrasos, y que quedaban pendientes las incidencias.
+- **Rodrigo:** Actualizó el planning del Sprint 4 y el Product Backlog en la wiki.
+
+## 12/11/2026
+
+- **Rodrigo:** Ajustó el Product Backlog en la wiki.
+
+## 13/11/2026
+
+- **Diego:** Realizó una primera implementación de la pantalla de inicio de sesión y cambios asociados de configuración y compilación.
+
+## 15/11/2026
+
+- **Pit:** Corrigió problemas de compilación del backend y actualizó la prueba de integración de llegadas.
+- **Pit:** Añadió validaciones de posiciones de Renfe y pruebas de fallos de actualización.
+- **Pit:** Mejoró la accesibilidad y los estados visibles de la interfaz.
+
+## 16/11/2026
+
+- **Íñigo:** Añadió la visualización de trenes en tiempo real cuando el backend proporciona sus posiciones. **US-024.**
+- **Diego:** Incorporó modelos, controladores y servicios iniciales para cuentas, autenticación, estaciones favoritas y rutas guardadas; también ajustó iconos y controles de la interfaz.
+- **Rodrigo:** Subió la presentación del Sprint 4 y añadió material inicial de review y retrospective en la wiki.
+
+## 17/11/2026
+
+- **Pit:** Añadió a la wiki una página de documentación de pruebas.
+
+## 20/11/2026
+
+- **Sergio:** Creó y consolidó el planning del Sprint 5, con propuestas para cuentas de usuario, incidencias y análisis de movilidad. El documento dejaba la selección final de historias pendiente de confirmación en el Kanban.
+
+## 22/11/2026
+
+- **Diego:** Añadió pruebas automatizadas para autenticación, gestión de usuarios, preferencias y mapa de trenes en tiempo real. Estos commits registran la incorporación de pruebas, no por sí solos su resultado de ejecución.
+- **Íñigo:** Revisó la gestión de cuentas **US-013** y casos límite.
+- **Pit:** Añadió modelos y repositorio para incidencias, una primera lista de incidencias, pruebas y documentación de evidencias del Sprint 4.
+
+## 23/11/2026
+
+- **Pit:** Añadió servicios de detección y gestión de incidencias y sus pruebas.
+
+## 24/11/2026
+
+- **Pit:** Añadió una implementación inicial para que usuarios declaren incidencias y para combinar declaraciones mediante un nivel de confianza. El mensaje del commit la presenta como propuesta sujeta a aceptación del equipo.
+
+## 26/11/2026
+
+- **Sergio:** Creó y actualizó el acta de revisión del Grupo de Apuestas, que incluye observaciones sobre la documentación de los sprints; también inició correcciones de planning, review y retrospective de los Sprints 1 y 2.
+- **Sergio:** Ajustó el planning del Sprint 4 en la wiki.
+- **Diego:** Actualizó enlaces de la página principal de la wiki.
+
+## 27/11/2026
+
+- **Íñigo:** Revisó el servicio de incidencias **US-017** y añadió cobertura de casos límite.
+- **Pit:** Modificó el actualizador de tiempo real y añadió pruebas. El mensaje del commit pide a Íñigo dar seguimiento, pero el autor del cambio es Pit.
+- **Sergio:** Sustituyó el archivo de licencia MIT por Apache License 2.0 y añadió `NOTICE`. También dejó de rastrear la carpeta de la wiki en el repositorio de código, que conserva su propio historial.
+- **Sergio:** Aplicó correcciones documentales según las actas: actualizó los documentos de Sprint 1, Sprint 2 y Sprint 4, hizo cambios mínimos en review y retrospective del Sprint 3 y dejó intacto su planning al no requerir cambios.
+- **Sergio:** Creó y actualizó el acta de revisión del Grupo Taller. También condensó el planning del Sprint 5 siguiendo la observación del acta de que era demasiado extenso, y actualizó este diario con los commits visibles hasta hoy.
+
 ---
 
 ## Observaciones
