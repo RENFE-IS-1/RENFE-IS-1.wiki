@@ -17,6 +17,10 @@
 - La actividad del 29/09 al 02/10 se reconstruye mediante el diario del proyecto anterior. El historial disponible del repositorio actual empieza el 06/10, así que la trazabilidad de este sprint depende de conservar bien el diario y los materiales de revisión.
 - No hay feedback concreto de la review registrado en los artefactos consultados.
 
+## Actualización de riesgos
+
+Al cierre no consta un registro formal de riesgos. El planning y la review dejan dos cuestiones abiertas para la siguiente iteración: validar la viabilidad de las fuentes de datos y priorizar el backlog. El RSGR formal disponible está fechado el 02/11/2026, después de este sprint, así que no se asignan retrospectivamente niveles ni responsables.
+
 ## Aprendizajes
 
 1. Un sprint de puesta en marcha también necesita resultados verificables, aunque no cierre historias funcionales.
