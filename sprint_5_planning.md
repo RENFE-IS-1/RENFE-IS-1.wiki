@@ -32,7 +32,7 @@ US-027 también figura como alternativa en el planning original. Si se elige, ha
 ## 4. Acuerdos de trabajo y calidad
 
 - Preparar pruebas automáticas junto con cada funcionalidad, incluidos casos normales y de error.
-- Revisar manualmente el código asistido por IA antes de integrarlo, comprobando supuestos y casos límite.
+- Revisar manualmente y comentar el código asistido por IA antes de integrarlo, comprobando su propósito, supuestos y casos límite.
 - Mantener actualizado el Kanban y registrar allí el estado real del trabajo.
 - Coordinar las revisiones entre grupos con tiempo para incorporar el feedback al backlog.
 - Actualizar el seguimiento de riesgos en las reuniones del sprint. Documentar también las decisiones y qué habría recomendado Scrum frente a lo realizado.
@@ -43,7 +43,7 @@ Una historia o tarea está terminada cuando:
 
 1. Cumple los criterios de aceptación de la historia o del backlog técnico.
 2. Sus pruebas automáticas pasan sin depender de servicios externos.
-3. El código asistido por IA ha sido revisado y está explicado cuando sea necesario.
+3. El código asistido por IA se ha revisado manualmente y está comentado para explicar su propósito, supuestos y casos límite.
 4. Está integrada en `main` y la aplicación compila y arranca.
 5. El Kanban está actualizado y existe revisión de otro miembro y evidencia para la Sprint Review.
 
