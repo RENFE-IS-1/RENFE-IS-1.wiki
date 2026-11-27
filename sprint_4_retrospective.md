@@ -61,13 +61,13 @@ La comunicación mejoró mucho respecto a sprints anteriores, aunque todavía ha
 Para el siguiente sprint, el equipo se compromete a mantener el Kanban actualizado, revisar las historias antes de comenzar el desarrollo, dividir las funcionalidades grandes y validar las dependencias y los riesgos durante el sprint. También se revisará conjuntamente el código que afecte a varias partes del sistema antes de integrarlo en la rama principal.
 
 
-## Documentacion del proximo sprint (nota)
+## Actualización de riesgos
 
-Kanban 
-Readme
-Revisar los conceptos y el vocabulario del proyecto
-Revisar las historias de usuario
-Revisar los riesgos en cada reunión de seguimiento
-Acordar contratos antes de programar para evitar las dependencias
-Escribir pruebas junto con cada funcionalidad
-Revisar el código generado o asistido por IA - comentarlo
+El RSGR disponible está en su versión 1.1, fechada el 02/11/2026, antes del inicio de este sprint. No se encontró una actualización formal posterior, así que no se asignan retrospectivamente nuevos niveles de probabilidad o impacto. Durante Sprint 4 sí quedaron documentados el exceso de alcance, la retirada de US-024 por sus dependencias y la necesidad de revisar con más regularidad los riesgos, la integración y las pruebas. Estos puntos se dejan como asuntos a revisar en la planificación siguiente.
+
+## Notas para el siguiente sprint
+
+- Mantener actualizado el tablero Kanban y revisar el README, el vocabulario y las historias de usuario.
+- Revisar los riesgos en cada reunión de seguimiento y acordar los contratos necesarios antes de programar.
+- Escribir pruebas junto con cada funcionalidad.
+- Revisar y comentar el código generado o asistido por IA antes de integrarlo.
