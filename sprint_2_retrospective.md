@@ -19,3 +19,7 @@
 - *Mucho código en poco tiempo, en parte generado con IA.* Se avanzó deprisa, pero eso dificulta que todo el equipo entienda el código y que el trabajo se pueda repartir.
 - *El entorno dio problemas.* Hubo errores de Eclipse con el .classpath y la carpeta data/, había que hacer Refresh tras cada pull y al principio los datos no estaban en el repositorio. Las pruebas JUnit se quitaron por estos problemas.
 - *La documentación de los sprints está desordenada.* La página sprint_1_planning tiene las fechas de este sprint (el 2) y la página del sprint 2 solo contiene un aviso.
+
+## Actualización de riesgos
+
+El RSGR formal disponible, versión 1.1, está fechado el 02/11/2026, después de este sprint. Su análisis posterior relaciona evidencias de Sprint 2 con riesgos de reparto desigual (R03), integración y trabajo duplicado (R04), pruebas insuficientes (R06), alcance excesivo (R07), cuota de Git LFS (R09), problemas del entorno (R10) y comprensión del código (R11). No consta una reevaluación formal de esos riesgos durante el sprint.
