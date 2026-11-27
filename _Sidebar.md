@@ -72,6 +72,7 @@
 <summary><b>Actas de revisión</b></summary>
 
 - [Grupo Apuestas](Acta_RTF_Grupo_Apuestas)
+- [Grupo Taller](Acta_RTF_Grupo_Taller)
 
 
 </details>

@@ -13,7 +13,7 @@
 * Gestión de riesgos
 * Pruebas
 * Equipo
-* Documentacion de los Sprints (1-5)
+* Documentación de los Sprints (1-5)
 
 ## 3. Lista de problemas detectados
 
@@ -21,8 +21,8 @@
 * Las épicas deben tener definición formal, no simplemente ser un encabezado que agrupe varias historias de usuario. Esto permite a las historias de usuario hijas tener dependencias con la épica.
 * Las historias de usuario no pueden tener dependencias entre otras historias de usuario.
 * Las historias de usuario tienen que ser más pequeñas, por ejemplo dividiendo los criterios como historias de usuario independientes.
-* Evitar palabras o expresiones generales como (pasos principales) y definir lo que representan. Especialmente en los criterios de aceptación para que se puedan considerar hechos o no y no sean ambiguos (que no este "parcialmente" hecho).
-* No usar palabras técnicas, como base de datos, ni en la historia de usuario ni en la descripción. Si se pueden añadir en los criterios de aceptación.
+* Evitar palabras o expresiones generales como (pasos principales) y definir lo que representan. Especialmente en los criterios de aceptación para que se puedan considerar hechos o no y no sean ambiguos (que no esté "parcialmente" hecho).
+* No usar palabras técnicas, como base de datos, ni en la historia de usuario ni en la descripción. Sí se pueden añadir en los criterios de aceptación.
 
 ### 3.2 Control de versiones
 * El trabajo no está bien distribuido.
@@ -41,23 +41,23 @@
 * Falta la repartición de roles.
 
 ### 3.6 Documentación de Sprints
- ### 3.6.1 Primer Sprint
+#### 3.6.1 Primer Sprint
 * Planning: poca extensión y contenido. Revisar si está todo lo planeado.
-* Review: demasiado lenguaje técnico. Este fallo esta generalizado en todos los sprints.
+* Review: demasiado lenguaje técnico. Este fallo está generalizado en todos los sprints.
 * Retrospective: muy escasa.
- ### 3.6.2 Segundo Sprint
+#### 3.6.2 Segundo Sprint
 * Planning: poca extensión. Desarrollar los contenidos.
 * Review: todo correcto.
 * Retrospective: todo correcto.
- ### 3.6.3 Tercer Sprint
+#### 3.6.3 Tercer Sprint
 * Planning: todo correcto.
 * Review: todo correcto.
 * Retrospective: todo correcto.
- ### 3.6.4 Cuarto Sprint
+#### 3.6.4 Cuarto Sprint
 * Planning: demasiado extenso. Esquematizarlo y quitar la parte técnica.
 * Review: todo correcto. Quizás un poco extenso.
 * Retrospective: todo correcto. Quizás un poco extenso.
- ### 3.6.5 Quinto Sprint
+#### 3.6.5 Quinto Sprint
 * Planning: muy extenso. Evitar detalles y esquematizarlo.
 
 ## 4. Aspectos positivos
