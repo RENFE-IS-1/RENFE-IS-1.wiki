@@ -22,3 +22,7 @@
 - *El código sigue duplicado.* Las clases están en `files/Java` y en `files/backendAPI`, y ya no coinciden.
 - *Los mensajes de commit no explican los cambios.* Mensajes como «Cambios», «mas tests» o «c» no dicen qué se ha hecho ni a qué historia pertenece.
 - *La web muestra información incorrecta.* El panel de llegadas se presenta «en tiempo real», pero son horarios planificados. Nadie lo revisó antes de subirlo.
+
+## Actualización de riesgos
+
+El RSGR disponible al cierre del sprint es la versión 1.1, fechada el 02/11/2026. En ella se documenta que las pruebas JUnit incorporadas entre el 31/10 y el 01/11 permitieron bajar R06 de alto a medio, y que la planificación temporal se trasladó al Sprint 4. El mismo registro recoge problemas ya observados de integración y código duplicado, además de los riesgos de caducidad de horarios y disponibilidad de datos en tiempo real. Esta sección refleja el registro fechado, sin asignar valoraciones retrospectivas nuevas.
