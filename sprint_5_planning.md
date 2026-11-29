@@ -39,13 +39,7 @@ US-027 también figura como alternativa en el planning original. Si se elige, ha
 
 ## 5. Definition of Done
 
-Una historia o tarea está terminada cuando:
-
-1. Cumple los criterios de aceptación de la historia o del backlog técnico.
-2. Sus pruebas automáticas pasan sin depender de servicios externos.
-3. El código asistido por IA se ha revisado manualmente y está comentado para explicar su propósito, supuestos y casos límite.
-4. Está integrada en `main` y la aplicación compila y arranca.
-5. El Kanban está actualizado y existe revisión de otro miembro y evidencia para la Sprint Review.
+La checklist común de terminado se mantiene en la página [Checklist de finalización](checklist_dod).
 
 ## 6. Riesgos principales
 

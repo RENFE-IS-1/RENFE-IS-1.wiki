@@ -41,6 +41,7 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | 🏃 | [Sprint 4](sprint_4_planning) | Planificación del cuarto sprint |
 | 🏃 | [Sprint 5](sprint_5_planning) | Planificación del quinto sprint |
 | 🗂️ | [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) | Estado de las historias y tareas |
+| ✅ | [Checklist de finalización](checklist_dod) | Criterios de Definition of Done |
 | ✅ | [Sprint 1 Review](sprint_1_review) | Revisión del primer sprint |
 | ✅ | [Sprint 2 Review](sprint_2_review) | Revisión del segundo sprint |
 | ✅ | [Sprint 3 Review](sprint_3_review) | Revisión del tercer sprint |

@@ -18,6 +18,8 @@
 
 [Evidencias de pruebas del Sprint 4](S4_Tests)
 
+[Checklist de finalización](checklist_dod)
+
 <details>
 <summary><b>Pruebas del producto</b></summary>
 
