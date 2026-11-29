@@ -2,7 +2,7 @@
 
 [Recursos](recursos)
 
-[IMPORTANTE](importante)
+[MUY IMPORTANTE](importante)
 
 [Product Goal](product_goal)
 
