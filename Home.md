@@ -57,11 +57,11 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 
 | Integrante | Rol | GitHub |
 |---|---|---|
-| Rodrigo Antequera Díaz | Rol | [@rodanteq](https://github.com/rodanteq) |
-| Sergio Vazquez Fernandez | Rol | [@usuario](https://github.com/usuario) |
-| Pedro Vicente Polo | Rol | [@usuario](https://github.com/usuario) |
-| Iñigo Cueto Diaz| Rol | [@usuario](https://github.com/usuario) |
-|Diego Bañares Diez| Rol | [@Guito-b](https://github.com/Guito-b) |
+| Rodrigo Antequera Díaz |  | [@rodanteq](https://github.com/rodanteq) |
+| Sergio Vázquez Fernández |  | [@SergioVzFz](https://github.com/SergioVzFz) |
+| Pedro Vicente Polo |  | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
+| Iñigo Cueto Hernández |  | [@icuetoh](https://github.com/icuetoh) |
+| Diego Bañares Díez |  | [@Guito-b](https://github.com/Guito-b) |
 ---
 
 ## 🧰 Tecnologías utilizadas
