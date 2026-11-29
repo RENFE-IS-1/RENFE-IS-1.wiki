@@ -1,1 +1,0 @@
-Lo ha hecho pit-Patatas

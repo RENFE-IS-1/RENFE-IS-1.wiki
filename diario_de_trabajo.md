@@ -2,7 +2,7 @@
 
 ## Criterio del diario
 
-Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **27/11/2026**. Se conservan también las entradas anteriores basadas en:
+Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **29/11/2026**. Se conservan también las entradas anteriores basadas en:
 
 - El repositorio anterior `pedrovipo2007-design/proyectoIS1`, desde el 29/09/2026.
 - El repositorio actual `RENFE-IS-1/RENFE-IS-1`, desde el 06/10/2026.
@@ -171,6 +171,16 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 - **Sergio:** Sustituyó el archivo de licencia MIT por Apache License 2.0 y añadió `NOTICE`. También dejó de rastrear la carpeta de la wiki en el repositorio de código, que conserva su propio historial.
 - **Sergio:** Aplicó correcciones documentales según las actas: actualizó los documentos de Sprint 1, Sprint 2 y Sprint 4, hizo cambios mínimos en review y retrospective del Sprint 3 y dejó intacto su planning al no requerir cambios.
 - **Sergio:** Creó y actualizó el acta de revisión del Grupo Taller. También condensó el planning del Sprint 5 siguiendo la observación del acta de que era demasiado extenso, y actualizó este diario con los commits visibles hasta hoy.
+
+## 28/11/2026
+
+- **Pit:** Registró los avisos oficiales de Renfe como incidencias de cada línea afectada, sin duplicarlas y cerrándolas cuando desaparecen del feed de alertas; añadió pruebas. **US-017.**
+
+## 29/11/2026
+
+- **Pit:** Añadió la consulta pública de incidencias activas, con filtro por línea que muestra también las finalizadas en las últimas 24 horas, y sus pruebas. **US-031.**
+- **Rodrigo:** Retiró del repositorio los diagramas de clases antiguos (`.puml` y `.png`) y subió un nuevo diagrama UML en PDF.
+- **Rodrigo:** Retiró del repositorio de código el documento de evidencias de pruebas del Sprint 4; el mensaje del commit indica que pasa a la wiki.
 
 ---
 

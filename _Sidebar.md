@@ -2,6 +2,8 @@
 
 [Recursos](recursos)
 
+[IMPORTANTE](importante)
+
 [Product Goal](product_goal)
 
 [Product Backlog](product_backlog)
@@ -20,9 +22,8 @@
 <summary><b>Pruebas del producto</b></summary>
 
 - [Test 11/17/2026](test_1)
-- [Test xx/xx/2026](test_2)
-- [Test xx/xx/2026](test_3)
-- [Test xx/xx/2026](test_4)
+- [Sprint 4 - Tests](S4_Tests)
+
 
 </details>
 
