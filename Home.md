@@ -18,7 +18,7 @@ Este proyecto tiene como objetivo **calcular y comparar distintas rutas ferrovia
 
 La wiki recoge la documentación del sistema: historias de usuario, memoria y planificación de los sprints.
 
-| ![Rutas comparadas](https://github.com/RENFE-IS-1/RENFE-IS-1/raw/main/docs/Trayecto%20Fuenlabrada-T4.jpg) |
+| ![Rutas comparadas](./Trayecto%20Fuenlabrada-T4.jpg) |
 | --- |
 | *Diferentes rutas para un viaje según el parámetro a optimizar* |
 
@@ -34,7 +34,7 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | 📝 | [Historias de usuario](historiasdeusuario) | Requisitos del sistema expresados desde el punto de vista del usuario |
 | 👥 | [Diario](diario_de_trabajo) | Diario del proyecto con los cambios realizados |
 | ⚠️ | [Gestión de riesgos](gestion_de_riesgos) | Plan de reducción, supervisión y gestión del riesgo (RSGR) |
-| ⚠️ | [Pruebas del producto](tests) | Pruebas realizadas en el proyecto para probar su correcto funcionamiento |
+| ⚠️ | [Evidencias de pruebas del Sprint 4](S4_Tests) | Resultados y trazabilidad de las pruebas del backend |
 | 🏃 | [Sprint 1](sprint_1_planning) | Planificación del primer sprint |
 | 🏃 | [Sprint 2](sprint_2_planning) | Planificación del segundo sprint |
 | 🏃 | [Sprint 3](sprint_3_planning) | Planificación del tercer sprint |

@@ -16,14 +16,13 @@
 
 [Gestión de riesgos](gestion_de_riesgos)
 
-[Pruebas del producto](tests)
+[Evidencias de pruebas del Sprint 4](S4_Tests)
 
 <details>
 <summary><b>Pruebas del producto</b></summary>
 
 - [Test 11/17/2026](test_1)
 - [Sprint 4 - Tests](S4_Tests)
-
 
 </details>
 
