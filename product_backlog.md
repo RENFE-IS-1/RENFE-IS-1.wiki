@@ -7,16 +7,16 @@ Poco a poco iremos completando el product_backlog (ver guia en recursos)
 
 Elemento técnico del Product Backlog: implementar un algoritmo de cálculo de rutas que tenga en cuenta los horarios planificados de cada servicio para obtener viajes realizables a una hora concreta, y no solo tiempos medios.
 
-**Prioridad:** P0
+**Prioridad:** Must
 
-**Tamaño:** 13 puntos
+**Talla:** XL
 
 **Criterios de aceptación iniciales**
 
 1. Dados un origen, un destino y una hora de salida, el sistema devuelve el itinerario con la llegada más temprana utilizando los horarios planificados almacenados.
 2. Solo se consideran los servicios que circulan el día de la consulta, respetando los calendarios de laborables, fines de semana y festivos.
 3. Los transbordos respetan un tiempo mínimo configurable entre la llegada de un servicio y la salida del siguiente.
-4. El algoritmo puede trabajar con horarios de varias fuentes (Cercanías, Metro, EMT) cuando estén integrados en el modelo interno.
+4. El algoritmo puede trabajar con horarios de distintas fuentes oficiales de Cercanías cuando estén integradas en el modelo interno.
 5. El cálculo responde en menos de 2 segundos para cualquier par de estaciones de la red.
 6. Existen pruebas automáticas con al menos 5 trayectos conocidos cuyo resultado se ha verificado manualmente con los horarios oficiales.
 
@@ -25,7 +25,7 @@ Elemento técnico del Product Backlog: implementar un algoritmo de cálculo de r
 - ¿Qué algoritmo se utilizará: Connection Scan Algorithm, RAPTOR, Dijkstra dependiente del tiempo u otro?
 - ¿Cómo se integran los tramos a pie de US-001 (acceso a la primera parada y salida desde la última)?
 - ¿Qué tiempo mínimo de transbordo se usará por defecto? ¿Dependerá de la estación?
-- Metro y parte de la EMT funcionan por frecuencias más que por horarios exactos: ¿cómo se modelarán?
+- Si se incorporan servicios de Cercanías con información basada en frecuencias en lugar de horarios exactos, ¿cómo se modelarán?
 
 **Dependencias:** US-003.
 
@@ -37,9 +37,9 @@ Elemento técnico del Product Backlog: implementar un algoritmo de cálculo de r
 
 Como responsable del desarrollo, quiero obtener información de las API y otras fuentes de datos de transporte para utilizarla en la planificación de rutas y en las consultas de servicio.
 
-**Prioridad:** P0
+**Prioridad:** Must
 
-**Tamaño:** 8 puntos
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -53,8 +53,8 @@ Como responsable del desarrollo, quiero obtener información de las API y otras 
 
 **Cuestiones pendientes**
 
-- ¿Qué API oficiales están disponibles para Metro de Madrid y Cercanías?
-- ¿La información incluye recorridos, horarios, llegadas en tiempo real, incidencias u ocupación?
+- ¿Qué fuentes oficiales de Cercanías están disponibles y qué información ofrece cada una?
+- ¿La información incluye recorridos, horarios, llegadas en tiempo real o incidencias?
 - ¿Qué condiciones de acceso, límites de uso y licencias tiene cada fuente?
 - ¿Qué información conviene almacenar localmente y cuál consultar bajo demanda?
 - ¿Qué pasa si la API falla?
@@ -69,9 +69,9 @@ Como responsable del desarrollo, quiero obtener información de las API y otras 
 
 Elemento técnico del Product Backlog: detectar automáticamente las incidencias de cada línea para poder notificarlas a los viajeros afectados.
 
-**Prioridad:** P1
+**Prioridad:** Should
 
-**Tamaño:** 8 puntos
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -84,7 +84,7 @@ Elemento técnico del Product Backlog: detectar automáticamente las incidencias
 **Cuestiones pendientes**
 
 - ¿Qué umbrales definitivos se usarán para considerar que hay una incidencia por retraso?
-- ¿Qué fuentes publican avisos de incidencias (Renfe, Metro, EMT) y en qué formato?
+- ¿Qué fuentes oficiales de Cercanías publican avisos de incidencias y en qué formato?
 - ¿Se aprovechará el histórico de incidencias en los análisis de EP-05?
 
 **Dependencias:** US-003.

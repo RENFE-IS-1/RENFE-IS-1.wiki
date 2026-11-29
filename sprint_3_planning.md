@@ -19,7 +19,9 @@ Al mismo tiempo, ordenar el repositorio y la documentación (wiki, Git LFS), man
 
 ## Historias de usuario seleccionadas
 
-| Historia | Prioridad | Tamaño | Alcance en este sprint |
+Las prioridades `P0`/`P1`/`P2` y los puntos siguientes se conservan como constaban en el planning de este sprint. Son notación histórica: como equivalencia orientativa, P0 = Must, P1 = Should, P2 = Could y 3/5/8/13 puntos = S/M/L/XL. La notación vigente se define en `historiasdeusuario.md` y `product_backlog.md`.
+
+| Historia | Prioridad (original) | Tamaño (puntos originales) | Alcance en este sprint |
 |---|:-:|:-:|---|
 | **US-019** Acceder a una pantalla principal estructurada | P0 | 3 | Página principal con navegación por pestañas: rutas, llegadas, estaciones y mapa |
 | **US-020** Buscar estaciones, paradas y ubicaciones | P0 | 5 | Búsqueda de estaciones por nombre, sin distinguir tildes ni mayúsculas, con tolerancia a erratas y sugerencias cuando el nombre es ambiguo. Solo estaciones de Cercanías |

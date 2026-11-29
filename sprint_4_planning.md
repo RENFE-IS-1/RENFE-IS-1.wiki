@@ -14,7 +14,9 @@ La disponibilidad y las condiciones de uso de la fuente debían confirmarse al i
 
 ## Historias y trabajo seleccionado
 
-| Historia o trabajo | Prioridad | Talla | Estimación | Objetivo del sprint |
+Las prioridades y tallas de esta tabla siguen MoSCoW y la escala de camiseta. La columna de puntos y el total reflejan la estimación original del planning y se conservan solo por trazabilidad. Para el tamaño vigente prevalece la talla indicada en `historiasdeusuario.md` o `product_backlog.md`.
+
+| Historia o trabajo | Prioridad | Talla | Estimación original (puntos) | Objetivo del sprint |
 |---|---:|---:|---:|---|
 | **T-API**, integración de la fuente oficial | Must | XL | 13 puntos | Integrar los datos disponibles y gestionar los casos en que falten o no sean válidos. Es trabajo técnico: US-003 no figura en la versión actual de `historiasdeusuario.md`. |
 | **US-023**, mapa interactivo | Should | L | 8 puntos | Completar el mapa, sus líneas, estaciones, leyenda y controles. |

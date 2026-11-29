@@ -14,14 +14,22 @@ Las historias de usuario son propuestas iniciales que podrán modificarse, divid
 
 No se presupone que todas las fuentes de datos necesarias estén disponibles ni que todas las funcionalidades sean técnicamente viables en su forma actual.
 
-Para la prioridad usaremos la escala MoSCoW y para el tamaño cambiaremos la escala de Fibonacci por las tallas de camiseta.
-Ver tabla de Kanban del progreso en las Historias de Usuario.
-Podemos hacer aproximadamente la siguiente equivalencia entre tamaños de Historias de Usuario:
-- XL: Más de 7 horas (13 puntos en la escala Fibonacci)
-- L: 5->7 horas (8 puntos en la escala Fibonacci)
-- M: 2->5 horas (5 puntos en la escala Fibonacci)
-- S: Menos de 2 horas (3 puntos en la escala Fibonacci)
-Al ser un proyecto pequeño esto será suficiente, y de esta manera si una historia supera estos requisitos es indicativo de que su tamaño excede lo debido.
+Las prioridades se expresan con **MoSCoW**: `Must`, `Should`, `Could` y `Won't` (fuera del alcance actual). No se usan `P0`, `P1` o `P2` para priorizar historias vigentes. Las etiquetas y estimaciones anteriores se conservan solo como registro histórico.
+
+El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia histórica orientativa con Fibonacci es S = 3, M = 5, L = 8 y XL = 13 puntos. En las historias se consigna solo la talla. Las horas son una referencia aproximada: S, menos de 2; M, de 2 a menos de 5; L, de 5 a 7; XL, más de 7 y hasta 14. Si una historia supera 14 horas o 13 puntos de referencia, se divide.
+
+El estado de las historias se sigue en el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1).
+
+## Índice
+
+- [Actores principales](#2-actores-principales)
+- [Épicas](#3-épicas)
+- [EP-01 — Planificación de viajes y consulta de horarios](#ep-01--planificación-de-viajes-y-consulta-de-horarios)
+- [EP-04 — Administración de la red de transporte](#ep-04--administración-de-la-red-de-transporte)
+- [EP-05 — Análisis y mejora de la movilidad](#ep-05--análisis-y-mejora-de-la-movilidad)
+- [EP-07 — Interfaz de movilidad y seguimiento en tiempo real](#ep-07--interfaz-de-movilidad-y-seguimiento-en-tiempo-real)
+- [EP-08 — Cuentas, personalización y alertas](#ep-08--cuentas-personalización-y-alertas)
+- [Registro de cambios](#registro-de-cambios)
 
 ## 2. Actores principales
 
@@ -49,7 +57,7 @@ Como viajero, quiero indicar un origen y un destino para conocer cómo desplazar
 
 **Prioridad:** Must
 
-**Tamaño:** XL
+**Talla:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -65,7 +73,7 @@ Como viajero, quiero indicar un origen y un destino para conocer cómo desplazar
 
 - ¿Cómo se representarán las ubicaciones: coordenadas, direcciones, puntos seleccionados en un mapa u otros métodos?
 - ¿Qué distancia máxima a pie se permitirá hasta una estación?
-- ¿Se incluirán exclusivamente Metro y Cercanías o también otros transportes?
+- ¿Se incorporarán servicios distintos de Cercanías en una versión posterior?
 - ¿Qué algoritmo de búsqueda de rutas se utilizará?
 - ¿Cuál es el tiempo máximo entre transbordos?
 
@@ -77,7 +85,7 @@ Como viajero, quiero comparar distintas rutas entre un origen y un destino para 
 
 **Prioridad:** Should
 
-**Tamaño:** L
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -103,7 +111,7 @@ Como viajero, quiero indicar a qué hora quiero salir o llegar para saber qué s
 
 **Prioridad:** Should
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -132,7 +140,7 @@ Como viajero, quiero indicar necesidades de accesibilidad para encontrar rutas c
 
 **Prioridad:** Should
 
-**Tamaño:** M
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -154,11 +162,11 @@ Como viajero, quiero indicar necesidades de accesibilidad para encontrar rutas c
 
 **Historia de usuario**
 
-Como viajero, quiero consultar cuándo llegan los próximos trenes o metros a una estación para decidir cuándo desplazarme y qué servicio utilizar.
+Como viajero, quiero consultar cuándo llegan los próximos trenes a una estación para decidir cuándo desplazarme y qué servicio utilizar.
 
 **Prioridad:** Should
 
-**Tamaño:** M
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -188,7 +196,7 @@ Como gestor de la red, quiero añadir líneas y estaciones a la base de datos pa
 
 **Prioridad:** Could
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -215,7 +223,7 @@ Como gestor de la red, quiero añadir, modificar y relacionar paradas para mante
 
 **Prioridad:** Could
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -244,7 +252,7 @@ Como analista de movilidad, quiero conocer entre qué zonas se desplazan las per
 
 **Prioridad:** Could
 
-**Tamaño:** XL
+**Talla:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -274,7 +282,7 @@ Como analista de movilidad, quiero identificar zonas con pocas opciones de trans
 
 **Prioridad:** Could
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -301,7 +309,7 @@ Como analista de movilidad, quiero estudiar posibles nuevas paradas o líneas pa
 
 **Prioridad:** Could
 
-**Tamaño:** XL
+**Talla:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -328,7 +336,7 @@ Como analista de movilidad, quiero comparar los indicadores de desplazamiento y 
 
 **Prioridad:** Should
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -353,7 +361,7 @@ Como analista de movilidad, quiero analizar cómo afectan las incidencias del se
 
 **Prioridad:** Should
 
-**Tamaño:** M
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -381,7 +389,7 @@ Como viajero, quiero ver en un mapa la red de transporte y la posición actual d
 
 **Prioridad:** Should
 
-**Tamaño:** XL
+**Talla:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -395,8 +403,8 @@ Como viajero, quiero ver en un mapa la red de transporte y la posición actual d
 
 **Cuestiones pendientes**
 
-- ¿Qué fuentes ofrecen posiciones en tiempo real? Renfe publica GTFS-Realtime para Cercanías; en Metro no consta un feed público de posiciones; en la EMT hay que verificarlo.
-- ¿Se mostrarán también los autobuses de la EMT o solo los trenes?
+- ¿Qué fuentes oficiales de Cercanías ofrecen posiciones en tiempo real? ¿Hay feeds públicos verificados para todas las líneas?
+- ¿Se mostrarán únicamente las posiciones de los trenes de Cercanías?
 - ¿Al seleccionar un tren se mostrará su detalle (destino, próxima parada, retraso)?
 - ¿Se podrá filtrar el mapa por línea?
 
@@ -414,7 +422,7 @@ Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos
 
 **Prioridad:** Should
 
-**Tamaño:** XL
+**Talla:** XL
 
 **Criterios de aceptación iniciales**
 
@@ -444,7 +452,7 @@ Como viajero, quiero marcar estaciones o paradas como favoritas para consultar s
 
 **Prioridad:** Could
 
-**Tamaño:** S
+**Talla:** S
 
 **Criterios de aceptación iniciales**
 
@@ -469,7 +477,7 @@ Como viajero, quiero guardar las rutas que hago habitualmente para no tener que 
 
 **Prioridad:** Could
 
-**Tamaño:** S
+**Talla:** S
 
 **Criterios de aceptación iniciales**
 
@@ -494,7 +502,7 @@ Como viajero, quiero indicar en mi cuenta qué tipo de tarjeta y título de tran
 
 **Prioridad:** Should
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -527,7 +535,7 @@ Como viajero, quiero indicar qué líneas utilizo con frecuencia para recibir av
 
 **Prioridad:** Could
 
-**Tamaño:** M
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -552,7 +560,7 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes sufra
 
 **Prioridad:** Could
 
-**Tamaño:** M
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -580,7 +588,7 @@ Como viajero, quiero acceder a una pantalla principal con las funciones de movil
 
 **Prioridad:** Must
 
-**Tamaño:** XL
+**Talla:** S
 
 **Criterios de aceptación iniciales**
 
@@ -605,7 +613,7 @@ Como viajero, quiero buscar una estación, una parada o una dirección mediante 
 
 **Prioridad:** Must
 
-**Tamaño:** L
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -619,7 +627,7 @@ Como viajero, quiero buscar una estación, una parada o una dirección mediante 
 
 **Cuestiones pendientes**
 
-- ¿Se mostrarán primero los resultados de Renfe, Metro y EMT conjuntamente o agrupados por operador?
+- ¿Cómo se distinguirán los datos de las distintas fuentes oficiales de Cercanías?
 - ¿Se ofrecerá la ubicación actual del dispositivo como sugerencia si el usuario concede permiso?
 - ¿Se guardarán búsquedas recientes? En caso afirmativo, ¿se asociarán a la cuenta o se almacenarán de forma local?
 
@@ -633,7 +641,7 @@ Como viajero, quiero configurar una búsqueda de ruta desde un formulario claro 
 
 **Prioridad:** Must
 
-**Tamaño:** M
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -661,7 +669,7 @@ Como viajero, quiero consultar una ruta en una vista ordenada y fácil de leer p
 
 **Prioridad:** Must
 
-**Tamaño:** M
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -689,7 +697,7 @@ Como viajero, quiero explorar la red de transporte en un mapa interactivo para l
 
 **Prioridad:** Should
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -717,7 +725,7 @@ Como viajero, quiero ver la posición de los trenes en tiempo real sobre el mapa
 
 **Prioridad:** Should
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -745,7 +753,7 @@ Como viajero, quiero abrir el detalle de una estación desde la búsqueda o el m
 
 **Prioridad:** Should
 
-**Tamaño:** M
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
@@ -773,7 +781,7 @@ Como usuario de la aplicación, quiero poder utilizar sus funciones principales 
 
 **Prioridad:** Must
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -801,7 +809,7 @@ Como viajero, quiero consultar dentro de la aplicación las incidencias que afec
 
 **Prioridad:** Should
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 
@@ -826,7 +834,7 @@ Como viajero, quiero entender qué ocurre cuando una búsqueda no tiene resultad
 
 **Prioridad:** Must
 
-**Tamaño:** L
+**Talla:** L
 
 **Criterios de aceptación iniciales**
 

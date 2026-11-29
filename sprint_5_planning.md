@@ -14,14 +14,14 @@
 
 El planning recoge un corte recomendado, no una selección final confirmada. **Pedro y Rodrigo deben acordar las historias y reflejar la selección definitiva en el Kanban.** Las estimaciones siguientes son orientativas:
 
-| Área | Historias propuestas | Estimación |
-|---|---|---:|
-| Usuarios (EP-08) | US-014 (3), US-015 (3), US-016 (5) | 11 |
-| Incidencias | US-017 (8), US-031 (8) | 16 |
-| Análisis de movilidad (EP-05) | US-008 (8) o, como alternativa, US-007 (13) | 8 o 13 |
-| **Total del corte recomendado** | Con US-008 / con US-007 | **35 / 40 puntos** |
+| Área | Historias propuestas | Tallas estimadas |
+|---|---|---|
+| Usuarios (EP-08) | US-014 (S), US-015 (S), US-016 (M) | S, S, M |
+| Incidencias | US-017 (L), US-031 (L) | L, L |
+| Análisis de movilidad (EP-05) | US-008 (L) o, como alternativa, US-007 (XL) | L o XL |
+| **Total del corte recomendado** | Con US-008 / con US-007 | No se suman tallas |
 
-US-027 también figura como alternativa en el planning original. Si se elige, hay que revisar dependencias y ajustar el corte en el Kanban, no sumarla automáticamente al alcance recomendado. Los criterios de aceptación y dependencias de cada historia se mantienen en `historiasdeusuario.md` y `product_backlog.md`.
+US-027 también figura como alternativa en el planning original. Si se elige, hay que revisar dependencias y ajustar el corte en el Kanban, no sumarla automáticamente al alcance recomendado. Los criterios de aceptación y dependencias de cada historia se mantienen en `historiasdeusuario.md` y `product_backlog.md`. Las tallas corresponden a la convención vigente de `historiasdeusuario.md`. El planning original sumaba 35/40 puntos para estos cortes; se conserva esa cifra solo como referencia histórica, ya que las tallas no se suman.
 
 ## 3. Responsabilidades
 
