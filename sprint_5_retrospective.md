@@ -1,8 +1,7 @@
 # Sprint Retrospective — Sprint 5
 
 **Período planificado:** 17/11/2026–01/12/2026  
-**Fecha de esta retrospectiva:** 30/11/2026  
-**Base:** historial visible del código y la wiki hasta el 30/11/2026, incluido el último trabajo de incidencias, actualización de GTFS y revisión del registro de riesgos.
+**Fecha de esta retrospectiva:** 30/11/2026
 
 ## Resumen
 
