@@ -2,7 +2,7 @@
 
 ## Criterio del diario
 
-Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **29/11/2026**. Se conservan también las entradas anteriores basadas en:
+Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **30/11/2026**. Se conservan también las entradas anteriores basadas en:
 
 - El repositorio anterior `pedrovipo2007-design/proyectoIS1`, desde el 29/09/2026.
 - El repositorio actual `RENFE-IS-1/RENFE-IS-1`, desde el 06/10/2026.
@@ -179,8 +179,14 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 ## 29/11/2026
 
 - **Pit:** Añadió la consulta pública de incidencias activas, con filtro por línea que muestra también las finalizadas en las últimas 24 horas, y sus pruebas. **US-031.**
+- **Rodrigo:** Incorporó los análisis de impacto de incidencias y de zonas mal comunicadas, con sus endpoints, informes y pruebas. Los mensajes de los commits indican 193/193 y 214/214 pruebas OK, respectivamente. **US-030 y US-008.**
 - **Rodrigo:** Retiró del repositorio los diagramas de clases antiguos (`.puml` y `.png`) y subió un nuevo diagrama UML en PDF.
-- **Rodrigo:** Retiró del repositorio de código el documento de evidencias de pruebas del Sprint 4; el mensaje del commit indica que pasa a la wiki.
+- **Rodrigo:** Retiró del repositorio de código el documento de evidencias de pruebas del Sprint 4; el mensaje del commit indica que pasa a la wiki. También añadió a la wiki una página de estado de historias y una página de evidencias de pruebas.
+- **Sergio:** Actualizó los enlaces y la navegación de la wiki, publicó la checklist de finalización, normalizó la notación de prioridades y tallas y añadió al README del repositorio enlaces a la wiki y al Kanban.
+
+## 30/11/2026
+
+- **Sergio:** Preparó una review y una retrospectiva provisionales del Sprint 5 a partir de los commits del repositorio y de la wiki. La planificación fija el cierre para el 01/12 y no confirma en los artefactos revisados la selección definitiva del Kanban; por ello, los documentos dejan pendiente la valoración final.
 
 ---
 
