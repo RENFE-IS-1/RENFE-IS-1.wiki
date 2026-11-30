@@ -46,10 +46,12 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | ✅ | [Sprint 2 Review](sprint_2_review) | Revisión del segundo sprint |
 | ✅ | [Sprint 3 Review](sprint_3_review) | Revisión del tercer sprint |
 | ✅ | [Sprint 4 Review](sprint_4_review) | Revisión del cuarto sprint |
+| ✅ | [Sprint 5 Review](sprint_5_review) | Revisión del quinto sprint |
 | 🔁 | [Sprint 1 Retrospective](sprint_1_retrospective) | Retrospectiva del primer sprint |
 | 🔁 | [Sprint 2 Retrospective](sprint_2_retrospective) | Retrospectiva del segundo sprint |
 | 🔁 | [Sprint 3 Retrospective](sprint_3_retrospective) | Retrospectiva del tercer sprint |
 | 🔁 | [Sprint 4 Retrospective](sprint_4_retrospective) | Retrospectiva del cuarto sprint |
+| 🔁 | [Sprint 5 Retrospective](sprint_5_retrospective) | Retrospectiva del quinto sprint |
 | 👥 | [Equipo](#-equipo) | Integrantes y responsabilidades |
 
 ---
