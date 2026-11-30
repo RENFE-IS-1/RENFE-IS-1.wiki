@@ -186,7 +186,11 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 
 ## 30/11/2026
 
-- **Sergio:** Preparó una review y una retrospectiva provisionales del Sprint 5 a partir de los commits del repositorio y de la wiki. La planificación fija el cierre para el 01/12 y no confirma en los artefactos revisados la selección definitiva del Kanban; por ello, los documentos dejan pendiente la valoración final.
+- **Íñigo:** Unificó el filtrado del núcleo de Madrid en la detección y el análisis de incidencias para evitar falsos positivos de líneas homónimas de otros núcleos; añadió una prueba. También limitó el mapa de tiempo real a los trenes de Madrid y añadió una prueba de integración.
+- **Íñigo:** Corrigió el selector del panel de incidencias para retirar la línea C8, que no existe como tal en los horarios de Madrid (sí C8a y C8b).
+- **Pit:** Resolvió el estado vacío de la interfaz durante la carga inicial de horarios, reduciendo la consulta de refresco de 30 minutos a 10 segundos y recargando al estar listos los datos. Añadió a la web el panel de incidencias con lista, filtro, declaraciones de viajeros y cierre por gestor.
+- **Pit:** Actualizó el RSGR a la versión 1.2: redujo R01 por la renovación automática de GTFS, cerró R09 al retirar Git LFS y elevó R10 a alto por problemas de entorno y versiones documentados.
+- **Sergio:** Cerró la actualización de la review y la retrospectiva del Sprint 5 con los cambios visibles del 30/11, y sincronizó la página de estado de historias y este diario. La evaluación distingue las historias implementadas en backend de las que tienen experiencia de usuario completa y no deja la valoración condicionada a actividad futura no registrada.
 
 ---
 

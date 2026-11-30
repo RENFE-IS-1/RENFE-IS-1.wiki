@@ -1,69 +1,55 @@
-# Sprint Retrospective - Sprint 5
+# Sprint Retrospective — Sprint 5
 
-*Fechas del sprint:* 17/11/2026 – 01/12/2026
-
-*Fecha de elaboración:* 30/11/2026. Retrospectiva provisional basada en commits hasta el 29/11; el sprint aún no ha llegado a su fecha final prevista.
+**Período planificado:** 17/11/2026–01/12/2026  
+**Fecha de esta retrospectiva:** 30/11/2026  
+**Base:** historial visible del código y la wiki hasta el 30/11/2026, incluido el último trabajo de incidencias, actualización de GTFS y revisión del registro de riesgos.
 
 ## Resumen
 
-En el periodo revisado se avanzó en la detección y consulta de incidencias y se incorporaron dos servicios de análisis de movilidad. Los commits muestran pruebas asociadas a esos cambios y una actividad importante de mantenimiento de la wiki, el backlog, la checklist de finalización y los diagramas.
+El sprint consiguió avances concretos en incidencias: el backend las detecta y registra, la aplicación las presenta y permite declaraciones de viajeros. También se implementaron dos análisis para el rol ANALISTA y se automatizó la actualización de horarios. La revisión de los últimos cambios encontró y corrigió problemas reales de integración: el feed nacional mezclaba trenes de otros núcleos con Madrid, la interfaz podía quedarse esperando datos hasta media hora y un selector ofrecía una línea que no existía en el GTFS.
 
-La planificación disponible no confirma el corte definitivo de historias en el Kanban. Además, parte de la documentación de estado no recoge todavía los últimos cambios del 29/11. Por ello, las conclusiones describen la evidencia del repositorio y no sustituyen la conversación del equipo al cierre del sprint.
+El resultado global es **parcialmente satisfactorio**. Hay mejoras útiles y varias respaldadas por pruebas, pero siguen fuera de la entrega la suscripción personalizada a líneas y el flujo completo de consulta de US-031; los análisis nuevos se ofrecen como API, sin interfaz acreditada. El planning conserva un corte recomendado, no una selección final de historias. La retrospectiva evalúa por ello el producto y el proceso observables, sin presentar ese corte recomendado como compromiso acordado.
 
 ## Qué ha funcionado bien
 
-- La detección de incidencias avanzó desde el análisis de retrasos hasta el registro de avisos oficiales de Renfe, evitando duplicados y cerrando automáticamente los avisos que dejan de recibirse.
-- Se añadieron pruebas de controlador, repositorio y servicio para la consulta de incidencias de US-031, incluyendo el filtro por línea y las finalizadas recientemente.
-- Los cambios de US-008 y US-030 se acompañaron de pruebas con H2. Los mensajes de los commits indican 214/214 y 193/193 pruebas OK, respectivamente; es evidencia registrada, aunque no se ha repetido la ejecución para esta retrospectiva.
-- El trabajo de análisis produjo contratos de API y resultados diferenciados: accesibilidad por zona y franja, e impacto de incidencias por línea con comparación histórica cuando existe información.
-- La wiki incorporó una checklist común de finalización, un índice y enlaces corregidos, una página de estado de historias y evidencias de pruebas del Sprint 4.
-- Los cambios documentales más recientes actualizaron también la notación de prioridades y tallas y trasladaron el acceso a la wiki y al Kanban al README del repositorio.
+- La detección de incidencias pasó de retrasos a incluir avisos oficiales, deduplicación y cierre de incidencias que dejan de estar activas.
+- Se incorporó una pantalla de incidencias conectada a la API. Informa de origen, línea, estado y marcas de tiempo; muestra estados vacíos y errores; permite declaraciones con sesión de viajero y cierre de declaraciones por gestor.
+- Se añadieron los servicios de accesibilidad por zona y de impacto de incidencias, con control de acceso y pruebas con H2. Los mensajes de los commits informan 214/214 y 193/193 pruebas, respectivamente.
+- La actualización automática de GTFS reduce la dependencia de datos subidos al repositorio, valida la nueva copia antes de sustituir la vigente y conserva la anterior si falla la descarga. El commit de integración informa 258/258 pruebas.
+- La revisión de los datos nacionales de Renfe corrigió la asignación de incidencias y trenes de mapa a Madrid; se compartió la regla de filtrado y se añadieron pruebas que evitan mezclar líneas homónimas de otros núcleos.
+- La interfaz ahora se recupera sin intervención manual cuando arranca sin horarios. También se corrigió el selector C8 para impedir una consulta inválida.
+- El registro de riesgos sí tuvo una actualización formal: versión 1.2 del 30/11, que rebaja R01, cierra R09 y eleva R10 a alto con evidencia y plan de respuesta.
 
-## Qué no ha funcionado bien
+## Qué conviene mejorar
 
-### Planificación y trazabilidad
+- **Definir y registrar el alcance:** el planning propone historias, pero no conserva el corte final del Kanban. Esto impide comparar con precisión lo comprometido y lo terminado, aunque no impide evaluar los cambios que sí están en Git.
+- **Cerrar historias de extremo a extremo:** US-031 ya tiene backend y panel, pero la selección de líneas del usuario depende de US-016, que no está implementada; tampoco aparece la navegación desde un aviso hasta una alternativa de ruta. Los análisis US-008 y US-030 tienen API y pruebas, pero no una interfaz de analista demostrada.
+- **Usar una fuente única para el dominio de líneas:** las líneas homónimas de distintas regiones y la opción C8 mostraron el riesgo de mantener identificadores de red en listas o servicios separados. El código ya corrige estos casos; el aprendizaje es derivar y validar las opciones desde los datos vigentes.
+- **Probar el arranque en frío y los datos ausentes:** el intervalo de 30 minutos dejó la interfaz aparentemente vacía y generó respuestas 404 antes de que terminara la carga. El refresco de 10 segundos y la recarga automática resuelven ese caso en el código integrado; debe permanecer como caso de regresión.
+- **Aislar dependencias de entorno y datos:** el R10 actualizado recoge problemas reproducibles de copias locales antiguas, horarios eliminados al sincronizar y configuración de errores incompatible con Spring Boot 4. La automatización de GTFS mitiga parte del riesgo de datos, no los problemas de configuración de cada entorno.
 
-- El planning dejó la selección definitiva de historias pendiente de confirmación en el Kanban. Sin ese corte no se puede separar con certeza el trabajo comprometido del trabajo añadido durante el sprint.
-- US-030 aparece en commits como una nueva implementación, pero no figura en el corte recomendado del planning. La desviación puede ser valiosa, aunque debe acordarse y reflejarse en el tablero para que el alcance siga siendo verificable.
-- Al contrastar la página `estado_historias.md` con los commits del 29/11, aparece desfasada: todavía marca US-008 y US-030 como pendientes y sin implementación.
+## Calidad, revisión y retrabajo observados
 
-### Integración y calidad
+Hubo retrabajo correctivo acotado y respaldado por commits, no evidencia de que se reescribiera una funcionalidad completa por otra persona. Íñigo corrigió la clasificación geográfica de incidencias y trenes, con pruebas de regresión; Pit resolvió el arranque sin datos y la frecuencia de refresco; después Íñigo retiró la opción C8 inválida del panel. Son defectos reales encontrados durante la integración, corregidos antes de cerrar esta documentación. La revisión de Íñigo a US-017 también añadió casos límite.
 
-- US-031 permite consultar incidencias desde el backend, pero la página de estado indica que la interfaz no consume todavía ese endpoint. La consulta no equivale por sí sola a una notificación visible al viajero.
-- El estado de historias señala que el feed de incidencias no se filtra a Madrid y que el GTFS caducó el 21/11. Son limitaciones de cobertura y frescura que deben resolverse o explicarse antes de presentar los datos como actuales.
-- Aunque los mensajes de commit informan resultados positivos de pruebas, no se volvió a ejecutar la suite integrada al preparar estos documentos ni se encontró evidencia de una demo que cubra los criterios de aceptación de extremo a extremo.
+Los commits de las nuevas historias incluyen pruebas, y los cambios de GTFS y análisis informan resultados de suite. La existencia de pruebas no sustituye a verificar la experiencia completa: en particular, no hay evidencia registrada de una prueba de aceptación manual de US-031 ni de una interfaz para los informes de US-008/US-030. No se convierte esa ausencia de evidencia en una afirmación de que la aplicación haya fallado.
 
-### Cierre y feedback
+## Revisión de acuerdos y prácticas
 
-- La fecha prevista de cierre es el 01/12 y la evidencia revisada llega al 29/11. Todavía falta incorporar lo que se complete el último día y los comentarios de la review.
+- **Pruebas junto a las funcionalidades:** hay pruebas de servicios, controladores e integración para incidencias, filtros geográficos, análisis y carga de datos; esto mejora la trazabilidad frente a cambios sin pruebas.
+- **Revisión humana y casos límite:** la corrección del feed nacional y la revisión de US-017 muestran valor en revisar supuestos sobre origen, región y formato de datos, no solo el camino normal.
+- **Seguimiento de riesgos:** el RSGR se actualizó a versión 1.2 con decisiones concretas y planes asociados. La evidencia más importante es que se cerró el riesgo operativo de Git LFS, se redujo el de caducidad automática y se elevó el riesgo de entorno al aparecer fallos reales.
+- **Documentación y estado:** se publicaron checklist, evidencias de pruebas, estado de historias y enlaces de navegación. La evaluación de Sprint 5 distingue los endpoints realmente incorporados de las historias todavía parciales.
+- **Coordinación entre grupos y feedback externo:** los artefactos revisados no contienen un resultado concreto de revisión cruzada ni feedback de otros grupos para Sprint 5; no se atribuyen comentarios que no estén documentados.
 
-## Aprendizajes
+## Aprendizajes aplicables al siguiente ciclo
 
-1. La selección del sprint debe quedar registrada en el Kanban antes de empezar; si cambia, hay que anotar el cambio y su motivo.
-2. Un endpoint con pruebas no equivale a una historia terminada si falta integrarlo en la interfaz o comprobar todos los criterios de aceptación.
-3. La documentación de estado debe actualizarse junto con la integración del código para no contradecir los commits recientes.
-4. Las fuentes de tiempo real requieren límites geográficos y de antigüedad explícitos, además de pruebas con datos válidos, antiguos y ausentes.
-5. Los mensajes de commit detallados facilitan la trazabilidad, pero la review también necesita una demostración integrada y feedback de las personas interesadas.
+1. Registrar el corte y los cambios de alcance en el tablero en el momento en que se acuerdan, para que la review mida compromisos reales además de producto entregado.
+2. Considerar terminada una historia de interfaz solo cuando estén conectados API, estados de carga/vacío/error y criterios de aceptación; para capacidades de backend, documentar explícitamente que la entrega es de API.
+3. Mantener pruebas con datos de varios núcleos, fechas caducadas, primera carga sin datos y opciones que no existan en GTFS.
+4. Tratar la suscripción a líneas como dependencia explícita de la notificación personalizada, en vez de presentar el filtro manual como sustituto.
+5. Mantener RSGR y estado de historias sincronizados con los cambios integrados, registrando las mitigaciones y los riesgos que siguen activos.
 
-## Seguimiento de acuerdos del planning
+## Conclusión
 
-- El planning pedía mantener actualizado el Kanban; los documentos revisados no permiten confirmar que se registrara allí una selección final.
-- También proponía pruebas junto con cada funcionalidad. Los commits visibles incluyen pruebas para incidencias y análisis, pero su presencia no sustituye a comprobar su ejecución tras integrar los cambios.
-- La planificación pedía revisar los riesgos durante el sprint; el historial wiki consultado no muestra una actualización formal del RSGR posterior a su versión 1.1.
-- No se encontraron actas o commits que documenten el resultado de las revisiones cruzadas previstas ni feedback recibido de otros grupos.
-
-## Compromisos para el cierre y el siguiente sprint
-
-- Confirmar en el Kanban qué historias se seleccionaron realmente para Sprint 5 y actualizar el estado de US-008, US-030 y US-031 según la integración comprobada.
-- Completar o planificar la conexión de US-031 con la interfaz y definir cómo se muestran las incidencias activas y finalizadas.
-- Filtrar a la red objetivo los avisos de incidencias y documentar el origen, cobertura y antigüedad de los datos.
-- Ejecutar las pruebas después de integrar los cambios y comprobar manualmente ejemplos representativos de los informes de accesibilidad e impacto.
-- Revisar el registro de riesgos y añadir a la review los comentarios reales recibidos, sin reconstruirlos de memoria.
-
-## Actualización de riesgos
-
-No se encontró en los historiales consultados una actualización formal del registro de riesgos posterior a la versión 1.1, fechada el 02/11/2026. No se asignan retrospectivamente niveles nuevos. La evidencia de este corte deja como asuntos a revisar el alcance sin confirmar, la integración incompleta de US-031, la cobertura geográfica del feed y la caducidad de los datos GTFS.
-
-## Notas para el cierre
-
-La retrospectiva debe contrastarse con el equipo después del cierre previsto del 01/12/2026. En ese momento conviene confirmar qué se demostró, qué historias cumplieron sus criterios, qué feedback se recibió y qué acciones se trasladan al siguiente sprint.
+La mejora principal del sprint fue llevar las incidencias desde la detección hasta una primera experiencia visible para el usuario, acompañada por correcciones de integración que reducen falsos positivos y errores de uso. La automatización de GTFS y los servicios analíticos elevan la base técnica y tienen pruebas registradas. El resultado queda evaluado como **parcialmente satisfactorio**, con limitaciones identificadas y explicadas: personalización todavía no implementada, análisis sin interfaz acreditada y seguimiento del alcance insuficientemente registrado en el tablero.
