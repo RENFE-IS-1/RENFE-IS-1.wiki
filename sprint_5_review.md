@@ -32,11 +32,18 @@ La cobertura no equivale a completar todas las capacidades propuestas: la suscri
 - Se resolvió el arranque de la interfaz sin horarios: antes podía quedar sin datos hasta la siguiente actualización, fijada a media hora; ahora pregunta cada 10 segundos y recarga cuando los horarios ya están cargados.
 - Se quitó **C8** de los selectores de incidencias porque no existe como línea independiente en los horarios disponibles; sí existen C8a y C8b. La selección anterior podía causar respuestas 400.
 - Se actualizó el registro de riesgos a la versión 1.2: R01 se reduce por la actualización automática de GTFS, R09 se cierra al retirar Git LFS y R10 sube a nivel alto por los problemas reales de entorno y versiones detectados el 30/11.
-- Los commits de US-008 y US-030 registran respectivamente 214/214 y 193/193 pruebas. El commit de US-033 registra 258/258 pruebas. Los cambios de filtrado por núcleo incluyen pruebas de regresión; el panel se valida aquí como cambio de interfaz visible en código, sin afirmar una prueba manual de aceptación que no esté registrada.
+- Los commits de US-008 y US-030 registran respectivamente 214/214 y 193/193 pruebas. La ejecución de `mvnw.cmd test -q` sobre un worktree limpio de `origin/main` en su último commit del 30/11 terminó con 260 pruebas, 0 fallos, 0 errores y 0 omitidas. Los cambios de filtrado por núcleo incluyen pruebas de regresión; el panel se valida aquí como cambio de interfaz visible en código, sin afirmar una prueba manual de aceptación que no esté registrada.
 
-## Feedback y alcance de la evidencia
+## Coordinación con otros grupos y alcance del feedback
 
-No se encontró en los artefactos revisados feedback concreto de usuarios, profesor u otros grupos sobre una demostración de Sprint 5. Esta review no atribuye opiniones ni resultados de una reunión que no consten en el repositorio. La selección definitiva del sprint tampoco figura en la wiki; por eso se separan el alcance recomendado y los entregables observables.
+El objetivo de coordinación cuenta con evidencia concreta en dos revisiones entre grupos realizadas el 30/11:
+
+- **Planificador de Estudios:** Íñigo Cueto Hernández y Diego Bañares Díez revisaron la versión del commit `1654226` y la wiki; el acta documenta 31 observaciones y comprobaciones en navegador y backend, con 203 pruebas reportadas como correctas. El propio PDF identifica las posturas como propuestas y se titula borrador, por lo que se registra la actividad y sus hallazgos, no una decisión final de aceptación del producto revisado.
+- **SombrApp:** Pedro y Rodrigo probaron la versión web, ejecutaron la suite del backend (45/45 según el acta) y revisaron código, README, wiki y tablero. El informe destaca el backlog, la interfaz 2D, la arquitectura aislada del módulo nativo y las pruebas; también entrega sugerencias concretas para documentación, estimaciones del backlog, métricas/DoD y seguimiento de retrospectivas y riesgos.
+
+Estas actas documentan revisiones hechas por integrantes de RENFE-IS-1 a otros equipos. No se encontró feedback externo equivalente sobre el producto RENFE, por lo que no se atribuyen comentarios de terceros a esta review.
+
+La selección definitiva del sprint tampoco figura en la wiki; por eso se separan el alcance recomendado y los entregables observables.
 
 ## Conclusión
 

@@ -188,8 +188,11 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 
 - **Íñigo:** Unificó el filtrado del núcleo de Madrid en la detección y el análisis de incidencias para evitar falsos positivos de líneas homónimas de otros núcleos; añadió una prueba. También limitó el mapa de tiempo real a los trenes de Madrid y añadió una prueba de integración.
 - **Íñigo:** Corrigió el selector del panel de incidencias para retirar la línea C8, que no existe como tal en los horarios de Madrid (sí C8a y C8b).
+- **Rodrigo:** Implementó US-033 para descargar, validar y sustituir automáticamente el GTFS al arrancar y cada día, conservando la copia válida si falla la fuente; añadió endpoint y avisos de estado y retiró los horarios de Git LFS. El commit informa 258/258 pruebas.
 - **Pit:** Resolvió el estado vacío de la interfaz durante la carga inicial de horarios, reduciendo la consulta de refresco de 30 minutos a 10 segundos y recargando al estar listos los datos. Añadió a la web el panel de incidencias con lista, filtro, declaraciones de viajeros y cierre por gestor.
 - **Pit:** Actualizó el RSGR a la versión 1.2: redujo R01 por la renovación automática de GTFS, cerró R09 al retirar Git LFS y elevó R10 a alto por problemas de entorno y versiones documentados.
+- **Íñigo y Diego:** realizaron una revisión técnica formal de Planificador de Estudios; el acta contrasta la versión `1654226` y la wiki, recoge 31 observaciones y reporta 203 pruebas correctas y comprobaciones en Chromium. El documento se identifica como borrador de posturas propuestas, sin registrar decisión final de aceptación.
+- **Pedro y Rodrigo:** revisaron SombrApp, probaron la versión web, ejecutaron la suite backend (45/45 según el informe) y redactaron recomendaciones sobre README y documentación, estimaciones del backlog, métricas/DoD y seguimiento de retrospectivas y riesgos.
 - **Sergio:** Cerró la actualización de la review y la retrospectiva del Sprint 5 con los cambios visibles del 30/11, y sincronizó la página de estado de historias y este diario. La evaluación distingue las historias implementadas en backend de las que tienen experiencia de usuario completa y no deja la valoración condicionada a actividad futura no registrada.
 
 ---

@@ -1,6 +1,6 @@
 # Estado real de las historias de usuario (30/11/2026)
 
-Fuentes: wiki (historiasdeusuario.md v1.3, product_backlog.md, plannings y reviews de los sprints 1 a 5, diario_de_trabajo.md) contrastada con el código y los commits publicados hasta el 30/11/2026. Se incorporan los cambios recientes de `static/index.html`, controladores y servicios. Las cifras de pruebas se citan según el commit que las registra; el commit de US-033 informa una ejecución de 258 pruebas sin fallos.
+Fuentes: wiki (historiasdeusuario.md v1.3, product_backlog.md, plannings y reviews de los sprints 1 a 5, diario_de_trabajo.md) contrastada con el código y los commits publicados hasta el 30/11/2026. Se incorporan los cambios recientes de `static/index.html`, controladores y servicios. Las marcas (P) se refieren a observaciones de una ejecución anterior, no a una repetición manual de todos los flujos el 30/11. La suite Maven ejecutada en un worktree limpio de `origin/main` (7fec70a) terminó con 260 pruebas, 0 fallos, 0 errores y 0 omitidas.
 
 
 Estados: **Completada** (cumple todos sus criterios de aceptación), **Parcial** (hay código, pero faltan criterios), **Pendiente** (no hay código).
@@ -63,7 +63,7 @@ Estados: **Completada** (cumple todos sus criterios de aceptación), **Parcial**
 
 | US | Título corto | Qué dice la wiki | Qué hay en el código | Estado real | Nota |
 |---|---|---|---|---|---|
-| 003 | Datos externos (T-API) | S4: terminada en alcance | `ClienteApiRenfe`, `ActualizadorTiempoReal`, `ActualizadorHorarios`, `GET /api/estado-datos`, validación y copia de respaldo GTFS | Parcial | La descarga automática al arrancar y cada día y el fallback mitigan la caducidad. La separación entre horarios planificados y tiempo real todavía presenta problemas en llegadas y resultados; véanse US-004/022. El commit de US-033 informa 258/258 pruebas. |
+| 003 | Datos externos (T-API) | S4: terminada en alcance | `ClienteApiRenfe`, `ActualizadorTiempoReal`, `ActualizadorHorarios`, `GET /api/estado-datos`, validación y copia de respaldo GTFS | Parcial | La descarga automática al arrancar y cada día y el fallback mitigan la caducidad. La separación entre horarios planificados y tiempo real todavía presenta problemas en llegadas y resultados; véanse US-004/022. La suite actual ejecutada en 7fec70a pasa 260/260. |
 | 010 | Rutas con horarios | S2: en curso (55 %) | Buscador con calendario y transbordos | Parcial | El transbordo mínimo es fijo (2 min, no configurable). Solo Cercanías. No he comprobado si hay tests con 5 trayectos verificados (criterio 6). |
 | 017 | Detectar incidencias | S5: propuesta. Diario: hecha 22-30/11 | `ServicioIncidencias`: umbral de retrasos, avisos oficiales, deduplicación, cierre automático y filtro compartido del núcleo de Madrid | Completada | La prueba añadida el 30/11 comprueba que trenes de otros núcleos no generen incidencias de Madrid. Se incorporaron casos límite y pruebas en el servicio. |
 

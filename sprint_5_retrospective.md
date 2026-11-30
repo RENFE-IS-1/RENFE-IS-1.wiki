@@ -15,9 +15,10 @@ El resultado global es **parcialmente satisfactorio**. Hay mejoras útiles y var
 - La detección de incidencias pasó de retrasos a incluir avisos oficiales, deduplicación y cierre de incidencias que dejan de estar activas.
 - Se incorporó una pantalla de incidencias conectada a la API. Informa de origen, línea, estado y marcas de tiempo; muestra estados vacíos y errores; permite declaraciones con sesión de viajero y cierre de declaraciones por gestor.
 - Se añadieron los servicios de accesibilidad por zona y de impacto de incidencias, con control de acceso y pruebas con H2. Los mensajes de los commits informan 214/214 y 193/193 pruebas, respectivamente.
-- La actualización automática de GTFS reduce la dependencia de datos subidos al repositorio, valida la nueva copia antes de sustituir la vigente y conserva la anterior si falla la descarga. El commit de integración informa 258/258 pruebas.
+- La ejecución de `mvnw.cmd test -q` en un worktree limpio del último `origin/main` (commit 7fec70a, 30/11) terminó con 260 pruebas, 0 fallos, 0 errores y 0 omitidas. El commit de US-033 informaba 258 pruebas al integrarse; el recuento 260 corresponde a la suite completa en el estado posterior.
 - La revisión de los datos nacionales de Renfe corrigió la asignación de incidencias y trenes de mapa a Madrid; se compartió la regla de filtrado y se añadieron pruebas que evitan mezclar líneas homónimas de otros núcleos.
 - La interfaz ahora se recupera sin intervención manual cuando arranca sin horarios. También se corrigió el selector C8 para impedir una consulta inválida.
+- Se realizaron dos revisiones cruzadas con otros equipos y se publicaron sus actas: Planificador de Estudios (Íñigo y Diego, 31 observaciones y pruebas del sistema revisado) y SombrApp (Pedro y Rodrigo, aplicación probada y suite backend 45/45 según el informe). Quedaron recomendaciones concretas de documentación, planificación y calidad para ambos proyectos.
 - El registro de riesgos sí tuvo una actualización formal: versión 1.2 del 30/11, que rebaja R01, cierra R09 y eleva R10 a alto con evidencia y plan de respuesta.
 
 ## Qué conviene mejorar
@@ -40,7 +41,7 @@ Los commits de las nuevas historias incluyen pruebas, y los cambios de GTFS y an
 - **Revisión humana y casos límite:** la corrección del feed nacional y la revisión de US-017 muestran valor en revisar supuestos sobre origen, región y formato de datos, no solo el camino normal.
 - **Seguimiento de riesgos:** el RSGR se actualizó a versión 1.2 con decisiones concretas y planes asociados. La evidencia más importante es que se cerró el riesgo operativo de Git LFS, se redujo el de caducidad automática y se elevó el riesgo de entorno al aparecer fallos reales.
 - **Documentación y estado:** se publicaron checklist, evidencias de pruebas, estado de historias y enlaces de navegación. La evaluación de Sprint 5 distingue los endpoints realmente incorporados de las historias todavía parciales.
-- **Coordinación entre grupos y feedback externo:** los artefactos revisados no contienen un resultado concreto de revisión cruzada ni feedback de otros grupos para Sprint 5; no se atribuyen comentarios que no estén documentados.
+- **Coordinación entre grupos:** hay dos revisiones cruzadas fechadas el 30/11. Íñigo y Diego revisaron el Planificador de Estudios; su acta contrasta navegador y backend y registra 31 observaciones y 203 pruebas reportadas como correctas. Pedro y Rodrigo revisaron SombrApp y documentaron 45/45 pruebas, fortalezas y recomendaciones. La primera acta conserva el estado de borrador y no se presenta como decisión final de aceptación; ambas son trabajo de revisión realizado por nuestro equipo, no feedback externo recibido sobre RENFE.
 
 ## Aprendizajes aplicables al siguiente ciclo
 
