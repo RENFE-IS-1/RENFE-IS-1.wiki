@@ -73,10 +73,19 @@
 </details>
 
 <details>
-<summary><b>Actas de revisión</b></summary>
+<summary><b>Actas de revisión internas</b></summary>
 
 - [Grupo Apuestas](Acta_RTF_Grupo_Apuestas)
 - [Grupo Taller](Acta_RTF_Grupo_Taller)
+
+
+</details>
+
+<details>
+<summary><b>Actas de revisión externas</b></summary>
+
+- [Grupo Sombras](Acta_RTF_Grupo_Sombras)
+- [Grupo Estudios](Acta_RTF_Grupo_Estudios)
 
 
 </details>
