@@ -36,6 +36,7 @@
 - [Sprint 3](sprint_3_planning)
 - [Sprint 4](sprint_4_planning)
 - [Sprint 5](sprint_5_planning)
+- [Sprint 6](sprint_6_planning)
 
 </details>
 
