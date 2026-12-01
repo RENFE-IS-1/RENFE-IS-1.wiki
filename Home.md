@@ -40,16 +40,19 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | 🏃 | [Sprint 3](sprint_3_planning) | Planificación del tercer sprint |
 | 🏃 | [Sprint 4](sprint_4_planning) | Planificación del cuarto sprint |
 | 🏃 | [Sprint 5](sprint_5_planning) | Planificación del quinto sprint |
+| 🏃 | [Sprint 6](sprint_6_planning) | Planificación del sexto sprint |
 | 🗂️ | [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) | Estado de las historias y tareas |
 | ✅ | [Checklist de finalización](checklist_dod) | Criterios de Definition of Done |
 | ✅ | [Sprint 1 Review](sprint_1_review) | Revisión del primer sprint |
 | ✅ | [Sprint 2 Review](sprint_2_review) | Revisión del segundo sprint |
 | ✅ | [Sprint 3 Review](sprint_3_review) | Revisión del tercer sprint |
 | ✅ | [Sprint 4 Review](sprint_4_review) | Revisión del cuarto sprint |
+| ✅ | [Sprint 5 Review](sprint_5_review) | Revisión del quinto sprint |
 | 🔁 | [Sprint 1 Retrospective](sprint_1_retrospective) | Retrospectiva del primer sprint |
 | 🔁 | [Sprint 2 Retrospective](sprint_2_retrospective) | Retrospectiva del segundo sprint |
 | 🔁 | [Sprint 3 Retrospective](sprint_3_retrospective) | Retrospectiva del tercer sprint |
 | 🔁 | [Sprint 4 Retrospective](sprint_4_retrospective) | Retrospectiva del cuarto sprint |
+| 🔁 | [Sprint 5 Retrospective](sprint_5_retrospective) | Retrospectiva del quinto sprint |
 | 👥 | [Equipo](#-equipo) | Integrantes y responsabilidades |
 
 ---
