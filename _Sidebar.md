@@ -10,6 +10,8 @@
 
 [Historias de usuario](historiasdeusuario)
 
+[Estado Historias de usuario](Estados-HU.pdf)
+
 [Memoria](memoria)
 
 [Diario](diario_de_trabajo)
