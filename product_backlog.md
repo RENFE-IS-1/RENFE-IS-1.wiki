@@ -89,6 +89,33 @@ Elemento técnico del Product Backlog: detectar automáticamente las incidencias
 
 **Dependencias:** US-003.
 
+### US-033 — Actualizar automáticamente los horarios GTFS *(técnica)*
+
+**Historia de usuario**
+
+Elemento técnico del Product Backlog: automatizar la comprobación, descarga, validación e instalación de los horarios GTFS de Renfe para mantenerlos vigentes sin intervención manual y evitar que datos incorrectos sustituyan una copia válida.
+
+**Prioridad:** Must
+
+**Talla:** L
+
+**Criterios de aceptación iniciales**
+
+1. Al arrancar la aplicación y según una planificación periódica configurable, el sistema comprueba si faltan horarios, están próximos a caducar o la copia local ha superado la antigüedad máxima configurada.
+2. Cuando hace falta actualizar, descarga el GTFS oficial en una ubicación temporal y comprueba que contiene los archivos obligatorios, puede cargarse y cumple los mínimos de estaciones y viajes y de vigencia.
+3. La copia descargada solo sustituye a la vigente si supera las validaciones, incluida la comprobación de que no es una versión anterior ni presenta una reducción anómala de viajes.
+4. Si la descarga o alguna validación falla, se conservan los horarios que ya estaban en uso, se registra el error y se vuelve a intentar en la siguiente comprobación programada.
+5. El estado de los horarios permite consultar su periodo de validez, la última comprobación y actualización y los errores o fallos recientes.
+6. Hay pruebas automáticas de actualización correcta, ausencia de actualización cuando los datos siguen vigentes y conservación de la copia válida ante una descarga o GTFS inválidos.
+
+**Cuestiones pendientes**
+
+- ¿Qué frecuencia y umbrales de antigüedad y caducidad se usarán en producción?
+- ¿Qué mínimos de estaciones y viajes se exigirán para aceptar una nueva copia?
+- ¿Qué política se seguirá si Renfe cambia la URL o el formato del feed?
+
+**Dependencias:** US-003.
+
 **CONCEPTOS - Spikes** (hacer)
 
 - Spike: historia de usuario orientada a la investigación, prueba de concepto o exploración técnica o funcional.
