@@ -10,7 +10,7 @@
 
 [Historias de usuario](historiasdeusuario)
 
-[Estado Historias de usuario](Estados-HU.pdf)
+[Estado Historias de usuario](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Estados-HU.pdf)
 
 [Memoria](memoria)
 
