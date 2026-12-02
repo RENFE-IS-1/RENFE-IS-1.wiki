@@ -97,7 +97,7 @@ Elemento técnico del Product Backlog: automatizar la comprobación, descarga, v
 
 **Prioridad:** Must
 
-**Talla:** L
+**Talla:** M
 
 **Criterios de aceptación iniciales**
 
