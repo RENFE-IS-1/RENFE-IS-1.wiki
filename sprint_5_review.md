@@ -1,8 +1,7 @@
 # Sprint Review — Sprint 5
 
 **Período planificado:** 17/11/2026–01/12/2026  
-**Fecha de esta revisión:** 30/11/2026  
-**Corte de evidencias:** commits visibles del repositorio de código y de la wiki fechados hasta el 30/11/2026, incluidos los cambios de detección de incidencias, actualización de GTFS y panel de incidencias.
+**Fecha de esta revisión:** 30/11/2026
 
 ## Objetivo del sprint
 
