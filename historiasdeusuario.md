@@ -851,6 +851,30 @@ Como viajero, quiero entender qué ocurre cuando una búsqueda no tiene resultad
 
 **Dependencias:** US-019, US-020, US-021, US-022.
 
+### US-033 — Consultar el precio del billete de una ruta
+
+**Historia de usuario**
+
+Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta propuesta para saber lo que voy a pagar y elegir la opción más barata si me interesa.
+
+**Prioridad:** Should
+
+**Talla:** S
+
+**Criterios de aceptación iniciales**
+
+1. Cada ruta muestra el precio del billete sencillo de Cercanías según la tabla oficial de Renfe por número de zonas (1-2 zonas 1,70 €, 3 zonas 1,85 €, 4 zonas 2,60 €, 5 zonas 3,40 €, 6 zonas 4,05 €, 7 zonas 5,50 €).
+2. El número de zonas es el de zonas atravesadas, de la más interior a la más exterior de las estaciones por las que pasa el viaje, incluidas las intermedias, y se muestra junto al precio.
+3. Una ruta con transbordos entre líneas de Cercanías tiene un único precio para todo el viaje, no la suma de un billete por tramo.
+4. Los tramos de la C9 se cobran con el billete de Zona Verde (8,70 €).
+5. Si alguna estación no tiene zona conocida, la ruta indica que el precio no está disponible en lugar de mostrar uno inventado, y al ordenar por precio queda al final.
+
+**Cuestiones pendientes**
+
+- ¿Se mostrarán también el billete de ida y vuelta y los abonos?
+- ¿Cómo se avisará si Renfe cambia la tabla de precios o la zona de alguna estación?
+
+**Dependencias:** US-001, US-022. Relacionada con US-027, que usa el título del usuario para calcular el coste.
 ---
 
 ## Registro de cambios
