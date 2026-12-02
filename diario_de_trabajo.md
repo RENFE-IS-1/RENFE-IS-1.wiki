@@ -2,7 +2,7 @@
 
 ## Criterio del diario
 
-Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **30/11/2026**. Se conservan también las entradas anteriores basadas en:
+Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **02/12/2026**. Se conservan también las entradas anteriores basadas en:
 
 - El repositorio anterior `pedrovipo2007-design/proyectoIS1`, desde el 29/09/2026.
 - El repositorio actual `RENFE-IS-1/RENFE-IS-1`, desde el 06/10/2026.
@@ -194,6 +194,22 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 - **Íñigo y Diego:** realizaron una revisión técnica formal de Planificador de Estudios; el acta contrasta la versión `1654226` y la wiki, recoge 31 observaciones y reporta 203 pruebas correctas y comprobaciones en Chromium. El documento se identifica como borrador de posturas propuestas, sin registrar decisión final de aceptación.
 - **Pedro y Rodrigo:** revisaron SombrApp, probaron la versión web, ejecutaron la suite backend (45/45 según el informe) y redactaron recomendaciones sobre README y documentación, estimaciones del backlog, métricas/DoD y seguimiento de retrospectivas y riesgos.
 - **Sergio:** Cerró la actualización de la review y la retrospectiva del Sprint 5 con los cambios visibles del 30/11, y sincronizó la página de estado de historias y este diario. La evaluación distingue las historias implementadas en backend de las que tienen experiencia de usuario completa y no deja la valoración condicionada a actividad futura no registrada.
+
+---
+
+## 01/12/2026
+
+- **Pit:** Avanzó **US-031** con incidencias de las líneas frecuentes, acceso al detalle desde los resultados de rutas y avisos cuando no hay incidencias o los datos no están actualizados.
+- **Pit:** Ajustó la actualización de datos en tiempo real para consultar al arrancar sin esperar al primer intervalo y continuar después cada 60 segundos.
+- **Sergio:** Creó el planning del Sprint 6 y su documento de retrospectiva, y actualizó la portada y la navegación de la wiki.
+
+## 02/12/2026
+
+- **Sergio:** Mejoró la selección de incidencias del análisis **US-030** y compactó sus tarjetas; también hizo desplegables las incidencias mostradas en los resultados de rutas.
+- **Sergio:** Corrigió la lectura de las reglas de `transfers.txt` por nombre de columna e incorporó sus tiempos mínimos al cálculo de transbordos, con pruebas para reglas y tiempos GTFS. Trabajo relacionado con **US-010**.
+- **Sergio:** Añadió sugerencias al escribir el origen y destino, y tolerancia a erratas en la búsqueda de estaciones; agregó pruebas del endpoint y corrigió la coincidencia para nombres GTFS compuestos como «Madrid-Atocha Cercanías». Trabajo relacionado con **US-020**.
+- **Sergio:** Añadió al Product Backlog la historia técnica **US-033** para la actualización automática de GTFS.
+- **Sergio:** Actualizó este diario con los commits visibles hasta el 02/12/2026.
 
 ---
 
