@@ -887,6 +887,10 @@ Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta propues
 - ¿Cómo se avisará si Renfe cambia la tabla de precios o la zona de alguna estación?
 
 **Dependencias:** US-001, US-022. Relacionada con US-027, que usa el título del usuario para calcular el coste.
+
+**Reflexión sobre la estimación:** S (3 puntos) parece razonable, aunque ajustada, para calcular y mostrar tarifas por zonas y tratar casos especiales como la C9 o estaciones sin zona. `4ad46b8` añade 334 líneas de implementación/pruebas y 101 filas de datos de zonas; ese volumen no equivale directamente a tiempo y no hay horas registradas para confirmar la estimación.
+
+
 ---
 
 ## Registro de cambios
