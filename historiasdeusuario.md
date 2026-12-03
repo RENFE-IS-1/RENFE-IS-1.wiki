@@ -473,6 +473,8 @@ Como viajero, quiero marcar estaciones o paradas como favoritas para consultar s
 
 **Dependencias:** US-004, US-013.
 
+**Reflexión sobre la estimación:** S (3 puntos) parece corta para el recorrido completo de marcar, consultar y quitar favoritas desde la ficha o el mapa: `affed6c` modifica el frontend (+781/−231 líneas) y `c96bad8` concentra 701 altas de backend compartidas con US-013/015. Como esos cambios no se aíslan por HU y no hay horas registradas, S solo parece razonable si se estimó un alcance más limitado.
+
 ### US-015 — Guardar rutas
 
 **Historia de usuario**
