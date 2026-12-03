@@ -613,6 +613,8 @@ Como viajero, quiero acceder a una pantalla principal con las funciones de movil
 - ¿Se utilizará una barra de navegación fija, un menú lateral o una combinación de ambos?
 - ¿Qué función debe aparecer como acción principal cuando el usuario no ha iniciado sesión?
 
+**Reflexión sobre la estimación:** No se puede concluir si la estimación fue razonable mientras haya discrepancia: Kanban indica XL (13 puntos) y esta ficha S (3). El commit `7d9ef4b` añade 521 líneas al `index.html`, pero forma parte de un prototipo amplio y no basta para atribuir esfuerzo a esta HU; conviene acordar una estimación única antes de recalibrarla.
+
 ### US-020 — Buscar estaciones, paradas y ubicaciones
 
 **Historia de usuario**
