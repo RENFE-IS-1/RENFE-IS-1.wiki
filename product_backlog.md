@@ -89,6 +89,8 @@ Elemento técnico del Product Backlog: detectar automáticamente las incidencias
 
 **Dependencias:** US-003.
 
+**Reflexión sobre la estimación:** L (8 puntos) parece ajustada a la baja para integrar avisos externos, detectar umbrales de retraso, evitar duplicados, cerrar incidencias y probar casos límite. `586a1f2`, `1e04b02` y `e750d57` suman 1.073 altas y 27 bajas en código/pruebas; no hay horas registradas y las LOC no permiten traducir ese volumen directamente a esfuerzo.
+
 ### US-033 — Actualizar automáticamente los horarios GTFS *(técnica)*
 
 **Historia de usuario**
