@@ -499,6 +499,8 @@ Como viajero, quiero guardar las rutas que hago habitualmente para no tener que 
 
 **Dependencias:** US-001, US-013.
 
+**Reflexión sobre la estimación:** S (3 puntos) parece optimista para guardar, seleccionar y recalcular una ruta, además de renombrarla y eliminarla. `affed6c` (+781/−231 líneas de frontend) y `c96bad8` (701 altas de backend) agrupan US-015 con autenticación y favoritos, por lo que las LOC no se aíslan por historia; no hay horas registradas para confirmar el esfuerzo.
+
 ### US-027 - Indicar la tarjeta y el ámbito de validez del título 
 
 **Historia de usuario**
