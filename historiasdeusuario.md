@@ -446,6 +446,8 @@ Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos
 
 **Dependencias:** ninguna.
 
+**Reflexión sobre la estimación:** XL (13 puntos) parece defendible por el alcance de registro, autenticación, roles, sesiones y borrado seguro. `c96bad8` (701 altas) y `f986468` (+364/−29) mezclan cambios de US-013 con preferencias de US-014/015, así que las líneas no se pueden atribuir de forma exacta; tampoco hay horas registradas.
+
 ### US-014 — Guardar estaciones favoritas
 
 **Historia de usuario**
