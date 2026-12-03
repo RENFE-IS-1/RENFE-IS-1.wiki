@@ -851,7 +851,7 @@ Como viajero, quiero entender qué ocurre cuando una búsqueda no tiene resultad
 
 **Dependencias:** US-019, US-020, US-021, US-022.
 
-### US-033 — Consultar el precio del billete de una ruta
+### US-034 — Consultar el precio del billete de una ruta
 
 **Historia de usuario**
 
