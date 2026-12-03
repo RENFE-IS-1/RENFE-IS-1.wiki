@@ -613,7 +613,7 @@ Como viajero, quiero acceder a una pantalla principal con las funciones de movil
 - ¿Se utilizará una barra de navegación fija, un menú lateral o una combinación de ambos?
 - ¿Qué función debe aparecer como acción principal cuando el usuario no ha iniciado sesión?
 
-**Reflexión sobre la estimación:** El commit `7d9ef4b` añade 521 líneas al `index.html`, parece adecuada la estimación.
+**Reflexión sobre la estimación:** El commit `7d9ef4b` añade 521 líneas al `index.html`, M (5 puntos) parece adecuada para la estimación.
 
 ### US-020 — Buscar estaciones, paradas y ubicaciones
 
