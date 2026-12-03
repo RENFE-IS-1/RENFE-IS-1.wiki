@@ -118,6 +118,8 @@ Elemento técnico del Product Backlog: automatizar la comprobación, descarga, v
 
 **Dependencias:** US-003.
 
+**Reflexión sobre la estimación:** M (5 puntos) parece baja para automatizar descarga y validación del GTFS, conservar una copia válida ante fallos, exponer su estado y cubrir los casos con pruebas. `a9e139e` incluye 1.826 altas y 42 bajas en código/pruebas, además de cambios en datos GTFS; hubo 44 pruebas nuevas. Las líneas no miden horas y parte del diff corresponde a datos, no a implementación.
+
 **CONCEPTOS - Spikes** (hacer)
 
 - Spike: historia de usuario orientada a la investigación, prueba de concepto o exploración técnica o funcional.
