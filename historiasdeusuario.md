@@ -301,6 +301,8 @@ Como analista de movilidad, quiero identificar zonas con pocas opciones de trans
 - ¿Se tendrá en cuenta la distribución de la población y de los principales destinos?
 - ¿Cómo se representarán los resultados en el mapa?
 
+**Reflexión sobre la estimación:** La talla L (8 puntos) parece ajustada a la baja: `9dba111` añadió 925 líneas de backend y pruebas, incluidas 21 pruebas nuevas, y `819f3f8` incorporó una interfaz compartida con US-030. Las líneas no miden horas y no hay un registro horario suficiente para cuantificar el desvío.
+
 ### US-009 — Proponer nuevas paradas o líneas
 
 **Historia de usuario**
