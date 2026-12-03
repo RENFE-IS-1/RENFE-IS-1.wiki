@@ -836,6 +836,8 @@ Como viajero, quiero consultar dentro de la aplicación las incidencias que afec
 
 **Dependencias:** US-016, US-017, US-019.
 
+**Reflexión sobre la estimación:** L (8 puntos) parece razonable, aunque ajustada, para integrar y presentar incidencias con sus estados. Los commits `ce9ca22`, `48336ac`, `6bdf0e1`, `1cdec49` y `051b479` suman 868 altas y 23 bajas en código, interfaz y pruebas; no hay horas registradas y las LOC no permiten medir por sí solas el esfuerzo.
+
 ### US-032 — Consultar estados vacíos, errores y actualización de datos
 
 **Historia de usuario**
