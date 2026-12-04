@@ -1,141 +1,769 @@
-Poco a poco iremos completando el product_backlog (ver guia en recursos)
+# Product Backlog
 
+**Fecha:** 2026-12-04
 
-### US-010 — Calcular rutas según los horarios del servicio *(técnica)*
+El Product Backlog es la lista **ordenada** de todo lo que queda por hacer en el producto: las historias de usuario de [Historias de usuario](historiasdeusuario), los elementos técnicos que las hacen posibles y las tareas técnicas en que se divide cada una. Se ordena por prioridad (MoSCoW) y, dentro de cada prioridad, primero lo que ya está empezado.
 
-**Historia de usuario**
+El estado de cada elemento es el del [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) y se resume en [Estado de las historias](estado_historias). Las propuestas que el equipo todavía no ha decidido están en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
 
-Elemento técnico del Product Backlog: implementar un algoritmo de cálculo de rutas que tenga en cuenta los horarios planificados de cada servicio para obtener viajes realizables a una hora concreta, y no solo tiempos medios.
+## Índice
 
-**Prioridad:** Must
+- [1. Tipos de elemento y cómo se numeran](#1-tipos-de-elemento-y-cómo-se-numeran)
+- [2. Backlog ordenado](#2-backlog-ordenado)
+- [3. Fallos que hay que arreglar primero](#3-fallos-que-hay-que-arreglar-primero)
+- [4. Elementos técnicos vinculados a historias](#4-elementos-técnicos-vinculados-a-historias)
+- [5. Elementos técnicos solo de backlog](#5-elementos-técnicos-solo-de-backlog)
+- [6. Tareas técnicas de cada historia de usuario](#6-tareas-técnicas-de-cada-historia-de-usuario)
+- [7. Recuento de tareas](#7-recuento-de-tareas)
+- [8. Glosario de términos técnicos](#8-glosario-de-términos-técnicos)
 
-**Talla:** XL
+## 1. Tipos de elemento y cómo se numeran
 
-**Criterios de aceptación iniciales**
+| Marca | Tipo | Qué es | Línea obligatoria | Ejemplo |
+|---|---|---|---|---|
+| 👤 | **Historia de usuario** | Lo que quiere un actor (viajero, analista o gestor). Está en [Historias de usuario](historiasdeusuario). | **Se apoya en (backlog técnico):** el elemento técnico que necesita, si lo hay | US-001 |
+| 🔗 | **Elemento técnico vinculado a historias** | Trabajo técnico sin actor que **una o varias historias necesitan** para cumplir sus criterios. No es una historia. | **Da soporte a:** las historias que lo necesitan | US-003, US-010, US-017 |
+| ⚙️ | **Elemento técnico solo de backlog** | Trabajo técnico que **ninguna historia pide**: nace de un riesgo, una decisión del equipo o mantenimiento. | **Origen:** riesgo, decisión o mantenimiento | US-033, TT-M.1 |
 
-1. Dados un origen, un destino y una hora de salida, el sistema devuelve el itinerario con la llegada más temprana utilizando los horarios planificados almacenados.
-2. Solo se consideran los servicios que circulan el día de la consulta, respetando los calendarios de laborables, fines de semana y festivos.
-3. Los transbordos respetan un tiempo mínimo configurable entre la llegada de un servicio y la salida del siguiente.
-4. El algoritmo puede trabajar con horarios de distintas fuentes oficiales de Cercanías cuando estén integradas en el modelo interno.
-5. El cálculo responde en menos de 2 segundos para cualquier par de estaciones de la red.
-6. Existen pruebas automáticas con al menos 5 trayectos conocidos cuyo resultado se ha verificado manualmente con los horarios oficiales.
+**Numeración**
+
+- Los elementos técnicos existentes conservan su número `US-0XX` porque el Kanban, los commits y los documentos de los sprints ya lo usan. La marca 🔗 o ⚙️ en el título evita confundirlos con historias.
+- Los elementos técnicos **nuevos** usarán el prefijo `TEC-` con su propia numeración (TEC-001, TEC-002…). El prefijo `US-` queda solo para historias de usuario. Así no vuelve a pasar lo de US-033 (técnica) y US-034 (historia).
+- **Tareas técnicas:**
+  - `T-0XX.n`: tarea número *n* de la historia de usuario US-0XX (por ejemplo, `T-004.3`).
+  - `TT-0XX.n`: tarea número *n* del elemento técnico US-0XX (por ejemplo, `TT-033.2`).
+  - `TT-M.n`: tarea de mantenimiento sin historia ni elemento técnico.
+
+**Estado de cada tarea** (comprobado leyendo el código de la rama principal a 04/12/2026):
+
+- ✅ **Hecha:** está en el código y se ha visto dónde.
+- ⬜ **Falta:** no hay código para ella, o el código no hace lo que pide el criterio.
+- 🔍 **Comprobar:** hay código, pero solo se puede confirmar abriendo la app (anchos de pantalla, tiempos, teclado…).
+
+Cuando dos historias necesitan el mismo trabajo, la tarea aparece en las dos con la nota «misma tarea que T-0XX.n». No es una dependencia: es trabajo que basta con hacer una vez.
+
+## 2. Backlog ordenado
+
+| Orden | ID | Título | Tipo | Prioridad | Talla | Estado (Kanban) | Se apoya en / Da soporte a |
+|---|---|---|---|---|---|---|---|
+| 1 | US-033 | Mantener los horarios siempre al día | ⚙️ Solo backlog | Must | L | Completada | Origen: riesgo R01 |
+| 2 | US-003 | Obtener los datos de Renfe | 🔗 Vinculado | Must | L | En curso | Da soporte a US-004, 012, 023, 024, 025, 032 |
+| 3 | US-010 | Calcular rutas con los horarios | 🔗 Vinculado | Must | XL | En revisión | Da soporte a US-001, 002, 011, 022, 027, 028, 034 |
+| 4 | US-001 | Encontrar una ruta entre dos lugares | 👤 Historia | Must | XL | En curso | Se apoya en US-010 |
+| 5 | US-020 | Buscar estaciones y direcciones | 👤 Historia | Must | M | En revisión | — |
+| 6 | US-021 | Formulario de búsqueda de ruta | 👤 Historia | Must | M | En revisión | — |
+| 7 | US-022 | Ver los resultados de una ruta de forma comprensible | 👤 Historia | Must | M | En revisión | Se apoya en US-010 |
+| 8 | US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | 👤 Historia | Must | L | En curso | — |
+| 9 | US-019 | Pantalla principal organizada | 👤 Historia | Must | M | Completada | — |
+| 10 | US-032 | Entender los errores, los resultados vacíos y los datos antiguos | 👤 Historia | Must | L | Completada | Se apoya en US-003 |
+| 11 | US-011 | Planificar un viaje a una hora concreta | 👤 Historia | Should | L | En curso | Se apoya en US-010 |
+| 12 | US-002 | Comparar rutas alternativas | 👤 Historia | Should | M | En curso | Se apoya en US-010 |
+| 13 | US-004 | Consultar las próximas llegadas a una estación | 👤 Historia | Should | M | En curso | Se apoya en US-003 |
+| 14 | US-023 | Explorar la red en un mapa interactivo | 👤 Historia | Should | L | En curso | Se apoya en US-003 y US-017 |
+| 15 | US-024 | Ver los trenes en tiempo real en el mapa | 👤 Historia | Should | L | En curso | Se apoya en US-003 |
+| 16 | US-012 | Ver la red y los trenes en un mapa | 👤 Historia | Should | XL | En curso | Se apoya en US-003 (fusión propuesta con US-023 y US-024) |
+| 17 | US-034 | Ver el precio del billete de una ruta | 👤 Historia | Should | S | En revisión | Se apoya en US-010 |
+| 18 | US-027 | Indicar mi tarjeta y mi título de transporte | 👤 Historia | Should | L | En revisión | Se apoya en US-010 |
+| 19 | US-025 | Ver el detalle de una estación | 👤 Historia | Should | M | En revisión | Se apoya en US-003 y US-017 |
+| 20 | US-030 | Ver cómo afectan las incidencias al servicio | 👤 Historia | Should | M | En revisión | Se apoya en US-017 |
+| 21 | US-017 | Detectar incidencias en las líneas | 🔗 Vinculado | Should | L | Completada | Da soporte a US-018, 023, 025, 029, 030, 031 |
+| 22 | US-031 | Ver avisos de incidencias dentro de la app | 👤 Historia | Should | L | Completada | Se apoya en US-017 |
+| 23 | US-013 | Crear una cuenta e iniciar sesión | 👤 Historia | Should | XL | Completada | — |
+| 24 | US-029 | Comparar indicadores entre dos periodos | 👤 Historia | Should | L | Pendiente | Se apoya en US-017 |
+| 25 | US-028 | Buscar rutas que se ajusten a mis necesidades de accesibilidad | 👤 Historia | Should | M | Pendiente | Se apoya en US-010 |
+| 26 | US-016 | Elegir mis líneas frecuentes | 👤 Historia | Could | M | Pendiente | — |
+| 27 | US-018 | Recibir un email cuando hay una incidencia en mis líneas | 👤 Historia | Could | M | Pendiente | Se apoya en US-017 |
+| 28 | US-008 | Identificar zonas mal comunicadas | 👤 Historia | Could | L | Completada | — |
+| 29 | US-014 | Guardar estaciones favoritas | 👤 Historia | Could | S | Completada | — |
+| 30 | US-015 | Guardar rutas habituales | 👤 Historia | Could | S | Completada | — |
+| 31 | US-005 | Añadir líneas y estaciones | 👤 Historia | Could | L | Pendiente | — (sustitución propuesta por US-036) |
+| 32 | US-006 | Modificar y retirar estaciones y conexiones | 👤 Historia | Could | L | Pendiente | — (sustitución propuesta por US-036) |
+| 33 | US-007 | Analizar los viajes más buscados | 👤 Historia | Could | XL | Pendiente | — (sustitución propuesta por US-037) |
+| 34 | US-009 | Estudiar una parada nueva | 👤 Historia | Could | XL | Pendiente | — (propuesta de pasar a `Won't`) |
+| 35 | TT-M.1 a TT-M.8 | Tareas de mantenimiento | ⚙️ Solo backlog | Should | — | Sin tarjeta | Origen: revisión del código del 04/12 |
+
+## 3. Fallos que hay que arreglar primero
+
+Se detectaron al revisar el código el 04/12/2026. Van antes que cualquier tarea nueva porque rompen criterios de historias que el Kanban da por terminadas o en revisión.
+
+| Orden | Tarea | Qué pasa | Historia afectada |
+|---|---|---|---|
+| 1 | **T-034.7** | Desde el commit de US-027 (`1fb7102`, 03/12), si una estación del viaje no tiene zona, el cálculo se la salta y da un precio con las demás. Incumple el criterio 5 de US-034. Falla la prueba `TarifasCercaniasTest.estacionSinZona_sinPrecio`. | US-034 |
+| 2 | **TT-M.8** | El mismo commit cambió el controlador de rutas y dos pruebas de `RutasControllerIntegrationTest` fallan porque su buscador falso solo reescribe los métodos antiguos. La app funciona; hay que corregir la prueba. | Ninguna (pruebas) |
+| 3 | **T-011.6** | El servidor vuelve a ordenar las rutas por duración después de buscarlas. En «salir a partir de» no salen por hora de llegada y en «llegar antes de» no salen de la salida más tardía a la más temprana. Incumple los criterios 3 y 4 de US-011. | US-011 |
+| 4 | **T-027.10** y **TT-M.7** | US-027 no tiene ninguna prueba automática y el mismo commit borró el archivo de pruebas de favoritas y rutas guardadas (`referenciasControllerUnitTest.java`). La Definición de Hecho exige pruebas. | US-027, US-014, US-015 |
+| 5 | **TT-M.6** | Los commits `1fb7102` y `0ac014e` borraron comentarios en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal`. La Definición de Hecho pide el código comentado. | Ninguna (calidad) |
+
+---
+
+## 4. Elementos técnicos vinculados a historias
+
+### 🔗 US-003 — Obtener los datos de Renfe *(técnico vinculado)*
+
+**Da soporte a:** US-004, US-012, US-023, US-024, US-025, US-032 y al elemento técnico US-017.
+
+**Alias:** T-API.
+
+**Estado en el Kanban:** En curso.
+
+**Descripción**
+
+Elemento técnico del Product Backlog: obtener los horarios oficiales y los datos en tiempo real de Renfe para usarlos en las rutas, las llegadas y el mapa.
+
+**Prioridad:** Must — sin datos no funciona ninguna historia de viaje.
+
+**Talla:** L — dos fuentes de datos, conversión, errores y estado de los datos.
+
+**Criterios de aceptación**
+
+1. La app usa dos fuentes de Renfe: los horarios oficiales (archivo que se descarga) y los datos en tiempo real (posiciones, retrasos y avisos).
+2. Hay una página en la wiki que dice, para cada fuente, su dirección, qué datos da, cada cuánto se actualiza y sus condiciones de uso.
+3. Los datos de las dos fuentes se convierten a los mismos objetos que usa el resto de la app (estación, línea, tren, llegada).
+4. Si Renfe no responde en 20 segundos, da un error o manda datos mal formados, la app no se cae y lo anota.
+5. Se guardan la hora de la última actualización correcta de los datos en tiempo real y el periodo de validez de los horarios, y los dos se pueden consultar.
+6. Cada dato que llega a la pantalla dice si es «Horario previsto» o «Tiempo real».
+7. Si los datos en tiempo real fallan, la app sigue con el horario previsto; si los horarios están caducados, lo avisa.
 
 **Cuestiones pendientes**
 
-- ¿Qué algoritmo se utilizará: Connection Scan Algorithm, RAPTOR, Dijkstra dependiente del tiempo u otro?
-- ¿Cómo se integran los tramos a pie de US-001 (acceso a la primera parada y salida desde la última)?
-- ¿Qué tiempo mínimo de transbordo se usará por defecto? ¿Dependerá de la estación?
-- Si se incorporan servicios de Cercanías con información basada en frecuencias en lugar de horarios exactos, ¿cómo se modelarán?
+- ¿Qué información conviene guardar en la app y cuál pedir a Renfe en cada consulta?
 
-**Dependencias:** US-003.
+**Revisión del 04/12/2026**
 
-## EP-02 — Integración con fuentes externas
+- **Formato:** estaba escrita como historia («Como responsable del desarrollo, quiero…»), pero no tiene actor real. Ahora es un elemento técnico con su vínculo a las historias. El nombre doble «US-003/ T-API» queda como alias.
+- **Ambigua:** «las fuentes que se hayan identificado», «cuando sea necesario», «los datos relevantes», «indicando las limitaciones correspondientes». Ahora: dos fuentes con nombre, 20 segundos y textos de la pantalla.
+- **Criterio 2:** «se identifica qué información proporciona cada fuente» no decía dónde. Ahora es una página de la wiki (tarea TT-003.2, que falta).
 
-### US-003/ T-API — Obtener datos de servicios externos de transporte
+**INVEST**
 
-**Historia de usuario**
+- **I:** sí. Es la base; no depende de nada.
+- **N:** sí. Qué guardar y qué pedir en cada consulta queda abierto.
+- **V:** sí, a través de las historias que soporta.
+- **E:** sí. Fuentes conocidas.
+- **S:** sí. L.
+- **T:** sí. Cada criterio es comprobable.
 
-Como responsable del desarrollo, quiero obtener información de las API y otras fuentes de datos de transporte para utilizarla en la planificación de rutas y en las consultas de servicio.
+**Tareas técnicas**
 
-**Prioridad:** Must
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| TT-003.1 | Cliente para posiciones, retrasos y avisos de Renfe con tiempo máximo de espera de 20 s | 1, 4 | ✅ | `ClienteApiRenfe`, `renfe.api.timeout-ms` |
+| TT-003.2 | Página en la wiki con cada fuente: dirección, qué datos da, cada cuánto se actualiza y condiciones de uso | 2 | ⬜ | No está en `recursos.md` ni en otra página |
+| TT-003.3 | Convertir los datos de Renfe a clases propias (`Llegada`, `RetrasoParada`, `AvisoOficial`) | 3 | ✅ | `GtfsRtJsonDto`, `ClienteApiRenfe` |
+| TT-003.4 | Tratar errores de conexión, respuestas no válidas y vacías, con pruebas que no usan Internet | 4 | ✅ | `ClienteApiRenfeTest` |
+| TT-003.5 | Guardar y enseñar la hora de la última descarga correcta de horarios y de tiempo real | 5 | ✅ | `GET /api/estado-datos`, `GET /api/estado-tiempo-real` |
+| TT-003.6 | Guardar la hora real de las posiciones de los trenes (el mapa pone la hora del servidor, no la del dato) | 5 | ⬜ | `RutasController.obtenerTrenesParaMapa` usa `Instant.now()` |
+| TT-003.7 | Marcar cada dato como horario previsto o tiempo real | 6 | ✅ | `ConsultaLlegadas`; prueba `soloEsTiempoRealElTrenConDatosDeRenfe` |
+| TT-003.8 | Si Renfe no responde, seguir con los horarios guardados y avisar | 7 | ✅ | `ActualizadorTiempoReal`, `AlmacenGTFS`, `AvisoHorariosInterceptor` |
 
-**Talla:** L
+### 🔗 US-010 — Calcular rutas con los horarios *(técnico vinculado)*
 
-**Criterios de aceptación iniciales**
+**Da soporte a:** US-001, US-002, US-011, US-022, US-027, US-028 y US-034.
 
-1. La aplicación puede consultar las fuentes externas que se hayan identificado y cuya utilización esté permitida.
-2. Se identifica qué información proporciona cada fuente.
-3. Los datos recibidos se transforman a un formato compatible con el modelo interno de la aplicación cuando sea necesario.
-4. Se gestionan los errores de conexión, las respuestas inválidas y la ausencia de datos.
-5. Se registra la fecha de actualización de los datos relevantes.
-6. Se distingue entre información estática, horarios planificados e información en tiempo real.
-7. La aplicación puede seguir utilizando los datos locales disponibles cuando una fuente externa no responda, indicando las limitaciones correspondientes.
+**Estado en el Kanban:** En revisión.
 
-**Cuestiones pendientes**
+**Descripción**
 
-- ¿Qué fuentes oficiales de Cercanías están disponibles y qué información ofrece cada una?
-- ¿La información incluye recorridos, horarios, llegadas en tiempo real o incidencias?
-- ¿Qué condiciones de acceso, límites de uso y licencias tiene cada fuente?
-- ¿Qué información conviene almacenar localmente y cuál consultar bajo demanda?
-- ¿Qué pasa si la API falla?
+Elemento técnico del Product Backlog: calcular las rutas con los horarios de cada tren para ofrecer viajes que se puedan hacer a una hora concreta, y no solo tiempos medios.
 
+**Prioridad:** Must — sin él no hay rutas con trenes reales.
 
-**Inicio de sesión encriptado**
-**Tests y gestión de riesgos (añadir)**
+**Talla:** XL — buscador por horarios, calendario, transbordos, rendimiento y pruebas con trayectos reales.
 
-### US-017 — Detectar incidencias en las líneas *(técnica)*
+**Criterios de aceptación**
 
-**Historia de usuario**
-
-Elemento técnico del Product Backlog: detectar automáticamente las incidencias de cada línea para poder notificarlas a los viajeros afectados.
-
-**Prioridad:** Should
-
-**Talla:** L
-
-**Criterios de aceptación iniciales**
-
-1. Los avisos oficiales de incidencias publicados por las fuentes externas se registran como incidencias de las líneas afectadas.
-2. Cuando al menos 3 trenes de una misma línea acumulan un retraso de 10 minutos o más, se registra una incidencia por retraso.
-3. Una incidencia ya registrada que se sigue detectando no genera un registro nuevo.
-4. Cuando una incidencia deja de detectarse, se marca como finalizada con su hora de fin.
-5. Cada incidencia guarda la línea, el tipo, la descripción, el origen (aviso oficial o detección propia) y las horas de inicio y fin.
+1. Con un origen, un destino y una hora de salida, la app devuelve la ruta que llega antes según los horarios oficiales.
+2. Solo se usan los trenes que circulan ese día según el calendario de los horarios oficiales (laborables, fines de semana y festivos).
+3. Para cambiar de tren se usa el tiempo mínimo que indica Renfe para esa estación; si no lo indica, 2 minutos. Ese valor se cambia en la configuración, sin tocar el código.
+4. El cálculo puede trabajar con horarios de distintas fuentes oficiales de Cercanías cuando estén integradas. *(Pendiente de decisión: hay propuesta de quitarlo porque solo hay una fuente y no hay otra prevista.)*
+5. El cálculo tarda menos de 2 segundos para cualquier par de estaciones de Cercanías Madrid, en un ordenador del laboratorio.
+6. Hay pruebas automáticas con al menos 5 trayectos reales cuyo resultado se ha comprobado a mano con los horarios de la web de Renfe en una fecha fija.
 
 **Cuestiones pendientes**
 
-- ¿Qué umbrales definitivos se usarán para considerar que hay una incidencia por retraso?
-- ¿Qué fuentes oficiales de Cercanías publican avisos de incidencias y en qué formato?
-- ¿Se aprovechará el histórico de incidencias en los análisis de EP-05?
+- ¿Cómo se integrarán los tramos andando de US-001 (hasta la primera estación y desde la última)?
 
-**Dependencias:** US-003.
+**Revisión del 04/12/2026**
+
+- **Inútil:** el criterio 4 viene de cuando se pensaba incluir Metro y EMT. No se puede cumplir ni comprobar con una sola fuente. Se mantiene hasta que el equipo lo decida (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
+- **Ambigua:** «cualquier par de estaciones» no decía en qué ordenador. Ahora: ordenador del laboratorio.
+- **Técnica:** las preguntas sobre algoritmos (CSA, RAPTOR, Dijkstra) se quitan: ya se decidió en el código. Se quita también la pregunta sobre servicios por frecuencias (venía de Metro y EMT).
+- **Criterio 3:** desde el 02/12 usa los tiempos de transbordo de Renfe; se escribe así.
+
+**INVEST**
+
+- **I:** sí. Condición inicial: «con los horarios oficiales cargados».
+- **N:** sí. El algoritmo no se fija en los criterios.
+- **V:** sí, a través de las historias que soporta: el viajero recibe trenes reales a una hora concreta.
+- **E:** sí. Ya está hecho en gran parte.
+- **S:** no del todo. XL; las pruebas de rendimiento y de trayectos reales se podrían separar.
+- **T:** sí, salvo el criterio 4.
+
+**Tareas técnicas**
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| TT-010.1 | Buscador que, dado origen, destino y hora, devuelve el itinerario que llega antes | 1 | ✅ | `ServicioBuscadorRutas.buscarRutas` |
+| TT-010.2 | Usar solo trenes que circulan ese día según el calendario de los horarios | 2 | ✅ | Prueba `noOfreceRutaCuandoElServicioNoCirculaEseDia` |
+| TT-010.3 | Transbordo mínimo configurable y tiempos de transbordo de Renfe por estación | 3 | ✅ | `rutas.transbordo-minimo-segundos=120`; 6 pruebas de transbordo |
+| TT-010.4 | Modelo preparado para varias fuentes de Cercanías | 4 | 🔍 | Hoy hay una sola fuente |
+| TT-010.5 | Prueba de tiempo: 50 pares de estaciones al azar con los horarios reales, cada uno en menos de 2 s | 5 | ⬜ | No existe ninguna prueba de tiempo |
+| TT-010.6 | 5 pruebas con trayectos reales (por ejemplo, Fuenlabrada–Aeropuerto T4) comprobados a mano con el horario de Renfe de una fecha fija | 6 | ⬜ | Las pruebas usan horarios inventados (`gtfs-pruebas`) |
+
+### 🔗 US-017 — Detectar incidencias en las líneas *(técnico vinculado)*
+
+**Da soporte a:** US-018, US-023, US-025, US-029, US-030 y US-031.
+
+**Estado en el Kanban:** Completada.
+
+**Descripción**
+
+Elemento técnico del Product Backlog: detectar solas las incidencias de cada línea para poder avisar a los viajeros afectados y analizarlas después.
+
+**Prioridad:** Should — los avisos son muy útiles, pero la app planifica sin ellos.
+
+**Talla:** L — avisos oficiales, detección de retrasos, sin duplicados, cierre y pruebas.
+
+**Criterios de aceptación**
+
+1. Los avisos oficiales de Renfe se guardan como incidencias de la línea afectada, solo si es de Cercanías Madrid.
+2. Si al menos 3 trenes de una línea de Madrid llevan 10 minutos o más de retraso a la vez, se guarda una incidencia por retraso.
+3. Si una incidencia ya guardada se sigue detectando, no se guarda otra igual.
+4. Si una incidencia deja de detectarse en una comprobación, se marca como terminada con su hora de fin.
+5. Cada incidencia guarda línea, tipo, descripción, origen («Aviso de Renfe» o «Detectada por la app») y horas de inicio y fin.
+
+**Cuestiones pendientes**
+
+- ¿Se pasarán los umbrales (3 trenes, 10 minutos) a la configuración?
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** el criterio 1 no decía «solo Madrid», y por eso el fallo de registrar incidencias de toda España pasó desapercibido hasta el 30/11. Ahora lo dice.
+- **Resueltas:** los umbrales (3 trenes, 10 minutos) y el uso del historial en los análisis (US-029, US-030).
+
+**INVEST**
+
+- **I:** sí. Condición inicial: «con los datos en tiempo real recibidos».
+- **N:** sí. Los umbrales se pueden cambiar.
+- **V:** sí, a través de las historias que soporta.
+- **E:** sí.
+- **S:** sí. L.
+- **T:** sí. Los 5 criterios son sí o no.
+
+**Tareas técnicas**
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| TT-017.1 | Guardar los avisos oficiales de Renfe como incidencias de cada línea | 1 | ✅ | `ServicioIncidencias` |
+| TT-017.2 | Crear incidencia de retraso si 3 trenes de una línea llevan 10 min o más | 2 | ✅ | `ServicioIncidencias` |
+| TT-017.3 | No duplicar una incidencia que sigue activa | 3 | ✅ | `ServicioIncidencias`, `IncidenciaRepository` |
+| TT-017.4 | Cerrar la incidencia con su hora de fin cuando deja de detectarse | 4 | ✅ | `ServicioIncidencias` |
+| TT-017.5 | Guardar línea, tipo, descripción, origen, inicio y fin | 5 | ✅ | `Incidencia`, `OrigenIncidencia` |
+| TT-017.6 | Contar solo trenes del núcleo de Madrid (viajes que empiezan por «10») | 1, 2 | ✅ | `PREFIJO_VIAJES_MADRID` |
+| TT-017.7 | *Mejora (no cambia el estado):* pasar los umbrales a `application.properties` | — | ⬜ | Hoy están en el código |
 
 **Reflexión sobre la estimación:** L (8 puntos) parece ajustada a la baja para integrar avisos externos, detectar umbrales de retraso, evitar duplicados, cerrar incidencias y probar casos límite. `586a1f2`, `1e04b02` y `e750d57` suman 1.073 altas y 27 bajas en código/pruebas; no hay horas registradas y las LOC no permiten traducir ese volumen directamente a esfuerzo.
 
-### US-033 — Actualizar automáticamente los horarios GTFS *(técnica)*
+---
 
-**Historia de usuario**
+## 5. Elementos técnicos solo de backlog
 
-Elemento técnico del Product Backlog: automatizar la comprobación, descarga, validación e instalación de los horarios GTFS de Renfe para mantenerlos vigentes sin intervención manual y evitar que datos incorrectos sustituyan una copia válida.
+### ⚙️ US-033 — Mantener los horarios siempre al día *(técnico solo de backlog)*
 
-**Prioridad:** Must
+**Origen:** riesgo R01 (horarios caducados). El 21/11 los horarios caducaron y la app dejó de dar rutas. Ninguna historia de usuario lo pide.
 
-**Talla:** L
+**Estado en el Kanban:** Completada.
 
-**Criterios de aceptación iniciales**
+**Descripción**
 
-1. Al arrancar la aplicación y según una planificación periódica configurable, el sistema comprueba si faltan horarios, están próximos a caducar o la copia local ha superado la antigüedad máxima configurada.
-2. Cuando hace falta actualizar, descarga el GTFS oficial en una ubicación temporal y comprueba que contiene los archivos obligatorios, puede cargarse y cumple los mínimos de estaciones y viajes y de vigencia.
-3. La copia descargada solo sustituye a la vigente si supera las validaciones, incluida la comprobación de que no es una versión anterior ni presenta una reducción anómala de viajes.
-4. Si la descarga o alguna validación falla, se conservan los horarios que ya estaban en uso, se registra el error y se vuelve a intentar en la siguiente comprobación programada.
-5. El estado de los horarios permite consultar su periodo de validez, la última comprobación y actualización y los errores o fallos recientes.
-6. Hay pruebas automáticas de actualización correcta, ausencia de actualización cuando los datos siguen vigentes y conservación de la copia válida ante una descarga o GTFS inválidos.
+Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar solos los horarios oficiales de Renfe, para que la app nunca se quede sin horarios válidos y una copia mala no sustituya a una buena.
+
+**Prioridad:** Must — sin horarios vigentes no hay rutas ni llegadas.
+
+**Talla:** L — comprobación diaria, descarga, validaciones, cambio sin parar la app, estado y pruebas.
+
+**Criterios de aceptación**
+
+1. Al arrancar y cada día a las 4:00 (hora de Madrid), la app comprueba si no tiene horarios, si les quedan menos de 7 días de validez o si la copia tiene más de 7 días.
+2. Si hay que actualizar, descarga los horarios de Renfe aparte y comprueba que tienen todos los archivos obligatorios, que se pueden leer y que tienen al menos 50 estaciones y 1.000 viajes.
+3. La copia nueva solo sustituye a la actual si pasa esas comprobaciones, no es más antigua y tiene al menos la mitad de viajes que la actual.
+4. Si algo falla, se siguen usando los horarios anteriores, se anota el error y se vuelve a intentar en la siguiente comprobación.
+5. Se pueden consultar el periodo de validez, la última comprobación, la última actualización y los errores recientes. La web muestra un aviso amarillo si quedan pocos días y uno rojo si han caducado.
+6. Hay pruebas automáticas de actualización correcta, de no actualizar si siguen vigentes y de conservar la copia buena si la descarga o los datos son malos.
 
 **Cuestiones pendientes**
 
-- ¿Qué frecuencia y umbrales de antigüedad y caducidad se usarán en producción?
-- ¿Qué mínimos de estaciones y viajes se exigirán para aceptar una nueva copia?
-- ¿Qué política se seguirá si Renfe cambia la URL o el formato del feed?
+- ¿Qué se hará si Renfe cambia la dirección o el formato del archivo de horarios?
 
-**Dependencias:** US-003.
+**Revisión del 04/12/2026**
+
+- **Técnica:** el texto estaba lleno de palabras técnicas (GTFS, feed, URL, planificación configurable). Se cambian por palabras normales.
+- **Ambigua:** «próximos a caducar», «antigüedad máxima configurada», «los mínimos de estaciones y viajes» y «reducción anómala» no tenían número. Ahora tienen los de la configuración actual (7 días, 4:00, 50 estaciones, 1.000 viajes, la mitad de viajes). Si se cambia la configuración, hay que cambiar el criterio.
+- **Resueltas:** las preguntas de frecuencia, umbrales y mínimos.
+
+**INVEST**
+
+- **I:** sí. Condición inicial: «con la dirección de descarga de Renfe configurada».
+- **N:** sí. Las cifras están en la configuración y se pueden cambiar.
+- **V:** sí. Evita que la app se quede sin horarios, como pasó el 21/11.
+- **E:** sí. Ya hecha.
+- **S:** sí. L.
+- **T:** sí. Todas las cifras son comprobables.
+
+**Tareas técnicas**
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| TT-033.1 | Comprobar al arrancar y cada día a las 04:00 si faltan horarios, caducan en menos de 7 días o la copia tiene más de 7 días | 1 | ✅ | `ActualizadorHorarios`, `renfe.gtfs.cron` |
+| TT-033.2 | Descargar a una carpeta temporal y validar archivos, carga, mínimo de estaciones y viajes y vigencia | 2 | ✅ | `DescargadorGTFS`, `AlmacenGTFS` |
+| TT-033.3 | Cambiar los horarios sin parar la app y solo si la copia nueva es válida y no tiene muchos menos viajes | 3 | ✅ | Cerrojo en `RedTransporte`; `CambioHorariosConcurrenteTest` |
+| TT-033.4 | Si falla, seguir con los horarios anteriores, apuntar el error y reintentar en la siguiente comprobación | 4 | ✅ | `ActualizadorHorarios` |
+| TT-033.5 | `GET /api/estado-datos` con validez, última comprobación, última actualización y errores | 5 | ✅ | `EstadoDatosController`, `EstadoHorarios` |
+| TT-033.6 | Pruebas de actualización correcta, sin cambios y copia inválida | 6 | ✅ | `ActualizadorHorariosTest`, `DescargadorGTFSTest`, `AlmacenGTFSTest` |
 
 **Reflexión sobre la estimación:** L (8 puntos) parece baja para automatizar descarga y validación del GTFS, conservar una copia válida ante fallos, exponer su estado y cubrir los casos con pruebas. `a9e139e` incluye 1.826 altas y 42 bajas en código/pruebas, además de cambios en datos GTFS; hubo 44 pruebas nuevas. Las líneas no miden horas y parte del diff corresponde a datos, no a implementación.
 
-**CONCEPTOS - Spikes** (hacer)
+### ⚙️ Tareas de mantenimiento
 
-- Spike: historia de usuario orientada a la investigación, prueba de concepto o exploración técnica o funcional.
-- API (REST)
-- Spring Boot
-- Fallback
-- Horarios GTFS
-- Servicios CIVIS
-- Feed
-- Fixtures
-- Timestamps
-- Endpoint
-- API
-- Maven
-- JDK
-- JUnit
+**Origen:** revisión del código del 04/12/2026. No cambian el estado de ninguna historia. Cada una lleva menos de 1 hora.
 
-**POR HACER**
-- Tabla de kanban con las historias de usuario (GitHub Projects - Stats de las HU)
+| ID | Tarea técnica | Por qué | Estado |
+|---|---|---|---|
+| TT-M.1 | Cambiar `server.error.include-message=always` por `spring.web.error.include-message=always` | En Spring Boot 4 la propiedad cambió de nombre y los mensajes de error del servidor no llegan a la web (la web enseña uno genérico) | ⬜ |
+| TT-M.2 | Hacer que `BackendApiApplicationTests` y `PreferenciasControllerTest` usen la base de datos en memoria | Hoy escriben en la base de datos real `data/usuarios_db` | ⬜ |
+| TT-M.3 | Sacar las contraseñas iniciales de gestor y analista del código a variables de entorno | Están escritas en `ServicioUsuarios.java` y el repositorio es público | ⬜ |
+| TT-M.4 | Borrar las clases sin uso `GtfsRtFeed` y `DatosTiempoRealDto` | Nadie las usa | ⬜ |
+| TT-M.5 | Quitar el texto `mostrarIncidenciasEnRutas(rutas)` pegado a una línea de estilos de `index.html` | Lo dejó el commit `0ac014e`; el navegador lo ignora, pero es basura | ⬜ |
+| TT-M.6 | Recuperar los comentarios borrados en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal` | Los borraron los commits `1fb7102` y `0ac014e`; la Definición de Hecho pide el código comentado | ⬜ |
+| TT-M.7 | Recuperar o sustituir el archivo de pruebas borrado `referenciasControllerUnitTest.java` (y corregir el nombre, al que le falta la «P») | Lo borró el commit `1fb7102`; tenía las pruebas de favoritas y rutas guardadas | ⬜ |
+| TT-M.8 | Actualizar `ServicioRutasDePrueba` en `RutasControllerIntegrationTest` para que reescriba los métodos nuevos con título de transporte | Hoy fallan 2 pruebas | ⬜ |
+
+---
+
+## 6. Tareas técnicas de cada historia de usuario
+
+Las tareas de una historia que el código ya cumple salen todas ✅. Las de una historia a la que le falta algo dejan ⬜ justo en lo que falta. Las de una historia pendiente son las mínimas para cumplir sus criterios. El estado de la historia lo marca el Kanban, no esta tabla.
+
+### EP-01 — Planificación de viajes y consulta de horarios
+
+#### 👤 US-001 — Encontrar una ruta entre dos lugares · Kanban: En curso
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-001.1 | `GET /api/rutas?origen=&destino=` con el nombre de la estación | 1, 4 | ✅ | `RutasController.rutas` |
+| T-001.2 | Pasar el nombre escrito a una estación y avisar si hay varias parecidas | 1 | ✅ | `RutasController.estacion` |
+| T-001.3 | Explicar el motivo cuando no hay ruta | 6 | ✅ | `GET /api/rutas/motivo-sin-ruta` |
+| T-001.4 | Enseñar todos los tramos: línea, estación de subida y de bajada, horas y duración | 7 | ✅ | Tramos en `index.html` |
+| T-001.5 | Aceptar coordenadas como origen o destino (`origenLat`, `origenLon`, `destinoLat`, `destinoLon`) | 2 | ⬜ | |
+| T-001.6 | Buscar las 3 estaciones más cercanas a un punto a 1 km o menos | 3 | ⬜ | Se puede reutilizar el cálculo de distancias de `ServicioAccesibilidadZonas` |
+| T-001.7 | Añadir un tramo andando al principio y al final (minutos = metros / 75, unos 4,5 km/h) | 5 | ⬜ | |
+| T-001.8 | En la web, elegir el punto tocando el mapa **o** con la ubicación del dispositivo (basta una) | 2 | ⬜ | |
+| T-001.9 | Prueba: desde un punto a 300 m de una estación conocida sale un tramo andando más el tren | 2, 3, 5 | ⬜ | |
+
+#### 👤 US-002 — Comparar rutas alternativas · Kanban: En curso
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-002.1 | Devolver hasta 5 alternativas | 1 | ✅ | `MAX_OPCIONES` en `ServicioBuscadorRutas` |
+| T-002.2 | Calcular la duración total de cada alternativa | 2 | ✅ | `Ruta` |
+| T-002.3 | Enseñar cambios y tramos andando en cada tarjeta | 3 | ✅ | `index.html` |
+| T-002.4 | Ordenar por tiempo, precio o cambios | 5 | ✅ | `ComparadoresRuta` |
+| T-002.5 | Calcular en el servidor las ventajas de cada alternativa: «Más rápida», «Más barata», «Menos cambios», «Sin tramos a pie» (campo `ventajas` en `Ruta`) | 1 | ⬜ | No existe |
+| T-002.6 | Pintar esas ventajas como etiquetas con texto en cada tarjeta | 1 | ⬜ | |
+| T-002.7 | Sumar los retrasos en tiempo real y las esperas de los cambios a la duración | 4 | ✅ | Prueba `aplicaRetrasosRenfeAlSeleccionarElTrenYMostrarLaRuta` |
+| T-002.8 | Enseñar en cada alternativa las incidencias activas de sus líneas | 4 | ✅ | `mostrarIncidenciasEnRutas` (02/12) |
+| T-002.9 | Etiquetar cada alternativa como «Horario previsto» o «Tiempo real» con su hora | 6 | ✅ | Misma tarea que T-022.5 |
+| T-002.10 | *Mejora opcional:* ordenar también por minutos andando | — | ⬜ | |
+| T-002.11 | Si dos rutas empatan en el criterio elegido, va primero la que llega antes | — | ✅ | La lista se ordena primero por llegada y el segundo orden lo respeta |
+
+#### 👤 US-011 — Planificar un viaje a una hora concreta · Kanban: En curso
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-011.1 | Parámetro `salida` (fecha y hora) en `/api/rutas`; si no viene, la hora actual | 1 | ✅ | `RutasController.rutas` |
+| T-011.2 | Parámetro `modo=salida` o `modo=llegada` y búsqueda «llegar antes de» | 1, 4 | ✅ | `buscarRutasLlegadaAntes` |
+| T-011.3 | Campos de fecha, hora y «salir / llegar» en el formulario | 1 | ✅ | `fechaRuta`, `horaRuta`, `modoBusquedaRuta` |
+| T-011.4 | Origen y destino con el buscador del formulario de rutas | 2 | ✅ | Formulario de rutas |
+| T-011.5 | Mostrar como máximo 5 opciones (criterio corregido de 3 a 5 en la v1.4) | 3, 4 | ✅ | `MAX_OPCIONES = 5` |
+| T-011.6 | **No reordenar por duración:** al salir, por hora de llegada; al llegar, de la salida más tardía a la más temprana | 3, 4 | ⬜ | `RutasController` aplica `ComparadoresRuta.POR_TIEMPO` después del buscador (ver sección 3) |
+| T-011.7 | Cada opción enseña salida, llegada, trenes, cambios, esperas y tramos andando | 5 | ✅ | Tarjetas de US-022 |
+| T-011.8 | Si no hay trenes, botones «1 hora más tarde», «desde las 06:00» y «día siguiente» | 6 | 🔍 | `ACCIONES_SIN_RUTA`; probar a las 23:55 |
+| T-011.9 | Texto «Horario previsto» o «Tiempo real» junto a las horas | 7 | ✅ | Misma tarea que T-022.5 |
+| T-011.10 | Pruebas del controlador con `modo=llegada` y con un modo no válido (error 400) | 1 | ✅ | `RutasControllerIntegrationTest` |
+
+#### 👤 US-028 — Buscar rutas que se ajusten a mis necesidades de accesibilidad · Kanban: Pendiente
+
+| ID | Tarea técnica | Criterio | Estado |
+|---|---|---|---|
+| T-028.1 | Investigación de 2 h como máximo: confirmar que `stops.txt` trae `wheelchair_boarding` (la revisión del 03/12 contó 588 estaciones sí y 559 no) y apuntarlo en la wiki | 2 | ⬜ |
+| T-028.2 | Leer ese campo al cargar los horarios y guardarlo en `Estacion` como SÍ / NO / DESCONOCIDO | 2 | ⬜ |
+| T-028.3 | Parámetros `soloAccesibles` y `maxMinutosAPie` (5, 10 o 15) en `/api/rutas` | 1 | ⬜ |
+| T-028.4 | Descartar rutas con alguna estación NO o DESCONOCIDO cuando se pide `soloAccesibles` | 3 | ⬜ |
+| T-028.5 | Si ninguna ruta cumple, mensaje «Ninguna ruta cumple tus opciones» y botón «Quitar opciones» | 4 | ⬜ |
+| T-028.6 | Casillas en el formulario, etiqueta por estación y pruebas de los tres valores | 1–4 | ⬜ |
+
+#### 👤 US-004 — Consultar las próximas llegadas a una estación · Kanban: En curso
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-004.1 | `GET /api/estaciones/{id}/llegadas` con las próximas llegadas | 1, 2, 3 | ✅ | `RutasController.llegadas` |
+| T-004.2 | Línea y destino en cada llegada | 4 | ✅ | `LlegadaDTO` |
+| T-004.3 | Hora de consulta y de actualización de los datos | 5 | ✅ | `ultimaActualizacion`, «Consultado a las…» |
+| T-004.4 | Marcar como tiempo real solo si Renfe manda datos de ese tren | 6 | ✅ | `ConsultaLlegadas` |
+| T-004.5 | Prueba: una llegada sin datos de Renfe sale como horario previsto | 6 | ✅ | `ConsultaLlegadasTest.soloEsTiempoRealElTrenConDatosDeRenfe` |
+| T-004.6 | Si no hay llegadas, decir por qué (cuatro motivos) | 7 | ✅ | `MotivoSinLlegadas` |
+
+#### 👤 US-034 — Ver el precio del billete de una ruta · Kanban: En revisión
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-034.1 | Tabla oficial de precios por número de zonas | 1 | ✅ | `TarifasCercanias` |
+| T-034.2 | Contar todas las zonas atravesadas, también las de en medio, y enseñarlas junto al precio | 2 | ✅ | `TarifasCercanias`, `zonas_cercanias.csv` |
+| T-034.3 | Un solo precio para todo el viaje aunque haya cambios | 3 | ✅ | Prueba `precioDeUnaRutaConTransbordo_unSoloBilletePorZonas` |
+| T-034.4 | Billete de Zona Verde (8,70 €) sumado si el viaje usa la C9 | 4 | ✅ | `PRECIO_ZONA_VERDE` |
+| T-034.5 | Sin ninguna zona conocida, «Precio no disponible» y al final al ordenar por precio | 5 | ✅ | Prueba `sinZonasConocidas_laRutaNoTienePrecio` |
+| T-034.6 | *Mejora:* poner también los precios en un archivo de configuración (las zonas ya están en `zonas_cercanias.csv`) | — | ⬜ | Los precios siguen en el código |
+| T-034.7 | **Volver a devolver «Precio no disponible» cuando alguna estación del viaje no tiene zona** (fallo del 03/12) | 5 | ⬜ | `TarifasCercanias.calcular` hace `if (zona == null) continue;`; falla `TarifasCercaniasTest.estacionSinZona_sinPrecio` |
+
+### EP-04 — Administración de la red de transporte
+
+#### 👤 US-005 — Añadir líneas y estaciones · Kanban: Pendiente
+
+| ID | Tarea técnica | Criterio | Estado |
+|---|---|---|---|
+| T-005.1 | Tipo de cuenta gestor y cuentas de gestor creadas fuera del registro público | 1, 7 | ✅ (hecho en US-013) |
+| T-005.2 | Tablas `LineaGestionada` y `EstacionGestionada` (código, nombre, coordenadas, color) | 2 | ⬜ |
+| T-005.3 | `POST /api/gestion/lineas` y `POST /api/gestion/estaciones` solo para gestores (401 sin sesión, 403 con otro tipo de cuenta) | 1 | ⬜ |
+| T-005.4 | Asociar estaciones a una línea en orden de recorrido | 3 | ⬜ |
+| T-005.5 | Validar código repetido (409), campos vacíos (400) y estaciones que no existen | 4, 5 | ⬜ |
+| T-005.6 | Estado BORRADOR / PUBLICADO y `POST …/publicar` | 6 | ⬜ |
+| T-005.7 | Formulario mínimo para gestores y pruebas | 1–6 | ⬜ |
+
+#### 👤 US-006 — Modificar y retirar estaciones y conexiones · Kanban: Pendiente
+
+| ID | Tarea técnica | Criterio | Estado |
+|---|---|---|---|
+| T-006.1 | `PUT` para cambiar nombre, ubicación y líneas de una estación | 1 | ⬜ |
+| T-006.2 | Tabla de cambios andando entre estaciones con sus minutos | 2 | ⬜ |
+| T-006.3 | `DELETE` que marca como retirada (no borra) y la excluye de rutas y mapa | 3 | ⬜ |
+| T-006.4 | Antes de retirar, contar líneas, conexiones y rutas guardadas afectadas y pedir confirmación | 4 | ⬜ |
+| T-006.5 | Tabla de cambios (quién, cuándo, valor anterior) y vista de los últimos 50 | 5 | ⬜ |
+| T-006.6 | Control de acceso solo para gestores y pruebas | 1–6 | ⬜ |
+
+### EP-05 — Análisis y mejora de la movilidad
+
+#### 👤 US-007 — Analizar los viajes más buscados · Kanban: Pendiente
+
+| ID | Tarea técnica | Criterio | Estado |
+|---|---|---|---|
+| T-007.1 | Guardar cada búsqueda de ruta **sin datos del usuario** (origen, destino, fecha y hora) | 1 | ⬜ |
+| T-007.2 | `GET /api/analisis/desplazamientos?desde=&hasta=&franja=`, solo analistas | 2, 3, 5 | ⬜ |
+| T-007.3 | Los 10 pares más buscados con su número de búsquedas y duración media según el horario previsto | 3, 4 | ⬜ |
+| T-007.4 | Total de búsquedas del periodo y aviso de muestra pequeña (menos de 30) | 6 | ⬜ |
+| T-007.5 | Texto fijo sobre duraciones del horario previsto | 7 | ⬜ |
+| T-007.6 | Añadir a la política de privacidad que se guardan búsquedas sin datos personales | 8 | ⬜ |
+| T-007.7 | Tabla en la pestaña «Análisis» y pruebas | 2–7 | ⬜ |
+
+#### 👤 US-008 — Identificar zonas mal comunicadas · Kanban: Completada
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-008.1 | `POST /api/analisis/accesibilidad`, solo analistas | 1 | ✅ | `AnalisisController` |
+| T-008.2 | Estaciones y líneas en el radio, minutos andando, trenes por hora y tiempo hasta el destino | 2, 3 | ✅ | `ServicioAccesibilidadZonas` |
+| T-008.3 | Marcar zonas mal comunicadas con el umbral que incumplen | 4 | ✅ | `InformeAccesibilidadZonas` |
+| T-008.4 | Comparar zonas y franjas | 5 | ✅ | |
+| T-008.5 | Explicar indicadores, umbrales y supuestos en la respuesta | 6, 7 | ✅ | |
+| T-008.6 | Pantalla del analista | 8 | ✅ | Pestaña «Análisis» de `index.html` (30/11) |
+| T-008.7 | Pruebas con base de datos en memoria | — | ✅ | `ServicioAccesibilidadZonasTest` (21 pruebas) |
+
+#### 👤 US-009 — Estudiar una parada nueva · Kanban: Pendiente
+
+| ID | Tarea técnica | Criterio | Estado |
+|---|---|---|---|
+| T-009.1 | Escenario: copia en memoria de la red con una parada propuesta, sin tocar la red real | 1, 2 | ⬜ |
+| T-009.2 | Repetir los indicadores de zonas sobre el escenario (reutilizar `ServicioAccesibilidadZonas`) | 3 | ⬜ |
+| T-009.3 | Tabla antes / después por zona | 4 | ⬜ |
+| T-009.4 | Texto fijo «Resultado aproximado…» | 5 | ⬜ |
+| T-009.5 | Pantalla y pruebas | 1–5 | ⬜ |
+
+#### 👤 US-029 — Comparar indicadores entre dos periodos · Kanban: Pendiente
+
+| ID | Tarea técnica | Criterio | Estado |
+|---|---|---|---|
+| T-029.1 | Aceptar dos periodos en `/api/analisis/incidencias` y `/api/analisis/accesibilidad` | 1 | ⬜ |
+| T-029.2 | Devolver el valor de cada periodo y la diferencia en número y en % | 2 | ⬜ |
+| T-029.3 | Días con datos de cada periodo y aviso si falta alguno | 3 | ⬜ |
+| T-029.4 | Avisar si los horarios oficiales cambiaron entre los dos periodos (usar el historial de US-033) | 4 | ⬜ |
+| T-029.5 | Tabla comparativa con el texto fijo, control de acceso y pruebas | 5, 6 | ⬜ |
+
+#### 👤 US-030 — Ver cómo afectan las incidencias al servicio · Kanban: En revisión
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-030.1 | `GET /api/analisis/incidencias` con filtros de fechas, línea e incidencias | 1 | ✅ | `AnalisisController` |
+| T-030.2 | Indicadores por línea sin contar dos veces los solapes | 2 | ✅ | `ServicioAnalisisIncidencias` |
+| T-030.3 | Comparar con el periodo anterior de la misma duración | 3 | ✅ | `ServicioAnalisisIncidencias` |
+| T-030.4 | Líneas y estaciones afectadas y cobertura de datos | 4 | ✅ | `InformeImpactoIncidencias` |
+| T-030.5 | Marcar OBSERVADO / ESTIMADO y escribir limitaciones | 5 | ✅ | |
+| T-030.6 | Pantalla del analista y pruebas | 1–5 | ✅ | Pestaña «Análisis»; `ServicioAnalisisIncidenciasTest` (29 pruebas) |
+
+### EP-07 — Interfaz de movilidad y seguimiento en tiempo real
+
+#### 👤 US-012 — Ver la red y los trenes en un mapa · Kanban: En curso
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-012.1 | Mapa con líneas de color oficial y estaciones | 1 | ✅ | `cercanias-madrid.svg` |
+| T-012.2 | Al pulsar una estación, nombre y líneas | 2 | ✅ | Ficha del mapa |
+| T-012.3 | Trenes en su posición según el último dato | 3 | ✅ | `GET /api/trenes/mapa` |
+| T-012.4 | Refrescar cada 30 s sin recargar la página | 4 | ✅ | `INTERVALO_TRENES_MS = 30000` |
+| T-012.5 | Calcular en el servidor si el dato tiene más de 2 min (`obsoleto`) y devolver la hora real del dato | 5 | ⬜ | `obsoleto` vale siempre `false`. Misma tarea que T-024.4 |
+| T-012.6 | Indicar en la leyenda las líneas sin posiciones | 6 | 🔍 | |
+| T-012.7 | Medir que el mapa responde en menos de 3 s y probarlo a 360 px | 7 | 🔍 | Solo con la app abierta |
+
+#### 👤 US-019 — Pantalla principal organizada · Kanban: Completada
+
+| ID | Tarea técnica | Criterio | Estado |
+|---|---|---|---|
+| T-019.1 | Pestañas «Comparar Rutas», «Llegadas», «Estaciones», «Mapa de líneas», «Incidencias» y «Análisis» | 1 | ✅ |
+| T-019.2 | Icono más texto en cada pestaña | 2 | ✅ |
+| T-019.3 | Botón «Buscar Rutas» destacado en rojo | 3 | ✅ |
+| T-019.4 | Pestaña abierta marcada y anunciada como seleccionada | 4 | ✅ |
+| T-019.5 | Cambiar de pestaña sin perder lo escrito | 5 | ✅ |
+| T-019.6 | Comprobar a 360, 768 y 1280 px con las seis pestañas | 6 | 🔍 |
+
+#### 👤 US-020 — Buscar estaciones y direcciones · Kanban: En revisión
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-020.1 | `GET /api/estaciones?nombre=` sin importar tildes ni mayúsculas | 1 | ✅ | `BuscadorEstaciones` |
+| T-020.2 | Aceptar erratas de una letra en el nombre | 8 | ✅ | Commits del 02/12 |
+| T-020.3 | Sugerencias mientras se escribe en origen, destino y mapa | 2 | ✅ | `mostrarSugerenciasRuta` |
+| T-020.4 | Buscar direcciones con un servicio gratuito de direcciones (por ejemplo, CartoCiudad) | 1 | ⬜ | Misma tarea que T-001.5 en el servidor |
+| T-020.5 | Indicar el tipo de cada sugerencia | 2 | ✅ | Pone «Estación de Cercanías»; habrá que añadir «Dirección» cuando exista T-020.4 |
+| T-020.6 | Enseñar las líneas en cada sugerencia para distinguir nombres parecidos | 3 | 🔍 | Depende de la cuestión pendiente del criterio 3 |
+| T-020.7 | Elegir sugerencia con ratón, dedo o teclado (flechas, Enter, Esc) | 4 | ✅ | `manejarTeclasSugerenciasRuta` |
+| T-020.8 | Mensaje «sin resultados» sin salir de la pantalla | 5 | ✅ | «No se encontraron estaciones. Prueba otra búsqueda.» |
+| T-020.9 | Botón «✕» para borrar el campo | 6 | 🔍 | No hay botón; se puede borrar escribiendo. Depende de la cuestión pendiente del criterio 6 |
+| T-020.10 | Usar el mismo buscador en origen, destino, llegadas y mapa | 7 | 🔍 | El formulario de rutas y el mapa tienen cada uno su propia lista |
+
+#### 👤 US-021 — Formulario de búsqueda de ruta · Kanban: En revisión
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-021.1 | Origen y destino diferenciados y botón de intercambiar | 1 | ✅ | |
+| T-021.2 | Selector «salir a partir de / llegar antes de» | 2 | ✅ | `modoBusquedaRuta` |
+| T-021.3 | Fecha, hora y criterio de orden en el mismo formulario | 3 | ✅ | |
+| T-021.4 | Avisos debajo del campo que falla | 4 | ✅ | `aria-invalid`, `errorFechaRuta`, `errorHoraRuta` |
+| T-021.5 | Botones desactivados mientras se calcula, para no enviar dos veces | 5 | ✅ | `botonBuscar.disabled = true` y `aria-busy` |
+| T-021.6 | Los resultados conservan los criterios usados | 6 | ✅ | `ultimaBusquedaRutas` |
+| T-021.7 | Si falla, conservar los datos y ofrecer reintentar | 7 | ✅ | Botón «Reintentar» (03/12) |
+| T-021.8 | *Mejora:* que el mensaje de error sea el del servidor y no uno genérico | 7 | ⬜ | Misma tarea que TT-M.1 |
+
+#### 👤 US-022 — Ver los resultados de una ruta de forma comprensible · Kanban: En revisión
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-022.1 | Cabecera con origen, destino, hora pedida y número de rutas | 1 | ✅ | |
+| T-022.2 | Tramos en orden con sentido, paradas intermedias y espera en cada cambio | 2 | ✅ | `Tramo.sentido`, `ParadaIntermedia` |
+| T-022.3 | Línea con nombre escrito y tramo andando con otro icono y borde discontinuo | 3 | ✅ | |
+| T-022.4 | Duración, precio y cambios juntos en cada ruta | 4 | ✅ | |
+| T-022.5 | Etiqueta «Tiempo real a las HH:MM» u «Horario previsto» en cada tramo y ruta | 5 | ✅ | `Tramo.tiempoReal`, `Ruta.ultimaActualizacionTiempoReal`; prueba `tramoSeMarcaComoTiempoRealSoloSiRenfeTraeDatosDeEseTren` |
+| T-022.6 | Tramos desplegables dentro de la tarjeta | 6 | ✅ | |
+| T-022.7 | Motivo cuando no hay ruta y botones para cambiar la búsqueda | 7 | ✅ | `MotivoSinRuta`, `ACCIONES_SIN_RUTA`; prueba `explicaElMotivoCuandoNoHayRuta` |
+
+#### 👤 US-023 — Explorar la red en un mapa interactivo · Kanban: En curso
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-023.1 | Mapa con líneas, estaciones y leyenda | 1 | ✅ | |
+| T-023.2 | Acercar, alejar, mover y «ver todo» con botones y gestos | 2 | ✅ | |
+| T-023.3 | Ficha de estación con líneas y acceso a llegadas | 3 | ✅ | |
+| T-023.4 | Buscar estación desde el mapa | 4 | ✅ | |
+| T-023.5 | Mostrar u ocultar cada línea | 5 | ✅ | |
+| T-023.6 | Al abrir el mapa, pedir `GET /api/incidencias` y marcar las estaciones de las líneas afectadas con un símbolo ⚠ y el texto «Incidencia» en la ficha | 6 | ⬜ | La pestaña del mapa no consulta incidencias |
+| T-023.7 | Si los horarios han caducado, marcar el mapa con un aviso de texto | — | ⬜ | *Mejora:* la versión anterior del criterio 6 hablaba de «información desactualizada» |
+| T-023.8 | Medir con toda la red visible: aparece en menos de 3 s y responde en menos de 1 s | 7 | 🔍 | Solo con la app abierta |
+
+#### 👤 US-024 — Ver los trenes en tiempo real en el mapa · Kanban: En curso
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-024.1 | `GET /api/trenes/mapa` y trenes con símbolo distinto de las estaciones, solo de Madrid | 1 | ✅ | |
+| T-024.2 | Rellenar el destino del tren con `trip_headsign` o la última parada de su viaje | 2 | ⬜ | `destino` sale vacío |
+| T-024.3 | Refresco automático y hora de la última actualización | 3 | ✅ | La hora es la del servidor (TT-003.6) |
+| T-024.4 | Calcular `obsoleto` (dato de más de 2 min) en el servidor y atenuar los trenes | 4 | ⬜ | Misma tarea que T-012.5 |
+| T-024.5 | Al pulsar un tren, ver línea, próxima parada y retraso | 5 | 🔍 | Hay un texto emergente con línea y retraso; falta saber si enseña la próxima parada |
+| T-024.6 | Botón para mostrar u ocultar los trenes | 6 | ✅ | `btnToggleTrenes` |
+| T-024.7 | Leyenda «sin tiempo real» para las líneas sin datos | 7 | 🔍 | |
+| T-024.8 | Pruebas de `obsoleto` y `destino` en `MapaTrenesUnitTest` | 2, 4 | ⬜ | |
+
+#### 👤 US-025 — Ver el detalle de una estación · Kanban: En revisión
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-025.1 | `GET /api/estaciones/{id}/detalle` con nombre, ubicación y líneas | 1 | ✅ | `DetalleEstacion` |
+| T-025.2 | Llegadas agrupadas y filtrables por línea | 2 | ✅ | `htmlLlegadasPorLinea` |
+| T-025.3 | Etiqueta de origen del dato en cada llegada | 3 | ✅ | Mismo dato que T-004.4 |
+| T-025.4 | Hora de consulta y botón «Actualizar» con bloqueo entre pulsaciones | 4 | ✅ | `btnActualizarDetalle` |
+| T-025.5 | Incidencias de sus líneas en un recuadro aparte | 5 | ✅ | `htmlIncidenciasDetalle` |
+| T-025.6 | Botones «Ver en el mapa», «Ruta desde aquí», «Ruta hasta aquí» y favorita | 6 | ✅ | |
+| T-025.7 | Si no hay llegadas, decir si es por falta de servicio o de datos | 7 | ✅ | `MotivoSinLlegadas` con causas `SIN_DATOS` y `SIN_SERVICIO` |
+
+#### 👤 US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Kanban: En curso
+
+| ID | Tarea técnica | Criterio | Estado |
+|---|---|---|---|
+| T-026.1 | Diseño adaptable sin barra horizontal a 360, 768 y 1280 px | 1 | 🔍 |
+| T-026.2 | Uso con teclado y foco dentro de las ventanas emergentes | 2 | 🔍 |
+| T-026.3 | Etiquetas para lectores de pantalla (ARIA) | 3 | 🔍 |
+| T-026.4 | Fijar en la wiki el objetivo WCAG 2.1 nivel AA | 4 | ⬜ |
+| T-026.5 | Pasar Lighthouse (o axe) por las 6 pestañas y arreglar contrastes menores de 4,5:1 | 4 | ⬜ |
+| T-026.6 | Revisar que líneas, incidencias y errores no se distingan solo por el color | 5 | ✅ |
+| T-026.7 | Lista de texto como alternativa al mapa (pestaña «Estaciones») | 6 | ✅ |
+| T-026.8 | Probar con «3G lenta» en el navegador y en pantalla táctil | 7 | ⬜ |
+| T-026.9 | Publicar los resultados de la revisión en la wiki | 4 | ⬜ |
+
+#### 👤 US-031 — Ver avisos de incidencias dentro de la app · Kanban: Completada
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-031.1 | `GET /api/incidencias/mis-lineas` con las incidencias de las líneas del usuario | 1 | ✅ | `IncidenciasController` |
+| T-031.2 | Cada aviso con línea, descripción, inicio y última actualización | 2 | ✅ | |
+| T-031.3 | `GET /api/incidencias/{id}` y volver a donde estaba el usuario | 3 | ✅ | `modalIncidencia`; Esc vuelve a donde estaba |
+| T-031.4 | Separar activas de finalizadas | 4 | ✅ | |
+| T-031.5 | Mensaje cuando no hay incidencias o no se pudieron consultar | 5 | ✅ | `/api/incidencias/estado` |
+
+#### 👤 US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Kanban: Completada
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-032.1 | Cada error con un mensaje y un botón «Reintentar» en rutas y llegadas | 1 | ✅ | Botón «Reintentar» (03/12) |
+| T-032.2 | Conservar lo escrito tras un error | 2 | ✅ | El formulario no se vacía |
+| T-032.3 | Distinguir «sin resultados» de «fallo» con una función común en todas las pestañas | 3 | 🔍 | En rutas y llegadas se distingue; mapa e incidencias lo hacen a su manera |
+| T-032.4 | Aviso amarillo si los horarios van a caducar y rojo si han caducado | 4 | ✅ | Aviso de US-033 |
+| T-032.5 | *Mejora:* que el indicador de tiempo real cambie de color si el dato tiene más de 2 min | — | ⬜ | «En vivo · hace N s» sigue en verde aunque pasen horas. Misma tarea que T-024.4 |
+| T-032.6 | Mensajes leídos por lectores de pantalla (`role="alert"` o `aria-live`) | 5 | ✅ | 23 usos en `index.html` |
+| T-032.7 | *Mejora:* que lleguen los mensajes reales del servidor | 1 | ⬜ | Misma tarea que TT-M.1 |
+
+### EP-08 — Cuentas, personalización y alertas
+
+#### 👤 US-013 — Crear una cuenta e iniciar sesión · Kanban: Completada
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-013.1 | `POST /api/auth/registro` con nombre, email no repetido y contraseña de 8 caracteres o más | 1 | ✅ | `AuthController`, `ServicioUsuarios` |
+| T-013.2 | Guardar la contraseña cifrada con BCrypt | 2 | ✅ | |
+| T-013.3 | Mismo error si falla el email o la contraseña | 3 | ✅ | |
+| T-013.4 | `POST /api/auth/logout` que anula la sesión; sesiones que caducan en 8 h | 4 | ✅ | `sesion.duracion-horas=8` |
+| T-013.5 | Tipos de cuenta viajero, gestor y analista; 401 y 403 en las funciones de analista y gestor | 5 | ✅ | `RolUsuario`, `AnalisisController`, `ServicioIncidencias` |
+| T-013.6 | Gestor y analista no se crean desde el registro público | 6 | ✅ | |
+| T-013.7 | Aceptar la política de privacidad al registrarse | 7 | ✅ | |
+| T-013.8 | `DELETE /api/usuarios/me` borra la cuenta y sus datos | 8 | 🔍 | Comprobar que también borra líneas frecuentes y título, añadidos después |
+| T-013.9 | *Mejora (no cambia el estado):* misma tarea que TT-M.3 | — | ⬜ | |
+
+#### 👤 US-014 — Guardar estaciones favoritas · Kanban: Completada
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-014.1 | `POST /api/usuarios/favoritos` y estrella en el detalle, el directorio y el mapa | 1 | ✅ | `PreferenciasController` |
+| T-014.2 | `GET /api/usuarios/favoritos` y lista en «Mi cuenta» | 2 | ✅ | |
+| T-014.3 | Al pulsar una favorita se abren sus llegadas | 3 | ✅ | |
+| T-014.4 | `DELETE /api/usuarios/favoritos/{stopId}` | 4 | ✅ | |
+| T-014.5 | Sin sesión, invitar a iniciarla | 5 | ✅ | |
+| T-014.6 | Favoritas guardadas en el servidor (se conservan entre sesiones) | 6 | ✅ | |
+| T-014.7 | *Mejora (no cambia el estado):* misma tarea que TT-M.7, para recuperar sus pruebas | — | ⬜ | |
+
+#### 👤 US-015 — Guardar rutas habituales · Kanban: Completada
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-015.1 | `POST /api/usuarios/rutas` con nombre de 1 a 100 caracteres | 1 | ✅ | `PreferenciasController` |
+| T-015.2 | Guardar origen, destino y criterio, no el resultado | 2 | ✅ | `RutaGuardada` |
+| T-015.3 | Al elegir una ruta guardada se vuelve a calcular | 3 | ✅ | |
+| T-015.4 | `PUT` para renombrar y `DELETE` para borrar | 4 | ✅ | |
+| T-015.5 | Sin sesión, invitar a iniciarla | 5 | ✅ | |
+| T-015.6 | *Mejora (no cambia el estado):* misma tarea que TT-M.7 | — | ⬜ | |
+
+#### 👤 US-027 — Indicar mi tarjeta y mi título de transporte · Kanban: En revisión
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-027.1 | Campos del título en el usuario: tarjeta, tipo de título, zona, trayecto, caducidad y avisos | 1, 3 | ✅ | `Usuario` (03/12) |
+| T-027.2 | `GET`, `PUT` y `DELETE /api/usuarios/titulo` con validación (tipo, tarjeta, zona y fecha) | 1, 7 | ✅ | `PreferenciasController` |
+| T-027.3 | Tarjeta elegida de una lista cerrada | 2 | 🔍 | El tipo de título es una lista cerrada, pero la tarjeta se guarda como texto libre |
+| T-027.4 | Comparar las zonas o el trayecto de la ruta con los del título | 4 | ✅ | `coronaAbonoRequerida` en `TarifasCercanias` y `evaluarCoberturaTituloUsuario` en la web |
+| T-027.5 | Aviso rojo con el tramo no cubierto | 5 | 🔍 | Señala el **último** tramo de tren, que no siempre es el que sale de la zona |
+| T-027.6 | Precio con el título (0 € con abono, precio por viaje del Bonotren) | 6 | ✅ | `TarifasCercanias.calcular(…, titulo)` |
+| T-027.7 | Ver el título en «Mi cuenta» e interruptor para desactivar los avisos | 7 | ✅ | `tituloAvisosActivos` |
+| T-027.8 | Avisos «Título caducado», «Zona no configurada» y «Cobertura no verificable» | 8 | ✅ | |
+| T-027.9 | Aviso «No se puede comprobar tu título» con Bonotren o ida y vuelta sin trayecto guardado | 8 | ⬜ | Hoy la ruta no dice nada |
+| T-027.10 | Pruebas del título: guardar, datos erróneos (400), borrar, precio con abono y Bonotren, y ruta fuera de zona | 1–8 | ⬜ | No hay ninguna (sección 3) |
+| T-027.11 | *Mejora:* mover la comprobación de cobertura al servidor para poder probarla | 4, 5, 8 | ⬜ | Hoy está solo en la web |
+
+#### 👤 US-016 — Elegir mis líneas frecuentes · Kanban: Pendiente
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-016.1 | Tabla `LineaFrecuente` unida al usuario | 1 | ✅ | `LineaFrecuente`, `LineaFrecuenteRepository` |
+| T-016.2 | `GET` y `PUT /api/usuarios/lineas` | 1, 3 | ✅ | `LineasFrecuentesController` |
+| T-016.3 | `PUT /api/usuarios/avisos` que exige consentimiento (error 400 sin él) | 2, 3 | ✅ | |
+| T-016.4 | «Mi cuenta» con las líneas y si los avisos están activados | 4 | ✅ | Panel de `index.html` |
+| T-016.5 | Pruebas | — | ✅ | `LineasFrecuentesControllerTest`, `LineaFrecuenteRepositoryTest` |
+
+#### 👤 US-018 — Recibir un email cuando hay una incidencia en mis líneas · Kanban: Pendiente
+
+| ID | Tarea técnica | Criterio | Estado |
+|---|---|---|---|
+| T-018.1 | Añadir la librería de correo de Spring y configurar el servidor de correo con variables de entorno (nunca en el repositorio) | 1 | ⬜ |
+| T-018.2 | Cuando `ServicioIncidencias` crea una incidencia nueva, lanzar un evento | 1 | ⬜ |
+| T-018.3 | Buscar los usuarios con esa línea y avisos activos y mandar el email en menos de 10 min | 1 | ⬜ |
+| T-018.4 | Tabla de avisos enviados (usuario + incidencia, sin repetir) | 3 | ⬜ |
+| T-018.5 | Plantilla con asunto, línea, origen, descripción y hora de inicio | 2 | ⬜ |
+| T-018.6 | Enlace de baja con un código único y `GET /api/avisos/baja?token=` sin sesión | 4 | ⬜ |
+| T-018.7 | Reintentar 3 veces y apuntar los fallos con su hora | 5 | ⬜ |
+| T-018.8 | Pruebas con un servidor de correo falso (GreenMail) y reloj simulado, sin Internet | 1–5 | ⬜ |
+
+---
+
+## 7. Recuento de tareas
+
+| Grupo | Tareas | ✅ Hechas | 🔍 Comprobar | ⬜ Faltan |
+|---|---:|---:|---:|---:|
+| 🔗 y ⚙️ Elementos técnicos (US-003, US-010, US-017, US-033) | 27 | 21 | 1 | 5 |
+| ⚙️ Mantenimiento (TT-M.1 a TT-M.8) | 8 | 0 | 0 | 8 |
+| 👤 Tareas de historias de usuario (30 historias) | 220 | 129 | 17 | 74 |
+| **Total** | **255** | **150** | **18** | **87** |
+
+De las 74 tareas que faltan en historias, 43 son de las 7 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018, US-028 y US-029). Si no caben en el Sprint 6, conviene decidir si pasan a `Won't` antes de empezarlas (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
+
+Las 18 tareas 🔍 se comprueban abriendo la app en unos 30 minutos: anchos de 360, 768 y 1280 px, tiempo del mapa, búsqueda a las 23:55, teclado y lector de pantalla, aviso de US-027 con un cambio de tren y borrado de una cuenta con líneas frecuentes y título.
+
+## 8. Glosario de términos técnicos
+
+Palabras que salen en las tareas técnicas, explicadas en lenguaje sencillo. En las historias de usuario no se usan.
+
+| Término | Qué significa |
+|---|---|
+| **API** | Forma en que un programa pide datos a otro. La app pide datos a Renfe y la web pide datos al servidor de la app. |
+| **API REST** | Tipo de API que funciona con direcciones web; cada dirección devuelve unos datos (por ejemplo, `/api/rutas`). |
+| **Endpoint** | Cada una de esas direcciones de la API. |
+| **Spring Boot** | Herramienta de Java con la que está hecho el servidor de la app. |
+| **Maven** | Programa que descarga las librerías del proyecto, lo compila y pasa las pruebas. |
+| **JDK** | El conjunto de herramientas de Java necesario para compilar y ejecutar el servidor. |
+| **JUnit** | Herramienta para escribir y pasar pruebas automáticas en Java. |
+| **Fixtures** | Datos de ejemplo preparados para las pruebas (por ejemplo, unos horarios inventados). |
+| **Horarios GTFS** | El formato estándar del archivo de horarios que publica Renfe (estaciones, líneas, viajes y calendario). |
+| **GTFS-Realtime** | El formato de los datos en tiempo real de Renfe (posiciones, retrasos y avisos). |
+| **Feed** | Archivo o dirección de la que se descargan datos que se actualizan a menudo. |
+| **Servicios CIVIS** | Trenes de Cercanías que no paran en todas las estaciones de su recorrido. |
+| **Timestamp** | Fecha y hora guardadas junto a un dato para saber cuándo se generó. |
+| **Fallback** | Plan B: si una fuente falla, seguir con los datos guardados. |
+| **Spike** | Tarea corta de investigación (por ejemplo, 2 horas) para responder una pregunta antes de estimar una historia. |
+| **Hash / BCrypt** | Forma de guardar una contraseña cifrada para que no se pueda volver a leer. BCrypt es el método que usa la app. |
+| **Rol** | Tipo de cuenta: viajero, gestor o analista. |
+| **401 / 403** | Respuestas del servidor: 401 si no hay sesión iniciada; 403 si la cuenta no tiene permiso. |
+| **ARIA** | Atributos de la web que ayudan a los lectores de pantalla a leer botones y mensajes. |
+| **WCAG** | Norma internacional de accesibilidad web. El nivel AA es el que se exige habitualmente. |
+| **Lighthouse / axe** | Herramientas del navegador que revisan la accesibilidad de una página y dan una puntuación. |
+| **GreenMail** | Servidor de correo falso para probar el envío de emails sin enviarlos de verdad. |
