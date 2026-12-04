@@ -1,80 +1,157 @@
-# Estado real de las historias de usuario (30/11/2026)
+# Estado de las historias
 
-Fuentes: wiki (historiasdeusuario.md v1.3, product_backlog.md, plannings y reviews de los sprints 1 a 5, diario_de_trabajo.md) contrastada con el código y los commits publicados hasta el 30/11/2026. Se incorporan los cambios recientes de `static/index.html`, controladores y servicios. Las marcas (P) se refieren a observaciones de una ejecución anterior, no a una repetición manual de todos los flujos el 30/11. La suite Maven ejecutada en un worktree limpio de `origin/main` (7fec70a) terminó con 260 pruebas, 0 fallos, 0 errores y 0 omitidas.
+**Fecha:** 2026-12-04
 
+**Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) («Stats de las HU»), consultado el 04/12/2026. Es la fuente oficial del estado.
 
-Estados: **Completada** (cumple todos sus criterios de aceptación), **Parcial** (hay código, pero faltan criterios), **Pendiente** (no hay código).
+**Fuente de las notas:** el código de la rama principal a 04/12/2026 (último commit `1fb7102`, «US-027 Indicar tarjeta o ámbito del título de transporte», 03/12). Las notas dicen qué criterios de [Historias de usuario](historiasdeusuario) (v1.4) cumple o no el código. **No cambian el estado:** sirven para revisar el Kanban en la reunión del Sprint 6.
 
-## EP-01 Planificación de viajes y horarios
+## Índice
 
-| US | Título corto | Qué dice la wiki | Qué hay en el código | Estado real | Nota |
+- [1. Cómo se lee esta página](#1-cómo-se-lee-esta-página)
+- [2. Recuento](#2-recuento)
+- [3. Estado por épica](#3-estado-por-épica)
+- [4. Elementos técnicos del backlog](#4-elementos-técnicos-del-backlog)
+- [5. Diferencias entre el Kanban y el código](#5-diferencias-entre-el-kanban-y-el-código)
+- [6. Problemas del Kanban](#6-problemas-del-kanban)
+- [7. Comprobaciones que hay que hacer en la app](#7-comprobaciones-que-hay-que-hacer-en-la-app)
+- [8. Límites de esta fotografía](#8-límites-de-esta-fotografía)
+
+## 1. Cómo se lee esta página
+
+| Columna del Kanban | Estado en la wiki | Significado |
+|---|---|---|
+| Backlog | **Pendiente** | No se ha empezado en el Kanban. |
+| In progress | **En curso** | Se está desarrollando. |
+| In review | **En revisión** | El equipo la considera hecha y falta revisarla. |
+| Done | **Completada** | Revisada y cerrada. |
+
+La columna «Lo que falta según el código» compara los criterios de la v1.4 con el código. «Nada» quiere decir que todos los criterios se cumplen leyendo el código; los que solo se pueden confirmar abriendo la app se indican con 🔍.
+
+Marcas de tipo: 👤 historia de usuario · 🔗 elemento técnico vinculado a historias · ⚙️ elemento técnico solo de backlog.
+
+## 2. Recuento
+
+| Estado (Kanban) | Historias de usuario 👤 | Elementos técnicos 🔗 ⚙️ | Total |
+|---|---:|---:|---:|
+| Completada | 7: US-008, 013, 014, 015, 019, 031, 032 | 2: US-017, US-033 | 9 |
+| En revisión | 7: US-020, 021, 022, 025, 027, 030, 034 | 1: US-010 | 8 |
+| En curso | 8: US-001, 002, 004, 011, 012, 023, 024, 026 | 1: US-003 | 9 |
+| Pendiente | 8: US-005, 006, 007, 009, 016, 018, 028, 029 | 0 | 8 |
+| **Total** | **30** | **4** | **34** |
+
+En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki): completadas 64, en revisión 49, en curso 76 y pendientes 65 (254 en total).
+
+## 3. Estado por épica
+
+### EP-01 — Planificación de viajes y consulta de horarios
+
+| US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
-| 001 | Ruta entre dos ubicaciones | S2: fase inicial terminada (55 %) | `GET /api/rutas`, `ServicioBuscadorRutas`, pestaña Rutas | Parcial | Solo de estación a estación. No hay ubicaciones arbitrarias, estaciones cercanas ni tramos a pie de acceso (criterios 2, 3 y 5). |
-| 002 | Comparar alternativas | S2: 60 %. S3: criterio 5 terminado | Hasta 5 alternativas, orden por tiempo, precio o transbordos | Parcial | No indica la ventaja de cada opción, no tiene en cuenta incidencias ni dice qué es estimado (criterios 1, 4 y 6). |
-| 011 | Viajar a una hora | S2: en curso (55 %) | La API acepta `salida`, pero la web no la envía | Parcial | No existe «llegar antes de». La web no tiene campo de fecha ni hora. La actualización automática de GTFS (US-033) mitiga la caducidad de los horarios, pero no completa estos criterios de planificación. |
-| 028 | Accesibilidad de la ruta | Sin sprint | Nada | Pendiente | Solo existe un tipo de incidencia «ascensores o escaleras», que no es lo mismo. |
-| 004 | Próximas llegadas | S2: terminada salvo criterio 5 (90 %) | `GET /api/estaciones/{id}/llegadas`, pestaña Llegadas | Parcial | Las llegadas planificadas salen marcadas como tiempo real (P), contra el criterio 6. US-033 ahora renueva horarios y comunica su estado; no se mantiene como vigente la observación antigua de que no había resultados por caducidad del GTFS. |
+| US-001 | Encontrar una ruta entre dos lugares | XL | En curso | Criterios 2, 3 y 5: origen o destino que no son estación (dirección o punto del mapa), estaciones cercanas y tramos andando hasta la estación. | Solo funciona de estación a estación. |
+| US-002 | Comparar rutas alternativas | M | En curso | Criterio 1: etiqueta con la ventaja de cada ruta («Más rápida», «Más barata»…). Hoy solo la primera dice «Opción recomendada». | En el Kanban figura con talla L. |
+| US-011 | Planificar un viaje a una hora concreta | L | En curso | Criterios 3 y 4: el servidor vuelve a ordenar por duración (tarea T-011.6). 🔍 Criterio 6. | Fecha, hora, «llegar antes de», aviso de fecha pasada y botones cuando no hay trenes ya existen (03/12). |
+| US-028 | Buscar rutas que se ajusten a mis necesidades de accesibilidad | M | Pendiente | Todos los criterios. | |
+| US-004 | Consultar las próximas llegadas a una estación | M | En curso | Nada. | Desde el 03/12 cumple todos los criterios. Se puede pasar a En revisión. |
+| US-034 | Ver el precio del billete de una ruta | S | En revisión | Criterio 5: desde el 03/12, si una estación no tiene zona se calcula igualmente un precio (tarea T-034.7). Falla una prueba automática. | Cumplía todos sus criterios el 02/12; lo rompió el commit de US-027. |
 
-## EP-04 Administración de la red
+### EP-04 — Administración de la red de transporte
 
-| US | Título corto | Qué dice la wiki | Qué hay en el código | Estado real | Nota |
+| US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
-| 005 | Añadir líneas y estaciones | Sin sprint | Solo existen los roles de gestor | Pendiente | No hay endpoints de alta. |
-| 006 | Paradas y conexiones | Sin sprint | Nada | Pendiente | |
+| US-005 | Añadir líneas y estaciones | L | Pendiente | Todos los criterios, salvo el 7 (las cuentas de gestor no se crean desde el registro público). | Propuesta de sustituirla por US-036. |
+| US-006 | Modificar y retirar estaciones y conexiones | L | Pendiente | Todos los criterios. | Propuesta de sustituirla por US-036. |
 
-## EP-05 Análisis de movilidad
+### EP-05 — Análisis y mejora de la movilidad
 
-| US | Título corto | Qué dice la wiki | Qué hay en el código | Estado real | Nota |
+| US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
-| 007 | Analizar desplazamientos | S5: propuesta alternativa | Nada | Pendiente | |
-| 008 | Zonas mal comunicadas | S5: propuesta | `POST /api/analisis/accesibilidad`, `ServicioAccesibilidadZonas`, informes y pruebas con H2 | Parcial | El backend calcula indicadores, motivos y comparación por franjas y documenta supuestos; no hay una interfaz de análisis acreditada. El commit informa 214/214 pruebas. |
-| 009 | Nuevas paradas o líneas | Sin sprint | Nada | Pendiente | |
-| 029 | Comparar periodos | Sin sprint | Nada | Pendiente | |
-| 030 | Impacto de incidencias | No figura en el corte recomendado de S5 | `GET /api/analisis/incidencias`, servicio, informes y pruebas con H2 | Parcial | Backend implementado: filtros, duración afectada sin solapes, cobertura y separación de observados/estimados; compara con periodo equivalente cuando hay histórico. No hay interfaz de analista acreditada. El commit informa 193/193 pruebas. |
+| US-007 | Analizar los viajes más buscados | XL | Pendiente | Todos los criterios. La app no guarda las búsquedas. | Propuesta de sustituirla por US-037. |
+| US-008 | Identificar zonas mal comunicadas | L | Completada | Nada. 🔍 Criterio 8 (hacer un análisis completo desde la pestaña «Análisis»). | En la wiki es `Could`; está hecha. |
+| US-009 | Estudiar una parada nueva | XL | Pendiente | Todos los criterios. | Propuesta de pasarla a `Won't`. |
+| US-029 | Comparar indicadores entre dos periodos | L | Pendiente | Todos los criterios. | |
+| US-030 | Ver cómo afectan las incidencias al servicio | M | En revisión | Nada. | Tiene **dos tarjetas** en el Kanban: una en Backlog y otra en In review (sección 6). |
 
-## EP-07 Interfaz y tiempo real
+### EP-07 — Interfaz de movilidad y seguimiento en tiempo real
 
-| US | Título corto | Qué dice la wiki | Qué hay en el código | Estado real | Nota |
+| US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
-| 012 | Trenes en el mapa (general) | S4: no se estima, se solapa con 023 y 024 | Mismo código que 023 y 024 | Parcial | Igual que US-024. |
-| 019 | Pantalla principal | S3: terminada | Pestañas Rutas, Llegadas, Estaciones y Mapa | Completada | |
-| 020 | Buscar estaciones | S3: terminada (solo Cercanías) | `GET /api/estaciones?nombre=`, sin tildes ni mayúsculas, aviso de ambigüedad | Parcial | La búsqueda con erratas no funciona (P), aunque el S3 la prometía. No busca direcciones y el formulario de rutas no da sugerencias mientras se escribe (solo el mapa tiene lista). |
-| 021 | Formulario de ruta | S3: en curso | Intercambiar origen y destino, criterio, indicador de carga | Parcial | No hay hora ni «salir/llegar». Los mensajes de error del backend se pierden por una propiedad renombrada en Spring Boot 4 (P). |
-| 022 | Resultados legibles | S3: en curso | Tarjetas con tramos, líneas, horas, duración, precio y transbordos | Parcial | No distingue planificado de tiempo real (criterio 5). Explicación pobre cuando no hay ruta. |
-| 023 | Mapa interactivo | S4: terminada | Mapa SVG con zoom, filtros, búsqueda, ficha de estación y leyenda | Parcial | Casi completa. Falta marcar las estaciones con incidencias o datos antiguos (criterio 6): la web no consulta incidencias. |
-| 024 | Trenes en tiempo real | S4: retirada del sprint | `GET /api/trenes/mapa` y capa de trenes en la web | Parcial | El filtro del 30/11 ya limita el mapa al núcleo de Madrid y añade prueba de regresión. Siguen señalados `obsoleto` siempre falso y `destino` vacío; esos criterios no quedan resueltos por el filtro geográfico. |
-| 025 | Detalle de estación | S3: en curso | Llegadas con filtro de línea y botón de favorita | Parcial | No muestra incidencias (criterio 5). Lo planificado sale como tiempo real (P). No explica por qué no hay llegadas (criterio 7). |
-| 026 | Dispositivos y accesibilidad | S3: aplazada | Etiquetas ARIA, foco, teclado y diseño adaptable (mejoras del S4) | Parcial | Nunca se ha hecho la revisión completa ni se ha fijado un nivel WCAG. |
-| 031 | Avisos de incidencias en la app | S5: propuesta | `/api/incidencias?linea=` y pestaña web con lista, estados, marcas de tiempo, filtro manual, formulario de declaración y cierre por gestor | Parcial | La web ya consume el endpoint y comunica estados vacíos y errores. No filtra automáticamente por líneas frecuentes (US-016 no está implementada) ni ofrece el flujo completo de detalle y vuelta a rutas. |
-| 032 | Errores, vacíos y datos antiguos | Sin sprint | Algunos mensajes («No hay rutas disponibles») | Parcial | Los errores se pierden (P). No avisa de datos caducados (P). No distingue «sin resultados» de «fallo». |
+| US-012 | Ver la red y los trenes en un mapa | XL | En curso | Criterio 5: el servidor manda siempre «datos antiguos = no», así que nunca sale el aviso. 🔍 Criterios 6 y 7. | Repite criterios de US-023 y US-024; propuesta de fusión. |
+| US-019 | Pantalla principal organizada | M | Completada | Nada. 🔍 Criterio 6 (a 360, 768 y 1280 px con seis pestañas). | |
+| US-020 | Buscar estaciones y direcciones | M | En revisión | Criterio 1 (parte de direcciones) y criterio 2 (tipo «Dirección»): no se buscan direcciones. 🔍 Criterios 3, 6 y 7. | En el Kanban figura con talla L. Propuesta de pasar las direcciones a `Won't`. |
+| US-021 | Formulario de búsqueda de ruta | M | En revisión | Nada. | Mejora: los mensajes de error del servidor no llegan a la web (TT-M.1). |
+| US-022 | Ver los resultados de una ruta de forma comprensible | M | En revisión | Nada. | Completada en el código el 03/12. |
+| US-023 | Explorar la red en un mapa interactivo | L | En curso | Criterio 6: marcar en el mapa las estaciones de líneas con incidencias. 🔍 Criterio 7. | |
+| US-024 | Ver los trenes en tiempo real en el mapa | L | En curso | Criterio 2 (el destino del tren sale vacío) y criterio 4 (el aviso de datos antiguos no salta nunca). 🔍 Criterios 5 y 7. | |
+| US-025 | Ver el detalle de una estación | M | En revisión | Nada. | |
+| US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | L | En curso | Criterio 4 (revisión con la norma de accesibilidad) y criterio 7 (prueba con «3G lenta»). 🔍 Criterios 1, 2 y 3. | Nunca se ha hecho una revisión completa. |
+| US-031 | Ver avisos de incidencias dentro de la app | L | Completada | Nada. | |
+| US-032 | Entender los errores, los resultados vacíos y los datos antiguos | L | Completada | Nada con los criterios de la v1.4. 🔍 Criterio 5. | Mejora: el indicador «En vivo» sigue en verde aunque el dato sea antiguo (T-032.5). |
 
-## EP-08 Cuentas, personalización y alertas
+### EP-08 — Cuentas, personalización y alertas
 
-| US | Título corto | Qué dice la wiki | Qué hay en el código | Estado real | Nota |
+| US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
-| 013 | Registro e inicio de sesión | S4: terminada en alcance | `AuthController` (registro, login, logout, `/usuarios/me`, borrar cuenta), BCrypt, roles, privacidad | Completada | El criterio 5 no se puede comprobar porque todavía no existen funciones de EP-04 ni EP-05. La review pide una revisión de seguridad. |
-| 014 | Estaciones favoritas | S5: propuesta | `/api/usuarios/favoritos`, estrella en llegadas, estaciones y mapa, panel personal | Completada | Ya está hecha aunque el planning solo la proponía. Si no hay sesión, invita a entrar. |
-| 015 | Guardar rutas | S5: propuesta | `/api/usuarios/rutas` (crear, renombrar, borrar), guarda origen, destino y criterio y recalcula | Completada | Igual que US-014. |
-| 027 | Tarjeta y título de transporte | S5: alternativa | Nada | Pendiente | |
-| 016 | Suscribirse a líneas | S5: propuesta | Nada (no hay modelo ni endpoint) | Pendiente | |
-| 018 | Email por incidencia | Sin sprint | Nada (no hay librería de correo) | Pendiente | |
+| US-013 | Crear una cuenta e iniciar sesión | XL | Completada | Nada. 🔍 Criterio 8: comprobar que borrar la cuenta borra también las líneas frecuentes y el título. | Las contraseñas iniciales de gestor y analista están escritas en el código (TT-M.3). |
+| US-014 | Guardar estaciones favoritas | S | Completada | Nada. | El commit `1fb7102` borró su archivo de pruebas (TT-M.7). |
+| US-015 | Guardar rutas habituales | S | Completada | Nada. | Mismo archivo de pruebas borrado (TT-M.7). |
+| US-027 | Indicar mi tarjeta y mi título de transporte | L | En revisión | Criterio 8 (parte): con Bonotren o ida y vuelta sin trayecto guardado, la ruta no dice nada. Sin pruebas automáticas (la Definición de Hecho las exige). 🔍 Criterios 2 (la tarjeta es texto libre) y 5 (señala el último tramo de tren, que no siempre es el que sale de la zona). | Hecha el 03/12 por la noche. |
+| US-016 | Elegir mis líneas frecuentes | M | Pendiente | Nada. | El código la cumple desde el 30/11 (commit «US 16»), pero el Kanban la tiene en Backlog. |
+| US-018 | Recibir un email cuando hay una incidencia en mis líneas | M | Pendiente | Todos los criterios. Ya se guarda el consentimiento (US-016), pero no se envía ningún email. | |
 
-## Técnicas (product_backlog.md)
+## 4. Elementos técnicos del backlog
 
-| US | Título corto | Qué dice la wiki | Qué hay en el código | Estado real | Nota |
-|---|---|---|---|---|---|
-| 003 | Datos externos (T-API) | S4: terminada en alcance | `ClienteApiRenfe`, `ActualizadorTiempoReal`, `ActualizadorHorarios`, `GET /api/estado-datos`, validación y copia de respaldo GTFS | Parcial | La descarga automática al arrancar y cada día y el fallback mitigan la caducidad. La separación entre horarios planificados y tiempo real todavía presenta problemas en llegadas y resultados; véanse US-004/022. La suite actual ejecutada en 7fec70a pasa 260/260. |
-| 010 | Rutas con horarios | S2: en curso (55 %) | Buscador con calendario y transbordos | Parcial | El transbordo mínimo es fijo (2 min, no configurable). Solo Cercanías. No he comprobado si hay tests con 5 trayectos verificados (criterio 6). |
-| 017 | Detectar incidencias | S5: propuesta. Diario: hecha 22-30/11 | `ServicioIncidencias`: umbral de retrasos, avisos oficiales, deduplicación, cierre automático y filtro compartido del núcleo de Madrid | Completada | La prueba añadida el 30/11 comprueba que trenes de otros núcleos no generen incidencias de Madrid. Se incorporaron casos límite y pruebas en el servicio. |
+| ID | Título | Tipo | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
+|---|---|---|---|---|---|---|
+| US-003 | Obtener los datos de Renfe | 🔗 Vinculado | L | En curso | Criterio 2: página en la wiki con cada fuente (TT-003.2). El mapa pone la hora del servidor y no la del dato (TT-003.6). | |
+| US-010 | Calcular rutas con los horarios | 🔗 Vinculado | XL | En revisión | Criterio 5 (no hay prueba de tiempo) y criterio 6 (las pruebas usan horarios inventados, no 5 trayectos reales comprobados a mano). Criterio 4 sin poder cumplirse (una sola fuente). | Propuesta de quitar el criterio 4. |
+| US-017 | Detectar incidencias en las líneas | 🔗 Vinculado | L | Completada | Nada. | Filtrado a Madrid desde el 30/11. |
+| US-033 | Mantener los horarios siempre al día | ⚙️ Solo backlog | L | Completada | Nada. | |
 
-## Recuento
+## 5. Diferencias entre el Kanban y el código
 
-- Completadas: 5 (US-013, 014, 015, 017, 019)
-- Parciales: 18 (US-001, 002, 003, 004, 008, 010, 011, 012, 020, 021, 022, 023, 024, 025, 026, 030, 031, 032)
-- Pendientes: 9 (US-005, 006, 007, 009, 016, 018, 027, 028, 029)
+Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 
-## Límites de esta fotografía
+| Historia | Kanban | Código (04/12) | Propuesta |
+|---|---|---|---|
+| US-004 | En curso | Cumple todos los criterios | Pasar a En revisión. |
+| US-016 | Backlog | Cumple todos los criterios desde el 30/11 | Pasar a En revisión. |
+| US-034 | En revisión | Incumple el criterio 5 desde el 03/12 (T-034.7) | Arreglar T-034.7 antes de pasarla a Done. |
+| US-027 | En revisión | Le falta parte del criterio 8 y no tiene pruebas | Hacer T-027.9 y T-027.10 antes de pasarla a Done. |
+| US-020 | En revisión | No busca direcciones | Volver a In progress o decidir si las direcciones pasan a `Won't`. |
+| US-010 | En revisión | Le faltan las pruebas de los criterios 5 y 6 | Volver a In progress o hacer TT-010.5 y TT-010.6. |
+| US-011 | En curso | Solo le falta el orden (T-011.6) | Arreglar T-011.6 y pasar a En revisión. |
+| US-003 | En curso | Solo le faltan TT-003.2 y TT-003.6 | Hacerlas y pasar a En revisión. |
+| US-032 | Done | Cumple los criterios de la v1.4 | Sin cambio. Si se hace más estricto el aviso de datos antiguos, volvería a In progress. |
+| US-023 | En curso | En el Sprint 4 se dio por terminada, pero le falta el criterio 6 | Sin cambio en el Kanban; corregir la documentación del Sprint 4 si dice que está terminada. |
 
-- Las valoraciones históricas de varias historias de Sprints 1 a 3 proceden de documentos anteriores y pueden no reflejar una revisión reciente de todos sus criterios.
-- El planning de Sprint 5 documenta un corte recomendado, no una selección final registrada en la wiki. Los estados de arriba describen el código observable y no afirman qué historias se comprometieron formalmente.
-- Para US-008 y US-030 se confirma la implementación del backend y las pruebas mencionadas en sus commits; no se afirma que exista una interfaz de analista o una demo completa de aceptación.
+**Pruebas automáticas:** el 04/12 hay 3 pruebas que fallan, las tres por el commit `1fb7102` (US-027): una por el fallo real de US-034 (T-034.7) y dos porque la prueba del controlador de rutas no se actualizó (TT-M.8). Ver [Product Backlog, sección 3](product_backlog#3-fallos-que-hay-que-arreglar-primero).
+
+## 6. Problemas del Kanban
+
+1. **US-030 está dos veces:** una tarjeta en Backlog («Evaluar impacto de una incidencia en accesibilidad», M) y otra en In review («Evaluar el impacto de una incidencia en la accesibilidad», M). Hay que borrar la de Backlog. El título de las dos es el antiguo; en la v1.4 es «Ver cómo afectan las incidencias al servicio».
+2. **Tallas distintas de la wiki:** US-002 es M en la wiki y L en el Kanban; US-020 es M en la wiki y L en el Kanban. Hay que decidir una y ponerla en los dos sitios.
+3. **Tarjetas que no son historias:** «Hacer front-end» (Done) y las seis tarjetas [ACTA TALLER] de Ready (confirmar el alcance del Sprint 5, aclarar INVEST, prioridad y tamaño, revisar los riesgos R01, R02, R05 y R06, mejorar la wiki, resolver el solapamiento entre US-012 y US-024, actualizar el diario). Conviene marcarlas con una etiqueta «tarea» para que no cuenten como historias.
+4. **Sin etiquetas de tipo:** el Kanban no distingue historias de elementos técnicos. Propuesta: etiquetas `historia`, `técnica-vinculada` y `técnica-backlog`, las mismas marcas que la wiki (👤, 🔗, ⚙️).
+5. **Sin sitio para `Won't`:** si se decide pasar alguna historia a `Won't`, conviene una columna o etiqueta en lugar de borrar la tarjeta.
+
+## 7. Comprobaciones que hay que hacer en la app
+
+Unos 30 minutos con la app abierta. Confirman los criterios marcados con 🔍.
+
+1. US-019 criterio 6 y US-026 criterio 1: abrir la web a 360, 768 y 1280 px con las seis pestañas.
+2. US-012 criterio 7 y US-023 criterio 7: medir cuánto tarda el mapa con toda la red a la vista.
+3. US-010 criterio 5: medir una ruta larga (por ejemplo, Guadalajara → El Escorial).
+4. US-011 criterio 6: buscar una ruta a las 23:55 y comprobar los tres botones.
+5. US-024 criterios 5 y 7 y US-020 criterios 4 y 6: mirarlos en la web.
+6. US-026 criterios 2 y 3 y US-032 criterio 5: recorrer las pestañas solo con teclado y con un lector de pantalla.
+7. US-027 criterio 5: abono de zona A y viaje a una estación de zona B2 con un cambio de tren por el camino. ¿Señala el tramo correcto?
+8. US-013 criterio 8: borrar una cuenta con líneas frecuentes y título guardado y comprobar que desaparecen.
+9. US-008 criterio 8: hacer un análisis completo desde la pestaña «Análisis».
+
+## 8. Límites de esta fotografía
+
+- El estado es el del Kanban del 04/12/2026. Si el Kanban cambia, esta página hay que actualizarla.
+- Las notas del código salen de leer el código y del resultado de las pruebas automáticas en la revisión del 04/12, **no** de usar la app. Los criterios visuales, de tiempo y de teclado llevan 🔍 hasta que se comprueben.
+- Los criterios usados son los de la v1.4 de [Historias de usuario](historiasdeusuario). Con los criterios anteriores, lo que falta a cada historia es lo mismo, salvo en US-011 (el criterio decía 3 opciones y la app da 5) y US-002 (decía ordenar por distancia a pie y se aceptó ordenar por precio).
+- Las tareas técnicas de cada historia, con su estado una a una, están en el [Product Backlog](product_backlog).
