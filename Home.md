@@ -61,11 +61,11 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 
 | Integrante | Rol | GitHub |
 |---|---|---|
-| Rodrigo Antequera Díaz |  | [@rodanteq](https://github.com/rodanteq) |
-| Sergio Vázquez Fernández |  | [@SergioVzFz](https://github.com/SergioVzFz) |
-| Pedro Vicente Polo |  | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
-| Iñigo Cueto Hernández |  | [@icuetoh](https://github.com/icuetoh) |
-| Diego Bañares Díez |  | [@Guito-b](https://github.com/Guito-b) |
+| Sergio Vázquez Fernández | Developer & Product Owner | [@SergioVzFz](https://github.com/SergioVzFz) |
+| Rodrigo Antequera Díaz | Developer & Scrum Master | [@rodanteq](https://github.com/rodanteq) |
+| Pedro Vicente Polo | Developer | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
+| Iñigo Cueto Hernández | Developer | [@icuetoh](https://github.com/icuetoh) |
+| Diego Bañares Díez | Developer | [@Guito-b](https://github.com/Guito-b) |
 ---
 
 ## 🧰 Tecnologías utilizadas
