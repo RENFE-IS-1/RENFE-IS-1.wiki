@@ -1,895 +1,1533 @@
 # Historias de usuario — Plataforma de movilidad de Madrid
 
-**Versión:** 1.3
+**Versión:** 1.4
 
 **Estado:** Revisado
 
-**Fecha:** 2026-11-05
+**Fecha:** 2026-12-04
 
 ## 1. Objetivo del documento
 
-Este documento recoge las funcionalidades para una aplicación de planificación de rutas y análisis de la movilidad en Madrid.
+Este documento recoge las funcionalidades para una aplicación de planificación de rutas y análisis de la movilidad en Cercanías Madrid.
 
-Las historias de usuario son propuestas iniciales que podrán modificarse, dividirse, eliminarse o ampliarse durante el desarrollo.
+Las historias de usuario son propuestas que podrán modificarse, dividirse, eliminarse o ampliarse durante el desarrollo. Las propuestas de cambio de alcance que todavía no ha decidido el equipo (historias nuevas, fusiones, historias que pasan a `Won't`) están en [Mejoras y decisiones pendientes](mejoras_y_decisiones) y **no** se han aplicado aquí.
 
-No se presupone que todas las fuentes de datos necesarias estén disponibles ni que todas las funcionalidades sean técnicamente viables en su forma actual.
+Las prioridades se expresan con **MoSCoW**: `Must`, `Should`, `Could` y `Won't` (fuera del alcance actual). No se usan `P0`, `P1` o `P2` para priorizar historias vigentes.
 
-Las prioridades se expresan con **MoSCoW**: `Must`, `Should`, `Could` y `Won't` (fuera del alcance actual). No se usan `P0`, `P1` o `P2` para priorizar historias vigentes. Las etiquetas y estimaciones anteriores se conservan solo como registro histórico.
+El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia orientativa es S = 3, M = 5, L = 8 y XL = 13 puntos. Las horas son una referencia aproximada: S, menos de 2; M, de 2 a menos de 5; L, de 5 a 7; XL, más de 7 y hasta 14. Si una historia supera 14 horas o 13 puntos, se divide.
 
-El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia histórica orientativa con Fibonacci es S = 3, M = 5, L = 8 y XL = 13 puntos. En las historias se consigna solo la talla. Las horas son una referencia aproximada: S, menos de 2; M, de 2 a menos de 5; L, de 5 a 7; XL, más de 7 y hasta 14. Si una historia supera 14 horas o 13 puntos de referencia, se divide.
-
-El estado de las historias se sigue en el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1).
+El estado de cada historia se sigue en el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) y se resume en [Estado de las historias](estado_historias). Las tareas técnicas de cada historia están en el [Product Backlog](product_backlog).
 
 ## Índice
 
-- [Actores principales](#2-actores-principales)
-- [Épicas](#3-épicas)
+- [1. Objetivo del documento](#1-objetivo-del-documento)
+- [2. Actores principales](#2-actores-principales)
+- [3. Épicas](#3-épicas)
+- [4. Definiciones comunes](#4-definiciones-comunes)
+- [5. Cómo leer cada historia](#5-cómo-leer-cada-historia)
 - [EP-01 — Planificación de viajes y consulta de horarios](#ep-01--planificación-de-viajes-y-consulta-de-horarios)
+  - [US-001 — Encontrar una ruta entre dos lugares](#us-001--encontrar-una-ruta-entre-dos-lugares)
+  - [US-002 — Comparar rutas alternativas](#us-002--comparar-rutas-alternativas)
+  - [US-011 — Planificar un viaje a una hora concreta](#us-011--planificar-un-viaje-a-una-hora-concreta)
+  - [US-028 — Buscar rutas que se ajusten a mis necesidades de accesibilidad](#us-028--buscar-rutas-que-se-ajusten-a-mis-necesidades-de-accesibilidad)
+  - [US-004 — Consultar las próximas llegadas a una estación](#us-004--consultar-las-próximas-llegadas-a-una-estación)
+  - [US-034 — Ver el precio del billete de una ruta](#us-034--ver-el-precio-del-billete-de-una-ruta)
 - [EP-04 — Administración de la red de transporte](#ep-04--administración-de-la-red-de-transporte)
+  - [US-005 — Añadir líneas y estaciones](#us-005--añadir-líneas-y-estaciones)
+  - [US-006 — Modificar y retirar estaciones y conexiones](#us-006--modificar-y-retirar-estaciones-y-conexiones)
 - [EP-05 — Análisis y mejora de la movilidad](#ep-05--análisis-y-mejora-de-la-movilidad)
+  - [US-007 — Analizar los viajes más buscados](#us-007--analizar-los-viajes-más-buscados)
+  - [US-008 — Identificar zonas mal comunicadas](#us-008--identificar-zonas-mal-comunicadas)
+  - [US-009 — Estudiar una parada nueva](#us-009--estudiar-una-parada-nueva)
+  - [US-029 — Comparar indicadores entre dos periodos](#us-029--comparar-indicadores-entre-dos-periodos)
+  - [US-030 — Ver cómo afectan las incidencias al servicio](#us-030--ver-cómo-afectan-las-incidencias-al-servicio)
 - [EP-07 — Interfaz de movilidad y seguimiento en tiempo real](#ep-07--interfaz-de-movilidad-y-seguimiento-en-tiempo-real)
+  - [US-012 — Ver la red y los trenes en un mapa](#us-012--ver-la-red-y-los-trenes-en-un-mapa)
+  - [US-019 — Pantalla principal organizada](#us-019--pantalla-principal-organizada)
+  - [US-020 — Buscar estaciones y direcciones](#us-020--buscar-estaciones-y-direcciones)
+  - [US-021 — Formulario de búsqueda de ruta](#us-021--formulario-de-búsqueda-de-ruta)
+  - [US-022 — Ver los resultados de una ruta de forma comprensible](#us-022--ver-los-resultados-de-una-ruta-de-forma-comprensible)
+  - [US-023 — Explorar la red en un mapa interactivo](#us-023--explorar-la-red-en-un-mapa-interactivo)
+  - [US-024 — Ver los trenes en tiempo real en el mapa](#us-024--ver-los-trenes-en-tiempo-real-en-el-mapa)
+  - [US-025 — Ver el detalle de una estación](#us-025--ver-el-detalle-de-una-estación)
+  - [US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad](#us-026--usar-la-app-en-cualquier-dispositivo-y-con-ayudas-de-accesibilidad)
+  - [US-031 — Ver avisos de incidencias dentro de la app](#us-031--ver-avisos-de-incidencias-dentro-de-la-app)
+  - [US-032 — Entender los errores, los resultados vacíos y los datos antiguos](#us-032--entender-los-errores-los-resultados-vacíos-y-los-datos-antiguos)
 - [EP-08 — Cuentas, personalización y alertas](#ep-08--cuentas-personalización-y-alertas)
+  - [US-013 — Crear una cuenta e iniciar sesión](#us-013--crear-una-cuenta-e-iniciar-sesión)
+  - [US-014 — Guardar estaciones favoritas](#us-014--guardar-estaciones-favoritas)
+  - [US-015 — Guardar rutas habituales](#us-015--guardar-rutas-habituales)
+  - [US-027 — Indicar mi tarjeta y mi título de transporte](#us-027--indicar-mi-tarjeta-y-mi-título-de-transporte)
+  - [US-016 — Elegir mis líneas frecuentes](#us-016--elegir-mis-líneas-frecuentes)
+  - [US-018 — Recibir un email cuando hay una incidencia en mis líneas](#us-018--recibir-un-email-cuando-hay-una-incidencia-en-mis-líneas)
 - [Registro de cambios](#registro-de-cambios)
 
 ## 2. Actores principales
 
 - **Viajero:** persona que consulta rutas y horarios para desplazarse.
 - **Analista de movilidad:** persona que estudia los desplazamientos y evalúa posibles mejoras de la red.
-- **Gestor de la red:** persona que administra los servicios y que ejecuta cambios en la infraestructura o la aplicación.
+- **Gestor de la red:** persona que administra los servicios y que ejecuta cambios en la red o en la aplicación.
 
 ## 3. Épicas
 
-- **EP-01:** Planificación de viajes y consulta de horarios (integra las antiguas EP-01 y EP-03).
-- **EP-04:** Administración de la red de transporte.
-- **EP-05:** Análisis y mejora de la movilidad (integra el análisis de patrones, la evaluación de zonas mal comunicadas y el estudio de escenarios de mejora; reúne las antiguas EP-05 y EP-06).
-- **EP-07:** Interfaz de movilidad y seguimiento en tiempo real (integra las antiguas EP-07 y EP-10; reúne mapa, información en tiempo real, navegación, usabilidad y accesibilidad).
-- **EP-08:** Cuentas, personalización y alertas (integra las antiguas EP-08 y EP-09; reúne la gestión de cuenta, preferencias y avisos personales).
+Cada historia pertenece a una sola épica. Las historias **no dependen de otras historias**, solo de su épica. Cuando una historia necesita un trabajo técnico previo, se indica en la línea «Se apoya en (backlog técnico)», que apunta a un elemento del [Product Backlog](product_backlog), no a otra historia.
+
+| Épica | Objetivo | Actor principal | Incluye | No incluye | Se da por terminada cuando | Historias |
+|---|---|---|---|---|---|---|
+| **EP-01** — Planificación de viajes y consulta de horarios | Que el viajero sepa cómo ir de un sitio a otro en Cercanías, cuándo pasa el próximo tren y cuánto cuesta | Viajero | Rutas, alternativas, viajar a una hora, accesibilidad de la ruta, próximas llegadas, precio | El mapa (EP-07) y las cuentas (EP-08) | Todas sus historias `Must` están completadas | US-001, US-002, US-011, US-028, US-004, US-034 |
+| **EP-04** — Administración de la red de transporte | Que el gestor sepa cómo cambia la red y que siga siendo coherente | Gestor de la red | Altas, cambios y retiradas de líneas, estaciones y conexiones | La actualización automática de horarios (US-033, backlog técnico) | Todas sus historias `Must` y `Should` están completadas (hoy solo tiene `Could`) | US-005, US-006 |
+| **EP-05** — Análisis y mejora de la movilidad | Medir el servicio y encontrar dónde mejorarlo | Analista de movilidad | Zonas mal comunicadas, viajes más buscados, escenarios, comparación de periodos, impacto de incidencias | Decisiones de construcción de líneas | Todas sus historias `Should` están completadas | US-007, US-008, US-009, US-029, US-030 |
+| **EP-07** — Interfaz de movilidad y seguimiento en tiempo real | Ver la red y los trenes de forma clara y accesible desde cualquier dispositivo | Viajero | Mapa, trenes en tiempo real, pantalla principal, buscador, formulario y resultados, detalle de estación, accesibilidad, avisos y errores | El cálculo de rutas (EP-01) | Todas sus historias `Must` están completadas | US-012, US-019, US-020, US-021, US-022, US-023, US-024, US-025, US-026, US-031, US-032 |
+| **EP-08** — Cuentas, personalización y alertas | Que el viajero tenga cuenta, guarde lo que usa a menudo y reciba avisos | Viajero (y gestor para los tipos de cuenta) | Registro, favoritas, rutas guardadas, título de transporte, líneas frecuentes, emails de aviso | Avisos dentro de la app (EP-07) | Todas sus historias `Should` están completadas | US-013, US-014, US-015, US-027, US-016, US-018 |
+
+Las antiguas épicas se integraron así: EP-01 reúne las antiguas EP-01 y EP-03; EP-05 reúne las antiguas EP-05 y EP-06; EP-07 reúne las antiguas EP-07 y EP-10; EP-08 reúne las antiguas EP-08 y EP-09. EP-02 (integración con fuentes externas) ya no es una épica de historias: su trabajo está en el backlog técnico (US-003).
+
+## 4. Definiciones comunes
+
+Estas definiciones se usan en los criterios de aceptación para que no se puedan cumplir «a medias».
+
+| Término | Significado |
+|---|---|
+| **Líneas** | Las de Cercanías Madrid: C1, C2, C3, C3a, C4a, C4b, C5, C7, C8a, C8b, C9 y C10. |
+| **Horarios oficiales** | El archivo de horarios que publica Renfe y que la aplicación descarga y actualiza sola (backlog técnico US-033). |
+| **Dato en tiempo real** | Información que llega de los datos en tiempo real de Renfe: posición, retraso o cancelación de un tren. |
+| **Horario previsto** | Hora sacada de los horarios oficiales, sin retrasos. |
+| **Etiqueta de origen del dato** | Texto visible junto a la hora: «Tiempo real» u «Horario previsto». No basta con un color. |
+| **Dato antiguo** | Un dato en tiempo real cuya última actualización tiene **más de 2 minutos**. |
+| **Horarios caducados** | La fecha consultada cae fuera del periodo de validez de los horarios cargados. |
+| **Mensaje visible** | Texto en la misma pantalla, junto al resultado, sin abrir otra ventana, y que el lector de pantalla anuncia. |
+| **Anchos de prueba** | Móvil 360 px, tableta 768 px, ordenador 1280 px. |
+| **Sesión iniciada** | El usuario ha entrado con su email y contraseña y la sesión no ha caducado (dura 8 horas). |
+| **Tipo de cuenta** | Viajero, gestor de la red o analista de movilidad. |
+| **Acceso denegado** | Si una cuenta intenta usar una función que no es de su tipo, la app no la ejecuta y responde «No tienes permiso». |
+| **Ordenador del laboratorio** | Un ordenador de las aulas de la universidad con el navegador actualizado, usado para medir tiempos. |
+
+## 5. Cómo leer cada historia
+
+Cada historia tiene estos apartados:
+
+- **Tipo:** 👤 historia de usuario. Los elementos técnicos no son historias y están en el [Product Backlog](product_backlog) con dos marcas: 🔗 *técnico vinculado a historias* (US-003, US-010, US-017) y ⚙️ *técnico solo de backlog* (US-033 y mantenimiento).
+- **Épica** y **estado en el Kanban** a 04/12/2026 (Pendiente, En curso, En revisión o Completada). El detalle está en [Estado de las historias](estado_historias).
+- **Historia de usuario:** quién, qué y para qué, sin palabras técnicas.
+- **Prioridad** y **talla**, cada una con su razón.
+- **Criterios de aceptación:** cada uno se responde con **sí o no**. Si un criterio tiene dos partes, se cumple solo si se cumplen las dos.
+- **Requisitos y definiciones:** números, textos y límites propios de la historia.
+- **Cuestiones pendientes:** preguntas abiertas que no impiden estimar.
+- **Se apoya en (backlog técnico):** elemento técnico que la hace posible. No es una dependencia entre historias.
+- **Tareas técnicas:** identificadores `T-0XX.n` de las tareas que la implementan, en el [Product Backlog](product_backlog).
+- **Revisión del 04/12/2026:** qué era ambiguo, demasiado largo o técnico en la versión anterior y qué se ha cambiado.
+- **INVEST:** por qué cumple cada letra (Independiente, Negociable, Valiosa, Estimable, Pequeña, Testeable) o qué le falta.
+- **Reflexión sobre la estimación:** solo en las historias que ya la tenían.
 
 ---
 
 ## EP-01 — Planificación de viajes y consulta de horarios
 
-### US-001 — Encontrar una ruta entre dos ubicaciones
+### US-001 — Encontrar una ruta entre dos lugares
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
 
 **Historia de usuario**
 
-Como viajero, quiero indicar un origen y un destino para conocer cómo desplazarme entre ambos utilizando los medios de transporte registrados en la aplicación.
+Como viajero, quiero indicar de dónde salgo y adónde voy para saber qué trenes de Cercanías tengo que coger.
 
-**Prioridad:** Must
+**Prioridad:** Must — sin esta historia no se puede buscar ninguna ruta; es el núcleo del producto.
 
-**Talla:** XL
+**Talla:** XL — junta tres trabajos: ruta de estación a estación, origen o destino que no son estación y tramos andando hasta la estación.
 
-**Criterios de aceptación iniciales**
+**Criterios de aceptación**
 
-1. El usuario puede seleccionar o introducir un origen y un destino.
-2. El origen y el destino pueden ser ubicaciones arbitrarias, no necesariamente estaciones.
-3. El sistema identifica las paradas o estaciones próximas a las ubicaciones de origen y destino.
-4. El sistema calcula rutas utilizando las líneas, paradas, conexiones y servicios disponibles en la base de datos.
-5. La ruta contempla, cuando corresponda, los desplazamientos a pie hasta las paradas de acceso y desde las paradas finales hasta el destino.
-6. Si no se encuentra una ruta válida, el sistema informa al usuario.
-7. Se muestran los principales pasos necesarios para completar el trayecto.
+1. El usuario puede escribir la estación de origen y la de destino, o elegirlas de una lista cuando lo escrito coincide con varias.
+2. El origen y el destino también pueden ser una dirección o un punto marcado en el mapa.
+3. Si el origen o el destino no es una estación, la app propone las estaciones que están a 1 km o menos en línea recta (como máximo 3, de la más cercana a la más lejana).
+4. La ruta se calcula solo con las líneas, estaciones y trenes de Cercanías Madrid que tiene cargados la app.
+5. Si el origen o el destino no es una estación, la ruta incluye el tramo andando hasta la primera estación y desde la última, con sus minutos.
+6. Si no hay ninguna ruta, un mensaje visible lo dice y explica el motivo con uno de los textos de US-022, criterio 7.
+7. Se muestran **todos** los tramos del viaje en orden. Cada tramo indica: línea, estación de subida, estación de bajada, hora de salida, hora de llegada y duración en minutos.
+
+**Requisitos y definiciones**
+
+- Velocidad andando: 4,5 km/h (la misma que usa el análisis de zonas de US-008).
+- Si el origen y el destino son la misma estación, se avisa y no se busca ruta.
 
 **Cuestiones pendientes**
 
-- ¿Cómo se representarán las ubicaciones: coordenadas, direcciones, puntos seleccionados en un mapa u otros métodos?
-- ¿Qué distancia máxima a pie se permitirá hasta una estación?
-- ¿Se incorporarán servicios distintos de Cercanías en una versión posterior?
-- ¿Qué algoritmo de búsqueda de rutas se utilizará?
-- ¿Cuál es el tiempo máximo entre transbordos?
+- ¿El punto se marcará tocando el mapa, con la ubicación del dispositivo o de las dos formas? (Basta una para cumplir el criterio 2.)
+- ¿Qué servicio gratuito de direcciones se usará y qué límite de consultas tiene?
+
+**Se apoya en (backlog técnico):** 🔗 US-010 (calcular rutas con los horarios).
+
+**Tareas técnicas:** T-001.1 a T-001.9.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** el antiguo criterio 7 («los principales pasos») no decía qué pasos ni qué datos; «ubicaciones arbitrarias» no decía cómo se indican; «próximas» no tenía distancia. Ahora hay lista cerrada de datos, 1 km y 3 estaciones.
+- **Demasiado larga:** XL con 7 criterios. No se divide porque ya está empezada; ver la propuesta de división en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+- **Técnica:** se quitó «base de datos». Se quitaron las preguntas sobre otros transportes y sobre el algoritmo (esta última está en US-010).
+
+**INVEST**
+
+- **I — Independiente:** sí. No depende de ninguna historia; el cálculo lo da el elemento técnico US-010.
+- **N — Negociable:** sí. Dice qué quiere el viajero (ir de A a B) sin fijar cómo se calcula; la forma de marcar el punto queda abierta.
+- **V — Valiosa:** sí. Sin ella el viajero no tiene ruta.
+- **E — Estimable:** sí, desde esta versión: la distancia máxima (1 km) y la velocidad andando (4,5 km/h) ya están fijadas.
+- **S — Pequeña:** no del todo. Es XL (7 a 14 horas), dentro del límite, pero es la primera candidata a dividirse.
+- **T — Testeable:** sí. Cada criterio tiene un dato concreto (1 km, 3 estaciones, lista de datos de cada tramo).
 
 ### US-002 — Comparar rutas alternativas
 
-**Historia de usuario**
-
-Como viajero, quiero comparar distintas rutas entre un origen y un destino para elegir la que mejor se adapte a mis necesidades.
-
-**Prioridad:** Should
-
-**Talla:** M
-
-**Criterios de aceptación iniciales**
-
-1. El sistema puede mostrar varias alternativas cuando existan y sus respectivas ventajas(solo tren, no hay que moverse caminando entre paradas, menos intercambios, menor precio).
-2. Las alternativas incluyen una estimación de la duración total del viaje.
-3. Se muestran los transbordos y los desplazamientos a pie.
-4. Cuando los datos estén disponibles, se tienen en cuenta los tiempos de espera y las incidencias.
-5. El usuario puede comparar las rutas según criterios como duración, número de transbordos o distancia a pie.
-6. Se indica qué información es estimada y qué información procede de datos observados o actualizados.
-
-**Cuestiones pendientes**
-
-- ¿Qué criterios de comparación son prioritarios?
-- ¿Se calculará la ruta más rápida, la que tenga menos transbordos o varias alternativas?
-- ¿Se tendrá en cuenta el coste del viaje?
-- ¿Qué pasa si coinciden todos los parámetros? (Propuesto por Carlos en clase)
-
-### US-011 — Planificar un viaje a una hora determinada
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
 
 **Historia de usuario**
 
-Como viajero, quiero indicar a qué hora quiero salir o llegar para saber qué servicios concretos debo coger.
+Como viajero, quiero ver varias formas de hacer el mismo viaje para elegir la que más me convenga.
 
-**Prioridad:** Should
+**Prioridad:** Should — el viajero puede viajar con una sola ruta, pero elegir entre varias mejora mucho la utilidad.
 
-**Talla:** L
+**Talla:** M — se apoya en el cálculo de rutas; solo añade varias opciones, sus etiquetas y el orden.
 
-**Criterios de aceptación iniciales**
+**Criterios de aceptación**
 
-1. El usuario puede elegir entre "salir a partir de" y "llegar antes de", e indicar fecha y hora. Por defecto, se planifica saliendo en el momento actual.
-2. El origen y el destino se seleccionan de la misma forma que en US-001.
-3. En el modo "salir a partir de", se muestran hasta 3 opciones ordenadas por hora de llegada.
-4. En el modo "llegar antes de", se muestran hasta 3 opciones que llegan antes de la hora indicada, ordenadas de la salida más tardía a la más temprana.
-5. Cada opción muestra la hora de salida y de llegada, los servicios utilizados, los transbordos, los tiempos de espera y los tramos a pie.
-6. Si no hay servicio en la franja solicitada (por ejemplo, de madrugada), se informa al usuario y se propone el primer servicio disponible.
-7. Se indica que las horas proceden de horarios planificados y pueden variar por retrasos.
+1. Se muestran hasta 5 rutas distintas, y cada una lleva al menos una etiqueta con su ventaja, de esta lista: «Más rápida», «Más barata», «Menos cambios», «Sin tramos a pie».
+2. Cada ruta muestra su duración total en minutos.
+3. Cada ruta muestra su número de cambios de tren y sus tramos andando entre estaciones, con los minutos.
+4. Si una línea de la ruta tiene una incidencia activa, la ruta lo indica con la línea y la descripción.
+5. El usuario puede ordenar las rutas por tiempo, precio o número de cambios.
+6. Cada ruta lleva su etiqueta de origen del dato y, si es «Tiempo real», la hora del último dato.
+
+**Requisitos y definiciones**
+
+- Dos rutas son «distintas» si cambia al menos un tren o una estación de cambio.
+- Empate: si dos rutas valen lo mismo en el criterio elegido, va primero la que llega antes.
 
 **Cuestiones pendientes**
 
-- ¿Con cuánta antelación se podrá planificar? Depende del periodo de validez de los horarios de cada fuente.
-- ¿Se incorporarán los retrasos en tiempo real a la estimación? (Relacionado con el criterio 4 de US-002.)
-- ¿La planificación por hora y la comparación de alternativas de US-002 estarán en la misma pantalla o en pantallas distintas?
-- ¿Qué pasa si para llegar a una hora concreta tengo que dormir en la estación de Cercanías (combinación irreal)?
+- ¿Se añadirá más adelante el orden por minutos andando?
 
-**Dependencias:** US-001, US-010.
+**Se apoya en (backlog técnico):** 🔗 US-010.
 
-### US-028 — Consultar la accesibilidad de una ruta
+**Tareas técnicas:** T-002.1 a T-002.11.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «varias alternativas» sin número, «sus respectivas ventajas» sin decir cómo se ven, y «cuando los datos estén disponibles». Ahora: 5 rutas, 4 etiquetas cerradas y qué se muestra si hay incidencia.
+- **Corrección:** el criterio 5 decía ordenar por «distancia a pie», pero lo que se hizo y se aceptó en el Sprint 3 fue ordenar por **precio**. Se corrige el texto; no cambia el estado.
+- **Resuelta:** la pregunta de qué pasa si coinciden todos los parámetros se responde con la regla de empate.
+
+**INVEST**
+
+- **I:** sí. Se prueba con un origen y un destino que tengan más de una ruta; no necesita otra historia.
+- **N:** sí. No fija cómo se calculan las alternativas ni el diseño de las etiquetas.
+- **V:** sí. El viajero elige la más rápida, la más barata o la de menos cambios.
+- **E:** sí. Lista cerrada de etiquetas y de criterios de orden.
+- **S:** sí. M, 6 criterios.
+- **T:** sí. Cada criterio es comprobable con una búsqueda: número de rutas, etiquetas, orden.
+
+### US-011 — Planificar un viaje a una hora concreta
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
 
 **Historia de usuario**
 
-Como viajero, quiero indicar necesidades de accesibilidad para encontrar rutas compatibles con ellas.
+Como viajero, quiero decir a qué hora quiero salir o llegar para saber qué trenes concretos tengo que coger.
 
-**Prioridad:** Should
+**Prioridad:** Should — sin ella la app solo planifica «ahora», que sirve para salir ya pero no para preparar un viaje.
 
-**Talla:** M
+**Talla:** L — dos modos de búsqueda distintos (salir y llegar), fecha y hora, y qué hacer cuando no hay trenes.
 
-**Criterios de aceptación iniciales**
+**Criterios de aceptación**
 
-1. El usuario puede indicar necesidades relevantes, como evitar escaleras o limitar los tramos a pie.
-2. Las rutas muestran qué datos de accesibilidad se conocen y cuáles no están disponibles.
-3. Una ruta no se presenta como accesible si faltan datos necesarios para comprobarlo.
-4. Si no existe una ruta que cumpla los criterios, se informa al usuario y se pueden relajar sus preferencias.
+1. El usuario elige «Salir a partir de» o «Llegar antes de» e indica fecha y hora. Por defecto aparecen la fecha y la hora actuales.
+2. El origen y el destino son estaciones de Cercanías Madrid elegidas en el buscador del formulario de rutas.
+3. Con «Salir a partir de» se muestran hasta 5 rutas ordenadas por hora de llegada, de la más temprana a la más tardía.
+4. Con «Llegar antes de» se muestran hasta 5 rutas que llegan a esa hora o antes, ordenadas de la que sale más tarde a la que sale más temprano.
+5. Cada ruta muestra la hora de salida y de llegada, los trenes, los cambios, los minutos de espera en cada cambio y los tramos andando.
+6. Si no hay ningún tren desde la hora pedida, el mensaje lo dice y ofrece botones para buscar 1 hora más tarde, desde las 06:00 o el día siguiente.
+7. Junto a las horas se indica si son «Horario previsto» (pueden variar por retrasos) o «Tiempo real».
+
+**Requisitos y definiciones**
+
+- Ninguna ruta tiene una espera de más de 120 minutos en un cambio.
+- Si la fecha es anterior a hoy, se avisa. Si es posterior al último día de los horarios cargados, el mensaje dice «Los horarios cargados no cubren esa fecha».
 
 **Cuestiones pendientes**
 
-- ¿Qué necesidades y criterios se admitirán en la primera versión?
-- ¿Qué fuentes proporcionan datos fiables sobre ascensores, accesos y andenes?
+- ¿La planificación por hora y la comparación de alternativas (US-002) estarán siempre en la misma pantalla?
 
-**Dependencias:** US-001, US-020, US-022.
+**Se apoya en (backlog técnico):** 🔗 US-010.
 
----
+**Tareas técnicas:** T-011.1 a T-011.10.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «franja solicitada», «primer servicio disponible» y «por ejemplo, de madrugada». Ahora: tres botones concretos.
+- **Corrección:** los criterios 3 y 4 decían «hasta 3 opciones», pero la app da hasta 5, igual que US-002, y nadie lo ha contado como fallo. Se corrige a 5; no cambia el estado.
+- **Resuelta:** la pregunta «¿tengo que dormir en la estación?» se responde con el máximo de 120 minutos de espera.
+- **Solapamiento:** el criterio 2 de US-021 también pedía «salir / llegar». Aquí queda la búsqueda; en US-021, solo el campo del formulario.
+
+**INVEST**
+
+- **I:** sí. Ya no cita a US-001; se prueba con dos estaciones cualesquiera.
+- **N:** sí. Las cifras (5 rutas, 120 minutos de espera) se pueden negociar y no fija cómo se calcula.
+- **V:** sí. El viajero sabe qué tren coger para llegar a tiempo.
+- **E:** sí. Criterios con números; los dos modos ya existen en la app.
+- **S:** sí. L, aunque justa por tener dos modos.
+- **T:** sí. Orden, número de rutas y botones son comprobables.
+
+### US-028 — Buscar rutas que se ajusten a mis necesidades de accesibilidad
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como viajero con movilidad reducida, quiero indicar qué necesito para que solo me salgan rutas que pueda hacer.
+
+**Prioridad:** Should — hoy la app no da ninguna ayuda a personas con movilidad reducida.
+
+**Talla:** M — dos opciones de búsqueda y una etiqueta por estación, con un dato que Renfe ya publica.
+
+**Criterios de aceptación**
+
+1. En la búsqueda hay dos opciones: «Solo estaciones accesibles en silla de ruedas» y «Sin tramos a pie de más de X minutos» (X: 5, 10 o 15).
+2. Cada estación de la ruta muestra «Accesible», «No accesible» o «Accesibilidad desconocida».
+3. Con la primera opción marcada, no se muestra ninguna ruta con estaciones «No accesible» o «Accesibilidad desconocida».
+4. Si ninguna ruta cumple las opciones, el mensaje visible dice «Ninguna ruta cumple tus opciones» y un botón «Quitar opciones» repite la búsqueda sin ellas.
+
+**Requisitos y definiciones**
+
+- La accesibilidad de cada estación se toma del dato que publica Renfe en sus horarios oficiales. Si no lo tiene, es «Accesibilidad desconocida».
+
+**Cuestiones pendientes**
+
+- ¿Se puede saber si una estación tiene escaleras o ascensor? Los horarios de Renfe solo dicen si es accesible en silla de ruedas; «evitar escaleras» queda fuera mientras no haya ese dato.
+
+**Se apoya en (backlog técnico):** 🔗 US-010.
+
+**Tareas técnicas:** T-028.1 a T-028.6.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «necesidades relevantes, como…» era una lista abierta; «limitar los tramos a pie» no tenía límite; «relajar sus preferencias» no decía cómo. Ahora hay dos opciones cerradas, tres valores de X y un botón concreto.
+
+**INVEST**
+
+- **I:** sí. Se prueba sobre el resultado de una búsqueda cualquiera; no depende de otras historias.
+- **N:** sí. Dice la necesidad, no la solución; los valores de X se pueden negociar.
+- **V:** sí. Da servicio a personas con movilidad reducida.
+- **E:** sí. Se sabe de dónde sale el dato (horarios oficiales de Renfe).
+- **S:** sí. M, 4 criterios.
+- **T:** sí. Cada criterio se comprueba con una búsqueda y una estación conocida.
 
 ### US-004 — Consultar las próximas llegadas a una estación
 
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
+
 **Historia de usuario**
 
-Como viajero, quiero consultar cuándo llegan los próximos trenes a una estación para decidir cuándo desplazarme y qué servicio utilizar.
+Como viajero, quiero ver cuándo llegan los próximos trenes a una estación para decidir cuándo ir y qué tren coger.
 
-**Prioridad:** Should
+**Prioridad:** Should — es la consulta más rápida para quien ya sabe qué tren coger.
 
-**Talla:** M
+**Talla:** M — una búsqueda de estación y una lista de trenes con sus etiquetas.
 
-**Criterios de aceptación iniciales**
+**Criterios de aceptación**
 
-1. El usuario puede seleccionar una estación o parada.
-2. Se muestran los servicios que pasan por ella y cuya información esté disponible.
-3. Se indica la hora prevista de llegada de los siguientes servicios.
-4. Se identifica la línea y el sentido de circulación cuando estos datos estén disponibles.
-5. Se indica la fecha y hora de actualización de la información.
-6. Si solo se dispone de horarios planificados, se presentan como tales y no como predicciones en tiempo real.
-7. Si no hay información disponible, se informa al usuario.
+1. El usuario elige una estación escribiendo su nombre.
+2. Se muestran los próximos trenes que paran en ella, agrupados por línea: 10 por defecto.
+3. Cada tren muestra su hora prevista en formato HH:MM y, si lleva retraso, «+N min».
+4. Cada tren muestra su línea y la estación final hacia la que va.
+5. Se muestra «Consultado a las HH:MM» y, si hay datos en tiempo real, «actualizado a las HH:MM».
+6. Cada tren lleva su etiqueta de origen del dato. Un tren del que solo se tiene el horario previsto nunca aparece como «Tiempo real».
+7. Si no hay llegadas, el mensaje dice cuál de estos motivos es: los horarios no cubren hoy, no hay trenes que paren en la estación, la línea elegida no para ahí o no hay más trenes en las próximas horas. Si el servidor falla, sale un mensaje distinto con un botón «Reintentar».
 
 **Cuestiones pendientes**
 
-- ¿Se mostrarán las próximas llegadas de todas las líneas o solo de una seleccionada?
-- ¿Cómo se tratarán los retrasos y las cancelaciones?
-- ¿Con qué frecuencia se actualizarán los datos?
+- ¿Se mostrarán las cancelaciones como un estado propio del tren?
 
----
+**Se apoya en (backlog técnico):** 🔗 US-003 (obtener los datos de Renfe).
 
-## EP-04 — Administración de la red de transporte
+**Tareas técnicas:** T-004.1 a T-004.6.
 
-### US-005 — Añadir líneas y estaciones
+**Revisión del 04/12/2026**
 
-**Historia de usuario**
+- **Ambigua:** «los siguientes servicios» sin número, «cuando estos datos estén disponibles» y «se informa al usuario» sin decir qué. Ahora: 10 trenes, formato de hora y cuatro motivos cerrados.
+- **Resueltas:** las preguntas de todas las líneas o una (se agrupan por línea y se puede filtrar) y de los retrasos («+N min»).
 
-Como gestor de la red, quiero añadir líneas y estaciones a la base de datos para representar nuevos servicios o ampliar la red existente.
+**INVEST**
 
-**Prioridad:** Could
+- **I:** sí. Con los horarios cargados se puede hacer y enseñar sola.
+- **N:** sí. No dice cómo se obtienen los datos ni el diseño de la lista.
+- **V:** sí. El viajero decide cuándo salir hacia la estación.
+- **E:** sí. Alcance cerrado y conocido.
+- **S:** sí. M.
+- **T:** sí. Número de trenes, formato de hora, etiquetas y textos de los motivos.
 
-**Talla:** L
+### US-034 — Ver el precio del billete de una ruta
 
-**Criterios de aceptación iniciales**
-
-1. Los usuarios autorizados pueden crear líneas y estaciones.
-2. Cada elemento tiene un identificador y los atributos necesarios para describirlo.
-3. Se pueden asociar estaciones a las líneas correspondientes.
-4. Se comprueba que las referencias entre elementos sean válidas.
-5. Se detectan posibles identificadores duplicados y datos incompletos.
-6. Los cambios pueden revisarse antes de publicarse.
-7. Los gestores tienen que estar verificados.
-
-**Cuestiones pendientes**
-
-- ¿Qué atributos tendrá una línea o estación?
-- ¿Cómo se representarán las líneas con distintos ramales?
-- ¿Cómo se distinguirán una estación física, una parada de servicio y un punto de intercambio?
-- ¿Se creará una interfaz adicional?
-
-### US-006 — Añadir y modificar paradas y conexiones
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En revisión
 
 **Historia de usuario**
 
-Como gestor de la red, quiero añadir, modificar y relacionar paradas para mantener actualizado el modelo de la red de transporte.
+Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta para saber lo que voy a pagar y elegir la más barata si me interesa.
 
-**Prioridad:** Could
+**Prioridad:** Should — ayuda a elegir ruta, pero se puede viajar sin conocer el precio.
 
-**Talla:** L
+**Talla:** S — una tabla de precios por zonas y un cálculo por ruta.
 
-**Criterios de aceptación iniciales**
+**Criterios de aceptación**
 
-1. Se pueden registrar las paradas y su ubicación geográfica.
-2. Se puede establecer el orden de las paradas de una línea.
-3. Se pueden representar conexiones entre líneas y servicios.
-4. Se pueden modificar o retirar elementos existentes.
-5. Antes de publicar un cambio se comprueba si afecta a rutas o conexiones dependientes.
-6. Los cambios quedan registrados para poder identificar qué se modificó y cuándo.
+1. Cada ruta muestra el precio del billete sencillo según el número de zonas: 1–2 zonas 1,70 €, 3 zonas 1,85 €, 4 zonas 2,60 €, 5 zonas 3,40 €, 6 zonas 4,05 €, 7 zonas 5,50 €.
+2. El número de zonas va desde la zona más céntrica hasta la más alejada de todas las estaciones por las que pasa el viaje, contando las de en medio, y se muestra junto al precio. Ejemplo: un viaje que pasa por estaciones de zona A, B1 y B2 cuenta 3 zonas.
+3. Una ruta con cambios de tren tiene un único precio, no la suma de un billete por tramo.
+4. Si el viaje usa la C9, se suma al precio el billete de Zona Verde (8,70 €).
+5. Si alguna estación del viaje no tiene zona conocida, se muestra «Precio no disponible» en lugar de un precio y, al ordenar por precio, esa ruta va al final.
 
-**Cuestiones pendientes**
+**Requisitos y definiciones**
 
-- ¿Se permitirá que un gestor cree una red hipotética además de modificar una red existente?
-- ¿Cómo se validará la correspondencia entre la base de datos y la red real?
-- ¿Cómo se conservarán las versiones anteriores de la red?
-
----
-
-## EP-05 — Análisis y mejora de la movilidad
-
-### US-007 — Analizar los desplazamientos entre ubicaciones
-
-**Historia de usuario**
-
-Como analista de movilidad, quiero conocer entre qué zonas se desplazan las personas y cuánto tardan en realizar sus viajes para comprender los patrones de movilidad.
-
-**Prioridad:** Could
-
-**Talla:** XL
-
-**Criterios de aceptación iniciales**
-
-1. El sistema puede trabajar con datos de desplazamientos procedentes de fuentes autorizadas.
-2. Se pueden analizar los orígenes y destinos de los viajes mediante ubicaciones geográficas o zonas agregadas.
-3. Se pueden calcular estadísticas de duración para los desplazamientos que dispongan de información temporal suficiente.
-4. Se pueden agrupar los resultados por zona, periodo temporal u otros criterios disponibles.
-5. Se indica el tamaño de la muestra, el periodo analizado y las limitaciones de los datos.
-6. Se distingue entre los tiempos realmente observados y los estimados por un modelo.
-7. El tratamiento de los datos respeta las restricciones de privacidad aplicables.
-
-**Cuestiones pendientes**
-
-- ¿Qué fuentes permiten conocer los orígenes y destinos de los viajeros(yo diria que cada vez que alguien utilice el buscador de origen/destino se guarde la busqueda)?
-- ¿Los datos incluirán coordenadas, zonas agregadas, tiempos de entrada y salida u otras variables?
-- ¿Cómo se obtendrán los tiempos de viaje puerta a puerta?
-- ¿Qué tamaño de muestra será suficiente para realizar comparaciones fiables?
-- ¿Se creará una tercera interfaz adicional?
-
----
-
-### US-008 — Identificar zonas con mala comunicación
-
-**Historia de usuario**
-
-Como analista de movilidad, quiero identificar zonas con pocas opciones de transporte público o con tiempos de acceso y desplazamiento elevados para estudiar posibles mejoras de conectividad.
-
-**Prioridad:** Could
-
-**Talla:** L
-
-**Criterios de aceptación iniciales**
-
-1. El sistema permite analizar una zona geográfica o un conjunto de ubicaciones.
-2. Se pueden calcular indicadores de accesibilidad utilizando la red disponible.
-3. Se pueden estimar los tiempos necesarios para alcanzar estaciones o destinos de interés cuando existan datos suficientes.
-4. Se identifican las zonas que cumplen determinados criterios de baja accesibilidad.
-5. Se pueden comparar los resultados entre zonas y franjas temporales.
-6. Se documentan los indicadores, umbrales y supuestos empleados.
-7. Los resultados se presentan como análisis basados en criterios explícitos, no como una clasificación universal de las zonas.
-
-**Cuestiones pendientes**
-
-- ¿Qué significa exactamente que una zona esté mal comunicada?
-- ¿Se utilizarán tiempos de acceso a estaciones, duración de los viajes, frecuencia del servicio o combinación de indicadores?
-- ¿Se tendrá en cuenta la distribución de la población y de los principales destinos?
-- ¿Cómo se representarán los resultados en el mapa?
-
-**Reflexión sobre la estimación:** La talla L (8 puntos) parece ajustada a la baja: `9dba111` añadió 925 líneas de backend y pruebas, incluidas 21 pruebas nuevas, y `819f3f8` incorporó una interfaz compartida con US-030. Las líneas no miden horas y no hay un registro horario suficiente para cuantificar el desvío.
-
-### US-009 — Proponer nuevas paradas o líneas
-
-**Historia de usuario**
-
-Como analista de movilidad, quiero estudiar posibles nuevas paradas o líneas para evaluar si podrían reducir los tiempos de desplazamiento y mejorar la accesibilidad.
-
-**Prioridad:** Could
-
-**Talla:** XL
-
-**Criterios de aceptación iniciales**
-
-1. El sistema permite definir escenarios hipotéticos de ampliación de la red.
-2. Se pueden añadir paradas y conexiones propuestas sin alterar la red actualmente publicada.
-3. Se calculan las rutas y los indicadores de accesibilidad del escenario cuando el modelo y los datos lo permiten.
-4. Se comparan los resultados con los de la red de referencia.
-5. Se identifican las zonas y los desplazamientos que podrían beneficiarse de cada escenario.
-6. Se explicitan los supuestos, las limitaciones y las incertidumbres del análisis.
-7. Las propuestas se presentan como alternativas para evaluar, no como decisiones automáticas de construcción.
-
-**Cuestiones pendientes**
-
-- ¿Qué objetivo se quiere minimizar: tiempo medio, tiempo total, tiempo máximo o alguna combinación?
-- ¿Cómo se estimará la demanda de una línea que todavía no existe?
-- ¿Se tendrán en cuenta costes, capacidad, viabilidad técnica e impacto ambiental?
-- ¿Cómo se evitará mejorar una zona a costa de empeorar otras?
-
-### US-029 — Comparar indicadores de movilidad entre periodos
-
-**Historia de usuario**
-
-Como analista de movilidad, quiero comparar los indicadores de desplazamiento y accesibilidad entre distintos periodos para detectar cambios y evaluar tendencias.
-
-**Prioridad:** Should
-
-**Talla:** L
-
-**Criterios de aceptación iniciales**
-
-1. El analista puede seleccionar dos o más periodos comparables y una zona o conjunto de zonas.
-2. Se muestran los mismos indicadores y unidades para los periodos seleccionados.
-3. Se indica el tamaño y la cobertura de los datos de cada periodo.
-4. Las diferencias se presentan junto con las limitaciones y cambios en las fuentes de datos.
-5. El sistema no atribuye causalidad a una variación observada sin evidencia suficiente.
-
-**Cuestiones pendientes**
-
-- ¿Qué indicadores y granularidad temporal son prioritarios?
-- ¿Qué mínimo de cobertura de datos se exigirá para comparar periodos?
-
-**Dependencias:** US-007, US-008.
-
-### US-030 — Evaluar el impacto de una incidencia en la accesibilidad
-
-**Historia de usuario**
-
-Como analista de movilidad, quiero analizar cómo afectan las incidencias del servicio a los tiempos de viaje y a la accesibilidad para identificar las zonas y trayectos más perjudicados.
-
-**Prioridad:** Should
-
-**Talla:** M
-
-**Criterios de aceptación iniciales**
-
-1. Se pueden seleccionar incidencias y periodos para analizar.
-2. Se comparan los indicadores observados durante la incidencia con una referencia temporal adecuada cuando los datos lo permiten.
-3. Se muestran las zonas, líneas o trayectos afectados y la cobertura de los datos utilizados.
-4. Se distinguen resultados observados de estimaciones y se describen sus limitaciones.
-
-**Cuestiones pendientes**
-
-- ¿Qué datos históricos de incidencias y servicio estarán disponibles?
-- ¿Qué periodo de referencia permite una comparación razonable?
-
-**Dependencias:** US-007, US-008, US-017, US-029.
-
----
-
-## EP-07 — Interfaz de movilidad y seguimiento en tiempo real
-
-### US-012 — Ver la posición de los trenes en tiempo real en un mapa
-
-**Historia de usuario**
-
-Como viajero, quiero ver en un mapa la red de transporte y la posición actual de los trenes para saber si me da tiempo a llegar a la estación y cómo está funcionando el servicio.
-
-**Prioridad:** Should
-
-**Talla:** XL
-
-**Criterios de aceptación iniciales**
-
-1. El mapa muestra las líneas incluidas en la aplicación, con su color oficial, y sus estaciones.
-2. Al seleccionar una estación, se muestran su nombre y las líneas que pasan por ella.
-3. En las líneas cuya fuente de datos ofrezca posiciones en tiempo real, cada tren aparece en su posición según el último dato recibido.
-4. Las posiciones se actualizan sin recargar la página, con un intervalo máximo de 30 segundos.
-5. Si los datos tienen más de 2 minutos de antigüedad, se muestra un aviso visible de datos no actualizados con la hora de la última actualización correcta.
-6. Las líneas sin datos de posición en tiempo real se identifican como tales en la leyenda del mapa.
-7. El mapa es interactivo en menos de 3 segundos con una conexión estándar y se puede utilizar en pantallas de 360 px de ancho.
-
-**Cuestiones pendientes**
-
-- ¿Qué fuentes oficiales de Cercanías ofrecen posiciones en tiempo real? ¿Hay feeds públicos verificados para todas las líneas?
-- ¿Se mostrarán únicamente las posiciones de los trenes de Cercanías?
-- ¿Al seleccionar un tren se mostrará su detalle (destino, próxima parada, retraso)?
-- ¿Se podrá filtrar el mapa por línea?
-
-**Dependencias:** US-003.
-
----
-
-## EP-08 — Cuentas, personalización y alertas
-
-### US-013 — Registrarse e iniciar sesión
-
-**Historia de usuario**
-
-Como viajero, quiero crear una cuenta e iniciar sesión para conservar mis datos, preferencias, favoritos, rutas habituales y títulos de transporte entre sesiones.
-
-**Prioridad:** Should
-
-**Talla:** XL
-
-**Criterios de aceptación iniciales**
-
-1. El usuario puede registrarse con un email no registrado previamente y una contraseña de al menos 8 caracteres.
-2. La contraseña se almacena mediante un algoritmo de hash seguro, nunca en texto claro.
-3. Si las credenciales son incorrectas, se muestra un error sin indicar si falla el email o la contraseña.
-4. El usuario puede cerrar sesión, y la sesión queda invalidada.
-5. Cada cuenta tiene un rol (viajero, gestor de la red o analista de movilidad), y solo los roles autorizados acceden a las funciones de EP-04 y EP-05.
-6. Las cuentas de gestor y de analista no pueden crearse desde el registro público.
-7. Al registrarse, el usuario acepta una política de privacidad que indica qué datos se guardan y con qué finalidad.
-8. El usuario puede eliminar su cuenta junto con sus datos asociados.
-
-**Cuestiones pendientes**
-
-- ¿Cómo se darán de alta los gestores y los analistas?
-- ¿Se ofrecerá recuperación de contraseña?
-- ¿Qué funciones podrán usarse sin cuenta? En principio, la consulta de rutas y llegadas debería ser pública.
-- Si se guardan las búsquedas para US-007, ¿se asociarán a la cuenta o se anonimizarán?
-
-**Dependencias:** ninguna.
-
-**Reflexión sobre la estimación:** XL (13 puntos) parece defendible por el alcance de registro, autenticación, roles, sesiones y borrado seguro. `c96bad8` (701 altas) y `f986468` (+364/−29) mezclan cambios de US-013 con preferencias de US-014/015, así que las líneas no se pueden atribuir de forma exacta; tampoco hay horas registradas.
-
-### US-014 — Guardar estaciones favoritas
-
-**Historia de usuario**
-
-Como viajero, quiero marcar estaciones o paradas como favoritas para consultar sus próximas llegadas rápidamente.
-
-**Prioridad:** Could
-
-**Talla:** S
-
-**Criterios de aceptación iniciales**
-
-1. Con la sesión iniciada, el usuario puede marcar una estación o parada como favorita desde su ficha o desde el mapa.
-2. Las estaciones favoritas aparecen en el panel personal del usuario.
-3. Al seleccionar una favorita, se abre la consulta de sus próximas llegadas (US-004).
-4. El usuario puede desmarcar una favorita, y esta desaparece del panel.
-5. Si el usuario no ha iniciado sesión e intenta marcar una favorita, se le invita a iniciar sesión.
-
-**Cuestiones pendientes**
-
-- ¿Habrá un número máximo de favoritas?
-- ¿Se podrá guardar una línea o un sentido concreto dentro de una estación favorita?
-
-**Dependencias:** US-004, US-013.
-
-**Reflexión sobre la estimación:** S (3 puntos) parece corta para el recorrido completo de marcar, consultar y quitar favoritas desde la ficha o el mapa: `affed6c` modifica el frontend (+781/−231 líneas) y `c96bad8` concentra 701 altas de backend compartidas con US-013/015. Como esos cambios no se aíslan por HU y no hay horas registradas, S solo parece razonable si se estimó un alcance más limitado.
-
-### US-015 — Guardar rutas
-
-**Historia de usuario**
-
-Como viajero, quiero guardar las rutas que hago habitualmente para no tener que introducirlas cada vez.
-
-**Prioridad:** Could
-
-**Talla:** S
-
-**Criterios de aceptación iniciales**
-
-1. Con la sesión iniciada, el usuario puede guardar una ruta calculada asignándole un nombre (por ejemplo, "Casa - Universidad").
-2. Se guardan el origen, el destino y los criterios de búsqueda utilizados, no el resultado del cálculo.
-3. Al seleccionar una ruta guardada, se recalcula con los datos actuales.
-4. El usuario puede renombrar y eliminar sus rutas guardadas.
-
-**Cuestiones pendientes**
-
-- ¿Se podrá asociar una hora habitual de viaje a una ruta guardada, para planificarla con US-011?
-- ¿Se usarán las rutas guardadas para sugerir líneas frecuentes en US-016?
-
-**Dependencias:** US-001, US-013.
-
-**Reflexión sobre la estimación:** S (3 puntos) parece optimista para guardar, seleccionar y recalcular una ruta, además de renombrarla y eliminarla. `affed6c` (+781/−231 líneas de frontend) y `c96bad8` (701 altas de backend) agrupan US-015 con autenticación y favoritos, por lo que las LOC no se aíslan por historia; no hay horas registradas para confirmar el esfuerzo.
-
-### US-027 - Indicar la tarjeta y el ámbito de validez del título 
-
-**Historia de usuario**
-
-Como viajero, quiero indicar en mi cuenta qué tipo de tarjeta y título de transporte utilizo y qué zonas o trayecto cubren para que la aplicación compruebe si mis rutas están cubiertas y me avise cuando necesite otro título o me salga de su zona de validez.
-(Propuesta por Gonzalo)
-
-**Prioridad:** Should
-
-**Talla:** L
-
-**Criterios de aceptación iniciales**
-
-1. Con la sesión iniciada, el usuario puede añadir, modificar o eliminar la tarjeta o el título de transporte que utiliza.
-2. El formulario distingue la modalidad de la tarjeta soporte, como +Renfe & Tú personalizada o no personalizada, del título cargado, como un billete de ida o regreso, Bonotren, multiviaje o abono, cuando corresponda.
-3. El usuario puede indicar el ámbito de validez del título mediante sus zonas, estaciones o trayecto de origen y destino, así como su periodo de validez cuando sea necesario.
-4. Al calcular una ruta, el sistema compara las zonas y los tramos del itinerario con el ámbito de validez indicado por el usuario.
-5. Si una ruta queda fuera de la zona o del trayecto cubierto, se muestra un aviso claro antes de iniciar el viaje y se identifica el tramo que no está cubierto.
-6. Cuando exista información tarifaria suficiente, el sistema utiliza el título indicado para mostrar el coste estimado y los descuentos o condiciones aplicables.
-7. El usuario puede consultar desde su cuenta la información guardada y desactivar los avisos relacionados con la validez de su título.
-8. Si el título está caducado, no tiene una zona configurada o la información tarifaria no está disponible, el sistema lo indica y no presenta la ruta como completamente cubierta.
-
-**Cuestiones pendientes**
-
-- ¿Se comprobará únicamente la validez zonal de Cercanías de Madrid o también la de otros núcleos y títulos integrados?
-- ¿El aviso se mostrará solo en la pantalla de resultados o también se enviará mediante email o notificación push?
-- ¿Cómo se tratarán los títulos no zonales, los billetes de ida y regreso, los Bonotren y los títulos multiviaje?
-- ¿Se permitirá guardar varias tarjetas o títulos para que el usuario elija uno distinto en cada consulta?
-- ¿Cómo se calculará ahora el precio del trayecto?
-
-**Dependencias:** US-001, US-011, US-013, US-022.
-
----
-
-### US-016 — Suscribirse a avisos de líneas frecuentes
-
-**Historia de usuario**
-
-Como viajero, quiero indicar qué líneas utilizo con frecuencia para recibir avisos solo de las incidencias que me afectan.
-
-**Prioridad:** Could
-
-**Talla:** M
-
-**Criterios de aceptación iniciales**
-
-1. Con la sesión iniciada, el usuario puede seleccionar una o varias líneas como frecuentes.
-2. Para activar los avisos por email, el usuario debe dar su consentimiento explícito; sin él no se envía ningún email.
-3. El usuario puede modificar sus líneas o desactivar los avisos en cualquier momento.
-4. El panel personal muestra las líneas suscritas y si los avisos están activos.
-
-**Cuestiones pendientes**
-
-- ¿Las líneas frecuentes se eligen manualmente o se sugieren a partir de las rutas guardadas?
-- ¿Se podrán limitar los avisos a franjas horarias (por ejemplo, solo días laborables de 7:00 a 9:00)?
-
-**Dependencias:** US-013.
-
-
-### US-018 — Recibir un email cuando una línea frecuente tiene una incidencia
-
-**Historia de usuario**
-
-Como viajero, quiero recibir un email cuando una de mis líneas frecuentes sufra una incidencia para buscar alternativas a tiempo.
-
-**Prioridad:** Could
-
-**Talla:** M
-
-**Criterios de aceptación iniciales**
-
-1. Cuando se registra una incidencia nueva en una línea suscrita con avisos activos, se envía un email en menos de 10 minutos.
-2. El email indica la línea afectada, el tipo de incidencia, la descripción y la hora de inicio.
-3. No se envía más de un email por incidencia y usuario.
-4. Cada email incluye un enlace para darse de baja sin necesidad de iniciar sesión.
-5. Los fallos de envío se registran y se reintentan hasta 3 veces.
-
-**Cuestiones pendientes**
-
-- ¿Qué servicio de envío de emails se utilizará y qué límites tiene su plan gratuito?
-- ¿Se avisará también cuando la incidencia finalice?
-- ¿Se agruparán en un solo email varias incidencias simultáneas?
-
-**Dependencias:** US-016, US-017.
-
----
-
-### US-019 — Acceder a una pantalla principal estructurada
-
-**Historia de usuario**
-
-Como viajero, quiero acceder a una pantalla principal con las funciones de movilidad claramente organizadas para saber dónde buscar una ruta, consultar una estación o abrir el mapa.
-
-**Prioridad:** Must
-
-**Talla:** M
-
-**Criterios de aceptación iniciales**
-
-1. La pantalla principal ofrece accesos visibles a la búsqueda de rutas, el mapa de la red y la consulta de estaciones o llegadas.
-2. Cada función tiene un nombre y un icono comprensibles, sin depender únicamente del color o de un icono sin texto.
-3. La acción principal de buscar una ruta se distingue visualmente del resto de acciones.
-4. La navegación mantiene una estructura coherente al pasar entre la pantalla principal, el mapa, la búsqueda y el detalle de una estación.
-5. El usuario puede volver a la pantalla principal desde cualquier vista sin perder innecesariamente los datos que ya haya introducido.
-6. La distribución se adapta a pantallas de ordenador, tableta y móvil sin ocultar las funciones principales.
-
-**Cuestiones pendientes**
-
-- ¿La pantalla inicial mostrará también las incidencias activas y las estaciones favoritas?
-- ¿Se utilizará una barra de navegación fija, un menú lateral o una combinación de ambos?
-- ¿Qué función debe aparecer como acción principal cuando el usuario no ha iniciado sesión?
-
-**Reflexión sobre la estimación:** El commit `7d9ef4b` añade 521 líneas al `index.html`, M (5 puntos) parece adecuada para la estimación.
-
-### US-020 — Buscar estaciones, paradas y ubicaciones
-
-**Historia de usuario**
-
-Como viajero, quiero buscar una estación, una parada o una dirección mediante un campo de búsqueda con sugerencias para seleccionar rápidamente el lugar que necesito.
-
-**Prioridad:** Must
-
-**Talla:** M
-
-**Criterios de aceptación iniciales**
-
-1. El usuario puede buscar estaciones, paradas y ubicaciones escribiendo parte de su nombre o dirección.
-2. Mientras escribe, se muestran sugerencias ordenadas por relevancia y se identifica el tipo de cada resultado.
-3. Cuando una estación pertenece a varias líneas, la sugerencia muestra información suficiente para distinguirla de otras estaciones con nombres parecidos.
-4. El usuario puede seleccionar una sugerencia con el ratón, mediante una pantalla táctil o utilizando el teclado.
-5. El sistema informa de forma clara cuando no hay resultados y permite modificar la búsqueda sin abandonar la pantalla.
-6. El campo de búsqueda permite borrar o sustituir fácilmente el valor seleccionado.
-7. La misma interacción puede reutilizarse para seleccionar origen, destino, estación de consulta y ubicación del mapa.
-
-**Cuestiones pendientes**
-
-- ¿Cómo se distinguirán los datos de las distintas fuentes oficiales de Cercanías?
-- ¿Se ofrecerá la ubicación actual del dispositivo como sugerencia si el usuario concede permiso?
-- ¿Se guardarán búsquedas recientes? En caso afirmativo, ¿se asociarán a la cuenta o se almacenarán de forma local?
-
-**Dependencias:** US-001, US-003.
-
-### US-021 — Búsqueda de ruta con preferencias
-
-**Historia de usuario**
-
-Como viajero, quiero configurar una búsqueda de ruta desde un formulario claro para indicar origen, destino, hora y preferencias antes de solicitar el itinerario.
-
-**Prioridad:** Must
-
-**Talla:** M
-
-**Criterios de aceptación iniciales**
-
-1. El formulario diferencia visualmente los campos de origen y destino y permite intercambiarlos con una acción directa.
-2. El usuario puede indicar si quiere salir a partir de una hora o llegar antes de una hora determinada.
-3. Se pueden modificar la fecha, la hora y las preferencias disponibles sin tener que volver a la pantalla principal.
-4. Antes de enviar la consulta, se validan los campos obligatorios y se indica junto al campo correspondiente qué debe corregirse.
-5. Mientras se calcula la ruta, la interfaz muestra que la solicitud está en curso y evita enviar accidentalmente varias consultas iguales.
-6. Si la consulta se completa, el usuario pasa a una vista de resultados que conserva los criterios introducidos.
-7. Si la consulta falla, el formulario conserva los datos válidos para que el usuario pueda reintentarlo o modificarlos.
-
-**Cuestiones pendientes**
-
-- ¿Qué preferencias se mostrarán inicialmente: menos tiempo, menos transbordos, menos tramo a pie o un modo de transporte concreto?
-- ¿Se permitirá seleccionar el origen y el destino directamente sobre el mapa?
-- ¿Se conservarán los criterios al cambiar entre los resultados y el mapa?
-
-**Dependencias:** US-001, US-010, US-011, US-020.
-
-### US-022 — Consultar los resultados de una ruta de forma comprensible
-
-**Historia de usuario**
-
-Como viajero, quiero consultar una ruta en una vista ordenada y fácil de leer para entender los pasos del trayecto, sus tiempos y sus transbordos.
-
-**Prioridad:** Must
-
-**Talla:** M
-
-**Criterios de aceptación iniciales**
-
-1. El resultado muestra el origen, el destino, la hora de salida o llegada solicitada y la duración total estimada.
-2. Cada itinerario presenta sus tramos en orden, incluyendo desplazamientos a pie, estaciones, líneas, sentidos y transbordos cuando proceda.
-3. La interfaz diferencia visualmente los medios de transporte y los tramos a pie sin depender únicamente del color.
-4. Cuando hay alternativas, se muestran sus diferencias principales, como duración, número de transbordos y distancia a pie.
-5. Se distingue la información planificada, estimada y recibida en tiempo real, junto con la hora de actualización cuando esté disponible.
-6. El usuario puede abrir el detalle de cada tramo sin perder la visión general del itinerario.
-7. Si no existe una ruta válida, se explica el motivo conocido y se ofrecen acciones para modificar la búsqueda.
-
-**Cuestiones pendientes**
-
-- ¿Los resultados se mostrarán como lista, como línea temporal o mediante una combinación de ambas?
-- ¿Qué información debe permanecer visible al desplazar la pantalla por un itinerario largo?
-- ¿Se podrá centrar cada tramo en el mapa desde su detalle?
-
-**Dependencias:** US-001, US-002, US-011, US-021.
-
-### US-023 — Explorar la red de transporte en un mapa interactivo
-
-**Historia de usuario**
-
-Como viajero, quiero explorar la red de transporte en un mapa interactivo para localizar estaciones, líneas y conexiones antes de elegir una ruta.
-
-**Prioridad:** Should
-
-**Talla:** L
-
-**Criterios de aceptación iniciales**
-
-1. El mapa representa las líneas y estaciones disponibles con una leyenda que permite identificar cada operador o tipo de servicio.
-2. El usuario puede acercar, alejar, desplazar y volver a centrar el mapa mediante controles visibles y gestos habituales.
-3. Al seleccionar una estación, se muestra su nombre, las líneas asociadas y un acceso a sus próximas llegadas cuando exista información.
-4. El usuario puede buscar una estación desde el mapa sin tener que recorrer manualmente toda la red.
-5. Se pueden activar o desactivar capas o filtros de líneas para reducir la información visible.
-6. Las estaciones con incidencias o información desactualizada se identifican de forma comprensible y accesible.
-7. El mapa conserva un rendimiento y una legibilidad razonables cuando se muestra una zona amplia de la red.
-
-**Cuestiones pendientes**
-
-- ¿Se utilizará un mapa geográfico, un esquema de la red o ambos según el nivel de zoom?
-- ¿Qué biblioteca de mapas y qué proveedor de cartografía se utilizarán?
-- ¿Qué capas estarán activadas por defecto?
-
-**Dependencias:** US-003, US-004, US-012, US-020.
-
-### US-024 — Visualizar los trenes en tiempo real sobre el mapa
-
-**Historia de usuario**
-
-Como viajero, quiero ver la posición de los trenes en tiempo real sobre el mapa para comprender cómo se está moviendo el servicio y decidir cuándo dirigirme a una estación.
-
-**Prioridad:** Should
-
-**Talla:** L
-
-**Criterios de aceptación iniciales**
-
-1. Los trenes con una posición disponible aparecen sobre la línea que están recorriendo y se distinguen de las estaciones.
-2. Cada representación indica, cuando esté disponible, la línea, el sentido y el destino del tren.
-3. Las posiciones se actualizan automáticamente sin recargar la página y la interfaz muestra la hora de la última actualización.
-4. Si los datos están desactualizados, la interfaz muestra un aviso visible y evita presentar la posición como actual.
-5. El usuario puede seleccionar un tren para consultar su información disponible, como próxima parada, destino o retraso.
-6. El usuario puede ocultar o mostrar la capa de trenes en tiempo real para consultar mejor el resto del mapa.
-7. Cuando una línea no ofrece posiciones en tiempo real, la interfaz lo indica en la leyenda o en el detalle de la línea.
-
-**Cuestiones pendientes**
-
-- ¿Qué nivel de precisión tendrá la posición mostrada y cómo se representará la incertidumbre?
-- ¿Se animará el movimiento de los trenes o se actualizará su posición directamente?
-- ¿Qué debe ocurrir si la conexión se pierde mientras el usuario está consultando el mapa?
-
-**Dependencias:** US-012, US-017, US-023.
-
-### US-025 — Consultar el detalle de una estación y sus próximas llegadas
-
-**Historia de usuario**
-
-Como viajero, quiero abrir el detalle de una estación desde la búsqueda o el mapa para consultar sus líneas, próximas llegadas e incidencias en un mismo lugar.
-
-**Prioridad:** Should
-
-**Talla:** M
-
-**Criterios de aceptación iniciales**
-
-1. La vista de detalle muestra el nombre de la estación, su ubicación y las líneas o servicios que pasan por ella.
-2. Se muestran las próximas llegadas agrupadas por línea o sentido cuando la información lo permita.
-3. Cada llegada indica si procede de datos en tiempo real o de un horario planificado.
-4. La vista muestra la hora de actualización y permite solicitar una actualización manual cuando sea posible.
-5. Las incidencias que afectan a la estación o a sus líneas aparecen claramente diferenciadas de la información habitual.
-6. Desde el detalle se puede abrir la estación en el mapa, iniciar una búsqueda de ruta o marcarla como favorita si corresponde.
-7. Si no hay llegadas disponibles, se explica si el problema se debe a la ausencia de servicio, a la falta de datos o a una incidencia técnica.
-
-**Cuestiones pendientes**
-
-- ¿Se mostrará la información de accesibilidad, andenes, entradas y correspondencias de cada estación?
-- ¿La actualización manual tendrá un límite para evitar demasiadas consultas?
-- ¿Se priorizarán las llegadas en tiempo real frente a los horarios planificados cuando existan ambas?
-
-**Dependencias:** US-004, US-014, US-020, US-023.
-
-### US-026 — Utilizar la interfaz desde distintos dispositivos y con ayudas de accesibilidad
-
-**Historia de usuario**
-
-Como usuario de la aplicación, quiero poder utilizar sus funciones principales desde mi dispositivo y con distintas necesidades de accesibilidad para consultar la red sin barreras innecesarias.
-
-**Prioridad:** Must
-
-**Talla:** L
-
-**Criterios de aceptación iniciales**
-
-1. Las funciones principales se pueden utilizar en pantallas pequeñas, medianas y grandes sin desplazamiento horizontal no justificado.
-2. Todos los controles interactivos se pueden utilizar con teclado y tienen un orden de foco lógico.
-3. Los formularios, mensajes, resultados y controles del mapa tienen nombres accesibles para lectores de pantalla cuando sea aplicable.
-4. El contraste, el tamaño del texto y los estados de foco permiten distinguir la información y las acciones principales.
-5. La interfaz no depende exclusivamente del color para comunicar líneas, incidencias, errores o estados de actualización.
-6. La aplicación proporciona alternativas textuales para la información esencial representada visualmente en el mapa.
-7. Las operaciones habituales siguen siendo utilizables con una conexión lenta y en dispositivos táctiles.
-
-**Cuestiones pendientes**
-
-- ¿Qué nivel de conformidad con WCAG se adoptará como objetivo del proyecto?
-- ¿Qué alternativa detallada se ofrecerá a las funciones que dependen de la interacción con el mapa?
-- ¿Qué navegadores y tamaños de pantalla se considerarán compatibles en la primera versión?
-
-**Dependencias:** US-019, US-020, US-022, US-023, US-025.
-
-### US-031 — Recibir avisos de incidencias dentro de la aplicación
-
-**Historia de usuario**
-
-Como viajero, quiero consultar dentro de la aplicación las incidencias que afectan a mis líneas o rutas habituales para decidir si necesito buscar una alternativa.
-
-**Prioridad:** Should
-
-**Talla:** L
-
-**Criterios de aceptación iniciales**
-
-1. La aplicación presenta las incidencias activas relevantes para las líneas seleccionadas por el usuario.
-2. Cada aviso muestra la línea afectada, la descripción, el inicio y la última actualización disponible.
-3. El usuario puede abrir una incidencia para consultar más detalles y volver a sus resultados de ruta.
-4. Las incidencias finalizadas se distinguen de las activas.
-5. Si no hay incidencias o no hay datos actuales, la interfaz comunica ese estado claramente.
-
-**Cuestiones pendientes**
-
-- ¿Se mostrarán avisos también a usuarios sin cuenta?
-- ¿Cómo se ordenarán y priorizarán incidencias que afecten a varias líneas?
-
-**Dependencias:** US-016, US-017, US-019.
-
-**Reflexión sobre la estimación:** L (8 puntos) parece razonable, aunque ajustada, para integrar y presentar incidencias con sus estados. Los commits `ce9ca22`, `48336ac`, `6bdf0e1`, `1cdec49` y `051b479` suman 868 altas y 23 bajas en código, interfaz y pruebas; no hay horas registradas y las LOC no permiten medir por sí solas el esfuerzo.
-
-### US-032 — Consultar estados vacíos, errores y actualización de datos
-
-**Historia de usuario**
-
-Como viajero, quiero entender qué ocurre cuando una búsqueda no tiene resultados, falla o utiliza datos antiguos para decidir qué hacer a continuación.
-
-**Prioridad:** Must
-
-**Talla:** L
-
-**Criterios de aceptación iniciales**
-
-1. Los errores se explican con un mensaje comprensible y una acción posible, como reintentar o cambiar la búsqueda.
-2. Los valores introducidos se conservan cuando sea seguro hacerlo.
-3. La interfaz distingue la ausencia de resultados de un fallo del servicio.
-4. Cuando los datos estén desactualizados, se muestra su última hora de actualización y se evita presentarlos como actuales.
-5. Los mensajes y acciones pueden utilizarse con teclado y lectores de pantalla.
-
-**Cuestiones pendientes**
-
-- ¿Qué errores se podrán reintentar automáticamente?
-- ¿Qué antigüedad se considerará aceptable para cada tipo de dato?
-
-**Dependencias:** US-019, US-020, US-021, US-022.
-
-### US-034 — Consultar el precio del billete de una ruta
-
-**Historia de usuario**
-
-Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta propuesta para saber lo que voy a pagar y elegir la opción más barata si me interesa.
-
-**Prioridad:** Should
-
-**Talla:** S
-
-**Criterios de aceptación iniciales**
-
-1. Cada ruta muestra el precio del billete sencillo de Cercanías según la tabla oficial de Renfe por número de zonas (1-2 zonas 1,70 €, 3 zonas 1,85 €, 4 zonas 2,60 €, 5 zonas 3,40 €, 6 zonas 4,05 €, 7 zonas 5,50 €).
-2. El número de zonas es el de zonas atravesadas, de la más interior a la más exterior de las estaciones por las que pasa el viaje, incluidas las intermedias, y se muestra junto al precio.
-3. Una ruta con transbordos entre líneas de Cercanías tiene un único precio para todo el viaje, no la suma de un billete por tramo.
-4. Los tramos de la C9 se cobran con el billete de Zona Verde (8,70 €).
-5. Si alguna estación no tiene zona conocida, la ruta indica que el precio no está disponible en lugar de mostrar uno inventado, y al ordenar por precio queda al final.
+- Los precios son los de la tabla de Renfe consultada el 02/12/2026. Si Renfe la cambia, hay que cambiar este criterio.
 
 **Cuestiones pendientes**
 
 - ¿Se mostrarán también el billete de ida y vuelta y los abonos?
 - ¿Cómo se avisará si Renfe cambia la tabla de precios o la zona de alguna estación?
 
-**Dependencias:** US-001, US-022. Relacionada con US-027, que usa el título del usuario para calcular el coste.
+**Se apoya en (backlog técnico):** 🔗 US-010.
+
+**Tareas técnicas:** T-034.1 a T-034.7.
+
+**Revisión del 04/12/2026**
+
+- **Bien escrita:** precios exactos y qué hacer si falta la zona.
+- **Ambigua:** el criterio 2 era difícil de entender sin un ejemplo (añadido). El criterio 4 no decía si la Zona Verde se suma al resto; la app la **suma** y así queda escrito.
+- **Aviso:** el commit de US-027 del 03/12 hizo que una estación sin zona se salte y se calcule igualmente un precio. Eso incumple el criterio 5 (tarea T-034.7). Ver [Estado de las historias](estado_historias).
+- **Relación:** US-027 usa esta tabla para calcular el coste con el título del usuario. Es una relación de contenido, no una dependencia.
+
+**INVEST**
+
+- **I:** sí. Se prueba con cualquier ruta calculada.
+- **N:** sí. Deja abiertos la ida y vuelta y los abonos.
+- **V:** sí. El viajero sabe lo que va a pagar.
+- **E:** sí. La tabla de precios está en la propia historia.
+- **S:** sí. S, 5 criterios.
+- **T:** sí. Es la historia más testeable: cada criterio tiene cifras exactas. Sirve de modelo para las demás.
 
 **Reflexión sobre la estimación:** S (3 puntos) parece razonable, aunque ajustada, para calcular y mostrar tarifas por zonas y tratar casos especiales como la C9 o estaciones sin zona. `4ad46b8` añade 334 líneas de implementación/pruebas y 101 filas de datos de zonas; ese volumen no equivale directamente a tiempo y no hay horas registradas para confirmar la estimación.
 
+---
+
+## EP-04 — Administración de la red de transporte
+
+> Hay una propuesta para sustituir US-005 y US-006 por una historia nueva (US-036, «Revisar qué ha cambiado en los horarios nuevos»), porque la red llega entera en los horarios oficiales y la actualización automática (US-033) borraría los cambios hechos a mano. Está pendiente de decisión en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+
+### US-005 — Añadir líneas y estaciones
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-04 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como gestor de la red, quiero añadir líneas y estaciones nuevas para que la app refleje los cambios de la red.
+
+**Prioridad:** Could — la red ya llega completa en los horarios oficiales; esto solo cubre cambios que Renfe aún no ha publicado.
+
+**Talla:** L — formulario de alta, comprobaciones y publicación de borradores.
+
+**Criterios de aceptación**
+
+1. Solo una cuenta de gestor puede usar el formulario de alta. Las demás reciben acceso denegado.
+2. Una estación nueva necesita nombre, código de 5 cifras, latitud y longitud. Una línea nueva necesita nombre corto (por ejemplo, C11), nombre largo y color.
+3. Al crear una línea, el gestor elige sus estaciones en orden de recorrido de entre las que ya existen.
+4. No se puede guardar una línea con una estación que no existe.
+5. No se puede guardar una estación con un código repetido ni con un campo obligatorio vacío. El mensaje dice qué campo falla.
+6. Lo creado queda como «borrador» y no aparece en rutas ni en el mapa hasta que un gestor pulsa «Publicar».
+7. Las cuentas de gestor no se pueden crear desde el registro público.
+
+**Cuestiones pendientes**
+
+- ¿Cómo se representarán las líneas con distintos ramales?
+- ¿Qué pasa con lo creado a mano cuando llegan horarios nuevos de Renfe?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-005.1 a T-005.7.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «los atributos necesarios», «posibles duplicados», «pueden revisarse» (¿quién?), «verificados» (¿qué es?). Ahora: lista de campos, código de 5 cifras, borrador y botón «Publicar».
+- **Demasiado larga:** 7 criterios que mezclan alta, comprobaciones y publicación, y se solapaba con US-006 en el orden de las paradas (ahora el orden está solo aquí).
+- **Técnica:** se quitaron «base de datos», «identificador» y «referencias».
+
+**INVEST**
+
+- **I:** sí. Solo necesita cuentas de gestor, que ya existen.
+- **N:** sí. Los ramales y la convivencia con los horarios de Renfe quedan abiertos.
+- **V:** sí, aunque baja: el gestor refleja una línea o estación antes de que salga en los datos oficiales.
+- **E:** sí. Campos y comprobaciones cerrados.
+- **S:** no del todo. L con 7 criterios; si se mantiene, conviene dividirla (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
+- **T:** sí. Cada criterio es un sí o no (campo vacío, código repetido, borrador no visible).
+
+### US-006 — Modificar y retirar estaciones y conexiones
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-04 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como gestor de la red, quiero cambiar o retirar estaciones y conexiones para mantener la red al día.
+
+**Prioridad:** Could — mismo motivo que US-005.
+
+**Talla:** L — cambios, retiradas, aviso de lo afectado e historial.
+
+**Criterios de aceptación**
+
+1. Un gestor puede cambiar el nombre, la ubicación y las líneas de una estación.
+2. Un gestor puede indicar entre qué dos estaciones se puede hacer un cambio andando y cuántos minutos se tarda.
+3. Un gestor puede retirar una estación o una línea. Lo retirado deja de salir en rutas y en el mapa, pero no se borra.
+4. Antes de retirar algo, la app muestra cuántas líneas, conexiones y rutas guardadas lo usan y pide confirmación.
+5. Cada cambio guarda quién lo hizo, cuándo y el valor anterior. El gestor ve los últimos 50 cambios.
+6. Solo las cuentas de gestor pueden hacer estos cambios; las demás reciben acceso denegado.
+
+**Cuestiones pendientes**
+
+- ¿Se permitirá que un gestor cree una red hipotética además de modificar la existente? (Eso es US-009.)
+- ¿Se podrá volver a una versión anterior de la red, o basta con el historial del criterio 5?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-006.1 a T-006.6.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «relacionar paradas», «representar conexiones», «se comprueba si afecta» (¿y si afecta?), «quedan registrados» (¿dónde?). Ahora: minutos de cambio, confirmación con recuento e historial de 50 cambios.
+- **Solapamiento:** el orden de las paradas de una línea pasa a US-005.
+- **Técnica:** se quitó «base de datos».
+
+**INVEST**
+
+- **I:** sí. Se prueba sobre cualquier estación existente; no necesita que US-005 esté hecha.
+- **N:** sí. La vuelta atrás queda abierta.
+- **V:** sí. Mantener la red al día.
+- **E:** sí, desde que se decide guardar solo un historial y no versiones completas.
+- **S:** no del todo. L con 6 criterios; si se mantiene, conviene dividirla.
+- **T:** sí. Cada criterio es comprobable con un cambio concreto.
+
+---
+
+## EP-05 — Análisis y mejora de la movilidad
+
+> En esta épica lo que más falla es la **E** de INVEST: varias historias no saben de dónde salen sus datos. Las que siguen pendientes llevan como primera tarea una investigación corta (2 horas como máximo). Hay propuestas para sustituir US-007 por US-037 («Ver la puntualidad de cada línea») y para pasar US-009 a `Won't`, pendientes de decisión en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+
+### US-007 — Analizar los viajes más buscados
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como analista de movilidad, quiero saber entre qué estaciones se buscan más viajes y cuánto duran para entender cómo se mueve la gente.
+
+**Prioridad:** Could — no hay datos reales de viajes; se usan las búsquedas de la propia app.
+
+**Talla:** XL — guardar búsquedas sin datos personales, agruparlas y mostrar duraciones por franja.
+
+**Criterios de aceptación**
+
+1. Cada búsqueda de ruta guarda solo estación de origen, estación de destino, fecha y hora. No se guarda quién la hizo.
+2. Solo una cuenta de analista puede ver el análisis; las demás reciben acceso denegado.
+3. El analista elige un periodo y ve los 10 pares origen–destino más buscados, con su número de búsquedas.
+4. Para cada par se muestra la duración media según el horario previsto, en minutos.
+5. Los resultados se pueden ver por franja horaria: 7–9, 11–13, 17–19 y 21–23 h (las mismas que usa US-008).
+6. Se muestra el total de búsquedas del periodo. Si son menos de 30, se avisa: «Muestra pequeña: los resultados pueden no ser representativos».
+7. El texto aclara que las duraciones son del horario previsto, no tiempos reales.
+8. La política de privacidad dice que se guardan búsquedas sin datos personales.
+
+**Cuestiones pendientes**
+
+- ¿Cuánto tiempo se conservan las búsquedas guardadas?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-007.1 a T-007.7.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «fuentes autorizadas», «zonas agregadas», «otros criterios disponibles», «restricciones de privacidad aplicables». Ningún criterio se podía comprobar. Ahora: qué se guarda, 10 pares, 4 franjas y umbral de 30 búsquedas.
+- **Demasiado larga:** XL. Como no está empezada, se propone dividirla en tres (guardar búsquedas; ver los más buscados; duración por franja). Ver [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+- **Alcance:** los viajes «puerta a puerta» con datos reales no están al alcance; las búsquedas de la app sí. Era la idea apuntada en las cuestiones de la versión anterior.
+
+**INVEST**
+
+- **I:** sí. No depende de otras historias.
+- **N:** sí. Franjas y umbrales se pueden negociar.
+- **V:** sí. El analista ve qué trayectos interesan más.
+- **E:** sí, desde que se decide usar las búsquedas de la app como fuente.
+- **S:** no. XL que mezcla tres trabajos separables.
+- **T:** sí. Número de pares, franjas, aviso de muestra pequeña.
+
+### US-008 — Identificar zonas mal comunicadas
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Completada
+
+**Historia de usuario**
+
+Como analista de movilidad, quiero ver qué zonas tienen poco tren o quedan lejos de una estación para estudiar dónde mejorar el servicio.
+
+**Prioridad:** Could — es la base de los análisis, pero no la usa el viajero.
+
+**Talla:** L — cálculo de indicadores por zona y franja, umbrales y pantalla del analista.
+
+**Criterios de aceptación**
+
+1. Solo una cuenta de analista puede usarlo. Indica de 1 a 20 zonas (un punto y un radio de hasta 10 km; 1 km si no lo indica) y, si quiere, un día, unas franjas horarias, una estación de destino y sus propios umbrales.
+2. Para cada zona se calculan las estaciones dentro del radio, las líneas que paran en ellas y los minutos andando hasta la más cercana.
+3. Para cada franja se calculan los trenes por hora y, si se indicó destino, los minutos hasta él.
+4. Una zona sale como mal comunicada si cumple al menos una condición: más de 15 minutos andando a la estación más cercana, menos de 4 trenes por hora, o más de 60 minutos hasta el destino. El resultado dice qué umbral incumple.
+5. Se comparan las zonas en las franjas por defecto (7–9, 11–13, 17–19 y 21–23 h) o en las que elija el analista (hasta 6).
+6. El informe muestra los umbrales y supuestos usados (velocidad andando 4,5 km/h, horario previsto).
+7. El informe dice que el resultado depende de esos umbrales y no es una clasificación oficial.
+8. Todo lo anterior se hace desde la pestaña «Análisis» de la app.
+
+**Cuestiones pendientes**
+
+- ¿Se tendrá en cuenta la población de cada zona?
+- ¿Se representarán los resultados en el mapa?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-008.1 a T-008.7.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** la versión anterior preguntaba «¿qué significa exactamente estar mal comunicada?». La app ya lo responde con umbrales; ahora están en los criterios 4 y 5.
+- **Demasiado larga:** 7 criterios, y los dos últimos hablaban de cómo redactar. Ahora son textos concretos del informe.
+
+**INVEST**
+
+- **I:** sí. No depende de otras historias.
+- **N:** sí. Los umbrales los puede cambiar el analista.
+- **V:** sí. Es la base para proponer mejoras.
+- **E:** sí. Indicadores y umbrales definidos.
+- **S:** sí. L, ya terminada.
+- **T:** sí. Umbrales numéricos (15 min, 4 trenes/h, 60 min).
+
+**Reflexión sobre la estimación:** La talla L (8 puntos) parece ajustada a la baja: `9dba111` añadió 925 líneas de backend y pruebas, incluidas 21 pruebas nuevas, y `819f3f8` incorporó una interfaz compartida con US-030. Las líneas no miden horas y no hay un registro horario suficiente para cuantificar el desvío.
+
+### US-009 — Estudiar una parada nueva
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como analista de movilidad, quiero probar qué pasaría si se añade una parada a una línea para ver si mejora la comunicación de una zona.
+
+**Prioridad:** Could — es la más cara del proyecto y la de menos valor para el viajero (hay propuesta de pasarla a `Won't`).
+
+**Talla:** XL — copia de la red, edición del escenario y comparación.
+
+**Criterios de aceptación**
+
+1. El analista crea un «escenario» con nombre: una copia de la red que no cambia lo que ven los viajeros.
+2. En el escenario añade una parada entre dos estaciones seguidas de una línea, con nombre, ubicación y minutos desde la anterior.
+3. La app repite el análisis de zonas mal comunicadas con la red actual y con el escenario, para las zonas que elija el analista.
+4. Se muestra una tabla con cada zona, sus indicadores antes y después, y si deja de estar mal comunicada.
+5. La pantalla dice «Resultado aproximado: no tiene en cuenta la demanda, los costes ni las obras».
+
+**Cuestiones pendientes**
+
+- ¿Cómo se estimaría la demanda de una parada que no existe? Mientras no haya respuesta, la historia se limita a indicadores de comunicación.
+- ¿Se permitirán también líneas nuevas completas? (Si se añade, la talla supera el límite y hay que dividir.)
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-009.1 a T-009.5.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «cuando el modelo y los datos lo permiten», «se explicitan los supuestos», «zonas que podrían beneficiarse».
+- **Demasiado larga:** XL con 7 criterios. Se limita a **una parada nueva en una línea existente** y reutiliza el cálculo de zonas, que ya está hecho. Propuesta de división en dos (crear escenario; comparar) en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+
+**INVEST**
+
+- **I:** sí. Reutiliza un cálculo que ya existe, sin esperar a ninguna historia pendiente.
+- **N:** sí. El alcance (parada o línea) queda abierto.
+- **V:** sí, para el analista; baja para el viajero.
+- **E:** con dudas. Se puede estimar solo porque se ha limitado a una parada.
+- **S:** no. XL.
+- **T:** sí. Tabla antes/después y texto fijo.
+
+### US-029 — Comparar indicadores entre dos periodos
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como analista de movilidad, quiero comparar dos periodos para ver si el servicio ha mejorado o empeorado.
+
+**Prioridad:** Should — permite ver tendencias con datos que la app ya guarda.
+
+**Talla:** L — elegir periodos e indicador, tabla comparativa y avisos de cobertura.
+
+**Criterios de aceptación**
+
+1. El analista elige dos periodos (inicio y fin de cada uno) y uno de estos indicadores: minutos con incidencia por línea o trenes por hora por zona.
+2. Se muestra una tabla con el valor de cada periodo y la diferencia, en número y en %.
+3. Se muestra cuántos días con datos tiene cada periodo. Si alguno no tiene datos de todo el periodo, se avisa.
+4. Si los horarios oficiales cambiaron entre los dos periodos, se avisa: «Los horarios de Renfe cambiaron entre los dos periodos».
+5. Junto a la comparación aparece el texto «La diferencia no indica por sí sola la causa».
+6. Solo las cuentas de analista pueden usarlo; las demás reciben acceso denegado.
+
+**Cuestiones pendientes**
+
+- ¿Qué mínimo de días con datos se exigirá para permitir la comparación?
+
+**Se apoya en (backlog técnico):** 🔗 US-017 (detectar incidencias), que guarda el historial de incidencias.
+
+**Tareas técnicas:** T-029.1 a T-029.5.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «periodos comparables», «los mismos indicadores», «evidencia suficiente». El antiguo criterio 5 («no atribuye causalidad») no lo hace la app sino quien lee; ahora es un texto fijo.
+- **Independencia:** dependía de US-007 y US-008, que son `Could`; una `Should` no puede colgar de dos `Could`. Ahora usa indicadores que la app ya calcula.
+
+**INVEST**
+
+- **I:** sí. Usa datos que ya guarda la app.
+- **N:** sí. El mínimo de datos queda abierto.
+- **V:** sí. Detecta si una línea va a peor.
+- **E:** sí. Indicadores cerrados (dos).
+- **S:** sí. L; reutilizando los cálculos existentes podría bajar a M.
+- **T:** sí. Tabla, porcentaje y textos fijos.
+
+### US-030 — Ver cómo afectan las incidencias al servicio
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** En revisión
+
+**Historia de usuario**
+
+Como analista de movilidad, quiero ver cuánto tiempo han estado afectadas las líneas por incidencias para saber cuáles salen más perjudicadas.
+
+**Prioridad:** Should — usa el historial de incidencias que ya existe y da un indicador útil.
+
+**Talla:** M — un informe por línea con comparación con el periodo anterior.
+
+**Criterios de aceptación**
+
+1. Solo una cuenta de analista puede usarlo. Elige un periodo (por defecto, los últimos 7 días; como mucho 366) y, si quiere, una línea o unas incidencias de una lista.
+2. Para cada línea se muestran el número de incidencias, los minutos con incidencia (sin contar dos veces las que se solapan), el % del periodo afectado y cuántos viajeros declararon incidencias.
+3. Cada valor se compara con el periodo justo anterior de la misma duración (una semana antes si dura una semana o menos), solo si hay datos de ese periodo. Si no los hay, se dice.
+4. Se listan las líneas y estaciones afectadas y qué parte del periodo tiene datos.
+5. Los resultados observados y los estimados van separados y cada uno con su explicación.
+
+**Cuestiones pendientes**
+
+- ¿Cuántos meses de historial de incidencias se conservan?
+
+**Se apoya en (backlog técnico):** 🔗 US-017 (detectar incidencias).
+
+**Tareas técnicas:** T-030.1 a T-030.6.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «una referencia temporal adecuada», «cuando los datos lo permiten», «la cobertura de los datos». La app ya lo concreta; ahora está en los criterios.
+- **Título:** decía «impacto en la accesibilidad», pero lo que mide es el tiempo con incidencias de cada línea. Se cambia el título.
+- **Independencia:** dependía de US-007, US-008, US-017 y US-029, pero se hizo sin US-007 ni US-029. Ahora solo se apoya en US-017.
+
+**INVEST**
+
+- **I:** sí. Solo necesita el historial de incidencias.
+- **N:** sí. El periodo por defecto se puede negociar.
+- **V:** sí. Saber qué líneas sufren más.
+- **E:** sí. Indicadores cerrados.
+- **S:** sí. M.
+- **T:** sí. Cuatro indicadores y una regla de comparación fija.
+
+---
+
+## EP-07 — Interfaz de movilidad y seguimiento en tiempo real
+
+### US-012 — Ver la red y los trenes en un mapa
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+
+> ⚠️ Esta historia repite criterios de US-023 (1 y 2) y de US-024 (3 a 6). El acta del grupo Taller (27/11) pide resolver el solapamiento. La propuesta de fusionarla está pendiente de decisión en [Mejoras y decisiones pendientes](mejoras_y_decisiones). Mientras no se decida, se mantiene, pero sus puntos no deberían sumarse dos veces.
+
+**Historia de usuario**
+
+Como viajero, quiero ver en un mapa la red y dónde están los trenes para saber si me da tiempo a llegar a la estación.
+
+**Prioridad:** Should — es útil, pero las rutas y llegadas funcionan sin mapa.
+
+**Talla:** XL — mapa de la red, trenes en tiempo real, aviso de datos antiguos y rendimiento.
+
+**Criterios de aceptación**
+
+1. El mapa muestra todas las líneas de Cercanías Madrid con su color oficial y sus estaciones.
+2. Al pulsar una estación se ven su nombre y sus líneas.
+3. Cada tren de Madrid con dato en tiempo real aparece sobre su línea.
+4. Las posiciones se actualizan solas cada 30 segundos como máximo, sin recargar la página.
+5. Si los datos son antiguos, aparece un aviso visible con la hora de la última actualización correcta.
+6. La leyenda indica qué líneas no tienen posiciones en tiempo real.
+7. El mapa se puede usar en menos de 3 segundos desde que se abre la pestaña, en un ordenador del laboratorio, y funciona a 360 px de ancho.
+
+**Cuestiones pendientes**
+
+- ¿Se fusiona con US-023 y US-024?
+
+**Se apoya en (backlog técnico):** 🔗 US-003 (obtener los datos de Renfe).
+
+**Tareas técnicas:** T-012.1 a T-012.7.
+
+**Revisión del 04/12/2026**
+
+- **Solapamiento:** casi todos sus criterios están en US-023 y US-024.
+- **Demasiado larga:** XL.
+- **Bien:** es de las pocas con números (30 s, 2 min, 3 s, 360 px).
+- **Resueltas:** las preguntas de qué trenes se muestran (solo Cercanías Madrid), el detalle del tren y el filtro por línea están en US-024 y US-023.
+
+**INVEST**
+
+- **I:** no. Repite trabajo de US-023 y US-024.
+- **N:** sí.
+- **V:** sí.
+- **E:** sí.
+- **S:** no. XL.
+- **T:** sí. Todos sus criterios tienen cifras.
+
+### US-019 — Pantalla principal organizada
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
+
+**Historia de usuario**
+
+Como viajero, quiero una pantalla de inicio con las funciones bien separadas para saber dónde buscar una ruta, ver una estación o abrir el mapa.
+
+**Prioridad:** Must — sin ella el usuario no encuentra las demás funciones.
+
+**Talla:** M — una cabecera y una fila de pestañas que se adaptan al ancho.
+
+**Criterios de aceptación**
+
+1. Arriba hay siempre una fila de botones visibles, uno por función: «Comparar Rutas», «Llegadas», «Estaciones», «Mapa de líneas», «Incidencias» y «Análisis».
+2. Cada botón tiene icono y texto. Ninguno depende solo del color o solo del icono.
+3. El botón «Buscar Rutas» es el único con fondo rojo relleno en el formulario.
+4. La pestaña abierta se marca distinta a las demás y el lector de pantalla la anuncia como seleccionada.
+5. Si el usuario escribe en un formulario, cambia de pestaña y vuelve, lo escrito sigue ahí.
+6. A 360, 768 y 1280 px se ven todos los botones de arriba y el de la cuenta sin desplazarse a los lados.
+
+**Cuestiones pendientes**
+
+- ¿La pantalla inicial mostrará también las incidencias activas y las estaciones favoritas?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-019.1 a T-019.6.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «claramente organizadas», «comprensibles», «se distingue visualmente», «sin perder innecesariamente», «se adapta». Ahora: nombres de las pestañas, color concreto y tres anchos de prueba.
+- **Resuelta:** la pregunta de barra fija o menú lateral (es una fila de pestañas).
+
+**INVEST**
+
+- **I:** sí. No depende de nada.
+- **N:** sí. El diseño concreto queda abierto.
+- **V:** sí. El viajero sabe dónde está cada función.
+- **E:** sí. Ya terminada.
+- **S:** sí. M (se reestimó desde XL).
+- **T:** sí. Lista de pestañas, color y anchos. El criterio 6 se comprueba en el navegador a los tres anchos.
+
+**Reflexión sobre la estimación:** El commit `7d9ef4b` añade 521 líneas al `index.html`, M (5 puntos) parece adecuada para la estimación.
+
+### US-020 — Buscar estaciones y direcciones
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+
+**Historia de usuario**
+
+Como viajero, quiero buscar una estación o una dirección y que me salgan sugerencias para elegir rápido el sitio que necesito.
+
+**Prioridad:** Must — es la puerta de entrada de rutas, llegadas y mapa.
+
+**Talla:** M — un buscador común con sugerencias; las direcciones necesitan un servicio externo.
+
+**Criterios de aceptación**
+
+1. Se puede buscar escribiendo parte del nombre de una estación, sin importar tildes ni mayúsculas, o parte de una dirección.
+2. A partir de 2 letras aparecen como máximo 8 sugerencias mientras se escribe, en el formulario de rutas y en el mapa. Cuando existan direcciones, cada sugerencia dirá si es «Estación» o «Dirección».
+3. Si hay estaciones con nombres parecidos, cada sugerencia muestra un dato visible que las distingue.
+4. La sugerencia se puede elegir con el ratón, tocándola, o con las flechas y Enter.
+5. Si no hay resultados, un mensaje visible lo dice y se puede corregir sin salir de la pantalla.
+6. Se puede borrar o cambiar lo escrito sin perder el resto del formulario.
+7. El mismo tipo de buscador con sugerencias sirve para origen, destino, llegadas y mapa.
+8. Un error de una letra (por ejemplo, «Atoca») sigue encontrando la estación.
+
+**Cuestiones pendientes**
+
+- ¿Hace falta un botón «✕» para borrar el campo, o basta con poder borrar escribiendo? (Criterio 6.)
+- ¿El dato que distingue estaciones parecidas deben ser sus líneas (por ejemplo, «C3, C4a»)? (Criterio 3.)
+- ¿Se ofrecerá la ubicación actual del dispositivo como sugerencia si el usuario da permiso?
+- ¿Se guardarán búsquedas recientes? Si es así, ¿en la cuenta o en el navegador?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-020.1 a T-020.10.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «ordenadas por relevancia», «información suficiente para distinguirla», «fácilmente». Ahora: 2 letras, 8 sugerencias y ejemplo de errata. Si el dato que distingue estaciones y el botón «✕» se concretan como proponen las cuestiones pendientes, los criterios 3 y 6 serán más estrictos y pueden cambiar el estado.
+- **Técnica:** se quitó la pregunta sobre «distintas fuentes oficiales de Cercanías» (solo hay una).
+- **Decisión pendiente:** buscar **direcciones** necesita un servicio externo de mapas. Hay propuesta de pasarlo a `Won't` en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+
+**INVEST**
+
+- **I:** sí. Funciona con las estaciones ya cargadas.
+- **N:** sí. El servicio de direcciones queda abierto.
+- **V:** sí. Encontrar rápido el sitio.
+- **E:** con dudas en las direcciones (servicio externo sin decidir); el resto, sí.
+- **S:** sí. M, aunque con 8 criterios es justa.
+- **T:** casi. Números (2 letras, 8 sugerencias) y ejemplo de errata; los criterios 3 y 6 se cerrarán del todo al responder las cuestiones pendientes.
+
+### US-021 — Formulario de búsqueda de ruta
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+
+**Historia de usuario**
+
+Como viajero, quiero un formulario sencillo para indicar origen, destino, hora y preferencias antes de buscar la ruta.
+
+**Prioridad:** Must — es la forma de pedir una ruta.
+
+**Talla:** M — campos, avisos junto a cada campo y bloqueo mientras se calcula.
+
+**Criterios de aceptación**
+
+1. Origen y destino tienen títulos e iconos distintos, y un botón los intercambia con un clic.
+2. Hay un selector «Salir a partir de» / «Llegar antes de».
+3. Hay campos de fecha y hora, y el criterio de orden (tiempo, precio o cambios) se cambia sin salir de la pestaña.
+4. Si falta un campo obligatorio, no se envía la búsqueda y aparece un aviso debajo de ese campo (por ejemplo, «Indica la fecha del viaje»).
+5. Mientras se calcula, se muestra que está calculando y los botones «Buscar Rutas» y de criterio quedan desactivados hasta la respuesta.
+6. Los resultados salen en la misma pestaña y el formulario conserva lo escrito.
+7. Si la búsqueda no da rutas o falla, el formulario conserva lo escrito y se muestra el motivo con un botón para reintentar o cambiar la búsqueda.
+
+**Cuestiones pendientes**
+
+- ¿Se permitirá elegir el origen y el destino directamente sobre el mapa? (Ver US-001, criterio 2.)
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-021.1 a T-021.8.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «formulario claro», «diferencia visualmente», «evita enviar accidentalmente», «preferencias disponibles». Ahora: botón de intercambio, tres criterios de orden y botones desactivados.
+- **Solapamiento:** con US-011 (hora) y US-032 (errores). Aquí quedan solo los campos y su comportamiento; la búsqueda por hora es de US-011 y los textos de error, de US-032.
+- **Resuelta:** la pregunta de qué preferencias mostrar (tiempo, precio o cambios) y si se conservan los criterios (sí, criterio 6).
+
+**INVEST**
+
+- **I:** sí. Se prueba con el formulario solo; ya no cita otras historias.
+- **N:** sí. El diseño queda abierto.
+- **V:** sí. El viajero pide la ruta en un solo sitio.
+- **E:** sí.
+- **S:** sí. M.
+- **T:** sí. Cada criterio es un comportamiento visible.
+
+### US-022 — Ver los resultados de una ruta de forma comprensible
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+
+**Historia de usuario**
+
+Como viajero, quiero ver la ruta ordenada y fácil de leer para entender los tramos, las horas y los cambios.
+
+**Prioridad:** Must — sin una lectura clara la ruta no sirve.
+
+**Talla:** M — tarjetas de ruta con tramos, etiquetas y motivo cuando no hay ruta.
+
+**Criterios de aceptación**
+
+1. Arriba se ven el origen, el destino, la hora pedida («Salir desde» o «Llegar antes del») y el número de rutas. Cada ruta muestra hora de salida, hora de llegada y duración en minutos.
+2. Cada ruta muestra sus tramos en orden: línea, sentido del tren, estación de subida y de bajada, paradas intermedias y tramos andando. Entre tramos se indica dónde se cambia y cuántos minutos se espera.
+3. Cada línea se muestra con su nombre escrito (C3, C4…), no solo con su color, y los tramos andando tienen un icono distinto.
+4. Cada ruta muestra duración, precio y número de cambios en el mismo sitio.
+5. Cada ruta y cada tramo llevan su etiqueta de origen del dato y, si es «Tiempo real», la hora del último dato.
+6. El detalle de cada tramo se abre dentro de la tarjeta de su ruta, sin salir de la lista.
+7. Si no hay ruta, el mensaje dice cuál de estos motivos es (misma estación, ninguna combinación de trenes las une, los horarios no cubren esa fecha, las líneas no circulan ese día o no hay trenes a esa hora) y ofrece botones para cambiar hora, fecha o estaciones.
+
+**Cuestiones pendientes**
+
+- ¿Se podrá centrar cada tramo en el mapa desde su detalle?
+
+**Se apoya en (backlog técnico):** 🔗 US-010.
+
+**Tareas técnicas:** T-022.1 a T-022.7.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «fácil de leer», «diferencias principales», «sin perder la visión general», «el motivo conocido». Ahora hay una lista cerrada de datos por tramo y cinco motivos cerrados.
+- **Solapamiento:** el antiguo criterio 4 repetía US-002 (diferencias entre alternativas); ahora solo pide que duración, precio y cambios estén juntos.
+- **Resuelta:** la pregunta de lista o línea temporal (tarjetas con tramos desplegables).
+
+**INVEST**
+
+- **I:** sí. Se prueba con cualquier búsqueda; ya no cita otras historias.
+- **N:** sí. El diseño de la tarjeta queda abierto.
+- **V:** sí.
+- **E:** sí.
+- **S:** sí. M, 7 criterios.
+- **T:** sí. Datos de cada tramo y lista cerrada de motivos.
+
+### US-023 — Explorar la red en un mapa interactivo
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+
+**Historia de usuario**
+
+Como viajero, quiero moverme por un mapa de la red para encontrar estaciones, líneas y cambios antes de elegir mi ruta.
+
+**Prioridad:** Should — ayuda a orientarse, pero se puede buscar una ruta sin mapa.
+
+**Talla:** L — mapa con leyenda, controles, ficha de estación, buscador, filtros y marcas de incidencias.
+
+**Criterios de aceptación**
+
+1. El mapa muestra todas las líneas y estaciones de Cercanías Madrid y una leyenda con el nombre y el color de cada línea.
+2. Hay botones «+», «−» y «ver todo», y se puede acercar con la rueda o con dos dedos y mover arrastrando.
+3. Al pulsar una estación se ven su nombre, sus líneas y un botón a sus próximas llegadas.
+4. Un buscador en el mapa centra y selecciona la estación elegida.
+5. Se puede mostrar u ocultar cada línea por separado.
+6. Las estaciones de una línea con incidencia activa llevan en el mapa un símbolo de aviso, y su ficha, el texto «Incidencia».
+7. Con toda la red a la vista, el mapa aparece en menos de 3 segundos y cada acercamiento o desplazamiento responde en menos de 1 segundo, en un ordenador del laboratorio.
+
+**Cuestiones pendientes**
+
+- ¿Qué líneas estarán visibles por defecto al abrir el mapa?
+
+**Se apoya en (backlog técnico):** 🔗 US-003 y 🔗 US-017.
+
+**Tareas técnicas:** T-023.1 a T-023.8.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «controles visibles y gestos habituales», «de forma comprensible», «rendimiento y legibilidad razonables» (el antiguo criterio 7 era el peor caso de «se puede cumplir a medias»). Ahora: botones concretos, símbolo y texto, y tiempos en segundos.
+- **Técnica / otros transportes:** «cada operador o tipo de servicio» pasa a «cada línea», y «capas» pasa a «mostrar u ocultar cada línea».
+- **Resueltas:** las preguntas de mapa geográfico o esquema y de qué biblioteca usar (ya decidido en el código).
+
+**INVEST**
+
+- **I:** sí. Se prueba con el mapa solo; ya no cita otras historias.
+- **N:** sí. Las líneas visibles por defecto quedan abiertas.
+- **V:** sí.
+- **E:** sí.
+- **S:** sí. L, casi terminada.
+- **T:** sí. Botones, textos y tiempos medibles.
+
+### US-024 — Ver los trenes en tiempo real en el mapa
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+
+**Historia de usuario**
+
+Como viajero, quiero ver en el mapa dónde están ahora los trenes para decidir cuándo ir a la estación.
+
+**Prioridad:** Should — útil, pero no imprescindible para planificar.
+
+**Talla:** L — posiciones, refresco, destino del tren, aviso de datos antiguos y leyenda.
+
+**Criterios de aceptación**
+
+1. Solo aparecen trenes de Cercanías Madrid, sobre la línea que recorren y con un símbolo distinto al de las estaciones.
+2. Cada tren muestra su línea y su estación de destino.
+3. Las posiciones se actualizan solas cada 30 segundos como máximo y se muestra la hora de la última actualización.
+4. Si los datos son antiguos, los trenes se ven atenuados y aparece «Datos sin actualizar desde las HH:MM».
+5. Al pulsar un tren se ven su línea, su próxima parada y su retraso en minutos.
+6. Hay un botón para mostrar u ocultar los trenes.
+7. La leyenda indica qué líneas no tienen posiciones en tiempo real.
+
+**Cuestiones pendientes**
+
+- ¿Se animará el movimiento de los trenes o se cambiará su posición de golpe?
+- ¿Qué debe ocurrir si se pierde la conexión mientras se mira el mapa? (Hoy cubre el caso el criterio 4.)
+
+**Se apoya en (backlog técnico):** 🔗 US-003.
+
+**Tareas técnicas:** T-024.1 a T-024.8.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «cuando esté disponible», «evita presentar la posición como actual», «información disponible». Ahora: qué se ve en cada caso y el texto exacto del aviso.
+- **Solapamiento:** con US-012 (ver el aviso de esa historia).
+- **Independencia:** dependía de US-017 (incidencias), que no tiene relación con estos criterios. Se quita.
+
+**INVEST**
+
+- **I:** sí. Solo necesita los datos en tiempo real de Renfe (backlog técnico).
+- **N:** sí. La animación queda abierta.
+- **V:** sí.
+- **E:** sí.
+- **S:** sí. L con 7 criterios.
+- **T:** sí. 30 segundos, 2 minutos y texto fijo.
+
+### US-025 — Ver el detalle de una estación
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+
+**Historia de usuario**
+
+Como viajero, quiero abrir una estación desde el buscador o el mapa y ver en un solo sitio sus líneas, sus próximos trenes y sus incidencias.
+
+**Prioridad:** Should — reúne en un sitio lo que está repartido en varias pestañas.
+
+**Talla:** M — una vista de detalle que reutiliza las llegadas y las incidencias.
+
+**Criterios de aceptación**
+
+1. El detalle muestra el nombre de la estación, su ubicación y sus líneas.
+2. Las próximas llegadas aparecen agrupadas por línea y se pueden filtrar por línea.
+3. Cada llegada lleva su etiqueta de origen del dato.
+4. Se muestra «Consultado a las HH:MM» y un botón «Actualizar» que vuelve a pedir las llegadas (se bloquea unos segundos entre pulsaciones).
+5. Si hay incidencias activas en sus líneas, salen en un recuadro aparte, separado de las llegadas.
+6. Desde el detalle hay botones «Ver en el mapa», «Ruta desde aquí», «Ruta hasta aquí» y «Guardar favorita».
+7. Si no hay llegadas, se explica el motivo con los mismos cuatro mensajes de las próximas llegadas (US-004, criterio 7) y se dice si es por falta de servicio o de datos. Un fallo del servidor sale aparte, con «Reintentar».
+
+**Cuestiones pendientes**
+
+- ¿Se mostrará la accesibilidad de la estación (dato de US-028)?
+
+**Se apoya en (backlog técnico):** 🔗 US-003 y 🔗 US-017.
+
+**Tareas técnicas:** T-025.1 a T-025.7.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «cuando la información lo permita», «cuando sea posible», «claramente diferenciadas», «si corresponde». Ahora: recuadro aparte, botón «Actualizar» y cuatro botones con nombre.
+- **Resuelta:** la pregunta del límite de la actualización manual (se bloquea unos segundos).
+
+**INVEST**
+
+- **I:** sí. Se prueba con una estación cualquiera; ya no cita otras historias como dependencia.
+- **N:** sí.
+- **V:** sí. Todo lo de una estación en un sitio.
+- **E:** sí.
+- **S:** sí. M.
+- **T:** sí. Botones y textos concretos.
+
+### US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+
+**Historia de usuario**
+
+Como usuario, quiero usar las funciones principales desde cualquier dispositivo y con ayudas de accesibilidad para consultar la red sin barreras.
+
+**Prioridad:** Must — la app tiene que poder usarla cualquier persona, también desde el móvil.
+
+**Talla:** L — revisión de todas las pestañas con teclado, lector de pantalla, contraste y conexión lenta.
+
+**Criterios de aceptación**
+
+1. A 360, 768 y 1280 px, ninguna pestaña obliga a desplazarse a los lados.
+2. Todo lo que se puede pulsar se usa solo con teclado (Tab, Shift+Tab, Enter, Esc), en el orden de la pantalla.
+3. Todos los campos, botones y mensajes tienen un nombre que el lector de pantalla lee.
+4. Hay una revisión con la norma de accesibilidad web WCAG 2.1, nivel AA (contraste de texto de al menos 4,5:1 y elemento seleccionado con el teclado siempre visible), publicada en la wiki y sin fallos graves pendientes.
+5. Líneas, incidencias, errores y avisos llevan texto además de color.
+6. La pestaña «Estaciones» permite consultar como lista lo que muestra el mapa.
+7. Con la conexión limitada a «3G lenta» en el navegador, la búsqueda de rutas responde en menos de 10 segundos.
+
+**Cuestiones pendientes**
+
+- ¿Qué navegadores se considerarán compatibles en la primera versión?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-026.1 a T-026.9.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** casi todos los criterios («no justificado», «cuando sea aplicable», «permiten distinguir», «conexión lenta»). Ahora: tres anchos, teclas concretas, nivel AA con contraste 4,5:1 y 10 segundos con «3G lenta».
+- **Resuelta:** la pregunta del nivel de la norma (nivel AA) y la de la alternativa al mapa (pestaña «Estaciones»).
+- **Demasiado amplia:** toca todas las pantallas. Se mantiene como historia y no como parte de la Definición de Hecho, para no cambiar el recuento.
+
+**INVEST**
+
+- **I:** sí. Es una cualidad de toda la web; se prueba sobre las pestañas que existan.
+- **N:** sí. La herramienta de revisión queda abierta.
+- **V:** sí. Usuarios con discapacidad o desde el móvil.
+- **E:** sí, desde que se fija el nivel AA.
+- **S:** justa. L que recorre todas las pestañas.
+- **T:** sí. Anchos, teclas, contraste y segundos.
+
+### US-031 — Ver avisos de incidencias dentro de la app
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
+
+**Historia de usuario**
+
+Como viajero, quiero ver en la app las incidencias de mis líneas para decidir si busco otra ruta.
+
+**Prioridad:** Should — avisa a tiempo de problemas que cambian la ruta.
+
+**Talla:** L — lista de incidencias filtrada por usuario, detalle, activas y finalizadas.
+
+**Criterios de aceptación**
+
+1. Con la sesión iniciada y alguna línea marcada como frecuente, se muestran las incidencias activas de esas líneas. Sin sesión, las de todas las líneas.
+2. Cada aviso muestra la línea, la descripción, la hora de inicio y la de última actualización.
+3. Al pulsar un aviso se ve su descripción completa, y un botón «Volver» devuelve a donde estaba el usuario (por ejemplo, los resultados de la ruta).
+4. Las incidencias terminadas hace poco aparecen aparte, con el texto «Finalizada».
+5. Si no hay incidencias, se dice «No hay incidencias activas». Si no se han podido consultar, se dice «No se pudieron consultar las incidencias».
+
+**Cuestiones pendientes**
+
+- ¿Cómo se ordenarán las incidencias que afectan a varias líneas?
+
+**Se apoya en (backlog técnico):** 🔗 US-017 (detectar incidencias).
+
+**Tareas técnicas:** T-031.1 a T-031.5.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «relevantes», «más detalles», «claramente». Ahora: qué incidencias se ven con y sin sesión, botón «Volver» y textos fijos.
+- **Resuelta:** la pregunta de si se muestran avisos a usuarios sin cuenta (sí, de todas las líneas).
+- **Independencia:** las líneas frecuentes se escriben como condición inicial («con alguna línea marcada como frecuente»), no como dependencia.
+
+**INVEST**
+
+- **I:** sí. La condición inicial se prepara en la prueba.
+- **N:** sí.
+- **V:** sí. Decidir si buscar otra ruta.
+- **E:** sí.
+- **S:** sí. L, 5 criterios.
+- **T:** sí. Textos fijos y comportamientos visibles.
+
+**Reflexión sobre la estimación:** L (8 puntos) parece razonable, aunque ajustada, para integrar y presentar incidencias con sus estados. Los commits `ce9ca22`, `48336ac`, `6bdf0e1`, `1cdec49` y `051b479` suman 868 altas y 23 bajas en código, interfaz y pruebas; no hay horas registradas y las LOC no permiten medir por sí solas el esfuerzo.
+
+### US-032 — Entender los errores, los resultados vacíos y los datos antiguos
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
+
+**Historia de usuario**
+
+Como viajero, quiero entender qué pasa cuando una búsqueda no da resultados, falla o usa datos antiguos para saber qué hacer.
+
+**Prioridad:** Must — sin estos mensajes el usuario no sabe si la app falla o si no hay trenes.
+
+**Talla:** L — mensajes comunes para todas las pestañas y avisos de datos antiguos.
+
+**Criterios de aceptación**
+
+1. Si falla una búsqueda de rutas o de llegadas, un mensaje visible dice qué ha pasado y hay un botón «Reintentar».
+2. Tras un error, los campos rellenados conservan su contenido.
+3. «No hay resultados» (fondo amarillo) y «fallo del servidor o sin conexión» (fondo rojo, con «Reintentar») son mensajes distintos.
+4. Si los horarios están a punto de caducar, sale arriba un aviso amarillo; si han caducado, uno rojo. Los datos en tiempo real muestran la hora de su última actualización.
+5. El lector de pantalla anuncia los mensajes y sus botones se usan con teclado.
+
+**Cuestiones pendientes**
+
+- ¿Qué errores se podrán reintentar automáticamente, sin pulsar el botón?
+- ¿Debe el indicador de tiempo real cambiar de color cuando el dato es antiguo (más de 2 minutos)?
+
+**Se apoya en (backlog técnico):** 🔗 US-003.
+
+**Tareas técnicas:** T-032.1 a T-032.7.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «mensaje comprensible», «cuando sea seguro hacerlo», «se evita presentarlos como actuales». Ahora: botón «Reintentar», colores y avisos concretos.
+- **Solapamiento:** con los criterios de error de US-004, US-021, US-022 y US-025. Propuesta: esta historia define los mensajes y las demás los usan.
+- **Aviso:** el criterio 4 se ha concretado en lo que hace la app (aviso amarillo o rojo e indicador de última actualización), sin exigir que se bloqueen las rutas. Hacerlo más estricto cambiaría su estado.
+
+**INVEST**
+
+- **I:** sí. Se prueba en las pestañas Rutas y Llegadas sin depender de otras historias.
+- **N:** sí. El reintento automático queda abierto.
+- **V:** sí. El viajero sabe qué hacer cuando algo falla.
+- **E:** sí.
+- **S:** justa. L que cruza varias pestañas.
+- **T:** sí. Botón, colores y textos concretos.
+
+---
+
+## EP-08 — Cuentas, personalización y alertas
+
+### US-013 — Crear una cuenta e iniciar sesión
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
+
+**Historia de usuario**
+
+Como viajero, quiero crear una cuenta y entrar con ella para conservar mis estaciones favoritas, mis rutas, mis líneas frecuentes y mi título de transporte.
+
+**Prioridad:** Should — la consulta de rutas y llegadas es pública; la cuenta solo hace falta para guardar cosas.
+
+**Talla:** XL — registro, entrada y salida, tipos de cuenta, privacidad y borrado de la cuenta.
+
+**Criterios de aceptación**
+
+1. El usuario se registra con nombre (máximo 100 caracteres), un email válido que no esté ya registrado y una contraseña de 8 caracteres o más.
+2. La contraseña se guarda cifrada de forma que no se pueda volver a leer. Nunca se guarda tal cual.
+3. Si el email o la contraseña no son correctos, el mensaje es siempre el mismo y no dice cuál falla.
+4. Al cerrar la sesión, deja de valer. Además caduca sola a las 8 horas.
+5. Cada cuenta es de un tipo (viajero, gestor o analista). Solo las de analista pueden usar la pestaña «Análisis», y solo las de gestor pueden cerrar incidencias declaradas por viajeros. El resto recibe acceso denegado.
+6. El registro público solo crea cuentas de viajero.
+7. Para registrarse hay que marcar la casilla de la política de privacidad, que dice qué datos se guardan y para qué.
+8. El usuario puede borrar su cuenta, y con ella se borran todos sus datos guardados (favoritas, rutas, líneas frecuentes y título).
+
+**Cuestiones pendientes**
+
+- ¿Cómo se darán de alta los gestores y los analistas? (Propuesta US-035 en [Mejoras y decisiones pendientes](mejoras_y_decisiones).)
+- ¿Se ofrecerá recuperación de contraseña?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-013.1 a T-013.9.
+
+**Revisión del 04/12/2026**
+
+- **Técnica:** «algoritmo de hash seguro», «sesión invalidada» y «roles» se cambian por palabras normales.
+- **Ambigua:** el antiguo criterio 5 hablaba de «funciones de EP-04 y EP-05», que no existían y no se podían probar. Ahora nombra las funciones que existen.
+- **Demasiado larga:** XL con 8 criterios. Ya está terminada; no se divide.
+- **Resueltas:** qué se puede usar sin cuenta (rutas y llegadas son públicas) y qué pasa con las búsquedas de US-007 (se guardan sin datos del usuario).
+
+**INVEST**
+
+- **I:** sí. No depende de nada.
+- **N:** sí. No dice qué método de cifrado usar.
+- **V:** sí. Conservar lo guardado entre sesiones.
+- **E:** sí. Ya terminada.
+- **S:** no del todo. XL dentro del límite; se podría haber dividido en registro, tipos de cuenta y borrado.
+- **T:** sí. Cada criterio es un sí o no. Conviene probar que el borrado elimina también las líneas frecuentes y el título, que se añadieron después.
+
+**Reflexión sobre la estimación:** XL (13 puntos) parece defendible por el alcance de registro, autenticación, roles, sesiones y borrado seguro. `c96bad8` (701 altas) y `f986468` (+364/−29) mezclan cambios de US-013 con preferencias de US-014/015, así que las líneas no se pueden atribuir de forma exacta; tampoco hay horas registradas.
+
+### US-014 — Guardar estaciones favoritas
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
+
+**Historia de usuario**
+
+Como viajero, quiero marcar estaciones como favoritas para ver rápido sus próximos trenes.
+
+**Prioridad:** Could — ahorra tiempo, pero las llegadas se pueden consultar sin favoritas.
+
+**Talla:** S — marcar, listar, abrir y quitar.
+
+**Criterios de aceptación**
+
+1. Con la sesión iniciada, el usuario marca una estación como favorita con la estrella desde el detalle de la estación, el directorio de estaciones o el mapa.
+2. Las favoritas aparecen en «Mi cuenta» (botón de usuario arriba a la derecha).
+3. Al pulsar una favorita se abre la lista de próximas llegadas de esa estación.
+4. El usuario puede quitar una favorita y desaparece de «Mi cuenta».
+5. Sin sesión, al pulsar la estrella se abre la ventana de inicio de sesión con un aviso que invita a entrar.
+6. Las favoritas se conservan al cerrar la sesión y volver a entrar.
+
+**Cuestiones pendientes**
+
+- ¿Habrá un número máximo de favoritas?
+- ¿Se podrá guardar una línea o un sentido concreto dentro de una estación favorita?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-014.1 a T-014.6.
+
+**Revisión del 04/12/2026**
+
+- **Bien escrita.** Solo «panel personal» no decía dónde está (ahora «Mi cuenta») y el criterio 3 citaba otra historia (ahora describe lo que ve el usuario).
+- **Nuevo criterio 6:** ya se cumple, porque las favoritas se guardan en el servidor.
+
+**INVEST**
+
+- **I:** sí. «Con la sesión iniciada» es una condición inicial, no una dependencia.
+- **N:** sí. El máximo de favoritas queda abierto.
+- **V:** sí. Consultar rápido las estaciones de siempre.
+- **E:** sí.
+- **S:** sí. S.
+- **T:** sí. Todos son sí o no. Es el modelo a seguir.
+
+**Reflexión sobre la estimación:** S (3 puntos) parece corta para el recorrido completo de marcar, consultar y quitar favoritas desde la ficha o el mapa: `affed6c` modifica el frontend (+781/−231 líneas) y `c96bad8` concentra 701 altas de backend compartidas con US-013/015. Como esos cambios no se aíslan por HU y no hay horas registradas, S solo parece razonable si se estimó un alcance más limitado.
+
+### US-015 — Guardar rutas habituales
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
+
+**Historia de usuario**
+
+Como viajero, quiero guardar las rutas que hago a menudo para no escribirlas cada vez.
+
+**Prioridad:** Could — ahorra tiempo, pero no es necesaria para buscar rutas.
+
+**Talla:** S — guardar, listar, volver a buscar, renombrar y borrar.
+
+**Criterios de aceptación**
+
+1. Con la sesión iniciada, el usuario guarda la ruta que acaba de buscar con un nombre de 1 a 100 caracteres (por ejemplo, «Casa - Universidad»).
+2. Se guardan origen, destino y criterio de orden (tiempo, precio o cambios), no el resultado.
+3. Al pulsar una ruta guardada, se vuelve a buscar con los horarios actuales.
+4. Se puede cambiar el nombre y borrarla.
+5. Sin sesión, al intentar guardar se invita a entrar.
+
+**Cuestiones pendientes**
+
+- ¿Se podrá asociar una hora habitual de viaje a una ruta guardada?
+- ¿Se usarán las rutas guardadas para sugerir líneas frecuentes?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-015.1 a T-015.5.
+
+**Revisión del 04/12/2026**
+
+- **Bien escrita.** Le faltaba decir qué pasa sin sesión (criterio 5) y el límite del nombre (1 a 100 caracteres).
+
+**INVEST**
+
+- **I:** sí. «Con la sesión iniciada» es condición inicial.
+- **N:** sí.
+- **V:** sí. No escribir la ruta cada vez.
+- **E:** sí.
+- **S:** sí. S.
+- **T:** sí. Todos son sí o no.
+
+**Reflexión sobre la estimación:** S (3 puntos) parece optimista para guardar, seleccionar y recalcular una ruta, además de renombrarla y eliminarla. `affed6c` (+781/−231 líneas de frontend) y `c96bad8` (701 altas de backend) agrupan US-015 con autenticación y favoritos, por lo que las LOC no se aíslan por historia; no hay horas registradas para confirmar el esfuerzo.
+
+### US-027 — Indicar mi tarjeta y mi título de transporte
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** En revisión
+
+**Propuesta por:** Gonzalo.
+
+**Historia de usuario**
+
+Como viajero, quiero guardar qué tarjeta y qué título de transporte uso para que la app me avise si una ruta no está cubierta por él.
+
+**Prioridad:** Should — evita viajar fuera de la zona del abono y pagar una multa.
+
+**Talla:** L — guardar el título, comparar cada ruta con él, avisos y precio con el título.
+
+**Criterios de aceptación**
+
+1. Con la sesión iniciada, el usuario guarda, cambia o borra su tarjeta y su título en «Mi cuenta».
+2. La tarjeta se elige de una lista («Tarjeta Transporte Público», «+Renfe & Tú personalizada», «+Renfe & Tú no personalizada», «Tarjeta Multi») y el título de otra («Abono Transportes», «Bonotren (10 viajes)», «Billete Ida y Regreso», «Billete Sencillo»).
+3. Para el abono se indica la zona máxima que cubre (0, A, B1, B2, B3, C1 o C2). Para el Bonotren y la ida y vuelta, las estaciones de origen y destino. Para cualquiera, la fecha de caducidad (opcional).
+4. Al buscar una ruta, la app la compara con el título guardado: con un abono, compara zonas; con Bonotren o ida y vuelta, compara origen y destino.
+5. Si la ruta no está cubierta, se muestra un aviso rojo que dice hasta qué zona llega el viaje (o para qué trayecto vale el título) y qué tramo queda fuera.
+6. El precio de cada ruta se calcula según el título elegido (por ejemplo, el precio por viaje del Bonotren, o 0 € si el abono lo cubre).
+7. El usuario ve en «Mi cuenta» el título guardado y puede desactivar estos avisos.
+8. Si el título ha caducado, si el abono no tiene zona o si no hay datos de precio suficientes, la ruta lo dice y nunca aparece como cubierta. Con Bonotren o ida y vuelta sin trayecto guardado, la ruta dice «No se puede comprobar tu título».
+
+**Cuestiones pendientes**
+
+- ¿El aviso se enviará también por email?
+- ¿Se permitirá guardar varios títulos para elegir uno distinto en cada consulta?
+- Con Bonotren o ida y vuelta, ¿es obligatorio guardar el trayecto? Si el formulario lo exige, la última parte del criterio 8 no hace falta.
+
+**Se apoya en (backlog técnico):** 🔗 US-010.
+
+**Tareas técnicas:** T-027.1 a T-027.10.
+
+**Revisión del 04/12/2026**
+
+- **Demasiado larga:** 8 criterios que mezclan guardar el título, comprobar zonas o trayectos, calcular precios y desactivar avisos. Ya está empezada y no se divide.
+- **Ambigua:** «cuando corresponda», «cuando sea necesario», «aviso claro», «información tarifaria suficiente». Ahora: listas cerradas de tarjetas, títulos y zonas, aviso rojo y textos.
+- **Técnica:** «modalidad de la tarjeta soporte» se cambia por la lista de tarjetas.
+- **Solapamiento:** el criterio 6 (precio con el título) se apoya en la misma tabla de precios que US-034.
+- **Resueltas:** solo se comprueba Cercanías Madrid; los títulos admitidos son los de la lista del criterio 2.
+
+**INVEST**
+
+- **I:** sí. «Con la sesión iniciada» es condición inicial; ya no cita otras historias.
+- **N:** sí. Varios títulos y avisos por email quedan abiertos.
+- **V:** sí. Evitar viajar fuera de la zona del abono.
+- **E:** sí, desde que se limita a Cercanías Madrid y a la lista de títulos.
+- **S:** justa. L con 8 criterios; en la práctica roza XL.
+- **T:** sí. Listas cerradas y avisos concretos.
+
+### US-016 — Elegir mis líneas frecuentes
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los avisos que me afectan.
+
+**Prioridad:** Could — mejora los avisos, pero la app funciona sin ella.
+
+**Talla:** M — guardar líneas, consentimiento y panel en «Mi cuenta».
+
+**Criterios de aceptación**
+
+1. Con la sesión iniciada, el usuario marca en «Mi cuenta» una o varias líneas de Cercanías Madrid como frecuentes.
+2. Para activar los avisos por email hay que marcar una casilla de consentimiento (desmarcada al principio) y tener al menos una línea. Sin consentimiento no se envía nunca un email.
+3. El usuario puede cambiar sus líneas o desactivar los avisos cuando quiera, y el cambio vale desde ese momento.
+4. «Mi cuenta» muestra sus líneas frecuentes y si los avisos están activados o desactivados.
+
+**Cuestiones pendientes**
+
+- ¿Las líneas frecuentes se sugerirán a partir de las rutas guardadas?
+- ¿Se podrán limitar los avisos a franjas horarias (por ejemplo, solo días laborables de 7:00 a 9:00)?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-016.1 a T-016.5.
+
+**Revisión del 04/12/2026**
+
+- **Bien acotada.** Solo «en cualquier momento» y «si los avisos están activos» se han concretado (el cambio vale desde ese momento; «activados» o «desactivados»).
+
+**INVEST**
+
+- **I:** sí. «Con la sesión iniciada» es condición inicial.
+- **N:** sí. Sugerir líneas queda abierto.
+- **V:** sí. Ver solo los avisos que afectan al viajero.
+- **E:** sí.
+- **S:** sí. M.
+- **T:** sí. Todos son sí o no.
+
+### US-018 — Recibir un email cuando hay una incidencia en mis líneas
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga una incidencia para buscar otra ruta a tiempo.
+
+**Prioridad:** Could — los avisos ya se ven dentro de la app (US-031); el email es un extra.
+
+**Talla:** M — envío de correo, plantilla, enlace de baja y reintentos.
+
+**Criterios de aceptación**
+
+1. Dado un usuario con una línea frecuente y los avisos activados, cuando empieza una incidencia en esa línea se le envía un email en menos de 10 minutos.
+2. El asunto es «Incidencia en la línea X» y el texto incluye el origen («Aviso de Renfe» o «Detectada por la app»), la descripción y la hora de inicio.
+3. Cada usuario recibe como mucho un email por incidencia.
+4. Cada email tiene un enlace «Dejar de recibir estos avisos» que los desactiva sin iniciar sesión.
+5. Si un envío falla, se reintenta hasta 3 veces y cada fallo queda anotado con su hora.
+
+**Requisitos y definiciones**
+
+- Los criterios 1, 3 y 5 se comprueban en pruebas automáticas con un reloj y un servidor de correo simulados, sin enviar emails reales.
+
+**Cuestiones pendientes**
+
+- ¿Qué servicio de envío de emails se usará y qué límite tiene su plan gratuito?
+- ¿Se avisará también cuando la incidencia termine?
+- ¿Se agruparán en un solo email varias incidencias a la vez?
+
+**Se apoya en (backlog técnico):** 🔗 US-017 (detectar incidencias).
+
+**Tareas técnicas:** T-018.1 a T-018.8.
+
+**Revisión del 04/12/2026**
+
+- **De las mejor escritas** (10 minutos, 3 reintentos). Solo «tipo de incidencia» no decía qué tipos hay; ahora dice el origen con dos textos cerrados.
+- **Independencia:** dependía de US-016 y US-017. Ahora la suscripción es una condición inicial («dado un usuario con una línea frecuente…») que se prepara en la prueba, y US-017 es backlog técnico.
+
+**INVEST**
+
+- **I:** sí. La condición inicial se prepara a mano en la prueba.
+- **N:** sí. El servicio de correo queda abierto.
+- **V:** sí. Buscar alternativa a tiempo.
+- **E:** con dudas: falta decidir el servicio de correo.
+- **S:** sí. M.
+- **T:** sí. 10 minutos, un email por incidencia, 3 reintentos.
 
 ---
 
@@ -902,3 +1540,4 @@ Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta propues
 | 1.1 | 2026-11-03 | Añadida US-027 para registrar la tarjeta o el título de transporte y comprobar la validez zonal de las rutas |
 | 1.2 | 2026-11-05 | Revisados los actores; reclasificadas las historias técnicas como elementos del Product Backlog; unificadas EP-05 y EP-06; ampliado el alcance de EP-08 para incluir la personalización de la cuenta |
 | 1.3 | 2026-11-05 | Fusionadas EP-01 con EP-03, EP-07 con EP-10 y EP-08 con EP-09; retirada EP-02 de esta copia; añadidas historias de accesibilidad de rutas, análisis temporal e impacto de incidencias, avisos dentro de la aplicación y estados de error y actualización |
+| 1.4 | 2026-12-04 | Se registran cambios anteriores que no estaban en esta tabla: US-034 (precio del billete), escala de tallas con horas y reflexiones sobre la estimación. Revisión de todas las historias: criterios sin ambigüedad (se responden con sí o no), sin palabras técnicas en el texto de la historia, razón de la prioridad y de la talla, crítica (ambigüedad y longitud) y justificación INVEST de cada una. Épicas con definición formal. Definiciones comunes. «Dependencias» sustituidas por «Épica» y «Se apoya en (backlog técnico)». US-019 a US-026, US-031 y US-032 colocadas en EP-07, y US-034 en EP-01. Estado de cada historia tomado del Kanban. Correcciones de texto que no cambian el estado: US-011 «hasta 5 opciones» y US-002 ordenar por precio. Títulos de US-001, US-007, US-009, US-012, US-019, US-020, US-022, US-023, US-024, US-025, US-026, US-029, US-030, US-031, US-032, US-013, US-015, US-027, US-016 y US-018 simplificados. Las propuestas de cambio de alcance están en [Mejoras y decisiones pendientes](mejoras_y_decisiones) |
