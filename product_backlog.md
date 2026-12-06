@@ -76,10 +76,10 @@ Cuando dos historias necesitan el mismo trabajo, la tarea aparece en las dos con
 | 28 | US-008 | Identificar zonas mal comunicadas | 👤 Historia | Could | L | Completada | — |
 | 29 | US-014 | Guardar estaciones favoritas | 👤 Historia | Could | S | Completada | — |
 | 30 | US-015 | Guardar rutas habituales | 👤 Historia | Could | S | Completada | — |
-| 31 | US-005 | Añadir líneas y estaciones | 👤 Historia | Could | L | Pendiente | — (sustitución propuesta por US-036) |
-| 32 | US-006 | Modificar y retirar estaciones y conexiones | 👤 Historia | Could | L | Pendiente | — (sustitución propuesta por US-036) |
-| 33 | US-007 | Analizar los viajes más buscados | 👤 Historia | Could | XL | Pendiente | — (sustitución propuesta por US-037) |
-| 34 | US-009 | Estudiar una parada nueva | 👤 Historia | Could | XL | Pendiente | — (propuesta de pasar a `Won't`) |
+| 31 | US-005 | Añadir líneas y estaciones | 👤 Historia | Could | L | Pendiente | — (no completada por falta de tiempo; D-02) |
+| 32 | US-006 | Modificar y retirar estaciones y conexiones | 👤 Historia | Could | L | Pendiente | — (no completada por falta de tiempo; D-02) |
+| 33 | US-007 | Analizar los viajes más buscados | 👤 Historia | Could | XL | Pendiente | — (no completada por falta de tiempo; D-03) |
+| 34 | US-009 | Estudiar una parada nueva | 👤 Historia | Could | XL | Pendiente | — (no completada por falta de tiempo; D-04) |
 | 35 | US-038 | Avisar de una incidencia que estoy viendo | 👤 Historia | Could | S | Completada | Se apoya en US-017 |
 | 36 | TT-M.1 a TT-M.8 | Tareas de mantenimiento | ⚙️ Solo backlog | Should | — | Sin tarjeta | Origen: revisión del código del 04/12 |
 
@@ -750,7 +750,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | 👤 Tareas de historias de usuario (31 historias) | 224 | 135 | 17 | 72 |
 | **Total** | **258** | **157** | **17** | **84** |
 
-De las 72 tareas que faltan en historias, 43 son de las 7 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018, US-028 y US-029). Si no caben en el Sprint 6, conviene decidir si pasan a `Won't` antes de empezarlas (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
+De las 72 tareas que faltan en historias, 43 son de las 7 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018, US-028 y US-029). El 06/12/2026 el equipo decidió que las que no se han empezado se quedan en el Backlog como no completadas por falta de tiempo, no como `Won't` (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones), D-02 a D-04).
 
 Las 17 tareas 🔍 se comprueban abriendo la app en unos 30 minutos: anchos de 360, 768 y 1280 px, tiempo del mapa, búsqueda a las 23:55, teclado y lector de pantalla, aviso de US-027 con un cambio de tren y borrado de una cuenta con líneas frecuentes y título.
 

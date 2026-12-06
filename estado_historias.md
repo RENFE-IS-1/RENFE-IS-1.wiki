@@ -59,16 +59,16 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 
 | US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
-| US-005 | Añadir líneas y estaciones | L | Pendiente | Todos los criterios, salvo el 7 (las cuentas de gestor no se crean desde el registro público). | Propuesta de sustituirla por US-036. |
-| US-006 | Modificar y retirar estaciones y conexiones | L | Pendiente | Todos los criterios. | Propuesta de sustituirla por US-036. |
+| US-005 | Añadir líneas y estaciones | L | Pendiente | Todos los criterios, salvo el 7 (las cuentas de gestor no se crean desde el registro público). | No completada por falta de tiempo (D-02). |
+| US-006 | Modificar y retirar estaciones y conexiones | L | Pendiente | Todos los criterios. | No completada por falta de tiempo (D-02). |
 
 ### EP-05 — Análisis y mejora de la movilidad
 
 | US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
-| US-007 | Analizar los viajes más buscados | XL | Pendiente | Todos los criterios. La app no guarda las búsquedas. | Propuesta de sustituirla por US-037. |
+| US-007 | Analizar los viajes más buscados | XL | Pendiente | Todos los criterios. La app no guarda las búsquedas. | No completada por falta de tiempo (D-03). |
 | US-008 | Identificar zonas mal comunicadas | L | Completada | Nada. 🔍 Criterio 8 (hacer un análisis completo desde la pestaña «Análisis»). | En la wiki es `Could`; está hecha. |
-| US-009 | Estudiar una parada nueva | XL | Pendiente | Todos los criterios. | Propuesta de pasarla a `Won't`. |
+| US-009 | Estudiar una parada nueva | XL | Pendiente | Todos los criterios. | No completada por falta de tiempo (D-04). |
 | US-029 | Comparar indicadores entre dos periodos | L | Pendiente | Todos los criterios. | |
 | US-030 | Ver cómo afectan las incidencias al servicio | M | En revisión | Nada. | Tiene **dos tarjetas** en el Kanban: una en Backlog y otra en In review (sección 6). |
 
@@ -134,7 +134,7 @@ Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 2. ~~**Tallas distintas de la wiki:** US-002 y US-020 eran M en la wiki y L en el Kanban.~~ Resuelto el 06/12/2026 (D-11): el Kanban usa la talla de la wiki, M (5 puntos), en las dos.
 3. **Tarjetas que no son historias:** «Hacer front-end» (Done) y las seis tarjetas [ACTA TALLER] de Ready (confirmar el alcance del Sprint 5, aclarar INVEST, prioridad y tamaño, revisar los riesgos R01, R02, R05 y R06, mejorar la wiki, resolver el solapamiento entre US-012 y US-024, actualizar el diario). Conviene marcarlas con una etiqueta «tarea» para que no cuenten como historias.
 4. **Sin etiquetas de tipo:** el Kanban no distingue historias de elementos técnicos. Propuesta: etiquetas `historia`, `técnica-vinculada` y `técnica-backlog`, las mismas marcas que la wiki (👤, 🔗, ⚙️).
-5. **Sin sitio para `Won't`:** si se decide pasar alguna historia a `Won't`, conviene una columna o etiqueta en lugar de borrar la tarjeta.
+5. ~~**Sin sitio para `Won't`.**~~ Resuelto el 06/12/2026: las historias que no se han empezado se quedan en Backlog como no completadas por falta de tiempo, no como `Won't`.
 
 ## 7. Comprobaciones que hay que hacer en la app
 

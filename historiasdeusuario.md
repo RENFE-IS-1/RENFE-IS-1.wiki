@@ -426,7 +426,7 @@ Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta para sa
 
 ## EP-04 — Administración de la red de transporte
 
-> Hay una propuesta para sustituir US-005 y US-006 por una historia nueva (US-036, «Revisar qué ha cambiado en los horarios nuevos»), porque la red llega entera en los horarios oficiales y la actualización automática (US-033) borraría los cambios hechos a mano. Está pendiente de decisión en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+> Se propuso sustituir US-005 y US-006 por una historia nueva (US-036, «Revisar qué ha cambiado en los horarios nuevos»), porque la red llega entera en los horarios oficiales y la actualización automática (US-033) borraría los cambios hechos a mano. El 06/12/2026 se decidió no sustituirlas: se quedan en el Backlog como no completadas por falta de tiempo (D-02 en [Mejoras y decisiones](mejoras_y_decisiones)). Si se retoman, habrá que resolver ese choque con US-033.
 
 ### US-005 — Añadir líneas y estaciones
 
@@ -627,7 +627,7 @@ Como analista de movilidad, quiero ver qué zonas tienen poco tren o quedan lejo
 
 Como analista de movilidad, quiero probar qué pasaría si se añade una parada a una línea para ver si mejora la comunicación de una zona.
 
-**Prioridad:** Could — es la más cara del proyecto y la de menos valor para el viajero (hay propuesta de pasarla a `Won't`).
+**Prioridad:** Could — es la más cara del proyecto y la de menos valor para el viajero.
 
 **Talla:** XL — copia de la red, edición del escenario y comparación.
 
