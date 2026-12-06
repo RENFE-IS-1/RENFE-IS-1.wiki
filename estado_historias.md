@@ -1,6 +1,6 @@
 # Estado de las historias
 
-**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-012, US-014, US-015, US-023, US-024, US-027 y US-034)
+**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-011, US-012, US-014, US-015, US-023, US-024, US-027 y US-034)
 
 **Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) («Stats de las HU»), consultado el 04/12/2026. Es la fuente oficial del estado.
 
@@ -142,7 +142,7 @@ Unos 30 minutos con la app abierta. Confirman los criterios marcados con 🔍.
 1. US-019 criterio 6 y US-026 criterio 1: abrir la web a 360, 768 y 1280 px con las seis pestañas.
 2. ~~US-012 criterio 7~~: ya no hace falta (US-012 fusionada).
 3. US-010 criterio 4: medir una ruta larga (por ejemplo, Guadalajara → El Escorial).
-4. US-011 criterio 6: buscar una ruta a las 23:55 y comprobar los tres botones.
+4. US-011 criterio 6: buscar una ruta a las 23:55 y comprobar que indica el primer tren disponible y los botones «Buscar primera salida» y «1 hora más tarde».
 5. US-024 criterios 5 y 7 y US-020 criterios 4 y 6: mirarlos en la web.
 6. US-026 criterios 2 y 3 y US-032 criterio 5: recorrer las pestañas solo con teclado y con un lector de pantalla.
 7. US-027 criterio 5: abono de zona A y viaje a una estación de zona B2 con un cambio de tren por el camino. ¿Señala el tramo correcto?

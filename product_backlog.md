@@ -390,7 +390,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-011.5 | Mostrar como máximo 5 opciones (criterio corregido de 3 a 5 en la v1.4) | 3, 4 | ✅ | `MAX_OPCIONES = 5` |
 | T-011.6 | **No reordenar por duración:** al salir, por hora de llegada; al llegar, de la salida más tardía a la más temprana | 3, 4 | ⬜ | `RutasController` aplica `ComparadoresRuta.POR_TIEMPO` después del buscador (ver sección 3) |
 | T-011.7 | Cada opción enseña salida, llegada, trenes, cambios, esperas y tramos andando | 5 | ✅ | Tarjetas de US-022 |
-| T-011.8 | Si no hay trenes, botones «1 hora más tarde», «desde las 06:00» y «día siguiente» | 6 | 🔍 | `ACCIONES_SIN_RUTA`; probar a las 23:55 |
+| T-011.8 | Si no hay trenes, indicar el primer tren disponible en 7 días, con botón para buscarlo, y botón «1 hora más tarde» (criterio reescrito el 06/12, D-08) | 6 | 🔍 | `buscarPrimeraSalidaDisponible` y `/api/rutas/motivo-sin-ruta` (`e441fea`, con pruebas); ver en la app a las 23:55 |
 | T-011.9 | Texto «Horario previsto» o «Tiempo real» junto a las horas | 7 | ✅ | Misma tarea que T-022.5 |
 | T-011.10 | Pruebas del controlador con `modo=llegada` y con un modo no válido (error 400) | 1 | ✅ | `RutasControllerIntegrationTest` |
 

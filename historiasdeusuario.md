@@ -1,6 +1,6 @@
 # Historias de usuario — Plataforma de movilidad de Madrid
 
-**Versión:** 1.5
+**Versión:** 1.6
 
 **Estado:** Revisado
 
@@ -246,7 +246,7 @@ Como viajero, quiero decir a qué hora quiero salir o llegar para saber qué tre
 3. Con «Salir a partir de» se muestran hasta 5 rutas ordenadas por hora de llegada, de la más temprana a la más tardía.
 4. Con «Llegar antes de» se muestran hasta 5 rutas que llegan a esa hora o antes, ordenadas de la que sale más tarde a la que sale más temprano.
 5. Cada ruta muestra la hora de salida y de llegada, los trenes, los cambios, los minutos de espera en cada cambio y los tramos andando.
-6. Si no hay ningún tren desde la hora pedida, el mensaje lo dice y ofrece botones para buscar 1 hora más tarde, desde las 06:00 o el día siguiente.
+6. Si no hay ningún tren desde la hora pedida, el mensaje lo dice e indica la fecha y la hora del primer tren disponible en los 7 días siguientes, con un botón para buscar desde ese tren y otro para buscar 1 hora más tarde. Si no hay ningún tren en esos 7 días, el mensaje también lo dice.
 7. Junto a las horas se indica si son «Horario previsto» (pueden variar por retrasos) o «Tiempo real».
 
 **Requisitos y definiciones**
@@ -268,6 +268,10 @@ Como viajero, quiero decir a qué hora quiero salir o llegar para saber qué tre
 - **Corrección:** los criterios 3 y 4 decían «hasta 3 opciones», pero la app da hasta 5, igual que US-002, y nadie lo ha contado como fallo. Se corrige a 5; no cambia el estado.
 - **Resuelta:** la pregunta «¿tengo que dormir en la estación?» se responde con el máximo de 120 minutos de espera.
 - **Solapamiento:** el criterio 2 de US-021 también pedía «salir / llegar». Aquí queda la búsqueda; en US-021, solo el campo del formulario.
+
+**Decisión del 06/12/2026**
+
+- **Criterio 6 reescrito (D-08):** en lugar de los botones «desde las 06:00» y «día siguiente», la app busca el primer tren disponible y dice su fecha y hora (commit `e441fea`). Es más útil que los botones fijos porque acierta también cuando no hay servicio hasta varios días después. El criterio se escribe como lo hace la app.
 
 **INVEST**
 
@@ -1518,3 +1522,4 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 | 1.3 | 2026-11-05 | Fusionadas EP-01 con EP-03, EP-07 con EP-10 y EP-08 con EP-09; retirada EP-02 de esta copia; añadidas historias de accesibilidad de rutas, análisis temporal e impacto de incidencias, avisos dentro de la aplicación y estados de error y actualización |
 | 1.4 | 2026-12-04 | Se registran cambios anteriores que no estaban en esta tabla: US-034 (precio del billete), escala de tallas con horas y reflexiones sobre la estimación. Revisión de todas las historias: criterios sin ambigüedad (se responden con sí o no), sin palabras técnicas en el texto de la historia, razón de la prioridad y de la talla, crítica (ambigüedad y longitud) y justificación INVEST de cada una. Épicas con definición formal. Definiciones comunes. «Dependencias» sustituidas por «Épica» y «Se apoya en (backlog técnico)». US-019 a US-026, US-031 y US-032 colocadas en EP-07, y US-034 en EP-01. Estado de cada historia tomado del Kanban. Correcciones de texto que no cambian el estado: US-011 «hasta 5 opciones» y US-002 ordenar por precio. Títulos de US-001, US-007, US-009, US-012, US-019, US-020, US-022, US-023, US-024, US-025, US-026, US-029, US-030, US-031, US-032, US-013, US-015, US-027, US-016 y US-018 simplificados. Las propuestas de cambio de alcance están en [Mejoras y decisiones pendientes](mejoras_y_decisiones) |
 | 1.5 | 2026-12-06 | US-023: se retiran los criterios 6 (incidencias en el mapa) y 7 (tiempos de carga y respuesta) por decisión del equipo. US-012 se fusiona en US-023 y US-024 (decisión D-01). US-002: criterio 1 reescrito para que se pueda cumplir siempre |
+| 1.6 | 2026-12-06 | US-011: criterio 6 reescrito para indicar el primer tren disponible en lugar de los botones «desde las 06:00» y «día siguiente» (decisión D-08) |
