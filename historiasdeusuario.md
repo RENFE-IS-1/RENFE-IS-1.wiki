@@ -1,6 +1,6 @@
 # Historias de usuario — Plataforma de movilidad de Madrid
 
-**Versión:** 1.7
+**Versión:** 1.8
 
 **Estado:** Revisado
 
@@ -139,10 +139,10 @@ Como viajero, quiero indicar de dónde salgo y adónde voy para saber qué trene
 **Criterios de aceptación**
 
 1. El usuario puede escribir la estación de origen y la de destino, o elegirlas de una lista cuando lo escrito coincide con varias.
-2. El origen y el destino también pueden ser una dirección o un punto marcado en el mapa.
-3. Si el origen o el destino no es una estación, la app propone las estaciones que están a 1 km o menos en línea recta (como máximo 3, de la más cercana a la más lejana).
+2. ~~El origen y el destino también pueden ser una dirección o un punto marcado en el mapa.~~ **`Won't`** (06/12/2026, D-06).
+3. ~~Si el origen o el destino no es una estación, la app propone las estaciones que están a 1 km o menos en línea recta (como máximo 3, de la más cercana a la más lejana).~~ **`Won't`** (06/12/2026, D-06).
 4. La ruta se calcula solo con las líneas, estaciones y trenes de Cercanías Madrid que tiene cargados la app.
-5. Si el origen o el destino no es una estación, la ruta incluye el tramo andando hasta la primera estación y desde la última, con sus minutos.
+5. ~~Si el origen o el destino no es una estación, la ruta incluye el tramo andando hasta la primera estación y desde la última, con sus minutos.~~ **`Won't`** (06/12/2026, D-06).
 6. Si no hay ninguna ruta, un mensaje visible lo dice y explica el motivo con uno de los textos de US-022, criterio 7.
 7. Se muestran **todos** los tramos del viaje en orden. Cada tramo indica: línea, estación de subida, estación de bajada, hora de salida, hora de llegada y duración en minutos.
 
@@ -165,6 +165,10 @@ Como viajero, quiero indicar de dónde salgo y adónde voy para saber qué trene
 - **Ambigua:** el antiguo criterio 7 («los principales pasos») no decía qué pasos ni qué datos; «ubicaciones arbitrarias» no decía cómo se indican; «próximas» no tenía distancia. Ahora hay lista cerrada de datos, 1 km y 3 estaciones.
 - **Demasiado larga:** XL con 7 criterios. No se divide porque ya está empezada; ver la propuesta de división en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
 - **Técnica:** se quitó «base de datos». Se quitaron las preguntas sobre otros transportes y sobre el algoritmo (esta última está en US-010).
+
+**Decisión del 06/12/2026**
+
+- **Criterios 2, 3 y 5 en `Won't` (D-06):** buscar desde una dirección o un punto del mapa, proponer estaciones cercanas y añadir tramos andando necesita un servicio externo de direcciones y no entra en el proyecto. Se mantienen tachados para que conste el alcance que se dejó fuera. La historia queda como ruta de estación a estación (criterios 1, 4, 6 y 7). La velocidad andando de «Requisitos y definiciones» solo se usaba en el criterio 5, y las cuestiones pendientes sobre el punto del mapa y el servicio de direcciones dejan de aplicar.
 
 **INVEST**
 
@@ -829,8 +833,8 @@ Como viajero, quiero buscar una estación o una dirección y que me salgan suger
 
 **Criterios de aceptación**
 
-1. Se puede buscar escribiendo parte del nombre de una estación, sin importar tildes ni mayúsculas, o parte de una dirección.
-2. A partir de 2 letras aparecen como máximo 8 sugerencias mientras se escribe, en el formulario de rutas y en el mapa. Cuando existan direcciones, cada sugerencia dirá si es «Estación» o «Dirección».
+1. Se puede buscar escribiendo parte del nombre de una estación, sin importar tildes ni mayúsculas~~, o parte de una dirección~~ (direcciones: **`Won't`**, 06/12/2026, D-06).
+2. A partir de 2 letras aparecen como máximo 8 sugerencias mientras se escribe, en el formulario de rutas y en el mapa. ~~Cuando existan direcciones, cada sugerencia dirá si es «Estación» o «Dirección».~~ (**`Won't`**, D-06.)
 3. Si hay estaciones con nombres parecidos, cada sugerencia muestra un dato visible que las distingue.
 4. La sugerencia se puede elegir con el ratón, tocándola, o con las flechas y Enter.
 5. Si no hay resultados, un mensaje visible lo dice y se puede corregir sin salir de la pantalla.
@@ -853,7 +857,7 @@ Como viajero, quiero buscar una estación o una dirección y que me salgan suger
 
 - **Ambigua:** «ordenadas por relevancia», «información suficiente para distinguirla», «fácilmente». Ahora: 2 letras, 8 sugerencias y ejemplo de errata. Si el dato que distingue estaciones y el botón «✕» se concretan como proponen las cuestiones pendientes, los criterios 3 y 6 serán más estrictos y pueden cambiar el estado.
 - **Técnica:** se quitó la pregunta sobre «distintas fuentes oficiales de Cercanías» (solo hay una).
-- **Decisión pendiente:** buscar **direcciones** necesita un servicio externo de mapas. Hay propuesta de pasarlo a `Won't` en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+- **Decisión del 06/12/2026 (D-06):** buscar **direcciones** necesitaba un servicio externo de mapas; esa parte de los criterios 1 y 2 pasa a `Won't`. El buscador queda para estaciones.
 
 **INVEST**
 
@@ -1568,3 +1572,4 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 | 1.5 | 2026-12-06 | US-023: se retiran los criterios 6 (incidencias en el mapa) y 7 (tiempos de carga y respuesta) por decisión del equipo. US-012 se fusiona en US-023 y US-024 (decisión D-01). US-002: criterio 1 reescrito para que se pueda cumplir siempre |
 | 1.6 | 2026-12-06 | US-011: criterio 6 reescrito para indicar el primer tren disponible en lugar de los botones «desde las 06:00» y «día siguiente» (decisión D-08) |
 | 1.7 | 2026-12-06 | Nueva US-038 (avisar de una incidencia que estoy viendo), talla S, en EP-07. Ya estaba hecha en el código sin historia que la cubriera |
+| 1.8 | 2026-12-06 | US-001 (criterios 2, 3 y 5) y US-020 (direcciones de los criterios 1 y 2): `Won't` por la decisión D-06; las historias quedan para estaciones |

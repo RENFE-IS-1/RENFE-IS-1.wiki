@@ -358,11 +358,11 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-001.2 | Pasar el nombre escrito a una estación y avisar si hay varias parecidas | 1 | ✅ | `RutasController.estacion` |
 | T-001.3 | Explicar el motivo cuando no hay ruta | 6 | ✅ | `GET /api/rutas/motivo-sin-ruta` |
 | T-001.4 | Enseñar todos los tramos: línea, estación de subida y de bajada, horas y duración | 7 | ✅ | Tramos en `index.html` |
-| T-001.5 | Aceptar coordenadas como origen o destino (`origenLat`, `origenLon`, `destinoLat`, `destinoLon`) | 2 | ⬜ | |
-| T-001.6 | Buscar las 3 estaciones más cercanas a un punto a 1 km o menos | 3 | ⬜ | Se puede reutilizar el cálculo de distancias de `ServicioAccesibilidadZonas` |
-| T-001.7 | Añadir un tramo andando al principio y al final (minutos = metros / 75, unos 4,5 km/h) | 5 | ⬜ | |
-| T-001.8 | En la web, elegir el punto tocando el mapa **o** con la ubicación del dispositivo (basta una) | 2 | ⬜ | |
-| T-001.9 | Prueba: desde un punto a 300 m de una estación conocida sale un tramo andando más el tren | 2, 3, 5 | ⬜ | |
+| T-001.5 | Aceptar coordenadas como origen o destino (`origenLat`, `origenLon`, `destinoLat`, `destinoLon`) | 2 | `Won't` | D-06 |
+| T-001.6 | Buscar las 3 estaciones más cercanas a un punto a 1 km o menos | 3 | `Won't` | D-06 |
+| T-001.7 | Añadir un tramo andando al principio y al final (minutos = metros / 75, unos 4,5 km/h) | 5 | `Won't` | D-06 |
+| T-001.8 | En la web, elegir el punto tocando el mapa **o** con la ubicación del dispositivo (basta una) | 2 | `Won't` | D-06 |
+| T-001.9 | Prueba: desde un punto a 300 m de una estación conocida sale un tramo andando más el tren | 2, 3, 5 | `Won't` | D-06 |
 
 #### 👤 US-002 — Comparar rutas alternativas · Kanban: En curso
 
@@ -545,8 +545,8 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-020.1 | `GET /api/estaciones?nombre=` sin importar tildes ni mayúsculas | 1 | ✅ | `BuscadorEstaciones` |
 | T-020.2 | Aceptar erratas de una letra en el nombre | 8 | ✅ | Commits del 02/12 |
 | T-020.3 | Sugerencias mientras se escribe en origen, destino y mapa | 2 | ✅ | `mostrarSugerenciasRuta` |
-| T-020.4 | Buscar direcciones con un servicio gratuito de direcciones (por ejemplo, CartoCiudad) | 1 | ⬜ | Misma tarea que T-001.5 en el servidor |
-| T-020.5 | Indicar el tipo de cada sugerencia | 2 | ✅ | Pone «Estación de Cercanías»; habrá que añadir «Dirección» cuando exista T-020.4 |
+| T-020.4 | Buscar direcciones con un servicio gratuito de direcciones (por ejemplo, CartoCiudad) | 1 | `Won't` | D-06 |
+| T-020.5 | Indicar el tipo de cada sugerencia | 2 | ✅ | Pone «Estación de Cercanías»; la parte de «Dirección» es `Won't` (D-06) |
 | T-020.6 | Enseñar las líneas en cada sugerencia para distinguir nombres parecidos | 3 | 🔍 | Depende de la cuestión pendiente del criterio 3 |
 | T-020.7 | Elegir sugerencia con ratón, dedo o teclado (flechas, Enter, Esc) | 4 | ✅ | `manejarTeclasSugerenciasRuta` |
 | T-020.8 | Mensaje «sin resultados» sin salir de la pantalla | 5 | ✅ | «No se encontraron estaciones. Prueba otra búsqueda.» |
