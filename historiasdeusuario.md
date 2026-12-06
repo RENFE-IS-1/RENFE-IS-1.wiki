@@ -1,6 +1,6 @@
 # Historias de usuario — Plataforma de movilidad de Madrid
 
-**Versión:** 1.6
+**Versión:** 1.7
 
 **Estado:** Revisado
 
@@ -53,6 +53,7 @@ El estado de cada historia se sigue en el [Kanban del proyecto](https://github.c
   - [US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad](#us-026--usar-la-app-en-cualquier-dispositivo-y-con-ayudas-de-accesibilidad)
   - [US-031 — Ver avisos de incidencias dentro de la app](#us-031--ver-avisos-de-incidencias-dentro-de-la-app)
   - [US-032 — Entender los errores, los resultados vacíos y los datos antiguos](#us-032--entender-los-errores-los-resultados-vacíos-y-los-datos-antiguos)
+  - [US-038 — Avisar de una incidencia que estoy viendo](#us-038--avisar-de-una-incidencia-que-estoy-viendo)
 - [EP-08 — Cuentas, personalización y alertas](#ep-08--cuentas-personalización-y-alertas)
   - [US-013 — Crear una cuenta e iniciar sesión](#us-013--crear-una-cuenta-e-iniciar-sesión)
   - [US-014 — Guardar estaciones favoritas](#us-014--guardar-estaciones-favoritas)
@@ -77,7 +78,7 @@ Cada historia pertenece a una sola épica. Las historias **no dependen de otras 
 | **EP-01** — Planificación de viajes y consulta de horarios | Que el viajero sepa cómo ir de un sitio a otro en Cercanías, cuándo pasa el próximo tren y cuánto cuesta | Viajero | Rutas, alternativas, viajar a una hora, accesibilidad de la ruta, próximas llegadas, precio | El mapa (EP-07) y las cuentas (EP-08) | Todas sus historias `Must` están completadas | US-001, US-002, US-011, US-028, US-004, US-034 |
 | **EP-04** — Administración de la red de transporte | Que el gestor sepa cómo cambia la red y que siga siendo coherente | Gestor de la red | Altas, cambios y retiradas de líneas, estaciones y conexiones | La actualización automática de horarios (US-033, backlog técnico) | Todas sus historias `Must` y `Should` están completadas (hoy solo tiene `Could`) | US-005, US-006 |
 | **EP-05** — Análisis y mejora de la movilidad | Medir el servicio y encontrar dónde mejorarlo | Analista de movilidad | Zonas mal comunicadas, viajes más buscados, escenarios, comparación de periodos, impacto de incidencias | Decisiones de construcción de líneas | Todas sus historias `Should` están completadas | US-007, US-008, US-009, US-029, US-030 |
-| **EP-07** — Interfaz de movilidad y seguimiento en tiempo real | Ver la red y los trenes de forma clara y accesible desde cualquier dispositivo | Viajero | Mapa, trenes en tiempo real, pantalla principal, buscador, formulario y resultados, detalle de estación, accesibilidad, avisos y errores | El cálculo de rutas (EP-01) | Todas sus historias `Must` están completadas | US-019, US-020, US-021, US-022, US-023, US-024, US-025, US-026, US-031, US-032 (US-012, fusionada) |
+| **EP-07** — Interfaz de movilidad y seguimiento en tiempo real | Ver la red y los trenes de forma clara y accesible desde cualquier dispositivo | Viajero | Mapa, trenes en tiempo real, pantalla principal, buscador, formulario y resultados, detalle de estación, accesibilidad, avisos y errores | El cálculo de rutas (EP-01) | Todas sus historias `Must` están completadas | US-019, US-020, US-021, US-022, US-023, US-024, US-025, US-026, US-031, US-032, US-038 (US-012, fusionada) |
 | **EP-08** — Cuentas, personalización y alertas | Que el viajero tenga cuenta, guarde lo que usa a menudo y reciba avisos | Viajero (y gestor para los tipos de cuenta) | Registro, favoritas, rutas guardadas, título de transporte, líneas frecuentes, emails de aviso | Avisos dentro de la app (EP-07) | Todas sus historias `Should` están completadas | US-013, US-014, US-015, US-027, US-016, US-018 |
 
 Las antiguas épicas se integraron así: EP-01 reúne las antiguas EP-01 y EP-03; EP-05 reúne las antiguas EP-05 y EP-06; EP-07 reúne las antiguas EP-07 y EP-10; EP-08 reúne las antiguas EP-08 y EP-09. EP-02 (integración con fuentes externas) ya no es una épica de historias: su trabajo está en el backlog técnico (US-003).
@@ -1224,6 +1225,49 @@ Como viajero, quiero entender qué pasa cuando una búsqueda no da resultados, f
 - **S:** justa. L que cruza varias pestañas.
 - **T:** sí. Botón, colores y textos concretos.
 
+### US-038 — Avisar de una incidencia que estoy viendo
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
+
+**Historia de usuario**
+
+Como viajero, quiero avisar de una incidencia que estoy viendo en una línea para que los demás viajeros lo sepan antes de que salga en los avisos oficiales.
+
+**Prioridad:** Could — completa los avisos oficiales, pero la app funciona sin ella.
+
+**Talla:** S — un formulario y la agrupación de avisos iguales; el cierre reutiliza la lista de incidencias.
+
+**Criterios de aceptación**
+
+1. Con la sesión iniciada como viajero, en la pestaña «Incidencias» hay un formulario «Declarar incidencia» con línea, tipo, «¿Qué ocurre?» (hasta 200 caracteres) y un comentario opcional.
+2. Sin sesión, en lugar del formulario aparece «Inicia sesión como viajero para declarar una incidencia.». Con una cuenta de gestor o analista no se puede declarar y se explica por qué.
+3. Si ya hay una incidencia declarada activa en esa línea y de ese tipo, la declaración se suma a ella y su nivel de confianza sube con cada viajero distinto; si no, se crea una nueva.
+4. Las incidencias declaradas aparecen en la lista de incidencias con la etiqueta «Declarada por viajeros».
+5. Solo una cuenta de gestor puede cerrar una incidencia declarada; las demás reciben acceso denegado.
+
+**Cuestiones pendientes**
+
+- ¿Se cierran solas las declaraciones que nadie confirma en un tiempo?
+
+**Se apoya en (backlog técnico):** 🔗 US-017.
+
+**Tareas técnicas:** T-038.1 a T-038.4.
+
+**Origen**
+
+- Se añadió el 06/12/2026. La función ya estaba hecha (commits de Pit del 29 y 30/11: declaraciones con nivel de confianza y panel de incidencias con cierre por gestor), pero no la cubría ninguna historia. Propuesta en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas).
+
+**INVEST**
+
+- **I:** sí. Solo necesita una cuenta de viajero.
+- **N:** sí. El cierre automático queda abierto.
+- **V:** sí. Los viajeros se avisan entre ellos.
+- **E:** sí. Ya está hecha.
+- **S:** sí. S, 5 criterios.
+- **T:** sí. Textos, límite de caracteres y etiqueta concretos; 25 pruebas automáticas.
+
+**Reflexión sobre la estimación:** se registra como S (3 puntos) por decisión del equipo. La propuesta inicial era M porque incluye la agrupación de declaraciones y el cierre por el gestor; como se estimó después de hacerla, la talla no sirve para medir la desviación.
+
 ---
 
 ## EP-08 — Cuentas, personalización y alertas
@@ -1523,3 +1567,4 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 | 1.4 | 2026-12-04 | Se registran cambios anteriores que no estaban en esta tabla: US-034 (precio del billete), escala de tallas con horas y reflexiones sobre la estimación. Revisión de todas las historias: criterios sin ambigüedad (se responden con sí o no), sin palabras técnicas en el texto de la historia, razón de la prioridad y de la talla, crítica (ambigüedad y longitud) y justificación INVEST de cada una. Épicas con definición formal. Definiciones comunes. «Dependencias» sustituidas por «Épica» y «Se apoya en (backlog técnico)». US-019 a US-026, US-031 y US-032 colocadas en EP-07, y US-034 en EP-01. Estado de cada historia tomado del Kanban. Correcciones de texto que no cambian el estado: US-011 «hasta 5 opciones» y US-002 ordenar por precio. Títulos de US-001, US-007, US-009, US-012, US-019, US-020, US-022, US-023, US-024, US-025, US-026, US-029, US-030, US-031, US-032, US-013, US-015, US-027, US-016 y US-018 simplificados. Las propuestas de cambio de alcance están en [Mejoras y decisiones pendientes](mejoras_y_decisiones) |
 | 1.5 | 2026-12-06 | US-023: se retiran los criterios 6 (incidencias en el mapa) y 7 (tiempos de carga y respuesta) por decisión del equipo. US-012 se fusiona en US-023 y US-024 (decisión D-01). US-002: criterio 1 reescrito para que se pueda cumplir siempre |
 | 1.6 | 2026-12-06 | US-011: criterio 6 reescrito para indicar el primer tren disponible en lugar de los botones «desde las 06:00» y «día siguiente» (decisión D-08) |
+| 1.7 | 2026-12-06 | Nueva US-038 (avisar de una incidencia que estoy viendo), talla S, en EP-07. Ya estaba hecha en el código sin historia que la cubriera |

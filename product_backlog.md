@@ -80,7 +80,8 @@ Cuando dos historias necesitan el mismo trabajo, la tarea aparece en las dos con
 | 32 | US-006 | Modificar y retirar estaciones y conexiones | 👤 Historia | Could | L | Pendiente | — (sustitución propuesta por US-036) |
 | 33 | US-007 | Analizar los viajes más buscados | 👤 Historia | Could | XL | Pendiente | — (sustitución propuesta por US-037) |
 | 34 | US-009 | Estudiar una parada nueva | 👤 Historia | Could | XL | Pendiente | — (propuesta de pasar a `Won't`) |
-| 35 | TT-M.1 a TT-M.8 | Tareas de mantenimiento | ⚙️ Solo backlog | Should | — | Sin tarjeta | Origen: revisión del código del 04/12 |
+| 35 | US-038 | Avisar de una incidencia que estoy viendo | 👤 Historia | Could | S | Completada | Se apoya en US-017 |
+| 36 | TT-M.1 a TT-M.8 | Tareas de mantenimiento | ⚙️ Solo backlog | Should | — | Sin tarjeta | Origen: revisión del código del 04/12 |
 
 ## 3. Fallos que hay que arreglar primero
 
@@ -651,6 +652,15 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-032.6 | Mensajes leídos por lectores de pantalla (`role="alert"` o `aria-live`) | 5 | ✅ | 23 usos en `index.html` |
 | T-032.7 | *Mejora:* que lleguen los mensajes reales del servidor | 1 | ⬜ | Misma tarea que TT-M.1 |
 
+#### 👤 US-038 — Avisar de una incidencia que estoy viendo · Kanban: Completada
+
+| ID | Tarea técnica | Criterio | Estado | Dónde |
+|---|---|---|---|---|
+| T-038.1 | Formulario «Declarar incidencia» con línea, tipo, «¿Qué ocurre?» (200 caracteres) y comentario; mensajes sin sesión y con cuenta que no es de viajero | 1, 2 | ✅ | Pestaña «Incidencias» de `index.html` |
+| T-038.2 | `POST /api/incidencias` solo para viajeros; agrupar por línea y tipo y subir el nivel de confianza con cada viajero distinto | 2, 3 | ✅ | `ServicioIncidencias`, `NivelConfianza` |
+| T-038.3 | Etiqueta «Declarada por viajeros» en la lista | 4 | ✅ | `index.html` |
+| T-038.4 | `PUT /api/incidencias/{id}/finalizar` solo para gestores, y pruebas | 5 | ✅ | `IncidenciasControllerTest` (10) y `ServicioIncidenciasTest` (15) |
+
 ### EP-08 — Cuentas, personalización y alertas
 
 #### 👤 US-013 — Crear una cuenta e iniciar sesión · Kanban: Completada
@@ -737,8 +747,8 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 |---|---:|---:|---:|---:|
 | 🔗 y ⚙️ Elementos técnicos (US-003, US-010, US-017, US-033) | 26 | 21 | 0 | 5 |
 | ⚙️ Mantenimiento (TT-M.1 a TT-M.8) | 8 | 1 | 0 | 7 |
-| 👤 Tareas de historias de usuario (30 historias) | 220 | 131 | 17 | 72 |
-| **Total** | **254** | **153** | **17** | **84** |
+| 👤 Tareas de historias de usuario (31 historias) | 224 | 135 | 17 | 72 |
+| **Total** | **258** | **157** | **17** | **84** |
 
 De las 72 tareas que faltan en historias, 43 son de las 7 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018, US-028 y US-029). Si no caben en el Sprint 6, conviene decidir si pasan a `Won't` antes de empezarlas (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
 

@@ -1,6 +1,6 @@
 # Estado de las historias
 
-**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-011, US-012, US-014, US-015, US-023, US-024, US-027 y US-034)
+**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-011, US-012, US-014, US-015, US-038, US-023, US-024, US-027 y US-034)
 
 **Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) («Stats de las HU»), consultado el 04/12/2026. Es la fuente oficial del estado.
 
@@ -34,13 +34,13 @@ Marcas de tipo: 👤 historia de usuario · 🔗 elemento técnico vinculado a h
 
 | Estado (Kanban) | Historias de usuario 👤 | Elementos técnicos 🔗 ⚙️ | Total |
 |---|---:|---:|---:|
-| Completada | 7: US-008, 013, 014, 015, 019, 031, 032 | 2: US-017, US-033 | 9 |
+| Completada | 8: US-008, 013, 014, 015, 019, 031, 032, 038 | 2: US-017, US-033 | 10 |
 | En revisión | 7: US-020, 021, 022, 025, 027, 030, 034 | 1: US-010 | 8 |
 | En curso | 7: US-001, 002, 004, 011, 023, 024, 026 | 1: US-003 | 8 |
 | Pendiente | 8: US-005, 006, 007, 009, 016, 018, 028, 029 | 0 | 8 |
-| **Total** | **29** | **4** | **33** |
+| **Total** | **30** | **4** | **34** |
 
-En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki): completadas 64, en revisión 49, en curso 63 y pendientes 65 (241 en total). US-012 (13 puntos) se fusionó el 06/12 y ya no cuenta.
+En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki): completadas 67, en revisión 49, en curso 63 y pendientes 65 (244 en total). US-012 (13 puntos) se fusionó el 06/12 y ya no cuenta. US-038 (3 puntos) se añadió el 06/12 ya hecha.
 
 ## 3. Estado por épica
 
@@ -87,6 +87,7 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 | US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | L | En curso | Criterio 4 (revisión con la norma de accesibilidad) y criterio 7 (prueba con «3G lenta»). 🔍 Criterios 1, 2 y 3. | Nunca se ha hecho una revisión completa. |
 | US-031 | Ver avisos de incidencias dentro de la app | L | Completada | Nada. | |
 | US-032 | Entender los errores, los resultados vacíos y los datos antiguos | L | Completada | Nada con los criterios de la v1.4. 🔍 Criterio 5. | Mejora: el indicador «En vivo» sigue en verde aunque el dato sea antiguo (T-032.5). |
+| US-038 | Avisar de una incidencia que estoy viendo | S | Completada | Nada. | Añadida el 06/12/2026; ya estaba hecha en el código. |
 
 ### EP-08 — Cuentas, personalización y alertas
 

@@ -196,7 +196,7 @@ Como analista de movilidad, quiero ver con qué puntualidad circula cada línea 
 
 ### US-038 — Avisar de una incidencia que estoy viendo
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado:** propuesta. **El código ya lo hace** sin ninguna historia que lo cubra (formulario «Declarar incidencia» de la pestaña «Incidencias»).
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado:** ✅ **aceptada el 06/12/2026** con talla S y copiada a [Historias de usuario](historiasdeusuario#us-038--avisar-de-una-incidencia-que-estoy-viendo); en el Kanban, en Done. **El código ya lo hace** sin ninguna historia que lo cubra (formulario «Declarar incidencia» de la pestaña «Incidencias»).
 
 **Por qué hace falta:** los viajeros ya pueden declarar incidencias y el gestor cerrarlas, y US-013 y US-030 mencionan las declaraciones, pero no hay ninguna historia con sus criterios. Sin historia, no se puede revisar ni probar contra nada.
 
