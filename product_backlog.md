@@ -61,7 +61,7 @@ Cuando dos historias necesitan el mismo trabajo, la tarea aparece en las dos con
 | 13 | US-004 | Consultar las próximas llegadas a una estación | 👤 Historia | Should | M | En curso | Se apoya en US-003 |
 | 14 | US-023 | Explorar la red en un mapa interactivo | 👤 Historia | Should | L | En curso | Se apoya en US-003 y US-017 |
 | 15 | US-024 | Ver los trenes en tiempo real en el mapa | 👤 Historia | Should | L | En curso | Se apoya en US-003 |
-| 16 | US-012 | Ver la red y los trenes en un mapa | 👤 Historia | Should | XL | En curso | Se apoya en US-003 (fusión propuesta con US-023 y US-024) |
+| 16 | US-012 | Ver la red y los trenes en un mapa | 👤 Historia | Should | XL | Fusionada | Fusionada el 06/12/2026 en US-023 y US-024 (D-01); no suma puntos |
 | 17 | US-034 | Ver el precio del billete de una ruta | 👤 Historia | Should | S | En revisión | Se apoya en US-010 |
 | 18 | US-027 | Indicar mi tarjeta y mi título de transporte | 👤 Historia | Should | L | En revisión | Se apoya en US-010 |
 | 19 | US-025 | Ver el detalle de una estación | 👤 Historia | Should | M | En revisión | Se apoya en US-003 y US-017 |
@@ -509,7 +509,9 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 
 ### EP-07 — Interfaz de movilidad y seguimiento en tiempo real
 
-#### 👤 US-012 — Ver la red y los trenes en un mapa · Kanban: En curso
+#### 👤 US-012 — Ver la red y los trenes en un mapa · Fusionada el 06/12/2026 en US-023 y US-024
+
+> Las tareas se conservan como registro. T-012.5 y T-012.6 quedaron hechas el 06/12 con T-024.4 (commit `2ebf614`). T-012.7 no se traslada.
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -517,9 +519,9 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-012.2 | Al pulsar una estación, nombre y líneas | 2 | ✅ | Ficha del mapa |
 | T-012.3 | Trenes en su posición según el último dato | 3 | ✅ | `GET /api/trenes/mapa` |
 | T-012.4 | Refrescar cada 30 s sin recargar la página | 4 | ✅ | `INTERVALO_TRENES_MS = 30000` |
-| T-012.5 | Calcular en el servidor si el dato tiene más de 2 min (`obsoleto`) y devolver la hora real del dato | 5 | ⬜ | `obsoleto` vale siempre `false`. Misma tarea que T-024.4 |
-| T-012.6 | Indicar en la leyenda las líneas sin posiciones | 6 | 🔍 | |
-| T-012.7 | Medir que el mapa responde en menos de 3 s y probarlo a 360 px | 7 | 🔍 | Solo con la app abierta |
+| T-012.5 | Calcular en el servidor si el dato tiene más de 2 min (`obsoleto`) y devolver la hora real del dato | 5 | ✅ | Hecho con T-024.4 (`2ebf614`) |
+| T-012.6 | Indicar en la leyenda las líneas sin posiciones | 6 | ✅ | Hecho con US-024 criterio 7 (`2ebf614`) |
+| T-012.7 | Medir que el mapa responde en menos de 3 s y probarlo a 360 px | 7 | — | No se traslada (ver US-012 en Historias de usuario) |
 
 #### 👤 US-019 — Pantalla principal organizada · Kanban: Completada
 

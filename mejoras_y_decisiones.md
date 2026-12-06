@@ -40,7 +40,7 @@ Tenían criterios que se podían responder con «parcialmente». En la v1.4 se h
 | US-001 | XL | 7 | En curso | No se divide porque está empezada. Si se decide D-06 (direcciones a `Won't`), se reduce a la parte hecha. |
 | US-007 | XL | 8 | Pendiente | Sustituir por US-037 (D-03) o dividir en tres (sección 4). |
 | US-009 | XL | 5 | Pendiente | Pasar a `Won't` (D-04) o dividir en dos (sección 4). |
-| US-012 | XL | 7 | En curso | Fusionar en US-023 y US-024 (D-01). |
+| US-012 | XL | 7 | Fusionada | Fusionada en US-023 y US-024 el 06/12/2026 (D-01). |
 | US-013 | XL | 8 | Completada | No se divide (ya está terminada). |
 | US-027 | L | 8 | En revisión | En la práctica roza XL. No se divide (ya está hecha). |
 | US-005 y US-006 | L | 7 y 6 | Pendiente | Sustituir por US-036 (D-02) o dividir (sección 4). |
@@ -54,7 +54,7 @@ US-014, US-015, US-016, US-018 y US-034. Todos sus criterios se podían responde
 
 | # | Decisión | Opciones | Recomendación | Efecto en el estado | Efecto en el tamaño |
 |---|---|---|---|---|---|
-| D-01 | **Fusionar US-012 en US-023 y US-024.** Sus criterios 1 y 2 están en US-023, y del 3 al 6 en US-024. Lo pide el acta del grupo Taller (27/11). | a) Fusionar. b) Mantenerla y no sumar sus puntos dos veces. | a). No reutilizar el número 012. Llevar a US-023 su cifra de 360 px solo después de comprobarla en la app. | Desaparece una historia en curso. US-023 y US-024 siguen igual. | −13 puntos |
+| D-01 | ✅ **Decidido el 06/12/2026: fusionada.** **Fusionar US-012 en US-023 y US-024.** Sus criterios 1 y 2 están en US-023, y del 3 al 6 en US-024. Lo pide el acta del grupo Taller (27/11). | a) Fusionar. b) Mantenerla y no sumar sus puntos dos veces. | a). No reutilizar el número 012. Llevar a US-023 su cifra de 360 px solo después de comprobarla en la app. | Desaparece una historia en curso. US-023 y US-024 siguen igual. | −13 puntos |
 | D-02 | **Sustituir US-005 y US-006 por US-036** («Revisar qué ha cambiado en los horarios nuevos»). Toda la red llega en los horarios oficiales y US-033 los instala solos: lo editado a mano se perdería en la siguiente descarga. | a) Sustituir. b) Mantenerlas y dividirlas (sección 4). | a). | Desaparecen dos pendientes y entra una pendiente. | −16 +5 = −11 puntos |
 | D-03 | **Sustituir US-007 por US-037** («Ver la puntualidad de cada línea»), con el elemento técnico TEC-001. US-007 necesita saber de dónde a dónde viaja la gente, un dato que el proyecto no tiene. La puntualidad sale de los retrasos que la app ya recibe cada 30 s. | a) Sustituir. b) Mantenerla usando las búsquedas de la app (versión v1.4). | a). | Desaparece una pendiente y entran una historia y un elemento técnico pendientes. | −13 +5 +3 = −5 puntos |
 | D-04 | **Pasar US-009 a `Won't`** (fuera del alcance de este curso). Necesita estimar la demanda de paradas que no existen y es la más cara del proyecto. | a) `Won't`, sin borrarla, con la nota «Se retomará si hay datos de demanda». b) Mantenerla limitada a una parada (versión v1.4). | a). | Sigue pendiente, pero sale del plan. | −13 puntos |
@@ -297,7 +297,7 @@ En orden de prioridad. Ninguna hace crecer el proyecto.
 | Sin palabras técnicas en las historias (Apuestas) | Texto y criterios de la v1.4; los términos técnicos están en el [glosario del Product Backlog](product_backlog#8-glosario-de-términos-técnicos). |
 | Backlog completo, ordenado y con las historias transformadas en tareas técnicas (Apuestas) | [Product Backlog](product_backlog), secciones 2 y 6. |
 | Criterios INVEST, prioridad y tamaño aclarados (Taller, 27/11) | Cada historia tiene su bloque INVEST y la razón de su prioridad y su talla. |
-| Resolver el solapamiento entre US-012 y US-024 (Taller) | Decisión D-01. |
+| Resolver el solapamiento entre US-012 y US-024 (Taller) | Decisión D-01: fusionada el 06/12/2026. |
 | Quitar Metro y EMT (Taller) | Quitadas las preguntas de otros transportes; queda el criterio 4 de US-010 (decisión D-05). |
 | Índice en la wiki (Taller) | Las cuatro páginas tienen índice; el de historias enlaza cada historia. |
 | Revisar los riesgos R01, R02, R05 y R06 (Taller) | R01 (horarios caducados) cubierto por US-033. El resto no se ha revisado en esta página. |

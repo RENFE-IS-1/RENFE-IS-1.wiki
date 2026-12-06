@@ -42,7 +42,7 @@ El estado de cada historia se sigue en el [Kanban del proyecto](https://github.c
   - [US-029 — Comparar indicadores entre dos periodos](#us-029--comparar-indicadores-entre-dos-periodos)
   - [US-030 — Ver cómo afectan las incidencias al servicio](#us-030--ver-cómo-afectan-las-incidencias-al-servicio)
 - [EP-07 — Interfaz de movilidad y seguimiento en tiempo real](#ep-07--interfaz-de-movilidad-y-seguimiento-en-tiempo-real)
-  - [US-012 — Ver la red y los trenes en un mapa](#us-012--ver-la-red-y-los-trenes-en-un-mapa)
+  - [US-012 — Ver la red y los trenes en un mapa *(fusionada)*](#us-012--ver-la-red-y-los-trenes-en-un-mapa-fusionada)
   - [US-019 — Pantalla principal organizada](#us-019--pantalla-principal-organizada)
   - [US-020 — Buscar estaciones y direcciones](#us-020--buscar-estaciones-y-direcciones)
   - [US-021 — Formulario de búsqueda de ruta](#us-021--formulario-de-búsqueda-de-ruta)
@@ -77,7 +77,7 @@ Cada historia pertenece a una sola épica. Las historias **no dependen de otras 
 | **EP-01** — Planificación de viajes y consulta de horarios | Que el viajero sepa cómo ir de un sitio a otro en Cercanías, cuándo pasa el próximo tren y cuánto cuesta | Viajero | Rutas, alternativas, viajar a una hora, accesibilidad de la ruta, próximas llegadas, precio | El mapa (EP-07) y las cuentas (EP-08) | Todas sus historias `Must` están completadas | US-001, US-002, US-011, US-028, US-004, US-034 |
 | **EP-04** — Administración de la red de transporte | Que el gestor sepa cómo cambia la red y que siga siendo coherente | Gestor de la red | Altas, cambios y retiradas de líneas, estaciones y conexiones | La actualización automática de horarios (US-033, backlog técnico) | Todas sus historias `Must` y `Should` están completadas (hoy solo tiene `Could`) | US-005, US-006 |
 | **EP-05** — Análisis y mejora de la movilidad | Medir el servicio y encontrar dónde mejorarlo | Analista de movilidad | Zonas mal comunicadas, viajes más buscados, escenarios, comparación de periodos, impacto de incidencias | Decisiones de construcción de líneas | Todas sus historias `Should` están completadas | US-007, US-008, US-009, US-029, US-030 |
-| **EP-07** — Interfaz de movilidad y seguimiento en tiempo real | Ver la red y los trenes de forma clara y accesible desde cualquier dispositivo | Viajero | Mapa, trenes en tiempo real, pantalla principal, buscador, formulario y resultados, detalle de estación, accesibilidad, avisos y errores | El cálculo de rutas (EP-01) | Todas sus historias `Must` están completadas | US-012, US-019, US-020, US-021, US-022, US-023, US-024, US-025, US-026, US-031, US-032 |
+| **EP-07** — Interfaz de movilidad y seguimiento en tiempo real | Ver la red y los trenes de forma clara y accesible desde cualquier dispositivo | Viajero | Mapa, trenes en tiempo real, pantalla principal, buscador, formulario y resultados, detalle de estación, accesibilidad, avisos y errores | El cálculo de rutas (EP-01) | Todas sus historias `Must` están completadas | US-019, US-020, US-021, US-022, US-023, US-024, US-025, US-026, US-031, US-032 (US-012, fusionada) |
 | **EP-08** — Cuentas, personalización y alertas | Que el viajero tenga cuenta, guarde lo que usa a menudo y reciba avisos | Viajero (y gestor para los tipos de cuenta) | Registro, favoritas, rutas guardadas, título de transporte, líneas frecuentes, emails de aviso | Avisos dentro de la app (EP-07) | Todas sus historias `Should` están completadas | US-013, US-014, US-015, US-027, US-016, US-018 |
 
 Las antiguas épicas se integraron así: EP-01 reúne las antiguas EP-01 y EP-03; EP-05 reúne las antiguas EP-05 y EP-06; EP-07 reúne las antiguas EP-07 y EP-10; EP-08 reúne las antiguas EP-08 y EP-09. EP-02 (integración con fuentes externas) ya no es una épica de historias: su trabajo está en el backlog técnico (US-003).
@@ -743,53 +743,23 @@ Como analista de movilidad, quiero ver cuánto tiempo han estado afectadas las l
 
 ## EP-07 — Interfaz de movilidad y seguimiento en tiempo real
 
-### US-012 — Ver la red y los trenes en un mapa
+### US-012 — Ver la red y los trenes en un mapa *(fusionada)*
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado:** Fusionada el 06/12/2026 en US-023 y US-024
 
-> ⚠️ Esta historia repite criterios de US-023 (1 y 2) y de US-024 (3 a 6). El acta del grupo Taller (27/11) pide resolver el solapamiento. La propuesta de fusionarla está pendiente de decisión en [Mejoras y decisiones pendientes](mejoras_y_decisiones). Mientras no se decida, se mantiene, pero sus puntos no deberían sumarse dos veces.
+**Decisión del 06/12/2026 (D-01):** el equipo fusiona esta historia porque repetía criterios de otras dos:
 
-**Historia de usuario**
+| Criterio de US-012 | Dónde queda |
+|---|---|
+| 1. Líneas con su color oficial y estaciones | US-023, criterio 1 |
+| 2. Al pulsar una estación, nombre y líneas | US-023, criterio 3 |
+| 3. Cada tren de Madrid sobre su línea | US-024, criterio 1 |
+| 4. Posiciones actualizadas cada 30 s como máximo | US-024, criterio 3 |
+| 5. Aviso de datos antiguos con la hora | US-024, criterio 4 |
+| 6. Leyenda con las líneas sin posiciones | US-024, criterio 7 |
+| 7. Usable en menos de 3 s y a 360 px | No se traslada: los tiempos se retiraron también de US-023, y el ancho de 360 px ya lo pide US-026 para toda la web |
 
-Como viajero, quiero ver en un mapa la red y dónde están los trenes para saber si me da tiempo a llegar a la estación.
-
-**Prioridad:** Should — es útil, pero las rutas y llegadas funcionan sin mapa.
-
-**Talla:** XL — mapa de la red, trenes en tiempo real, aviso de datos antiguos y rendimiento.
-
-**Criterios de aceptación**
-
-1. El mapa muestra todas las líneas de Cercanías Madrid con su color oficial y sus estaciones.
-2. Al pulsar una estación se ven su nombre y sus líneas.
-3. Cada tren de Madrid con dato en tiempo real aparece sobre su línea.
-4. Las posiciones se actualizan solas cada 30 segundos como máximo, sin recargar la página.
-5. Si los datos son antiguos, aparece un aviso visible con la hora de la última actualización correcta.
-6. La leyenda indica qué líneas no tienen posiciones en tiempo real.
-7. El mapa se puede usar en menos de 3 segundos desde que se abre la pestaña, en un ordenador del laboratorio, y funciona a 360 px de ancho.
-
-**Cuestiones pendientes**
-
-- ¿Se fusiona con US-023 y US-024?
-
-**Se apoya en (backlog técnico):** 🔗 US-003 (obtener los datos de Renfe).
-
-**Tareas técnicas:** T-012.1 a T-012.7.
-
-**Revisión del 04/12/2026**
-
-- **Solapamiento:** casi todos sus criterios están en US-023 y US-024.
-- **Demasiado larga:** XL.
-- **Bien:** es de las pocas con números (30 s, 2 min, 3 s, 360 px).
-- **Resueltas:** las preguntas de qué trenes se muestran (solo Cercanías Madrid), el detalle del tren y el filtro por línea están en US-024 y US-023.
-
-**INVEST**
-
-- **I:** no. Repite trabajo de US-023 y US-024.
-- **N:** sí.
-- **V:** sí.
-- **E:** sí.
-- **S:** no. XL.
-- **T:** sí. Todos sus criterios tienen cifras.
+Sus 13 puntos no se suman: el trabajo está contado en US-023 y US-024. El número 012 no se reutiliza.
 
 ### US-019 — Pantalla principal organizada
 
@@ -1056,7 +1026,7 @@ Como viajero, quiero ver en el mapa dónde están ahora los trenes para decidir 
 **Revisión del 04/12/2026**
 
 - **Ambigua:** «cuando esté disponible», «evita presentar la posición como actual», «información disponible». Ahora: qué se ve en cada caso y el texto exacto del aviso.
-- **Solapamiento:** con US-012 (ver el aviso de esa historia).
+- **Solapamiento:** resuelto el 06/12/2026: US-012 se fusiona en esta historia y en US-023.
 - **Independencia:** dependía de US-017 (incidencias), que no tiene relación con estos criterios. Se quita.
 
 **INVEST**
@@ -1543,4 +1513,4 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 | 1.2 | 2026-11-05 | Revisados los actores; reclasificadas las historias técnicas como elementos del Product Backlog; unificadas EP-05 y EP-06; ampliado el alcance de EP-08 para incluir la personalización de la cuenta |
 | 1.3 | 2026-11-05 | Fusionadas EP-01 con EP-03, EP-07 con EP-10 y EP-08 con EP-09; retirada EP-02 de esta copia; añadidas historias de accesibilidad de rutas, análisis temporal e impacto de incidencias, avisos dentro de la aplicación y estados de error y actualización |
 | 1.4 | 2026-12-04 | Se registran cambios anteriores que no estaban en esta tabla: US-034 (precio del billete), escala de tallas con horas y reflexiones sobre la estimación. Revisión de todas las historias: criterios sin ambigüedad (se responden con sí o no), sin palabras técnicas en el texto de la historia, razón de la prioridad y de la talla, crítica (ambigüedad y longitud) y justificación INVEST de cada una. Épicas con definición formal. Definiciones comunes. «Dependencias» sustituidas por «Épica» y «Se apoya en (backlog técnico)». US-019 a US-026, US-031 y US-032 colocadas en EP-07, y US-034 en EP-01. Estado de cada historia tomado del Kanban. Correcciones de texto que no cambian el estado: US-011 «hasta 5 opciones» y US-002 ordenar por precio. Títulos de US-001, US-007, US-009, US-012, US-019, US-020, US-022, US-023, US-024, US-025, US-026, US-029, US-030, US-031, US-032, US-013, US-015, US-027, US-016 y US-018 simplificados. Las propuestas de cambio de alcance están en [Mejoras y decisiones pendientes](mejoras_y_decisiones) |
-| 1.5 | 2026-12-06 | US-023: se retiran los criterios 6 (incidencias en el mapa) y 7 (tiempos de carga y respuesta) por decisión del equipo |
+| 1.5 | 2026-12-06 | US-023: se retiran los criterios 6 (incidencias en el mapa) y 7 (tiempos de carga y respuesta) por decisión del equipo. US-012 se fusiona en US-023 y US-024 (decisión D-01) |

@@ -1,6 +1,6 @@
 # Estado de las historias
 
-**Fecha:** 2026-12-04
+**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-012, US-023, US-024, US-027 y US-034)
 
 **Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) («Stats de las HU»), consultado el 04/12/2026. Es la fuente oficial del estado.
 
@@ -36,11 +36,11 @@ Marcas de tipo: 👤 historia de usuario · 🔗 elemento técnico vinculado a h
 |---|---:|---:|---:|
 | Completada | 7: US-008, 013, 014, 015, 019, 031, 032 | 2: US-017, US-033 | 9 |
 | En revisión | 7: US-020, 021, 022, 025, 027, 030, 034 | 1: US-010 | 8 |
-| En curso | 8: US-001, 002, 004, 011, 012, 023, 024, 026 | 1: US-003 | 9 |
+| En curso | 7: US-001, 002, 004, 011, 023, 024, 026 | 1: US-003 | 8 |
 | Pendiente | 8: US-005, 006, 007, 009, 016, 018, 028, 029 | 0 | 8 |
-| **Total** | **30** | **4** | **34** |
+| **Total** | **29** | **4** | **33** |
 
-En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki): completadas 64, en revisión 49, en curso 76 y pendientes 65 (254 en total).
+En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki): completadas 64, en revisión 49, en curso 63 y pendientes 65 (241 en total). US-012 (13 puntos) se fusionó el 06/12 y ya no cuenta.
 
 ## 3. Estado por épica
 
@@ -53,7 +53,7 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 | US-011 | Planificar un viaje a una hora concreta | L | En curso | Criterios 3 y 4: el servidor vuelve a ordenar por duración (tarea T-011.6). 🔍 Criterio 6. | Fecha, hora, «llegar antes de», aviso de fecha pasada y botones cuando no hay trenes ya existen (03/12). |
 | US-028 | Buscar rutas que se ajusten a mis necesidades de accesibilidad | M | Pendiente | Todos los criterios. | |
 | US-004 | Consultar las próximas llegadas a una estación | M | En curso | Nada. | Desde el 03/12 cumple todos los criterios. Se puede pasar a En revisión. |
-| US-034 | Ver el precio del billete de una ruta | S | En revisión | Criterio 5: desde el 03/12, si una estación no tiene zona se calcula igualmente un precio (tarea T-034.7). Falla una prueba automática. | Cumplía todos sus criterios el 02/12; lo rompió el commit de US-027. |
+| US-034 | Ver el precio del billete de una ruta | S | En revisión | Nada (06/12, `aba945a`: arreglado el criterio 5 y su prueba). | |
 
 ### EP-04 — Administración de la red de transporte
 
@@ -76,13 +76,13 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 
 | US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
-| US-012 | Ver la red y los trenes en un mapa | XL | En curso | Criterio 5: el servidor manda siempre «datos antiguos = no», así que nunca sale el aviso. 🔍 Criterios 6 y 7. | Repite criterios de US-023 y US-024; propuesta de fusión. |
+| US-012 | Ver la red y los trenes en un mapa | XL | Fusionada | — | Fusionada el 06/12/2026 en US-023 y US-024 (D-01). No cuenta en el recuento. Hay que quitar su tarjeta del Kanban. |
 | US-019 | Pantalla principal organizada | M | Completada | Nada. 🔍 Criterio 6 (a 360, 768 y 1280 px con seis pestañas). | |
 | US-020 | Buscar estaciones y direcciones | M | En revisión | Criterio 1 (parte de direcciones) y criterio 2 (tipo «Dirección»): no se buscan direcciones. 🔍 Criterios 3, 6 y 7. | En el Kanban figura con talla L. Propuesta de pasar las direcciones a `Won't`. |
 | US-021 | Formulario de búsqueda de ruta | M | En revisión | Nada. | Mejora: los mensajes de error del servidor no llegan a la web (TT-M.1). |
 | US-022 | Ver los resultados de una ruta de forma comprensible | M | En revisión | Nada. | Completada en el código el 03/12. |
 | US-023 | Explorar la red en un mapa interactivo | L | En curso | Nada (06/12: el equipo retira los criterios 6 y 7). Matiz del criterio 2: la rueda del ratón solo acerca con Ctrl pulsado. | Se puede pasar a revisión. |
-| US-024 | Ver los trenes en tiempo real en el mapa | L | En curso | Criterio 2 (el destino del tren sale vacío) y criterio 4 (el aviso de datos antiguos no salta nunca). 🔍 Criterios 5 y 7. | |
+| US-024 | Ver los trenes en tiempo real en el mapa | L | En curso | Nada (06/12, `2ebf614`: destino, próxima parada y retraso de cada tren, aviso de datos antiguos, ficha del tren y leyenda). 🔍 Mirarlo en la app con datos reales. | Absorbe los criterios 3 a 6 de US-012. Se puede pasar a revisión. |
 | US-025 | Ver el detalle de una estación | M | En revisión | Nada. | |
 | US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | L | En curso | Criterio 4 (revisión con la norma de accesibilidad) y criterio 7 (prueba con «3G lenta»). 🔍 Criterios 1, 2 y 3. | Nunca se ha hecho una revisión completa. |
 | US-031 | Ver avisos de incidencias dentro de la app | L | Completada | Nada. | |
@@ -95,7 +95,7 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 | US-013 | Crear una cuenta e iniciar sesión | XL | Completada | Nada. 🔍 Criterio 8: comprobar que borrar la cuenta borra también las líneas frecuentes y el título. | Las contraseñas iniciales de gestor y analista están escritas en el código (TT-M.3). |
 | US-014 | Guardar estaciones favoritas | S | Completada | Nada. | El commit `1fb7102` borró su archivo de pruebas (TT-M.7). |
 | US-015 | Guardar rutas habituales | S | Completada | Nada. | Mismo archivo de pruebas borrado (TT-M.7). |
-| US-027 | Indicar mi tarjeta y mi título de transporte | L | En revisión | Criterio 8 (parte): con Bonotren o ida y vuelta sin trayecto guardado, la ruta no dice nada. Sin pruebas automáticas (la Definición de Hecho las exige). 🔍 Criterios 2 (la tarjeta es texto libre) y 5 (señala el último tramo de tren, que no siempre es el que sale de la zona). | Hecha el 03/12 por la noche. |
+| US-027 | Indicar mi tarjeta y mi título de transporte | L | En revisión | Nada (06/12, `aba945a`: criterios 2, 5, 6 y 8 corregidos y 18 pruebas nuevas). | |
 | US-016 | Elegir mis líneas frecuentes | M | Pendiente | Nada. | El código la cumple desde el 30/11 (commit «US 16»), pero el Kanban la tiene en Backlog. |
 | US-018 | Recibir un email cuando hay una incidencia en mis líneas | M | Pendiente | Todos los criterios. Ya se guarda el consentimiento (US-016), pero no se envía ningún email. | |
 
@@ -116,8 +116,8 @@ Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 |---|---|---|---|
 | US-004 | En curso | Cumple todos los criterios | Pasar a En revisión. |
 | US-016 | Backlog | Cumple todos los criterios desde el 30/11 | Pasar a En revisión. |
-| US-034 | En revisión | Incumple el criterio 5 desde el 03/12 (T-034.7) | Arreglar T-034.7 antes de pasarla a Done. |
-| US-027 | En revisión | Le falta parte del criterio 8 y no tiene pruebas | Hacer T-027.9 y T-027.10 antes de pasarla a Done. |
+| US-034 | En revisión | Arreglada el 06/12 (`aba945a`) | Revisión de otro miembro y pasarla a Done. |
+| US-027 | En revisión | Arreglada el 06/12 (`aba945a`) | Revisión de otro miembro y pasarla a Done. |
 | US-020 | En revisión | No busca direcciones | Volver a In progress o decidir si las direcciones pasan a `Won't`. |
 | US-010 | En revisión | Le faltan las pruebas de los criterios 5 y 6 | Volver a In progress o hacer TT-010.5 y TT-010.6. |
 | US-011 | En curso | Solo le falta el orden (T-011.6) | Arreglar T-011.6 y pasar a En revisión. |
@@ -140,7 +140,7 @@ Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 Unos 30 minutos con la app abierta. Confirman los criterios marcados con 🔍.
 
 1. US-019 criterio 6 y US-026 criterio 1: abrir la web a 360, 768 y 1280 px con las seis pestañas.
-2. US-012 criterio 7: medir cuánto tarda el mapa con toda la red a la vista.
+2. ~~US-012 criterio 7~~: ya no hace falta (US-012 fusionada).
 3. US-010 criterio 5: medir una ruta larga (por ejemplo, Guadalajara → El Escorial).
 4. US-011 criterio 6: buscar una ruta a las 23:55 y comprobar los tres botones.
 5. US-024 criterios 5 y 7 y US-020 criterios 4 y 6: mirarlos en la web.
