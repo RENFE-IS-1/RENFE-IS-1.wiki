@@ -91,7 +91,7 @@ Se detectaron al revisar el código el 04/12/2026. Van antes que cualquier tarea
 | 1 | **T-034.7** | Desde el commit de US-027 (`1fb7102`, 03/12), si una estación del viaje no tiene zona, el cálculo se la salta y da un precio con las demás. Incumple el criterio 5 de US-034. Falla la prueba `TarifasCercaniasTest.estacionSinZona_sinPrecio`. | US-034 |
 | 2 | **TT-M.8** | El mismo commit cambió el controlador de rutas y dos pruebas de `RutasControllerIntegrationTest` fallan porque su buscador falso solo reescribe los métodos antiguos. La app funciona; hay que corregir la prueba. | Ninguna (pruebas) |
 | 3 | **T-011.6** | El servidor vuelve a ordenar las rutas por duración después de buscarlas. En «salir a partir de» no salen por hora de llegada y en «llegar antes de» no salen de la salida más tardía a la más temprana. Incumple los criterios 3 y 4 de US-011. | US-011 |
-| 4 | **T-027.10** y **TT-M.7** | US-027 no tiene ninguna prueba automática y el mismo commit borró el archivo de pruebas de favoritas y rutas guardadas (`referenciasControllerUnitTest.java`). La Definición de Hecho exige pruebas. | US-027, US-014, US-015 |
+| 4 | **T-027.10** y **TT-M.7** | US-027 no tiene ninguna prueba automática y el mismo commit borró el archivo de pruebas de favoritas y rutas guardadas (`referenciasControllerUnitTest.java`). La Definición de Hecho exige pruebas. **TT-M.7 resuelta el 06/12/2026** (`c1456a7`): pruebas recuperadas en `PreferenciasControllerUnitTest.java`. | US-027, US-014, US-015 |
 | 5 | **TT-M.6** | Los commits `1fb7102` y `0ac014e` borraron comentarios en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal`. La Definición de Hecho pide el código comentado. | Ninguna (calidad) |
 
 ---
@@ -338,7 +338,7 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 | TT-M.4 | Borrar las clases sin uso `GtfsRtFeed` y `DatosTiempoRealDto` | Nadie las usa | ⬜ |
 | TT-M.5 | Quitar el texto `mostrarIncidenciasEnRutas(rutas)` pegado a una línea de estilos de `index.html` | Lo dejó el commit `0ac014e`; el navegador lo ignora, pero es basura | ⬜ |
 | TT-M.6 | Recuperar los comentarios borrados en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal` | Los borraron los commits `1fb7102` y `0ac014e`; la Definición de Hecho pide el código comentado | ⬜ |
-| TT-M.7 | Recuperar o sustituir el archivo de pruebas borrado `referenciasControllerUnitTest.java` (y corregir el nombre, al que le falta la «P») | Lo borró el commit `1fb7102`; tenía las pruebas de favoritas y rutas guardadas | ⬜ |
+| TT-M.7 | Recuperar o sustituir el archivo de pruebas borrado `referenciasControllerUnitTest.java` (y corregir el nombre, al que le falta la «P») | Lo borró el commit `1fb7102`; tenía las pruebas de favoritas y rutas guardadas | ✅ 06/12 (`c1456a7`): recuperado como `PreferenciasControllerUnitTest.java` (5 pruebas); se había borrado porque dejó de compilar al añadir `UsuarioRepository` al constructor |
 | TT-M.8 | Actualizar `ServicioRutasDePrueba` en `RutasControllerIntegrationTest` para que reescriba los métodos nuevos con título de transporte | Hoy fallan 2 pruebas | ⬜ |
 
 ---
@@ -677,7 +677,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-014.4 | `DELETE /api/usuarios/favoritos/{stopId}` | 4 | ✅ | |
 | T-014.5 | Sin sesión, invitar a iniciarla | 5 | ✅ | |
 | T-014.6 | Favoritas guardadas en el servidor (se conservan entre sesiones) | 6 | ✅ | |
-| T-014.7 | *Mejora (no cambia el estado):* misma tarea que TT-M.7, para recuperar sus pruebas | — | ⬜ | |
+| T-014.7 | *Mejora (no cambia el estado):* misma tarea que TT-M.7, para recuperar sus pruebas | — | ✅ | `PreferenciasControllerUnitTest` |
 
 #### 👤 US-015 — Guardar rutas habituales · Kanban: Completada
 
@@ -688,7 +688,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-015.3 | Al elegir una ruta guardada se vuelve a calcular | 3 | ✅ | |
 | T-015.4 | `PUT` para renombrar y `DELETE` para borrar | 4 | ✅ | |
 | T-015.5 | Sin sesión, invitar a iniciarla | 5 | ✅ | |
-| T-015.6 | *Mejora (no cambia el estado):* misma tarea que TT-M.7 | — | ⬜ | |
+| T-015.6 | *Mejora (no cambia el estado):* misma tarea que TT-M.7 | — | ✅ | `PreferenciasControllerUnitTest` |
 
 #### 👤 US-027 — Indicar mi tarjeta y mi título de transporte · Kanban: En revisión
 
@@ -736,11 +736,11 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | Grupo | Tareas | ✅ Hechas | 🔍 Comprobar | ⬜ Faltan |
 |---|---:|---:|---:|---:|
 | 🔗 y ⚙️ Elementos técnicos (US-003, US-010, US-017, US-033) | 26 | 21 | 0 | 5 |
-| ⚙️ Mantenimiento (TT-M.1 a TT-M.8) | 8 | 0 | 0 | 8 |
-| 👤 Tareas de historias de usuario (30 historias) | 220 | 129 | 17 | 74 |
-| **Total** | **254** | **150** | **17** | **87** |
+| ⚙️ Mantenimiento (TT-M.1 a TT-M.8) | 8 | 1 | 0 | 7 |
+| 👤 Tareas de historias de usuario (30 historias) | 220 | 131 | 17 | 72 |
+| **Total** | **254** | **153** | **17** | **84** |
 
-De las 74 tareas que faltan en historias, 43 son de las 7 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018, US-028 y US-029). Si no caben en el Sprint 6, conviene decidir si pasan a `Won't` antes de empezarlas (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
+De las 72 tareas que faltan en historias, 43 son de las 7 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018, US-028 y US-029). Si no caben en el Sprint 6, conviene decidir si pasan a `Won't` antes de empezarlas (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
 
 Las 17 tareas 🔍 se comprueban abriendo la app en unos 30 minutos: anchos de 360, 768 y 1280 px, tiempo del mapa, búsqueda a las 23:55, teclado y lector de pantalla, aviso de US-027 con un cambio de tren y borrado de una cuenta con líneas frecuentes y título.
 

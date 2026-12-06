@@ -1,6 +1,6 @@
 # Estado de las historias
 
-**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-012, US-023, US-024, US-027 y US-034)
+**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-012, US-014, US-015, US-023, US-024, US-027 y US-034)
 
 **Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) («Stats de las HU»), consultado el 04/12/2026. Es la fuente oficial del estado.
 
@@ -93,8 +93,8 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 | US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
 | US-013 | Crear una cuenta e iniciar sesión | XL | Completada | Nada. 🔍 Criterio 8: comprobar que borrar la cuenta borra también las líneas frecuentes y el título. | Las contraseñas iniciales de gestor y analista están escritas en el código (TT-M.3). |
-| US-014 | Guardar estaciones favoritas | S | Completada | Nada. | El commit `1fb7102` borró su archivo de pruebas (TT-M.7). |
-| US-015 | Guardar rutas habituales | S | Completada | Nada. | Mismo archivo de pruebas borrado (TT-M.7). |
+| US-014 | Guardar estaciones favoritas | S | Completada | Nada. | El commit `1fb7102` borró su archivo de pruebas; recuperado el 06/12 (`c1456a7`, TT-M.7). |
+| US-015 | Guardar rutas habituales | S | Completada | Nada. | Mismo archivo de pruebas, recuperado el 06/12 (`c1456a7`, TT-M.7). |
 | US-027 | Indicar mi tarjeta y mi título de transporte | L | En revisión | Nada (06/12, `aba945a`: criterios 2, 5, 6 y 8 corregidos y 18 pruebas nuevas). | |
 | US-016 | Elegir mis líneas frecuentes | M | Pendiente | Nada. | El código la cumple desde el 30/11 (commit «US 16»), pero el Kanban la tiene en Backlog. |
 | US-018 | Recibir un email cuando hay una incidencia en mis líneas | M | Pendiente | Todos los criterios. Ya se guarda el consentimiento (US-016), pero no se envía ningún email. | |
@@ -125,7 +125,7 @@ Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 | US-032 | Done | Cumple los criterios de la v1.4 | Sin cambio. Si se hace más estricto el aviso de datos antiguos, volvería a In progress. |
 | US-023 | En curso | Desde el 06/12 cumple sus criterios (se retiraron el 6 y el 7) | Pasarla a In review. |
 
-**Pruebas automáticas:** el 04/12 hay 3 pruebas que fallan, las tres por el commit `1fb7102` (US-027): una por el fallo real de US-034 (T-034.7) y dos porque la prueba del controlador de rutas no se actualizó (TT-M.8). Ver [Product Backlog, sección 3](product_backlog#3-fallos-que-hay-que-arreglar-primero).
+**Pruebas automáticas:** el 04/12 hay 3 pruebas que fallan, las tres por el commit `1fb7102` (US-027): una por el fallo real de US-034 (T-034.7) y dos porque la prueba del controlador de rutas no se actualizó (TT-M.8). Ver [Product Backlog, sección 3](product_backlog#3-fallos-que-hay-que-arreglar-primero). **06/12:** con las pruebas de favoritas y rutas recuperadas (`c1456a7`), la suite completa pasa: 375 de 375.
 
 ## 6. Problemas del Kanban
 
