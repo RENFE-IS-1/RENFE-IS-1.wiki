@@ -177,7 +177,7 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 2. Solo se usan los trenes que circulan ese día según el calendario de los horarios oficiales (laborables, fines de semana y festivos).
 3. Para cambiar de tren se usa el tiempo mínimo que indica Renfe para esa estación; si no lo indica, 2 minutos. Ese valor se cambia en la configuración, sin tocar el código.
 4. El cálculo tarda menos de 2 segundos para cualquier par de estaciones de Cercanías Madrid, en un ordenador del laboratorio.
-5. Hay pruebas automáticas con al menos 5 trayectos reales cuyo resultado se ha comprobado a mano con los horarios de la web de Renfe en una fecha fija.
+5. ~~Hay pruebas automáticas con al menos 5 trayectos reales cuyo resultado se ha comprobado a mano con los horarios de la web de Renfe en una fecha fija.~~ **`Won't`** (06/12/2026).
 
 **Cuestiones pendientes**
 
@@ -193,6 +193,8 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 **Decisión del 06/12/2026**
 
 - **Criterio retirado (D-05):** el equipo quita el antiguo criterio 4 (horarios de distintas fuentes oficiales de Cercanías), como pedía el acta del grupo Taller. El proyecto solo usa los horarios de Renfe y no hay otra fuente prevista. Los antiguos criterios 5 y 6 pasan a ser el 4 y el 5. La tarea TT-010.4 se retira.
+- **Criterio 5 en `Won't`:** el equipo decide no hacer las pruebas con trayectos reales comprobados a mano en la web de Renfe. La app calcula siempre con los horarios oficiales; las pruebas automáticas usan un horario pequeño inventado (`gtfs-pruebas`) para no depender de la descarga ni de la caducidad.
+- **Criterio 4 medido:** con la app arrancada con los horarios oficiales (válidos del 01/12 al 30/12/2026) se pidieron por `/api/rutas` los 8.930 pares posibles de las 95 estaciones, saliendo un miércoles a las 08:00, más 110 búsquedas al azar a las 08:00 y a las 22:30. Todas respondieron con ruta y sin errores. Media de 0,026 s, el 99 % por debajo de 0,09 s y la más lenta tardó 0,27 s (Doce de Octubre → Fuencarral). Medido en un portátil del equipo, no en el laboratorio, pero el margen hasta 2 s es muy grande.
 
 **INVEST**
 
@@ -211,8 +213,8 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 | TT-010.2 | Usar solo trenes que circulan ese día según el calendario de los horarios | 2 | ✅ | Prueba `noOfreceRutaCuandoElServicioNoCirculaEseDia` |
 | TT-010.3 | Transbordo mínimo configurable y tiempos de transbordo de Renfe por estación | 3 | ✅ | `rutas.transbordo-minimo-segundos=120`; 6 pruebas de transbordo |
 | ~~TT-010.4~~ | ~~Modelo preparado para varias fuentes de Cercanías~~ | — | Retirada | Criterio retirado el 06/12/2026 (D-05) |
-| TT-010.5 | Prueba de tiempo: 50 pares de estaciones al azar con los horarios reales, cada uno en menos de 2 s | 4 | ⬜ | No existe ninguna prueba de tiempo |
-| TT-010.6 | 5 pruebas con trayectos reales (por ejemplo, Fuenlabrada–Aeropuerto T4) comprobados a mano con el horario de Renfe de una fecha fija | 5 | ⬜ | Las pruebas usan horarios inventados (`gtfs-pruebas`) |
+| TT-010.5 | Prueba de tiempo: 50 pares de estaciones al azar con los horarios reales, cada uno en menos de 2 s | 4 | ✅ | Medición del 06/12/2026 con los 8.930 pares: máximo 0,27 s (ver «Decisión del 06/12/2026»). No queda como prueba automática porque necesita los horarios reales |
+| TT-010.6 | 5 pruebas con trayectos reales (por ejemplo, Fuenlabrada–Aeropuerto T4) comprobados a mano con el horario de Renfe de una fecha fija | 5 | `Won't` | Decisión del 06/12/2026 |
 
 ### 🔗 US-017 — Detectar incidencias en las líneas *(técnico vinculado)*
 
