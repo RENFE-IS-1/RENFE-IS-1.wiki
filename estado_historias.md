@@ -49,7 +49,7 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 | US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
 | US-001 | Encontrar una ruta entre dos lugares | XL | En curso | Criterios 2, 3 y 5: origen o destino que no son estación (dirección o punto del mapa), estaciones cercanas y tramos andando hasta la estación. | Solo funciona de estación a estación. |
-| US-002 | Comparar rutas alternativas | M | En curso | Nada (06/12, `868f38f`: etiquetas de ventaja; criterio 1 reescrito). | En el Kanban figura con talla L. Se puede pasar a revisión. |
+| US-002 | Comparar rutas alternativas | M | En curso | Nada (06/12, `868f38f`: etiquetas de ventaja; criterio 1 reescrito). | Se puede pasar a revisión. |
 | US-011 | Planificar un viaje a una hora concreta | L | En curso | Criterios 3 y 4: el servidor vuelve a ordenar por duración (tarea T-011.6). 🔍 Criterio 6. | Fecha, hora, «llegar antes de», aviso de fecha pasada y botones cuando no hay trenes ya existen (03/12). |
 | US-028 | Buscar rutas que se ajusten a mis necesidades de accesibilidad | M | Pendiente | Todos los criterios. | |
 | US-004 | Consultar las próximas llegadas a una estación | M | En curso | Nada. | Desde el 03/12 cumple todos los criterios. Se puede pasar a En revisión. |
@@ -78,7 +78,7 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 |---|---|---|---|---|---|
 | US-012 | Ver la red y los trenes en un mapa | XL | Fusionada | — | Fusionada el 06/12/2026 en US-023 y US-024 (D-01). No cuenta en el recuento. Hay que quitar su tarjeta del Kanban. |
 | US-019 | Pantalla principal organizada | M | Completada | Nada. 🔍 Criterio 6 (a 360, 768 y 1280 px con seis pestañas). | |
-| US-020 | Buscar estaciones y direcciones | M | En revisión | Criterio 1 (parte de direcciones) y criterio 2 (tipo «Dirección»): no se buscan direcciones. 🔍 Criterios 3, 6 y 7. | En el Kanban figura con talla L. Propuesta de pasar las direcciones a `Won't`. |
+| US-020 | Buscar estaciones y direcciones | M | En revisión | Criterio 1 (parte de direcciones) y criterio 2 (tipo «Dirección»): no se buscan direcciones. 🔍 Criterios 3, 6 y 7. | Propuesta de pasar las direcciones a `Won't`. |
 | US-021 | Formulario de búsqueda de ruta | M | En revisión | Nada. | Mejora: los mensajes de error del servidor no llegan a la web (TT-M.1). |
 | US-022 | Ver los resultados de una ruta de forma comprensible | M | En revisión | Nada. | Completada en el código el 03/12. |
 | US-023 | Explorar la red en un mapa interactivo | L | En curso | Nada (06/12: el equipo retira los criterios 6 y 7). Matiz del criterio 2: la rueda del ratón solo acerca con Ctrl pulsado. | Se puede pasar a revisión. |
@@ -130,7 +130,7 @@ Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 ## 6. Problemas del Kanban
 
 1. **US-030 está dos veces:** una tarjeta en Backlog («Evaluar impacto de una incidencia en accesibilidad», M) y otra en In review («Evaluar el impacto de una incidencia en la accesibilidad», M). Hay que borrar la de Backlog. El título de las dos es el antiguo; en la v1.4 es «Ver cómo afectan las incidencias al servicio».
-2. **Tallas distintas de la wiki:** US-002 es M en la wiki y L en el Kanban; US-020 es M en la wiki y L en el Kanban. Hay que decidir una y ponerla en los dos sitios.
+2. ~~**Tallas distintas de la wiki:** US-002 y US-020 eran M en la wiki y L en el Kanban.~~ Resuelto el 06/12/2026 (D-11): el Kanban usa la talla de la wiki, M (5 puntos), en las dos.
 3. **Tarjetas que no son historias:** «Hacer front-end» (Done) y las seis tarjetas [ACTA TALLER] de Ready (confirmar el alcance del Sprint 5, aclarar INVEST, prioridad y tamaño, revisar los riesgos R01, R02, R05 y R06, mejorar la wiki, resolver el solapamiento entre US-012 y US-024, actualizar el diario). Conviene marcarlas con una etiqueta «tarea» para que no cuenten como historias.
 4. **Sin etiquetas de tipo:** el Kanban no distingue historias de elementos técnicos. Propuesta: etiquetas `historia`, `técnica-vinculada` y `técnica-backlog`, las mismas marcas que la wiki (👤, 🔗, ⚙️).
 5. **Sin sitio para `Won't`:** si se decide pasar alguna historia a `Won't`, conviene una columna o etiqueta en lugar de borrar la tarjeta.
