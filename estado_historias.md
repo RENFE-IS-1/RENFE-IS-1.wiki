@@ -1,6 +1,6 @@
 # Estado de las historias
 
-**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-012, US-023, US-024, US-027 y US-034)
+**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-012, US-023, US-024, US-027 y US-034)
 
 **Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) («Stats de las HU»), consultado el 04/12/2026. Es la fuente oficial del estado.
 
@@ -49,7 +49,7 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 | US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
 | US-001 | Encontrar una ruta entre dos lugares | XL | En curso | Criterios 2, 3 y 5: origen o destino que no son estación (dirección o punto del mapa), estaciones cercanas y tramos andando hasta la estación. | Solo funciona de estación a estación. |
-| US-002 | Comparar rutas alternativas | M | En curso | Criterio 1: etiqueta con la ventaja de cada ruta («Más rápida», «Más barata»…). Hoy solo la primera dice «Opción recomendada». | En el Kanban figura con talla L. |
+| US-002 | Comparar rutas alternativas | M | En curso | Nada (06/12, `868f38f`: etiquetas de ventaja; criterio 1 reescrito). | En el Kanban figura con talla L. Se puede pasar a revisión. |
 | US-011 | Planificar un viaje a una hora concreta | L | En curso | Criterios 3 y 4: el servidor vuelve a ordenar por duración (tarea T-011.6). 🔍 Criterio 6. | Fecha, hora, «llegar antes de», aviso de fecha pasada y botones cuando no hay trenes ya existen (03/12). |
 | US-028 | Buscar rutas que se ajusten a mis necesidades de accesibilidad | M | Pendiente | Todos los criterios. | |
 | US-004 | Consultar las próximas llegadas a una estación | M | En curso | Nada. | Desde el 03/12 cumple todos los criterios. Se puede pasar a En revisión. |

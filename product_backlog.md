@@ -368,8 +368,8 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-002.2 | Calcular la duración total de cada alternativa | 2 | ✅ | `Ruta` |
 | T-002.3 | Enseñar cambios y tramos andando en cada tarjeta | 3 | ✅ | `index.html` |
 | T-002.4 | Ordenar por tiempo, precio o cambios | 5 | ✅ | `ComparadoresRuta` |
-| T-002.5 | Calcular en el servidor las ventajas de cada alternativa: «Más rápida», «Más barata», «Menos cambios», «Sin tramos a pie» (campo `ventajas` en `Ruta`) | 1 | ⬜ | No existe |
-| T-002.6 | Pintar esas ventajas como etiquetas con texto en cada tarjeta | 1 | ⬜ | |
+| T-002.5 | Calcular en el servidor las ventajas de cada alternativa: «Más rápida», «Más barata», «Menos cambios», «Sin tramos a pie» (campo `ventajas` en `Ruta`) | 1 | ✅ | `ServicioComparadorRutas.marcarVentajas` (`868f38f`); `VentajasRutaTest` |
+| T-002.6 | Pintar esas ventajas como etiquetas con texto en cada tarjeta | 1 | ✅ | `htmlVentajasRuta` en `index.html` |
 | T-002.7 | Sumar los retrasos en tiempo real y las esperas de los cambios a la duración | 4 | ✅ | Prueba `aplicaRetrasosRenfeAlSeleccionarElTrenYMostrarLaRuta` |
 | T-002.8 | Enseñar en cada alternativa las incidencias activas de sus líneas | 4 | ✅ | `mostrarIncidenciasEnRutas` (02/12) |
 | T-002.9 | Etiquetar cada alternativa como «Horario previsto» o «Tiempo real» con su hora | 6 | ✅ | Misma tarea que T-022.5 |
