@@ -81,7 +81,7 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 | US-020 | Buscar estaciones y direcciones | M | En revisión | Criterio 1 (parte de direcciones) y criterio 2 (tipo «Dirección»): no se buscan direcciones. 🔍 Criterios 3, 6 y 7. | En el Kanban figura con talla L. Propuesta de pasar las direcciones a `Won't`. |
 | US-021 | Formulario de búsqueda de ruta | M | En revisión | Nada. | Mejora: los mensajes de error del servidor no llegan a la web (TT-M.1). |
 | US-022 | Ver los resultados de una ruta de forma comprensible | M | En revisión | Nada. | Completada en el código el 03/12. |
-| US-023 | Explorar la red en un mapa interactivo | L | En curso | Criterio 6: marcar en el mapa las estaciones de líneas con incidencias. 🔍 Criterio 7. | |
+| US-023 | Explorar la red en un mapa interactivo | L | En curso | Nada (06/12: el equipo retira los criterios 6 y 7). Matiz del criterio 2: la rueda del ratón solo acerca con Ctrl pulsado. | Se puede pasar a revisión. |
 | US-024 | Ver los trenes en tiempo real en el mapa | L | En curso | Criterio 2 (el destino del tren sale vacío) y criterio 4 (el aviso de datos antiguos no salta nunca). 🔍 Criterios 5 y 7. | |
 | US-025 | Ver el detalle de una estación | M | En revisión | Nada. | |
 | US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | L | En curso | Criterio 4 (revisión con la norma de accesibilidad) y criterio 7 (prueba con «3G lenta»). 🔍 Criterios 1, 2 y 3. | Nunca se ha hecho una revisión completa. |
@@ -123,7 +123,7 @@ Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 | US-011 | En curso | Solo le falta el orden (T-011.6) | Arreglar T-011.6 y pasar a En revisión. |
 | US-003 | En curso | Solo le faltan TT-003.2 y TT-003.6 | Hacerlas y pasar a En revisión. |
 | US-032 | Done | Cumple los criterios de la v1.4 | Sin cambio. Si se hace más estricto el aviso de datos antiguos, volvería a In progress. |
-| US-023 | En curso | En el Sprint 4 se dio por terminada, pero le falta el criterio 6 | Sin cambio en el Kanban; corregir la documentación del Sprint 4 si dice que está terminada. |
+| US-023 | En curso | Desde el 06/12 cumple sus criterios (se retiraron el 6 y el 7) | Pasarla a In review. |
 
 **Pruebas automáticas:** el 04/12 hay 3 pruebas que fallan, las tres por el commit `1fb7102` (US-027): una por el fallo real de US-034 (T-034.7) y dos porque la prueba del controlador de rutas no se actualizó (TT-M.8). Ver [Product Backlog, sección 3](product_backlog#3-fallos-que-hay-que-arreglar-primero).
 
@@ -140,7 +140,7 @@ Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 Unos 30 minutos con la app abierta. Confirman los criterios marcados con 🔍.
 
 1. US-019 criterio 6 y US-026 criterio 1: abrir la web a 360, 768 y 1280 px con las seis pestañas.
-2. US-012 criterio 7 y US-023 criterio 7: medir cuánto tarda el mapa con toda la red a la vista.
+2. US-012 criterio 7: medir cuánto tarda el mapa con toda la red a la vista.
 3. US-010 criterio 5: medir una ruta larga (por ejemplo, Guadalajara → El Escorial).
 4. US-011 criterio 6: buscar una ruta a las 23:55 y comprobar los tres botones.
 5. US-024 criterios 5 y 7 y US-020 criterios 4 y 6: mirarlos en la web.
