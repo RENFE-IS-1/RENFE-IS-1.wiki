@@ -1,6 +1,6 @@
 # Estado de las historias
 
-**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-012, US-023, US-024, US-027 y US-034)
+**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-012, US-023, US-024, US-027 y US-034)
 
 **Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) («Stats de las HU»), consultado el 04/12/2026. Es la fuente oficial del estado.
 
@@ -104,7 +104,7 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 | ID | Título | Tipo | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|---|
 | US-003 | Obtener los datos de Renfe | 🔗 Vinculado | L | En curso | Criterio 2: página en la wiki con cada fuente (TT-003.2). El mapa pone la hora del servidor y no la del dato (TT-003.6). | |
-| US-010 | Calcular rutas con los horarios | 🔗 Vinculado | XL | En revisión | Criterio 5 (no hay prueba de tiempo) y criterio 6 (las pruebas usan horarios inventados, no 5 trayectos reales comprobados a mano). Criterio 4 sin poder cumplirse (una sola fuente). | Propuesta de quitar el criterio 4. |
+| US-010 | Calcular rutas con los horarios | 🔗 Vinculado | XL | En revisión | Criterio 4 (no hay prueba de tiempo) y criterio 5 (las pruebas usan horarios inventados, no 5 trayectos reales comprobados a mano). | El antiguo criterio 4 (varias fuentes) se retiró el 06/12 (D-05). |
 | US-017 | Detectar incidencias en las líneas | 🔗 Vinculado | L | Completada | Nada. | Filtrado a Madrid desde el 30/11. |
 | US-033 | Mantener los horarios siempre al día | ⚙️ Solo backlog | L | Completada | Nada. | |
 
@@ -119,7 +119,7 @@ Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 | US-034 | En revisión | Arreglada el 06/12 (`aba945a`) | Revisión de otro miembro y pasarla a Done. |
 | US-027 | En revisión | Arreglada el 06/12 (`aba945a`) | Revisión de otro miembro y pasarla a Done. |
 | US-020 | En revisión | No busca direcciones | Volver a In progress o decidir si las direcciones pasan a `Won't`. |
-| US-010 | En revisión | Le faltan las pruebas de los criterios 5 y 6 | Volver a In progress o hacer TT-010.5 y TT-010.6. |
+| US-010 | En revisión | Le faltan las pruebas de los criterios 4 y 5 | Volver a In progress o hacer TT-010.5 y TT-010.6. |
 | US-011 | En curso | Solo le falta el orden (T-011.6) | Arreglar T-011.6 y pasar a En revisión. |
 | US-003 | En curso | Solo le faltan TT-003.2 y TT-003.6 | Hacerlas y pasar a En revisión. |
 | US-032 | Done | Cumple los criterios de la v1.4 | Sin cambio. Si se hace más estricto el aviso de datos antiguos, volvería a In progress. |
@@ -141,7 +141,7 @@ Unos 30 minutos con la app abierta. Confirman los criterios marcados con 🔍.
 
 1. US-019 criterio 6 y US-026 criterio 1: abrir la web a 360, 768 y 1280 px con las seis pestañas.
 2. ~~US-012 criterio 7~~: ya no hace falta (US-012 fusionada).
-3. US-010 criterio 5: medir una ruta larga (por ejemplo, Guadalajara → El Escorial).
+3. US-010 criterio 4: medir una ruta larga (por ejemplo, Guadalajara → El Escorial).
 4. US-011 criterio 6: buscar una ruta a las 23:55 y comprobar los tres botones.
 5. US-024 criterios 5 y 7 y US-020 criterios 4 y 6: mirarlos en la web.
 6. US-026 criterios 2 y 3 y US-032 criterio 5: recorrer las pestañas solo con teclado y con un lector de pantalla.

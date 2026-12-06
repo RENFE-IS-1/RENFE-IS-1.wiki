@@ -44,7 +44,7 @@ Tenían criterios que se podían responder con «parcialmente». En la v1.4 se h
 | US-013 | XL | 8 | Completada | No se divide (ya está terminada). |
 | US-027 | L | 8 | En revisión | En la práctica roza XL. No se divide (ya está hecha). |
 | US-005 y US-006 | L | 7 y 6 | Pendiente | Sustituir por US-036 (D-02) o dividir (sección 4). |
-| 🔗 US-010 | XL | 6 | En revisión | Quitar el criterio 4 (D-05). |
+| 🔗 US-010 | XL | 6 | En revisión | Criterio 4 quitado el 06/12/2026 (D-05). |
 
 ### 1.3 Historias que ya estaban bien escritas
 
@@ -58,7 +58,7 @@ US-014, US-015, US-016, US-018 y US-034. Todos sus criterios se podían responde
 | D-02 | **Sustituir US-005 y US-006 por US-036** («Revisar qué ha cambiado en los horarios nuevos»). Toda la red llega en los horarios oficiales y US-033 los instala solos: lo editado a mano se perdería en la siguiente descarga. | a) Sustituir. b) Mantenerlas y dividirlas (sección 4). | a). | Desaparecen dos pendientes y entra una pendiente. | −16 +5 = −11 puntos |
 | D-03 | **Sustituir US-007 por US-037** («Ver la puntualidad de cada línea»), con el elemento técnico TEC-001. US-007 necesita saber de dónde a dónde viaja la gente, un dato que el proyecto no tiene. La puntualidad sale de los retrasos que la app ya recibe cada 30 s. | a) Sustituir. b) Mantenerla usando las búsquedas de la app (versión v1.4). | a). | Desaparece una pendiente y entran una historia y un elemento técnico pendientes. | −13 +5 +3 = −5 puntos |
 | D-04 | **Pasar US-009 a `Won't`** (fuera del alcance de este curso). Necesita estimar la demanda de paradas que no existen y es la más cara del proyecto. | a) `Won't`, sin borrarla, con la nota «Se retomará si hay datos de demanda». b) Mantenerla limitada a una parada (versión v1.4). | a). | Sigue pendiente, pero sale del plan. | −13 puntos |
-| D-05 | **Quitar el criterio 4 de 🔗 US-010** («horarios de distintas fuentes oficiales de Cercanías») y su cuestión sobre servicios por frecuencias. Vienen de cuando se pensaba incluir Metro y EMT. Lo pide el acta del grupo Taller. | a) Quitarlo. b) Mantenerlo. | a). | Sigue en revisión, pero le falta una cosa menos (solo las pruebas de los criterios 5 y 6). | 0 |
+| D-05 | ✅ **Decidido el 06/12/2026: quitado.** **Quitar el criterio 4 de 🔗 US-010** («horarios de distintas fuentes oficiales de Cercanías») y su cuestión sobre servicios por frecuencias. Vienen de cuando se pensaba incluir Metro y EMT. Lo pide el acta del grupo Taller. | a) Quitarlo. b) Mantenerlo. | a). | Sigue en revisión, pero le falta una cosa menos (solo las pruebas de los antiguos criterios 5 y 6, ahora 4 y 5). | 0 |
 | D-06 | **Direcciones en US-001 y US-020.** Son lo único que les falta y necesitan un servicio externo de mapas. | a) Mantenerlas. b) Pasar a `Won't` los criterios de direcciones y puntos del mapa. | Decidir según el tiempo del Sprint 6. | Con b), US-020 y US-001 cumplirían todos sus criterios. **Cambia el estado de dos historias.** | b) quita trabajo de unas 10 horas |
 | D-07 | **Precio en US-027 (criterio 6).** Se solapa con US-034. | a) Mantenerlo (ya está hecho y usa la tabla de US-034). b) Quitarlo y bajar US-027 de L a M. | a): ya está hecho y quitarlo no ahorra trabajo. | Ninguno con a). | 0 con a); −3 con b) |
 | D-08 | **US-011, criterio 6.** ¿Bastan los tres botones (1 hora más tarde, desde las 06:00, día siguiente) o tiene que decir qué tren es y a qué hora sale? | a) Botones. b) Nombrar el primer tren. | a): es lo que hace la app y la v1.4 lo escribe así. | Con b), US-011 tendría una falta más. | 0 |
@@ -298,7 +298,7 @@ En orden de prioridad. Ninguna hace crecer el proyecto.
 | Backlog completo, ordenado y con las historias transformadas en tareas técnicas (Apuestas) | [Product Backlog](product_backlog), secciones 2 y 6. |
 | Criterios INVEST, prioridad y tamaño aclarados (Taller, 27/11) | Cada historia tiene su bloque INVEST y la razón de su prioridad y su talla. |
 | Resolver el solapamiento entre US-012 y US-024 (Taller) | Decisión D-01: fusionada el 06/12/2026. |
-| Quitar Metro y EMT (Taller) | Quitadas las preguntas de otros transportes; queda el criterio 4 de US-010 (decisión D-05). |
+| Quitar Metro y EMT (Taller) | Quitadas las preguntas de otros transportes; el criterio 4 de US-010 se quitó el 06/12/2026 (decisión D-05). |
 | Índice en la wiki (Taller) | Las cuatro páginas tienen índice; el de historias enlaza cada historia. |
 | Revisar los riesgos R01, R02, R05 y R06 (Taller) | R01 (horarios caducados) cubierto por US-033. El resto no se ha revisado en esta página. |
 | Actualizar el diario hasta los commits del 29/11 (Taller) | No se ha revisado en esta página. |

@@ -175,9 +175,8 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 1. Con un origen, un destino y una hora de salida, la app devuelve la ruta que llega antes según los horarios oficiales.
 2. Solo se usan los trenes que circulan ese día según el calendario de los horarios oficiales (laborables, fines de semana y festivos).
 3. Para cambiar de tren se usa el tiempo mínimo que indica Renfe para esa estación; si no lo indica, 2 minutos. Ese valor se cambia en la configuración, sin tocar el código.
-4. El cálculo puede trabajar con horarios de distintas fuentes oficiales de Cercanías cuando estén integradas. *(Pendiente de decisión: hay propuesta de quitarlo porque solo hay una fuente y no hay otra prevista.)*
-5. El cálculo tarda menos de 2 segundos para cualquier par de estaciones de Cercanías Madrid, en un ordenador del laboratorio.
-6. Hay pruebas automáticas con al menos 5 trayectos reales cuyo resultado se ha comprobado a mano con los horarios de la web de Renfe en una fecha fija.
+4. El cálculo tarda menos de 2 segundos para cualquier par de estaciones de Cercanías Madrid, en un ordenador del laboratorio.
+5. Hay pruebas automáticas con al menos 5 trayectos reales cuyo resultado se ha comprobado a mano con los horarios de la web de Renfe en una fecha fija.
 
 **Cuestiones pendientes**
 
@@ -185,10 +184,14 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 
 **Revisión del 04/12/2026**
 
-- **Inútil:** el criterio 4 viene de cuando se pensaba incluir Metro y EMT. No se puede cumplir ni comprobar con una sola fuente. Se mantiene hasta que el equipo lo decida (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
+- **Inútil:** el antiguo criterio 4 («horarios de distintas fuentes oficiales de Cercanías») venía de cuando se pensaba incluir Metro y EMT. No se podía cumplir ni comprobar con una sola fuente.
 - **Ambigua:** «cualquier par de estaciones» no decía en qué ordenador. Ahora: ordenador del laboratorio.
 - **Técnica:** las preguntas sobre algoritmos (CSA, RAPTOR, Dijkstra) se quitan: ya se decidió en el código. Se quita también la pregunta sobre servicios por frecuencias (venía de Metro y EMT).
 - **Criterio 3:** desde el 02/12 usa los tiempos de transbordo de Renfe; se escribe así.
+
+**Decisión del 06/12/2026**
+
+- **Criterio retirado (D-05):** el equipo quita el antiguo criterio 4 (horarios de distintas fuentes oficiales de Cercanías), como pedía el acta del grupo Taller. El proyecto solo usa los horarios de Renfe y no hay otra fuente prevista. Los antiguos criterios 5 y 6 pasan a ser el 4 y el 5. La tarea TT-010.4 se retira.
 
 **INVEST**
 
@@ -197,7 +200,7 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 - **V:** sí, a través de las historias que soporta: el viajero recibe trenes reales a una hora concreta.
 - **E:** sí. Ya está hecho en gran parte.
 - **S:** no del todo. XL; las pruebas de rendimiento y de trayectos reales se podrían separar.
-- **T:** sí, salvo el criterio 4.
+- **T:** sí.
 
 **Tareas técnicas**
 
@@ -206,9 +209,9 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 | TT-010.1 | Buscador que, dado origen, destino y hora, devuelve el itinerario que llega antes | 1 | ✅ | `ServicioBuscadorRutas.buscarRutas` |
 | TT-010.2 | Usar solo trenes que circulan ese día según el calendario de los horarios | 2 | ✅ | Prueba `noOfreceRutaCuandoElServicioNoCirculaEseDia` |
 | TT-010.3 | Transbordo mínimo configurable y tiempos de transbordo de Renfe por estación | 3 | ✅ | `rutas.transbordo-minimo-segundos=120`; 6 pruebas de transbordo |
-| TT-010.4 | Modelo preparado para varias fuentes de Cercanías | 4 | 🔍 | Hoy hay una sola fuente |
-| TT-010.5 | Prueba de tiempo: 50 pares de estaciones al azar con los horarios reales, cada uno en menos de 2 s | 5 | ⬜ | No existe ninguna prueba de tiempo |
-| TT-010.6 | 5 pruebas con trayectos reales (por ejemplo, Fuenlabrada–Aeropuerto T4) comprobados a mano con el horario de Renfe de una fecha fija | 6 | ⬜ | Las pruebas usan horarios inventados (`gtfs-pruebas`) |
+| ~~TT-010.4~~ | ~~Modelo preparado para varias fuentes de Cercanías~~ | — | Retirada | Criterio retirado el 06/12/2026 (D-05) |
+| TT-010.5 | Prueba de tiempo: 50 pares de estaciones al azar con los horarios reales, cada uno en menos de 2 s | 4 | ⬜ | No existe ninguna prueba de tiempo |
+| TT-010.6 | 5 pruebas con trayectos reales (por ejemplo, Fuenlabrada–Aeropuerto T4) comprobados a mano con el horario de Renfe de una fecha fija | 5 | ⬜ | Las pruebas usan horarios inventados (`gtfs-pruebas`) |
 
 ### 🔗 US-017 — Detectar incidencias en las líneas *(técnico vinculado)*
 
@@ -732,14 +735,14 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 
 | Grupo | Tareas | ✅ Hechas | 🔍 Comprobar | ⬜ Faltan |
 |---|---:|---:|---:|---:|
-| 🔗 y ⚙️ Elementos técnicos (US-003, US-010, US-017, US-033) | 27 | 21 | 1 | 5 |
+| 🔗 y ⚙️ Elementos técnicos (US-003, US-010, US-017, US-033) | 26 | 21 | 0 | 5 |
 | ⚙️ Mantenimiento (TT-M.1 a TT-M.8) | 8 | 0 | 0 | 8 |
 | 👤 Tareas de historias de usuario (30 historias) | 220 | 129 | 17 | 74 |
-| **Total** | **255** | **150** | **18** | **87** |
+| **Total** | **254** | **150** | **17** | **87** |
 
 De las 74 tareas que faltan en historias, 43 son de las 7 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018, US-028 y US-029). Si no caben en el Sprint 6, conviene decidir si pasan a `Won't` antes de empezarlas (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
 
-Las 18 tareas 🔍 se comprueban abriendo la app en unos 30 minutos: anchos de 360, 768 y 1280 px, tiempo del mapa, búsqueda a las 23:55, teclado y lector de pantalla, aviso de US-027 con un cambio de tren y borrado de una cuenta con líneas frecuentes y título.
+Las 17 tareas 🔍 se comprueban abriendo la app en unos 30 minutos: anchos de 360, 768 y 1280 px, tiempo del mapa, búsqueda a las 23:55, teclado y lector de pantalla, aviso de US-027 con un cambio de tren y borrado de una cuenta con líneas frecuentes y título.
 
 ## 8. Glosario de términos técnicos
 

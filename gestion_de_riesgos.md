@@ -269,7 +269,7 @@ Queda un efecto secundario que se gestiona en R10: al hacer `git pull` de ese ca
 
 | ID | Nivel | Estrategia | Medida |
 |---|:-:|---|---|
-| R06 Pruebas insuficientes | M | Controlar | Ampliar las pruebas existentes con los **5 trayectos comprobados con horarios oficiales** (criterio 6 de US-010) y pruebas de extremo a extremo; ejecutarlas antes de cada `git push`; ante una regresión, `git revert` del commit que la causa y una prueba que la reproduzca |
+| R06 Pruebas insuficientes | M | Controlar | Ampliar las pruebas existentes con los **5 trayectos comprobados con horarios oficiales** (criterio 5 de US-010) y pruebas de extremo a extremo; ejecutarlas antes de cada `git push`; ante una regresión, `git revert` del commit que la causa y una prueba que la reproduzca |
 | R11 Código no entendido | M | Controlar | Quien sube código lo explica en el mensaje del commit o en la reunión; la revisión cruzada lo comprueba |
 | R12 Información sensible | M | Evitar | `.gitignore` con `.metadata/`, claves y archivos de entorno; revisar `git status` antes de cada commit; si se sube algo, cambiar contraseñas y limpiar el historial |
 | R13 Interfaz inadecuada | M | Controlar | Probar la web con compañeros ajenos al proyecto y revisar accesibilidad y móvil (US-026) |
