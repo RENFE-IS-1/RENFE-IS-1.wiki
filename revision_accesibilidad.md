@@ -7,7 +7,9 @@
 ## Cómo se ha hecho
 
 - Programa axe-core 4.10.2, con las reglas de los niveles A y AA, en las seis pestañas, la ventana de cuenta, el perfil, el recorrido de una línea y el detalle de una incidencia.
-- Teclado: Tab, Shift+Tab, Enter y Esc en el menú, el formulario de rutas, la ventana de una incidencia y el mapa.
+- Teclado: recorrido con Tab por las seis pestañas y la ventana de cuenta. Shift+Tab, Enter y Esc, probados en la ventana de una incidencia (Shift+Tab y Esc), la de cuenta (Esc) y el mapa (Enter).
+- Nombres para el lector de pantalla: se leyó el árbol de accesibilidad de Chrome, que es la información que el navegador entrega a los lectores de pantalla.
+- Pantalla táctil: toques y arrastres en un móvil de 360 × 740 px emulado con Chrome.
 - Anchos de 360, 768 y 1280 px.
 - Conexión «3G lenta»: Chrome 158 con la red limitada con los valores del perfil «Slow 3G» de DevTools (400 kbit/s y 2 segundos de espera por petición).
 
@@ -18,8 +20,8 @@ Para medir el contraste se sustituyeron los fondos degradados por un color liso 
 | Criterio | Resultado |
 |---|---|
 | 1. Sin desplazarse a los lados a 360, 768 y 1280 px | Cumple: la página no se desborda en ninguna pestaña. A 360 px, las tablas del analista se desplazan dentro de su recuadro. |
-| 2. Uso solo con teclado | Cumple en lo probado. |
-| 3. Nombres para el lector de pantalla | axe no encuentra campos ni botones sin nombre. Falta probar con un lector de pantalla real. |
+| 2. Uso solo con teclado | Cumple: Tab llega a todos los controles visibles, en el orden de la pantalla, y no se sale de las ventanas abiertas. El logotipo solo se pulsa con el ratón, pero hace lo mismo que el botón «Comparar Rutas». |
+| 3. Nombres para el lector de pantalla | Cumple: ningún campo, botón ni enlace sin nombre en el árbol de accesibilidad de las seis pestañas y de la ventana de cuenta. |
 | 4. WCAG 2.1 AA | Sin fallos de axe pendientes. |
 | 5. Texto además de color | Cumple: líneas, incidencias, errores y avisos llevan texto. |
 | 6. Lista como alternativa al mapa | Cumple: pestaña «Estaciones». |
@@ -37,6 +39,10 @@ Tiempo desde que se pulsa buscar hasta que se ven las rutas:
 
 La primera carga completa de la web, sin nada guardado en el navegador, tarda unos 16 s con esta conexión. El criterio 7 solo mide la búsqueda.
 
+### Pantalla táctil (T-026.8)
+
+En el móvil emulado funciona con el dedo: elegir origen y destino en las sugerencias, buscar, abrir un tramo, cambiar de pestaña, acercar y arrastrar el mapa y abrir la ficha de una estación.
+
 ## Fallos encontrados y corregidos
 
 | Fallo | Corrección |
@@ -51,7 +57,11 @@ La primera carga completa de la web, sin nada guardado en el navegador, tarda un
 
 También se añadió el enlace «Saltar al contenido» y la compresión de las respuestas: la página ocupa 70 KB al descargarse en lugar de 338 KB.
 
-## Pendiente
+## Comprobación final
 
-- Probar con un lector de pantalla (NVDA o el Narrador de Windows).
-- Probar en un móvil con pantalla táctil.
+- Repetida el 07/12/2026 sobre el commit `7096115` de `main`: axe sin fallos y 404 de 404 pruebas automáticas correctas.
+- Un miembro del equipo revisó la historia el 07/12/2026 y señaló lo que faltaba en los criterios 4 y 7. Las dos cosas están en esta página.
+
+## Límites de la revisión
+
+No se ha escuchado la web con un lector de pantalla (NVDA o Narrador) ni se ha usado un móvil físico. Esas dos partes se comprobaron con el árbol de accesibilidad y con la emulación de Chrome.

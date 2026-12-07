@@ -1098,7 +1098,7 @@ Como viajero, quiero abrir una estación desde el buscador o el mapa y ver en un
 
 ### US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 

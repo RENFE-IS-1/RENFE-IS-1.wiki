@@ -1,6 +1,6 @@
 # Estado de las historias
 
-**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-011, US-012, US-014, US-015, US-038, US-023, US-024, US-027 y US-034)
+**Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-011, US-012, US-014, US-015, US-038, US-023, US-024, US-027 y US-034; el 2026-12-07: US-026)
 
 **Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) («Stats de las HU»), consultado el 04/12/2026. Es la fuente oficial del estado.
 
@@ -34,13 +34,13 @@ Marcas de tipo: 👤 historia de usuario · 🔗 elemento técnico vinculado a h
 
 | Estado (Kanban) | Historias de usuario 👤 | Elementos técnicos 🔗 ⚙️ | Total |
 |---|---:|---:|---:|
-| Completada | 8: US-008, 013, 014, 015, 019, 031, 032, 038 | 2: US-017, US-033 | 10 |
+| Completada | 9: US-008, 013, 014, 015, 019, 026, 031, 032, 038 | 2: US-017, US-033 | 11 |
 | En revisión | 7: US-020, 021, 022, 025, 027, 030, 034 | 1: US-010 | 8 |
-| En curso | 7: US-001, 002, 004, 011, 023, 024, 026 | 1: US-003 | 8 |
+| En curso | 6: US-001, 002, 004, 011, 023, 024 | 1: US-003 | 7 |
 | Pendiente | 8: US-005, 006, 007, 009, 016, 018, 028, 029 | 0 | 8 |
 | **Total** | **30** | **4** | **34** |
 
-En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki): completadas 67, en revisión 49, en curso 63 y pendientes 65 (244 en total). US-012 (13 puntos) se fusionó el 06/12 y ya no cuenta. US-038 (3 puntos) se añadió el 06/12 ya hecha.
+En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki): completadas 75, en revisión 49, en curso 55 y pendientes 65 (244 en total). US-012 (13 puntos) se fusionó el 06/12 y ya no cuenta. US-038 (3 puntos) se añadió el 06/12 ya hecha.
 
 ## 3. Estado por épica
 
@@ -77,14 +77,14 @@ En puntos de referencia (S = 3, M = 5, L = 8, XL = 13, con las tallas de la wiki
 | US | Título | Talla | Estado (Kanban) | Lo que falta según el código | Nota |
 |---|---|---|---|---|---|
 | US-012 | Ver la red y los trenes en un mapa | XL | Fusionada | — | Fusionada el 06/12/2026 en US-023 y US-024 (D-01). No cuenta en el recuento. Hay que quitar su tarjeta del Kanban. |
-| US-019 | Pantalla principal organizada | M | Completada | Nada. 🔍 Criterio 6 (a 360, 768 y 1280 px con seis pestañas). | |
+| US-019 | Pantalla principal organizada | M | Completada | Nada. Criterio 6 comprobado el 07/12 con US-026. | |
 | US-020 | Buscar estaciones y direcciones | M | En revisión | Criterio 1 (parte de direcciones) y criterio 2 (tipo «Dirección»): no se buscan direcciones. 🔍 Criterios 3, 6 y 7. | Propuesta de pasar las direcciones a `Won't`. |
 | US-021 | Formulario de búsqueda de ruta | M | En revisión | Nada. | Mejora: los mensajes de error del servidor no llegan a la web (TT-M.1). |
 | US-022 | Ver los resultados de una ruta de forma comprensible | M | En revisión | Nada. | Completada en el código el 03/12. |
 | US-023 | Explorar la red en un mapa interactivo | L | En curso | Nada (06/12: el equipo retira los criterios 6 y 7). Matiz del criterio 2: la rueda del ratón solo acerca con Ctrl pulsado. | Se puede pasar a revisión. |
 | US-024 | Ver los trenes en tiempo real en el mapa | L | En curso | Nada (06/12, `2ebf614`: destino, próxima parada y retraso de cada tren, aviso de datos antiguos, ficha del tren y leyenda). 🔍 Mirarlo en la app con datos reales. | Absorbe los criterios 3 a 6 de US-012. Se puede pasar a revisión. |
 | US-025 | Ver el detalle de una estación | M | En revisión | Nada. | |
-| US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | L | En curso | Criterio 4 (revisión con la norma de accesibilidad) y criterio 7 (prueba con «3G lenta»). 🔍 Criterios 1, 2 y 3. | Nunca se ha hecho una revisión completa. |
+| US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | L | Completada | Nada (07/12, `342da87`). | Resultados en [Revisión de accesibilidad](revision_accesibilidad). |
 | US-031 | Ver avisos de incidencias dentro de la app | L | Completada | Nada. | |
 | US-032 | Entender los errores, los resultados vacíos y los datos antiguos | L | Completada | Nada con los criterios de la v1.4. 🔍 Criterio 5. | Mejora: el indicador «En vivo» sigue en verde aunque el dato sea antiguo (T-032.5). |
 | US-038 | Avisar de una incidencia que estoy viendo | S | Completada | Nada. | Añadida el 06/12/2026; ya estaba hecha en el código. |
@@ -140,12 +140,12 @@ Para decidir en la reunión del Sprint 6. Ninguna se ha cambiado en el Kanban.
 
 Unos 30 minutos con la app abierta. Confirman los criterios marcados con 🔍.
 
-1. US-019 criterio 6 y US-026 criterio 1: abrir la web a 360, 768 y 1280 px con las seis pestañas.
+1. ~~US-019 criterio 6 y US-026 criterio 1: abrir la web a 360, 768 y 1280 px con las seis pestañas.~~ Hecho el 07/12.
 2. ~~US-012 criterio 7~~: ya no hace falta (US-012 fusionada).
 3. US-010 criterio 4: medir una ruta larga (por ejemplo, Guadalajara → El Escorial).
 4. US-011 criterio 6: buscar una ruta a las 23:55 y comprobar que indica el primer tren disponible y los botones «Buscar primera salida» y «1 hora más tarde».
 5. US-024 criterios 5 y 7 y US-020 criterios 4 y 6: mirarlos en la web.
-6. US-026 criterios 2 y 3 y US-032 criterio 5: recorrer las pestañas solo con teclado y con un lector de pantalla.
+6. US-032 criterio 5: comprobarlo con teclado y lector de pantalla. La parte de US-026 (criterios 2 y 3) se hizo el 07/12.
 7. US-027 criterio 5: abono de zona A y viaje a una estación de zona B2 con un cambio de tren por el camino. ¿Señala el tramo correcto?
 8. US-013 criterio 8: borrar una cuenta con líneas frecuentes y título guardado y comprobar que desaparecen.
 9. US-008 criterio 8: hacer un análisis completo desde la pestaña «Análisis».

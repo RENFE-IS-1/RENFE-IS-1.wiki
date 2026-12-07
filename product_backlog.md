@@ -53,7 +53,7 @@ Cuando dos historias necesitan el mismo trabajo, la tarea aparece en las dos con
 | 5 | US-020 | Buscar estaciones y direcciones | 👤 Historia | Must | M | En revisión | — |
 | 6 | US-021 | Formulario de búsqueda de ruta | 👤 Historia | Must | M | En revisión | — |
 | 7 | US-022 | Ver los resultados de una ruta de forma comprensible | 👤 Historia | Must | M | En revisión | Se apoya en US-010 |
-| 8 | US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | 👤 Historia | Must | L | En curso | — |
+| 8 | US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | 👤 Historia | Must | L | Completada | — |
 | 9 | US-019 | Pantalla principal organizada | 👤 Historia | Must | M | Completada | — |
 | 10 | US-032 | Entender los errores, los resultados vacíos y los datos antiguos | 👤 Historia | Must | L | Completada | Se apoya en US-003 |
 | 11 | US-011 | Planificar un viaje a una hora concreta | 👤 Historia | Should | L | En curso | Se apoya en US-010 |
@@ -538,7 +538,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-019.3 | Botón «Buscar Rutas» destacado en rojo | 3 | ✅ |
 | T-019.4 | Pestaña abierta marcada y anunciada como seleccionada | 4 | ✅ |
 | T-019.5 | Cambiar de pestaña sin perder lo escrito | 5 | ✅ |
-| T-019.6 | Comprobar a 360, 768 y 1280 px con las seis pestañas | 6 | 🔍 |
+| T-019.6 | Comprobar a 360, 768 y 1280 px con las seis pestañas | 6 | ✅ |
 
 #### 👤 US-020 — Buscar estaciones y direcciones · Kanban: En revisión
 
@@ -618,19 +618,21 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-025.6 | Botones «Ver en el mapa», «Ruta desde aquí», «Ruta hasta aquí» y favorita | 6 | ✅ | |
 | T-025.7 | Si no hay llegadas, decir si es por falta de servicio o de datos | 7 | ✅ | `MotivoSinLlegadas` con causas `SIN_DATOS` y `SIN_SERVICIO` |
 
-#### 👤 US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Kanban: En curso
+#### 👤 US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Kanban: Completada
+
+Resultados en [Revisión de accesibilidad](revision_accesibilidad).
 
 | ID | Tarea técnica | Criterio | Estado |
 |---|---|---|---|
-| T-026.1 | Diseño adaptable sin barra horizontal a 360, 768 y 1280 px | 1 | 🔍 |
-| T-026.2 | Uso con teclado y foco dentro de las ventanas emergentes | 2 | 🔍 |
-| T-026.3 | Etiquetas para lectores de pantalla (ARIA) | 3 | 🔍 |
-| T-026.4 | Fijar en la wiki el objetivo WCAG 2.1 nivel AA | 4 | ⬜ |
-| T-026.5 | Pasar Lighthouse (o axe) por las 6 pestañas y arreglar contrastes menores de 4,5:1 | 4 | ⬜ |
+| T-026.1 | Diseño adaptable sin barra horizontal a 360, 768 y 1280 px | 1 | ✅ |
+| T-026.2 | Uso con teclado y foco dentro de las ventanas emergentes | 2 | ✅ |
+| T-026.3 | Etiquetas para lectores de pantalla (ARIA) | 3 | ✅ |
+| T-026.4 | Fijar en la wiki el objetivo WCAG 2.1 nivel AA | 4 | ✅ |
+| T-026.5 | Pasar Lighthouse (o axe) por las 6 pestañas y arreglar contrastes menores de 4,5:1 | 4 | ✅ |
 | T-026.6 | Revisar que líneas, incidencias y errores no se distingan solo por el color | 5 | ✅ |
 | T-026.7 | Lista de texto como alternativa al mapa (pestaña «Estaciones») | 6 | ✅ |
-| T-026.8 | Probar con «3G lenta» en el navegador y en pantalla táctil | 7 | ⬜ |
-| T-026.9 | Publicar los resultados de la revisión en la wiki | 4 | ⬜ |
+| T-026.8 | Probar con «3G lenta» en el navegador y en pantalla táctil | 7 | ✅ |
+| T-026.9 | Publicar los resultados de la revisión en la wiki | 4 | ✅ |
 
 #### 👤 US-031 — Ver avisos de incidencias dentro de la app · Kanban: Completada
 
@@ -751,12 +753,12 @@ Actualizado el 07/12/2026. «Fuera de alcance» son las tareas en `Won't`, las r
 |---|---:|---:|---:|---:|---:|
 | 🔗 y ⚙️ Elementos técnicos (US-003, US-010, US-017, US-033) | 26 | 25 | 0 | 0 | 1 |
 | ⚙️ Mantenimiento (TT-M.1 a TT-M.8) | 8 | 7 | 0 | 0 | 1 |
-| 👤 Tareas de historias de usuario (31 historias) | 224 | 166 | 5 | 43 | 10 |
-| **Total** | **258** | **198** | **5** | **43** | **12** |
+| 👤 Tareas de historias de usuario (31 historias) | 224 | 174 | 1 | 39 | 10 |
+| **Total** | **258** | **206** | **1** | **39** | **12** |
 
-De las 43 tareas que faltan en historias, 38 son de las 6 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018 y US-028). Las otras 5 son 4 de US-026 (en curso) y la mejora opcional T-002.10. El 06/12/2026 el equipo decidió que las que no se han empezado se quedan en el Backlog como no completadas por falta de tiempo, no como `Won't` (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones), D-02 a D-04).
+De las 39 tareas que faltan en historias, 38 son de las 6 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018 y US-028). La otra es la mejora opcional T-002.10. El 06/12/2026 el equipo decidió que las que no se han empezado se quedan en el Backlog como no completadas por falta de tiempo, no como `Won't` (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones), D-02 a D-04).
 
-Las 5 tareas 🔍 se comprueban abriendo la app: anchos de 360, 768 y 1280 px (T-019.6 y T-026.1), teclado y lector de pantalla (T-026.2 y T-026.3, junto con US-026) y la forma común de distinguir «sin resultados» de «fallo» en todas las pestañas (T-032.3).
+La tarea 🔍 se comprueba abriendo la app: la forma común de distinguir «sin resultados» de «fallo» en todas las pestañas (T-032.3).
 
 ## 8. Glosario de términos técnicos
 
