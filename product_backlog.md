@@ -496,11 +496,11 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 
 | ID | Tarea técnica | Criterio | Estado |
 |---|---|---|---|
-| T-029.1 | Aceptar dos periodos en `/api/analisis/incidencias` y `/api/analisis/accesibilidad` | 1 | ⬜ |
-| T-029.2 | Devolver el valor de cada periodo y la diferencia en número y en % | 2 | ⬜ |
-| T-029.3 | Días con datos de cada periodo y aviso si falta alguno | 3 | ⬜ |
-| T-029.4 | Avisar si los horarios oficiales cambiaron entre los dos periodos (usar el historial de US-033) | 4 | ⬜ |
-| T-029.5 | Tabla comparativa con el texto fijo, control de acceso y pruebas | 5, 6 | ⬜ |
+| T-029.1 | Aceptar dos periodos e indicador en `GET /api/analisis/comparacion` (minutos con incidencia por línea o trenes por hora por zona) | 1 | ✅ |
+| T-029.2 | Devolver el valor de cada periodo y la diferencia en número y en % | 2 | ✅ |
+| T-029.3 | Días con datos de cada periodo y aviso si falta alguno | 3 | ✅ |
+| T-029.4 | Avisar si los horarios oficiales cambiaron entre los dos periodos. 07/12 (`f2b3d55`): solo si el inicio de validez o la descarga de los horarios cae entre los dos periodos. **Limitación:** la app solo conoce los horarios cargados ahora, no guarda los anteriores | 4 | ✅ |
+| T-029.5 | Tabla comparativa con el texto fijo, control de acceso y pruebas (`ServicioComparacionPeriodosTest`, 8 pruebas) | 5, 6 | ✅ |
 
 #### 👤 US-030 — Ver cómo afectan las incidencias al servicio · Kanban: En revisión
 

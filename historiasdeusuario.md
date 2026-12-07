@@ -689,7 +689,8 @@ Como analista de movilidad, quiero comparar dos periodos para ver si el servicio
 
 **Cuestiones pendientes**
 
-- ¿Qué mínimo de días con datos se exigirá para permitir la comparación?
+- ~~¿Qué mínimo de días con datos se exigirá para permitir la comparación?~~ Resuelta en el código: por defecto basta 1 día con datos en cada periodo, y el analista puede pedir más en el formulario («mínimo de días»).
+- Limitación conocida del criterio 4: la app solo conoce los horarios que tiene cargados, así que avisa si su inicio de validez o su descarga caen entre los dos periodos; no guarda los horarios anteriores para compararlos.
 
 **Se apoya en (backlog técnico):** 🔗 US-017 (detectar incidencias), que guarda el historial de incidencias.
 
