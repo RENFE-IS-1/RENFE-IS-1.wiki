@@ -48,6 +48,7 @@
 <details>
 <summary><b>Sprint Backlog</b></summary>
 
+- [Sprint 1 Backlog](sprint_1_backlog)
 - [Sprint 2 Backlog](sprint_2_backlog)
 - [Sprint 3 Backlog](sprint_3_backlog)
 - [Sprint 4 Backlog](sprint_4_backlog)
