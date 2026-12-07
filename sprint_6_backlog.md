@@ -28,7 +28,7 @@
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
-| 1 a 7 | Todos los criterios cumplidos (pendiente pasarla a revisión en el Kanban) | T-004.1 a .6 | ✅ 03/12 |
+| 1 a 7 | Todos los criterios cumplidos  | T-004.1 a .6 | ✅ 03/12 |
 
 ## US-008 — Identificar zonas mal comunicadas · Could, L
 
