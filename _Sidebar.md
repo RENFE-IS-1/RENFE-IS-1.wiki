@@ -29,6 +29,7 @@
 
 - [Test 11/17/2026](test_1)
 - [Sprint 4 - Tests](S4_Tests)
+- [Revisión de accesibilidad](revision_accesibilidad)
 
 </details>
 
