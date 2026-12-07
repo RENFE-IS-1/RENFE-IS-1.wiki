@@ -756,7 +756,7 @@ Actualizado el 07/12/2026. «Fuera de alcance» son las tareas en `Won't`, las r
 
 De las 43 tareas que faltan en historias, 38 son de las 6 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018 y US-028). Las otras 5 son 4 de US-026 (en curso) y la mejora opcional T-002.10. El 06/12/2026 el equipo decidió que las que no se han empezado se quedan en el Backlog como no completadas por falta de tiempo, no como `Won't` (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones), D-02 a D-04).
 
-Las 6 tareas 🔍 se comprueban abriendo la app: búsqueda a las 23:55 (T-011.8), anchos de 360, 768 y 1280 px (T-019.6 y T-026.1 a T-026.3, junto con US-026) y la forma común de distinguir «sin resultados» de «fallo» en todas las pestañas (T-032.3).
+Las 6 tareas 🔍 se comprueban abriendo la app: búsqueda a las 23:55 (T-011.8), anchos de 360, 768 y 1280 px (T-019.6 y T-026.1), teclado y lector de pantalla (T-026.2 y T-026.3, junto con US-026) y la forma común de distinguir «sin resultados» de «fallo» en todas las pestañas (T-032.3).
 
 ## 8. Glosario de términos técnicos
 
