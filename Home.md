@@ -88,3 +88,5 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 *Imagen: [Museo del Ferrocarril de Madrid](https://www.museodelferrocarril.org).*
 
 *Proyecto desarrollado para la asignatura de Ingeniería del Software I · Curso 2026/2027*
+
+> **Nota:** las dos fotos de esta página son de Cadena SER y del Museo del Ferrocarril de Madrid y tienen sus propios derechos. Se usan citando la fuente para un trabajo de clase; si la wiki o la app se publican fuera de la asignatura, hay que cambiarlas por fotos propias o con licencia libre.
