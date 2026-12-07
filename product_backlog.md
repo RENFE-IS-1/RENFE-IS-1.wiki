@@ -266,7 +266,7 @@ Elemento técnico del Product Backlog: detectar solas las incidencias de cada l�
 | TT-017.4 | Cerrar la incidencia con su hora de fin cuando deja de detectarse | 4 | ✅ | `ServicioIncidencias` |
 | TT-017.5 | Guardar línea, tipo, descripción, origen, inicio y fin | 5 | ✅ | `Incidencia`, `OrigenIncidencia` |
 | TT-017.6 | Contar solo trenes del núcleo de Madrid (viajes que empiezan por «10») | 1, 2 | ✅ | `PREFIJO_VIAJES_MADRID` |
-| TT-017.7 | *Mejora (no cambia el estado):* pasar los umbrales a `application.properties` | — | ⬜ | Hoy están en el código |
+| TT-017.7 | *Mejora (no cambia el estado):* pasar los umbrales a `application.properties` | — | ✅ | 07/12 (`1182a7d`): `incidencias.min-trenes-retrasados` e `incidencias.min-retraso-segundos` |
 
 **Reflexión sobre la estimación:** L (8 puntos) parece ajustada a la baja para integrar avisos externos, detectar umbrales de retraso, evitar duplicados, cerrar incidencias y probar casos límite. `586a1f2`, `1e04b02` y `e750d57` suman 1.073 altas y 27 bajas en código/pruebas; no hay horas registradas y las LOC no permiten traducir ese volumen directamente a esfuerzo.
 
@@ -337,7 +337,7 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 |---|---|---|---|
 | TT-M.1 | Cambiar `server.error.include-message=always` por `spring.web.error.include-message=always` | En Spring Boot 4 la propiedad cambió de nombre y los mensajes de error del servidor no llegan a la web (la web enseña uno genérico) | ✅ 07/12 (`3713661`) |
 | TT-M.2 | Hacer que `BackendApiApplicationTests` y `PreferenciasControllerTest` usen la base de datos en memoria | Escribían en la base de datos real `data/usuarios_db` | ✅ 07/12 (`629a596`) |
-| TT-M.3 | Sacar las contraseñas iniciales de gestor y analista del código a variables de entorno | Están escritas en `ServicioUsuarios.java` y el repositorio es público | ⬜ **No se hace (decisión del 07/12/2026):** la app no se va a publicar, así que se deja como limitación conocida. Antes de ponerla en uso real habría que sacarlas del código |
+| TT-M.3 | Sacar las contraseñas iniciales de gestor y analista del código a variables de entorno | Están escritas en `ServicioUsuarios.java` y el repositorio es público | `No se hace` (decisión del 07/12/2026): la app no se va a publicar, así que se deja como limitación conocida. Antes de ponerla en uso real habría que sacarlas del código |
 | TT-M.4 | Borrar las clases sin uso `GtfsRtFeed` y `DatosTiempoRealDto` | Nadie las usaba | ✅ 07/12 (`eea03dc`) |
 | TT-M.5 | Quitar el texto `mostrarIncidenciasEnRutas(rutas)` pegado a una línea de estilos de `index.html` | Lo dejó el commit `0ac014e`; el navegador lo ignora, pero es basura | ✅ Ya lo había quitado el commit `1fb7102` (03/12) |
 | TT-M.6 | Recuperar los comentarios borrados en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal` | Los borraron los commits `1fb7102` y `0ac014e`; la Definición de Hecho pide el código comentado | ✅ 07/12 (`2a493b8`): solo los que siguen describiendo el código actual |
@@ -428,7 +428,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-034.3 | Un solo precio para todo el viaje aunque haya cambios | 3 | ✅ | Prueba `precioDeUnaRutaConTransbordo_unSoloBilletePorZonas` |
 | T-034.4 | Billete de Zona Verde (8,70 €) sumado si el viaje usa la C9 | 4 | ✅ | `PRECIO_ZONA_VERDE` |
 | T-034.5 | Sin ninguna zona conocida, «Precio no disponible» y al final al ordenar por precio | 5 | ✅ | Prueba `sinZonasConocidas_laRutaNoTienePrecio` |
-| T-034.6 | *Mejora:* poner también los precios en un archivo de configuración (las zonas ya están en `zonas_cercanias.csv`) | — | ⬜ | Los precios siguen en el código |
+| T-034.6 | *Mejora:* poner también los precios en un archivo de configuración (las zonas ya están en `zonas_cercanias.csv`) | — | ✅ | 07/12 (`c906d98`): `tarifas/precios_cercanias.csv`; prueba `preciosLeidosDelArchivo` |
 | T-034.7 | **Volver a devolver «Precio no disponible» cuando alguna estación del viaje no tiene zona** (fallo del 03/12) | 5 | ✅ | `TarifasCercanias.calcular` hace `if (zona == null) continue;`; arreglado el 06/12 (`aba945a`); pasa `TarifasCercaniasTest.estacionSinZona_sinPrecio` |
 
 ### EP-04 — Administración de la red de transporte
@@ -589,22 +589,22 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-023.3 | Ficha de estación con líneas y acceso a llegadas | 3 | ✅ | |
 | T-023.4 | Buscar estación desde el mapa | 4 | ✅ | |
 | T-023.5 | Mostrar u ocultar cada línea | 5 | ✅ | |
-| T-023.6 | Al abrir el mapa, pedir `GET /api/incidencias` y marcar las estaciones de las líneas afectadas con un símbolo ⚠ y el texto «Incidencia» en la ficha | 6 | ⬜ | La pestaña del mapa no consulta incidencias |
-| T-023.7 | Si los horarios han caducado, marcar el mapa con un aviso de texto | — | ⬜ | *Mejora:* la versión anterior del criterio 6 hablaba de «información desactualizada» |
-| T-023.8 | Medir con toda la red visible: aparece en menos de 3 s y responde en menos de 1 s | 7 | 🔍 | Solo con la app abierta |
+| T-023.6 | Al abrir el mapa, pedir `GET /api/incidencias` y marcar las estaciones de las líneas afectadas con un símbolo ⚠ y el texto «Incidencia» en la ficha | 6 | `Retirada` | El equipo quitó el criterio 6 el 06/12/2026 (ver US-023 en Historias de usuario) |
+| T-023.7 | Si los horarios han caducado, marcar el mapa con un aviso de texto | — | ✅ | El aviso de horarios caducados de US-033 sale encima de todas las pestañas, también la del mapa |
+| T-023.8 | Medir con toda la red visible: aparece en menos de 3 s y responde en menos de 1 s | 7 | `Retirada` | El equipo quitó el criterio 7 el 06/12/2026 |
 
 #### 👤 US-024 — Ver los trenes en tiempo real en el mapa · Kanban: En curso
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
 | T-024.1 | `GET /api/trenes/mapa` y trenes con símbolo distinto de las estaciones, solo de Madrid | 1 | ✅ | |
-| T-024.2 | Rellenar el destino del tren con `trip_headsign` o la última parada de su viaje | 2 | ⬜ | `destino` sale vacío |
+| T-024.2 | Rellenar el destino del tren con `trip_headsign` o la última parada de su viaje | 2 | ✅ | `destino` = última parada del viaje; prueba `getTrenesMapa_trenConRetraso_incluyeSuRetrasoDestinoProximaParadaYColor` |
 | T-024.3 | Refresco automático y hora de la última actualización | 3 | ✅ | La hora es la de los datos de Renfe (TT-003.6, 07/12) |
-| T-024.4 | Calcular `obsoleto` (dato de más de 2 min) en el servidor y atenuar los trenes | 4 | ⬜ | Misma tarea que T-012.5 |
-| T-024.5 | Al pulsar un tren, ver línea, próxima parada y retraso | 5 | 🔍 | Hay un texto emergente con línea y retraso; falta saber si enseña la próxima parada |
+| T-024.4 | Calcular `obsoleto` (dato de más de 2 min) en el servidor y atenuar los trenes | 4 | ✅ | `obsoleto` en `obtenerTrenesParaMapa`; la web atenúa los trenes. Desde el 07/12 cuenta desde la hora de los datos de Renfe (TT-003.6) |
+| T-024.5 | Al pulsar un tren, ver línea, próxima parada y retraso | 5 | ✅ | Ficha del tren (`mostrarFichaTren`) con línea, destino, próxima parada y retraso |
 | T-024.6 | Botón para mostrar u ocultar los trenes | 6 | ✅ | `btnToggleTrenes` |
-| T-024.7 | Leyenda «sin tiempo real» para las líneas sin datos | 7 | 🔍 | |
-| T-024.8 | Pruebas de `obsoleto` y `destino` en `MapaTrenesUnitTest` | 2, 4 | ⬜ | |
+| T-024.7 | Leyenda «sin tiempo real» para las líneas sin datos | 7 | ✅ | `mostrarLineasSinTrenes` |
+| T-024.8 | Pruebas de `obsoleto` y `destino` en `MapaTrenesUnitTest` | 2, 4 | ✅ | `MapaTrenesUnitTest` (destino, próxima parada, datos antiguos y hora de los datos) |
 
 #### 👤 US-025 — Ver el detalle de una estación · Kanban: En revisión
 
@@ -650,7 +650,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-032.2 | Conservar lo escrito tras un error | 2 | ✅ | El formulario no se vacía |
 | T-032.3 | Distinguir «sin resultados» de «fallo» con una función común en todas las pestañas | 3 | 🔍 | En rutas y llegadas se distingue; mapa e incidencias lo hacen a su manera |
 | T-032.4 | Aviso amarillo si los horarios van a caducar y rojo si han caducado | 4 | ✅ | Aviso de US-033 |
-| T-032.5 | *Mejora:* que el indicador de tiempo real cambie de color si el dato tiene más de 2 min | — | ⬜ | «En vivo · hace N s» sigue en verde aunque pasen horas. Misma tarea que T-024.4 |
+| T-032.5 | *Mejora:* que el indicador de tiempo real cambie de color si el dato tiene más de 2 min | — | ✅ | «En vivo · hace N s» seguía en verde aunque pasaran horas. 07/12 (`eac697d`): con más de 2 min pasa a ámbar y dice «Datos en vivo antiguos» |
 | T-032.6 | Mensajes leídos por lectores de pantalla (`role="alert"` o `aria-live`) | 5 | ✅ | 23 usos en `index.html` |
 | T-032.7 | *Mejora:* que lleguen los mensajes reales del servidor | 1 | ✅ | Misma tarea que TT-M.1 (`3713661`) |
 
@@ -676,8 +676,8 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-013.5 | Tipos de cuenta viajero, gestor y analista; 401 y 403 en las funciones de analista y gestor | 5 | ✅ | `RolUsuario`, `AnalisisController`, `ServicioIncidencias` |
 | T-013.6 | Gestor y analista no se crean desde el registro público | 6 | ✅ | |
 | T-013.7 | Aceptar la política de privacidad al registrarse | 7 | ✅ | |
-| T-013.8 | `DELETE /api/usuarios/me` borra la cuenta y sus datos | 8 | 🔍 | Comprobar que también borra líneas frecuentes y título, añadidos después |
-| T-013.9 | *Mejora (no cambia el estado):* misma tarea que TT-M.3 | — | ⬜ | No se hace: limitación conocida (ver TT-M.3) |
+| T-013.8 | `DELETE /api/usuarios/me` borra la cuenta y sus datos | 8 | ✅ | 07/12 (`4c07462`): `EliminarCuentaTest` comprueba que también borra líneas frecuentes, favoritas y título |
+| T-013.9 | *Mejora (no cambia el estado):* misma tarea que TT-M.3 | — | `No se hace` | Limitación conocida (ver TT-M.3) |
 
 #### 👤 US-014 — Guardar estaciones favoritas · Kanban: Completada
 
@@ -708,15 +708,15 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 |---|---|---|---|---|
 | T-027.1 | Campos del título en el usuario: tarjeta, tipo de título, zona, trayecto, caducidad y avisos | 1, 3 | ✅ | `Usuario` (03/12) |
 | T-027.2 | `GET`, `PUT` y `DELETE /api/usuarios/titulo` con validación (tipo, tarjeta, zona y fecha) | 1, 7 | ✅ | `PreferenciasController` |
-| T-027.3 | Tarjeta elegida de una lista cerrada | 2 | 🔍 | El tipo de título es una lista cerrada, pero la tarjeta se guarda como texto libre |
+| T-027.3 | Tarjeta elegida de una lista cerrada | 2 | ✅ | En «Mi cuenta» la tarjeta se elige de una lista (`tituloTarjetaSoporte`) |
 | T-027.4 | Comparar las zonas o el trayecto de la ruta con los del título | 4 | ✅ | `coronaAbonoRequerida` en `TarifasCercanias` y `evaluarCoberturaTituloUsuario` en la web |
-| T-027.5 | Aviso rojo con el tramo no cubierto | 5 | 🔍 | Señala el **último** tramo de tren, que no siempre es el que sale de la zona |
+| T-027.5 | Aviso rojo con el tramo no cubierto | 5 | ✅ | `aba945a`: señala el primer tramo que sale de la zona (`ComprobadorTituloTransporte`) |
 | T-027.6 | Precio con el título (0 € con abono, precio por viaje del Bonotren) | 6 | ✅ | `TarifasCercanias.calcular(…, titulo)` |
 | T-027.7 | Ver el título en «Mi cuenta» e interruptor para desactivar los avisos | 7 | ✅ | `tituloAvisosActivos` |
 | T-027.8 | Avisos «Título caducado», «Zona no configurada» y «Cobertura no verificable» | 8 | ✅ | |
-| T-027.9 | Aviso «No se puede comprobar tu título» con Bonotren o ida y vuelta sin trayecto guardado | 8 | ⬜ | Hoy la ruta no dice nada |
+| T-027.9 | Aviso «No se puede comprobar tu título» con Bonotren o ida y vuelta sin trayecto guardado | 8 | ✅ | `aba945a`: «No se puede comprobar tu título: guarda en «Mi cuenta» su estación de origen y de destino» |
 | T-027.10 | Pruebas del título: guardar, datos erróneos (400), borrar, precio con abono y Bonotren, y ruta fuera de zona | 1–8 | ✅ | 18 pruebas añadidas el 06/12 (`aba945a`) en `PreferenciasControllerTest` y `ComprobadorTituloTransporteTest` |
-| T-027.11 | *Mejora:* mover la comprobación de cobertura al servidor para poder probarla | 4, 5, 8 | ⬜ | Hoy está solo en la web |
+| T-027.11 | *Mejora:* mover la comprobación de cobertura al servidor para poder probarla | 4, 5, 8 | ✅ | `aba945a`: `ComprobadorTituloTransporte` en el servidor, con `ComprobadorTituloTransporteTest`; la web solo lo dibuja |
 
 #### 👤 US-016 — Elegir mis líneas frecuentes · Kanban: Pendiente
 
@@ -745,16 +745,18 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 
 ## 7. Recuento de tareas
 
-| Grupo | Tareas | ✅ Hechas | 🔍 Comprobar | ⬜ Faltan |
-|---|---:|---:|---:|---:|
-| 🔗 y ⚙️ Elementos técnicos (US-003, US-010, US-017, US-033) | 26 | 21 | 0 | 5 |
-| ⚙️ Mantenimiento (TT-M.1 a TT-M.8) | 8 | 1 | 0 | 7 |
-| 👤 Tareas de historias de usuario (31 historias) | 224 | 135 | 17 | 72 |
-| **Total** | **258** | **157** | **17** | **84** |
+Actualizado el 07/12/2026. «Fuera de alcance» son las tareas en `Won't`, las retiradas con su criterio y las que se decidió no hacer.
 
-De las 72 tareas que faltan en historias, 43 son de las 7 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018, US-028 y US-029). El 06/12/2026 el equipo decidió que las que no se han empezado se quedan en el Backlog como no completadas por falta de tiempo, no como `Won't` (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones), D-02 a D-04).
+| Grupo | Tareas | ✅ Hechas | 🔍 Comprobar | ⬜ Faltan | Fuera de alcance |
+|---|---:|---:|---:|---:|---:|
+| 🔗 y ⚙️ Elementos técnicos (US-003, US-010, US-017, US-033) | 26 | 25 | 0 | 0 | 1 |
+| ⚙️ Mantenimiento (TT-M.1 a TT-M.8) | 8 | 7 | 0 | 0 | 1 |
+| 👤 Tareas de historias de usuario (31 historias) | 224 | 165 | 6 | 43 | 10 |
+| **Total** | **258** | **197** | **6** | **43** | **12** |
 
-Las 17 tareas 🔍 se comprueban abriendo la app en unos 30 minutos: anchos de 360, 768 y 1280 px, tiempo del mapa, búsqueda a las 23:55, teclado y lector de pantalla, aviso de US-027 con un cambio de tren y borrado de una cuenta con líneas frecuentes y título.
+De las 43 tareas que faltan en historias, 38 son de las 6 historias que no se han empezado (US-005, US-006, US-007, US-009, US-018 y US-028). Las otras 5 son 4 de US-026 (en curso) y la mejora opcional T-002.10. El 06/12/2026 el equipo decidió que las que no se han empezado se quedan en el Backlog como no completadas por falta de tiempo, no como `Won't` (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones), D-02 a D-04).
+
+Las 6 tareas 🔍 se comprueban abriendo la app: búsqueda a las 23:55 (T-011.8), anchos de 360, 768 y 1280 px (T-019.6 y T-026.1 a T-026.3, junto con US-026) y la forma común de distinguir «sin resultados» de «fallo» en todas las pestañas (T-032.3).
 
 ## 8. Glosario de términos técnicos
 
