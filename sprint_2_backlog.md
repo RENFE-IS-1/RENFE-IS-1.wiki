@@ -31,12 +31,13 @@
 | 6 | Marcar «Horario previsto» o «Tiempo real» | TT-003.7 | ❌ | ✅ |
 | 7 | Seguir con datos locales si falla una fuente | TT-003.8 | ❌ | ✅ |
 
-## Tareas del planning sin historia
+## Tareas sin historia
 
-| # | Tarea | Cierre |
-|:-:|---|:-:|
-| 1 | Estructura inicial de carpetas y repositorio | ✅ |
-| 2 | Entorno de desarrollo en los equipos del grupo (problemas de Eclipse y Git LFS) | ✅ |
-| 3 | README, memoria y documentación inicial de la wiki | ✅ |
+| Tarea | Detalle | Cierre |
+|---|---|:-:|
+| Estructura inicial del repositorio | Proyecto trasladado al repositorio actual el 06/10; código Java y datos en carpetas separadas el 18/10 | ✅ |
+| Entorno de desarrollo | Configuración de Eclipse (`.classpath`, carpeta `data/`) documentada en el README; Git LFS para el GTFS, de unos 400 MB | ✅ |
+| Documentación inicial | README, memoria y planning del Sprint 1; desde el 18/10 la documentación pasa a la wiki | ✅ |
+| Primeras pruebas automáticas | Pruebas JUnit de US-004, retiradas porque fallaban en Eclipse | ❌ |
 
 Fuera del sprint backlog (retrospectiva): US-004, US-002, US-010 y US-011.

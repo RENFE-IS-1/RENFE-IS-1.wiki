@@ -74,12 +74,15 @@ Los criterios 1 y 3 quedaron sin hacer porque dependían de US-016 y del flujo d
 
 ## Tareas técnicas sin historia
 
-| Tarea | Cierre |
-|---|:-:|
-| US-033: descarga, validación y sustitución automática del GTFS, con copia válida si falla la fuente | ✅ |
-| Filtrar por núcleo de Madrid en la detección y en el mapa | ✅ |
-| Arranque de la web sin horarios: consulta cada 10 s y se recarga al estar listos | ✅ |
-| Quitar C8 de los selectores de incidencias (existen C8a y C8b) | ✅ |
-| Registro de riesgos v1.2 | ✅ |
+| Tarea | Detalle | Cierre |
+|---|---|:-:|
+| US-033: horarios al día | Descarga, validación y sustitución automática del GTFS, con copia válida si falla la fuente y endpoint de estado | ✅ |
+| Filtro por núcleo de Madrid | Misma regla en la detección de incidencias y en el mapa; ya no cuentan trenes de Sevilla o Valencia con líneas homónimas | ✅ |
+| Arranque sin horarios | La web consulta cada 10 s y se recarga al estar listos (antes esperaba media hora) | ✅ |
+| Selectores de incidencias | Quitar C8, que no existe como línea; sí existen C8a y C8b | ✅ |
+| Pruebas automáticas | Autenticación, gestión de usuarios, preferencias y mapa de trenes; revisión del código de cuentas (US-013) | ✅ |
+| Gestión de riesgos | RSGR v1.2 (30/11): R01 baja por la actualización automática de horarios, R09 se cierra al dejar Git LFS y R10 sube a alto por los problemas de entorno | ✅ |
+| Checklist de finalización | Definition of Done acordada en el planning del Sprint 5 | ✅ |
+| Actas y documentación | Actas de revisión de los grupos Apuestas y Taller; UML nuevo; licencia Apache 2.0 | ✅ |
 
 Fuera del corte: US-007 (alternativa a US-008) y US-027 (alternativa en el planning).

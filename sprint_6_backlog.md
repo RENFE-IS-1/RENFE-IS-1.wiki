@@ -123,13 +123,13 @@
 
 ## Tareas del planning sin historia
 
-| Tarea | Hoy |
-|---|:-:|
-| Auditar las historias contra el código y reflejarlo en [Estado de las historias](estado_historias) | ✅ 04/12, actualizado hasta el 07/12 |
-| Contrastar el Kanban con el repositorio y actualizar los estados | ? |
-| Resolver las observaciones de las actas de Apuestas y Taller | ? |
-| Completar la memoria final y el reparto de horas por integrante | ? |
-| Comparativa de estimaciones y esfuerzo | ? |
-| Ejecutar la suite completa y verificar la checklist de finalización (DoD) | ? |
+| Tarea | Detalle | Hoy |
+|---|---|:-:|
+| Auditoría de historias | Contrastar cada historia con sus criterios, el código y las pruebas, y reflejarlo en [Estado de las historias](estado_historias) | ✅ 04/12, actualizado hasta el 07/12 |
+| Kanban | Contrastar el Kanban con el repositorio y actualizar los estados solo cuando estén justificados | ? |
+| Actas de Apuestas y Taller | Resolver cada observación (claridad, INVEST, riesgos, backlog, roles) o justificar que no aplica | ? |
+| Memoria final | Resultados, decisiones, pruebas y limitaciones; porcentaje de trabajo y horas por integrante, distinguiendo lo medido de lo estimado | ? |
+| Estimaciones y esfuerzo | Comparar la talla inicial de cada historia con el esfuerzo observable y proponer una calibración | ? |
+| Calidad y cierre | Suite completa sobre la versión integrada, flujos principales y checklist de finalización (DoD) | ? |
 
 `?` = no consta en la wiki si está hecho; confirmarlo antes de publicar. La suite de pruebas pasaba 375 de 375 el 06/12 (ver [Estado de las historias](estado_historias)).

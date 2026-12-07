@@ -57,12 +57,13 @@
 
 ## Tareas técnicas sin historia
 
-| Tarea | Cierre |
-|---|:-:|
-| Validar coordenadas y descartar posiciones incompletas o inválidas | ✅ |
-| Normalizar las llegadas: hora planificada, estimada, retraso y origen | ✅ |
-| Persistencia local de usuarios con JPA y H2, y consultas de perfil, favoritos y rutas guardadas | ✅ |
-| Accesibilidad del mapa: foco, teclado, etiquetas ARIA y mensajes de estado | ✅ |
-| Tablero Kanban en GitHub Projects y reuniones diarias | ✅ |
+| Tarea | Detalle | Cierre |
+|---|---|:-:|
+| Validación de datos de Renfe | Descartar posiciones incompletas o con coordenadas inválidas; pruebas de fallos de actualización sin Internet | ✅ |
+| Normalización de llegadas | Distinguir hora planificada, estimada, retraso y origen del dato | ✅ |
+| Persistencia de usuarios | JPA con H2 y consultas de perfil, favoritos y rutas guardadas | ✅ |
+| Accesibilidad de la interfaz | Foco visible, teclado, etiquetas ARIA, mensajes de estado y diálogos accesibles | ✅ |
+| Evidencias de pruebas | Suite del backend ejecutada y recogida en la página [Evidencias de pruebas del Sprint 4](S4_Tests) (15/11) | ✅ |
+| Gestión del sprint | Kanban en GitHub Projects y reuniones diarias; diagramas UML de clases del backend (06/11); retirada de la versión de terminal (09/11) | ✅ |
 
 Fuera del sprint (planning): favoritos, rutas guardadas, títulos y alertas, recuperación de contraseña, eliminación de cuenta, otros operadores y análisis de movilidad. US-012 se fusionó después en US-023 y US-024.

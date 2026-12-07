@@ -61,10 +61,12 @@
 
 ## Tareas técnicas sin historia
 
-| Tarea | Cierre |
-|---|:-:|
-| Backend Spring Boot con API REST y Swagger UI: estaciones, llegadas, rutas y estaciones por línea | ✅ |
-| Pruebas JUnit: cargador GTFS, estaciones, llegadas, rutas e integración de la API | ✅ |
-| Repositorio y wiki: reorganización, Git LFS, diario, prioridad y tamaño de las historias, plan de riesgos | ✅ |
+| Tarea | Detalle | Cierre |
+|---|---|:-:|
+| Backend Spring Boot | API REST y Swagger UI (22/10): estaciones, llegadas, rutas y estaciones por línea; la red se carga una sola vez al arrancar | ✅ |
+| Primeras pruebas del backend | 41 pruebas JUnit (31/10 y 01/11): cargador GTFS, estaciones, llegadas, buscador de rutas e integración de la API | ✅ |
+| Primer plan de gestión de riesgos | RSGR v1.0 (02/11), enlazado desde la wiki; la v1.1 baja R06 de alto a medio gracias a las pruebas | ✅ |
+| Documentación en la wiki | Memoria, sprints, presentaciones y historias movidos a la wiki; EP-10 (frontend) y prioridad y talla de las historias US-001 a US-026 | ✅ |
+| Repositorio | Reorganización de carpetas, instrucciones de instalación en el README y Git LFS para los horarios | ✅ |
 
 Fuera del sprint (planning): US-012 y US-024 pasan al Sprint 4, US-013 y US-014 no entran (P2) y US-026 se deja para cuando el frontend esté estable.
