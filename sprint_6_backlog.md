@@ -2,7 +2,7 @@
 
 **Fechas del sprint:** 01/12/2026 – 15/12/2026 (en curso) · [Planning](sprint_6_planning) · [Estado de las historias](estado_historias)
 
-> Redactado el 07/12/2026, con el sprint abierto. El planning no elige historias nuevas: manda auditar las historias parciales y cerrar las que se puedan. Se listan los criterios que estaban pendientes o se resolvieron en el sprint, con los criterios de [Historias de usuario](historiasdeusuario) (v1.4) y las tareas del [Product Backlog](product_backlog). «Hoy» es el estado a 07/12 según el Product Backlog. ✅ hecho · ❌ pendiente · `?` no verificado · 🔍 falta comprobarlo en la app · `Won't` descartado (decisión del equipo) · `Retirada` criterio quitado.
+> Redactado el 07/12/2026, con el sprint abierto. El planning no elige historias nuevas: manda auditar las historias parciales y cerrar las que se puedan. Se listan los criterios que estaban pendientes o se resolvieron en el sprint, con los criterios de [Historias de usuario](historiasdeusuario) (v1.4) y las tareas del [Product Backlog](product_backlog). «Hoy» es el estado a 07/12 según el Product Backlog. ✅ hecho · ❌ pendiente · `?` no verificado · `Won't` descartado (decisión del equipo) · `Retirada` criterio quitado.
 
 ## US-001 — Encontrar una ruta entre dos lugares · Must, XL
 
@@ -34,7 +34,7 @@
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
-| 8 | Análisis completo desde la pestaña «Análisis» | T-008.6 | 🔍 |
+| 8 | Análisis completo desde la pestaña «Análisis» | T-008.6 | Por comprobar |
 
 ## US-010 — Calcular rutas con los horarios · Must, XL · técnica
 
@@ -48,7 +48,7 @@
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
 | 3, 4 | No reordenar por duración: orden por hora de llegada o de salida | T-011.6 | ✅ 07/12 |
-| 6 | Sin trenes: primer tren disponible y botón «1 hora más tarde» | T-011.8 | ✅ 🔍 |
+| 6 | Sin trenes: primer tren disponible y botón «1 hora más tarde» | T-011.8 | ✅ |
 
 ## US-012 — Ver la red y los trenes en un mapa · XL
 
@@ -84,7 +84,7 @@
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
-| 2, 5, 7 | Destino, ficha del tren (próxima parada y retraso) y leyenda sin tiempo real | T-024.2, .5, .7 | ✅ 06/12 🔍 |
+| 2, 5, 7 | Destino, ficha del tren (próxima parada y retraso) y leyenda sin tiempo real | T-024.2, .5, .7 | ✅ 06/12 |
 | 3, 4 | Hora de los datos de Renfe y atenuado de datos de más de 2 minutos | T-024.3, .4 | ✅ 07/12 |
 
 ## US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Should, L
@@ -98,7 +98,7 @@
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
-| 3 | «Sin resultados» y «fallo» distintos en todas las pestañas | T-032.3 | 🔍 |
+| 3 | «Sin resultados» y «fallo» distintos en todas las pestañas | T-032.3 | Por comprobar |
 | — | Indicador «En vivo» en ámbar si el dato tiene más de 2 minutos | T-032.5 | ✅ 07/12 |
 
 ## US-016 y US-031 — Reexaminadas por el planning · Could, M · Should, L
