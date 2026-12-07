@@ -127,7 +127,7 @@ Elemento técnico del Product Backlog: obtener los horarios oficiales y los dato
 
 **Cuestiones pendientes**
 
-- ¿Qué información conviene guardar en la app y cuál pedir a Renfe en cada consulta?
+- ~~¿Qué información conviene guardar en la app y cuál pedir a Renfe en cada consulta?~~ Resuelta: el tiempo real solo se guarda en memoria hasta la siguiente descarga y en la base de datos solo queda el historial de incidencias (ver [Fuentes de datos](fuentes_de_datos), sección 3).
 
 **Revisión del 04/12/2026**
 
@@ -149,11 +149,11 @@ Elemento técnico del Product Backlog: obtener los horarios oficiales y los dato
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
 | TT-003.1 | Cliente para posiciones, retrasos y avisos de Renfe con tiempo máximo de espera de 20 s | 1, 4 | ✅ | `ClienteApiRenfe`, `renfe.api.timeout-ms` |
-| TT-003.2 | Página en la wiki con cada fuente: dirección, qué datos da, cada cuánto se actualiza y condiciones de uso | 2 | ⬜ | No está en `recursos.md` ni en otra página |
+| TT-003.2 | Página en la wiki con cada fuente: dirección, qué datos da, cada cuánto se actualiza y condiciones de uso | 2 | ✅ | 07/12: [Fuentes de datos](fuentes_de_datos) |
 | TT-003.3 | Convertir los datos de Renfe a clases propias (`Llegada`, `RetrasoParada`, `AvisoOficial`) | 3 | ✅ | `GtfsRtJsonDto`, `ClienteApiRenfe` |
 | TT-003.4 | Tratar errores de conexión, respuestas no válidas y vacías, con pruebas que no usan Internet | 4 | ✅ | `ClienteApiRenfeTest` |
 | TT-003.5 | Guardar y enseñar la hora de la última descarga correcta de horarios y de tiempo real | 5 | ✅ | `GET /api/estado-datos`, `GET /api/estado-tiempo-real` |
-| TT-003.6 | Guardar la hora real de las posiciones de los trenes (el mapa pone la hora del servidor, no la del dato) | 5 | ⬜ | `RutasController.obtenerTrenesParaMapa` usa `Instant.now()` |
+| TT-003.6 | Guardar la hora real de las posiciones de los trenes (el mapa pone la hora del servidor, no la del dato) | 5 | ✅ | 07/12 (`4ac1993`): `ClienteApiRenfe.horaDeLosDatos`; el mapa marca los datos como antiguos según esa hora |
 | TT-003.7 | Marcar cada dato como horario previsto o tiempo real | 6 | ✅ | `ConsultaLlegadas`; prueba `soloEsTiempoRealElTrenConDatosDeRenfe` |
 | TT-003.8 | Si Renfe no responde, seguir con los horarios guardados y avisar | 7 | ✅ | `ActualizadorTiempoReal`, `AlmacenGTFS`, `AvisoHorariosInterceptor` |
 
@@ -599,7 +599,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 |---|---|---|---|---|
 | T-024.1 | `GET /api/trenes/mapa` y trenes con símbolo distinto de las estaciones, solo de Madrid | 1 | ✅ | |
 | T-024.2 | Rellenar el destino del tren con `trip_headsign` o la última parada de su viaje | 2 | ⬜ | `destino` sale vacío |
-| T-024.3 | Refresco automático y hora de la última actualización | 3 | ✅ | La hora es la del servidor (TT-003.6) |
+| T-024.3 | Refresco automático y hora de la última actualización | 3 | ✅ | La hora es la de los datos de Renfe (TT-003.6, 07/12) |
 | T-024.4 | Calcular `obsoleto` (dato de más de 2 min) en el servidor y atenuar los trenes | 4 | ⬜ | Misma tarea que T-012.5 |
 | T-024.5 | Al pulsar un tren, ver línea, próxima parada y retraso | 5 | 🔍 | Hay un texto emergente con línea y retraso; falta saber si enseña la próxima parada |
 | T-024.6 | Botón para mostrar u ocultar los trenes | 6 | ✅ | `btnToggleTrenes` |

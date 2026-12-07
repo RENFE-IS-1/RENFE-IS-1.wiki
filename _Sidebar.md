@@ -2,6 +2,8 @@
 
 [Recursos](recursos)
 
+[Fuentes de datos](fuentes_de_datos)
+
 [MUY IMPORTANTE](importante)
 
 [Product Goal](product_goal)
