@@ -2,7 +2,7 @@
 
 **Fechas del sprint:** 03/11/2026 – 17/11/2026 · [Planning](sprint_4_planning) · [Review](sprint_4_review) · [Retrospective](sprint_4_retrospective)
 
-> Redactado a posteriori (07/12/2026). Criterios de [Historias de usuario](historiasdeusuario) (v1.4) y tareas del [Product Backlog](product_backlog). «Cierre» es el estado según la review; «Hoy», el del Product Backlog. ✅ hecho · ◐ parcial · ❌ no hecho · `?` la review no lo detalla · `Retirada` criterio quitado por el equipo el 06/12.
+> Redactado a posteriori (07/12/2026). Criterios de [Historias de usuario](historiasdeusuario) (v1.4) y tareas del [Product Backlog](product_backlog). «Cierre» es el estado según la review; «Hoy», el del Product Backlog. ✅ hecho · ◐ parcial · ❌ no hecho ·`Retirada` criterio quitado por el equipo el 06/12.
 
 ## US-003 — Obtener los datos de Renfe · Must, L · T-API, terminada en el alcance del sprint
 
@@ -13,7 +13,7 @@
 | 3 | Convertir los datos de Renfe a clases propias | TT-003.3 | ✅ | ✅ |
 | 4 | Límites de espera y tratamiento de errores, con pruebas sin Internet | TT-003.4 | ✅ | ✅ |
 | 5 | Guardar la hora real de actualización de los datos | TT-003.5, .6 | ◐ | ✅ |
-| 6 | Marcar «Horario previsto» o «Tiempo real» | TT-003.7 | ? | ✅ |
+| 6 | Marcar «Horario previsto» o «Tiempo real» | TT-003.7 | ✅ | ✅ |
 | 7 | Seguir con los horarios GTFS si falla el tiempo real | TT-003.8 | ✅ | ✅ |
 
 ## US-013 — Crear una cuenta e iniciar sesión · Should, XL · terminada en el alcance del sprint
