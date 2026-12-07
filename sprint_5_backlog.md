@@ -13,7 +13,7 @@
 | 4 | Marcar las zonas mal comunicadas con el umbral que incumplen | T-008.3 | ✅ | ✅ |
 | 5 | Comparar zonas y franjas | T-008.4 | ✅ | ✅ |
 | 6, 7 | Explicar indicadores, umbrales y supuestos | T-008.5 | ✅ | ✅ |
-| 8 | Pantalla del analista | T-008.6 | ? | ✅ |
+| 8 | Pantalla del analista | T-008.6 | ✅ | ✅ |
 
 ## US-014 — Guardar estaciones favoritas · Could, S · ya existía antes del sprint
 
@@ -60,7 +60,7 @@ La review no encontró modelo, endpoint ni interfaz. El Kanban sigue con US-016 
 | 3 | Comparar con el periodo anterior | T-030.3 | ✅ | ✅ |
 | 4 | Líneas y estaciones afectadas y cobertura de datos | T-030.4 | ✅ | ✅ |
 | 5 | Marcar OBSERVADO o ESTIMADO y escribir las limitaciones | T-030.5 | ✅ | ✅ |
-| — | Pantalla del analista | T-030.6 | ? | ✅ |
+| — | Pantalla del analista | T-030.6 | ✅ | ✅ |
 
 ## US-031 — Ver avisos de incidencias dentro de la app · Should, L · parcial al cierre
 
