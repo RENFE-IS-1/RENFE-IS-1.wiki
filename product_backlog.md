@@ -549,11 +549,11 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-020.3 | Sugerencias mientras se escribe en origen, destino y mapa | 2 | ✅ | `mostrarSugerenciasRuta` |
 | T-020.4 | Buscar direcciones con un servicio gratuito de direcciones (por ejemplo, CartoCiudad) | 1 | `Won't` | D-06 |
 | T-020.5 | Indicar el tipo de cada sugerencia | 2 | ✅ | Pone «Estación de Cercanías»; la parte de «Dirección» es `Won't` (D-06) |
-| T-020.6 | Enseñar las líneas en cada sugerencia para distinguir nombres parecidos | 3 | 🔍 | Depende de la cuestión pendiente del criterio 3 |
+| T-020.6 | Enseñar las líneas en cada sugerencia para distinguir nombres parecidos | 3 | ✅ | Revisado el 07/12: no hay dos estaciones con el mismo nombre y cada sugerencia enseña el nombre completo (por ejemplo, «Alcalá de Henares» y «Alcalá de Henares-Universidad»). D-09: se mantienen los criterios de la v1.4 |
 | T-020.7 | Elegir sugerencia con ratón, dedo o teclado (flechas, Enter, Esc) | 4 | ✅ | `manejarTeclasSugerenciasRuta` |
 | T-020.8 | Mensaje «sin resultados» sin salir de la pantalla | 5 | ✅ | «No se encontraron estaciones. Prueba otra búsqueda.» |
-| T-020.9 | Botón «✕» para borrar el campo | 6 | 🔍 | No hay botón; se puede borrar escribiendo. Depende de la cuestión pendiente del criterio 6 |
-| T-020.10 | Usar el mismo buscador en origen, destino, llegadas y mapa | 7 | 🔍 | El formulario de rutas y el mapa tienen cada uno su propia lista |
+| T-020.9 | Botón «✕» para borrar el campo | 6 | ✅ | Revisado el 07/12: se borra o cambia escribiendo y el resto del formulario se conserva. D-09: no se añade botón «✕» |
+| T-020.10 | Usar el mismo buscador en origen, destino, llegadas y mapa | 7 | ✅ | 07/12 (`73796b7`): `activarSugerenciasEstacion` en origen, destino, llegadas y mapa |
 
 #### 👤 US-021 — Formulario de búsqueda de ruta · Kanban: En revisión
 
