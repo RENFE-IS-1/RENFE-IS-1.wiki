@@ -91,7 +91,7 @@ Se detectaron al revisar el código el 04/12/2026. Van antes que cualquier tarea
 |---|---|---|---|
 | 1 | **T-034.7** | Desde el commit de US-027 (`1fb7102`, 03/12), si una estación del viaje no tiene zona, el cálculo se la salta y da un precio con las demás. Incumple el criterio 5 de US-034. Falla la prueba `TarifasCercaniasTest.estacionSinZona_sinPrecio`. | US-034 |
 | 2 | **TT-M.8** | El mismo commit cambió el controlador de rutas y dos pruebas de `RutasControllerIntegrationTest` fallan porque su buscador falso solo reescribe los métodos antiguos. La app funciona; hay que corregir la prueba. | Ninguna (pruebas) |
-| 3 | **T-011.6** | El servidor vuelve a ordenar las rutas por duración después de buscarlas. En «salir a partir de» no salen por hora de llegada y en «llegar antes de» no salen de la salida más tardía a la más temprana. Incumple los criterios 3 y 4 de US-011. | US-011 |
+| 3 | **T-011.6** | El servidor vuelve a ordenar las rutas por duración después de buscarlas. En «salir a partir de» no salen por hora de llegada y en «llegar antes de» no salen de la salida más tardía a la más temprana. Incumple los criterios 3 y 4 de US-011. **Resuelta el 07/12/2026** (`58d0a55`). | US-011 |
 | 4 | **T-027.10** y **TT-M.7** | US-027 no tiene ninguna prueba automática y el mismo commit borró el archivo de pruebas de favoritas y rutas guardadas (`referenciasControllerUnitTest.java`). La Definición de Hecho exige pruebas. **TT-M.7 resuelta el 06/12/2026** (`c1456a7`): pruebas recuperadas en `PreferenciasControllerUnitTest.java`. | US-027, US-014, US-015 |
 | 5 | **TT-M.6** | Los commits `1fb7102` y `0ac014e` borraron comentarios en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal`. La Definición de Hecho pide el código comentado. | Ninguna (calidad) |
 
@@ -391,7 +391,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-011.3 | Campos de fecha, hora y «salir / llegar» en el formulario | 1 | ✅ | `fechaRuta`, `horaRuta`, `modoBusquedaRuta` |
 | T-011.4 | Origen y destino con el buscador del formulario de rutas | 2 | ✅ | Formulario de rutas |
 | T-011.5 | Mostrar como máximo 5 opciones (criterio corregido de 3 a 5 en la v1.4) | 3, 4 | ✅ | `MAX_OPCIONES = 5` |
-| T-011.6 | **No reordenar por duración:** al salir, por hora de llegada; al llegar, de la salida más tardía a la más temprana | 3, 4 | ⬜ | `RutasController` aplica `ComparadoresRuta.POR_TIEMPO` después del buscador (ver sección 3) |
+| T-011.6 | **No reordenar por duración:** al salir, por hora de llegada; al llegar, de la salida más tardía a la más temprana | 3, 4 | ✅ | 07/12 (`58d0a55`): `ComparadoresRuta.para`; pruebas en `ComparadoresRutaTest` |
 | T-011.7 | Cada opción enseña salida, llegada, trenes, cambios, esperas y tramos andando | 5 | ✅ | Tarjetas de US-022 |
 | T-011.8 | Si no hay trenes, indicar el primer tren disponible en 7 días, con botón para buscarlo, y botón «1 hora más tarde» (criterio reescrito el 06/12, D-08) | 6 | 🔍 | `buscarPrimeraSalidaDisponible` y `/api/rutas/motivo-sin-ruta` (`e441fea`, con pruebas); ver en la app a las 23:55 |
 | T-011.9 | Texto «Horario previsto» o «Tiempo real» junto a las horas | 7 | ✅ | Misma tarea que T-022.5 |
