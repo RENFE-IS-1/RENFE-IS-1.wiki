@@ -2,7 +2,7 @@
 
 ## Criterio del diario
 
-Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **02/12/2026**. Se conservan también las entradas anteriores basadas en:
+Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **07/12/2026**. Se conservan también las entradas anteriores basadas en:
 
 - El repositorio anterior `pedrovipo2007-design/proyectoIS1`, desde el 29/09/2026.
 - El repositorio actual `RENFE-IS-1/RENFE-IS-1`, desde el 06/10/2026.
@@ -210,6 +210,40 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 - **Sergio:** Añadió sugerencias al escribir el origen y destino, y tolerancia a erratas en la búsqueda de estaciones; agregó pruebas del endpoint y corrigió la coincidencia para nombres GTFS compuestos como «Madrid-Atocha Cercanías». Trabajo relacionado con **US-020**.
 - **Sergio:** Añadió al Product Backlog la historia técnica **US-033** para la actualización automática de GTFS.
 - **Sergio:** Actualizó este diario con los commits visibles hasta el 02/12/2026.
+- **Íñigo:** Sustituyó el precio provisional de las rutas (1,70 € más 0,05 €/km por tramo, sumado tramo a tramo) por el billete sencillo de Renfe según las zonas atravesadas, con una tabla de zonas de las 95 estaciones y un único billete por viaje. También añadió a la wiki la historia del precio del billete. **US-034.**
+
+## 03/12/2026
+
+- **Sergio:** Incorporó a la búsqueda de rutas los horarios en tiempo real de Renfe, permitió elegir la fecha y la hora de salida, añadió la búsqueda «llegar antes de» y un aviso para fechas pasadas, con pruebas. Trabajo relacionado con **US-011** y **US-022**.
+- **Pit:** Añadió el detalle de una estación con sus próximas llegadas y el motivo cuando no hay ninguna, con pruebas, y corrigió varios fallos al buscar Alcalá de Henares al iniciar la app. **US-025.**
+- **Pit:** Completó el detalle de cada tramo de la ruta (sentido del tren, paradas intermedias y si el dato es de tiempo real) y el motivo cuando no se encuentra ninguna ruta, con pruebas. **US-022.**
+- **Diego:** Añadió el indicador de la última actualización del tiempo real y el reintento cuando falla la búsqueda de rutas. **US-032.** También añadió la tarjeta y el título de transporte del viajero con su ámbito zonal. **US-027.**
+- **Sergio:** Renumeró en la wiki la historia del precio como **US-034** y añadió la reflexión sobre la estimación a US-008, US-013, US-014, US-015, US-017, US-019, US-031, US-033 y US-034.
+
+## 04/12/2026
+
+- **Sergio:** Actualizó la tabla de miembros y roles de la portada de la wiki.
+- **Pit:** Publicó la versión 1.4 de las historias de usuario, con todas las historias revisadas (criterios sin ambigüedad, épicas, razón de la prioridad y la talla, e INVEST). Rehízo el Product Backlog con las tareas técnicas de cada historia, actualizó el estado de las historias y creó la página «Mejoras y decisiones pendientes» con las decisiones D-01 a D-14.
+
+## 06/12/2026
+
+- **Íñigo:** Corrigió **US-034** para que una ruta con una estación sin zona salga sin precio en lugar de más barata, y pasó al servidor la comprobación de si el título del viajero cubre la ruta, con el primer tramo que queda fuera. **US-027.**
+- **Íñigo:** El mapa muestra los datos reales de cada tren (línea, destino, próxima parada y su propio retraso) y avisa cuando las posiciones son antiguas. **US-024** (y la antigua US-012). Añadió las etiquetas «Más rápida», «Más barata», «Menos cambios» y «Sin tramos a pie» a las rutas alternativas. **US-002.**
+- **Íñigo:** En la wiki retiró los criterios 6 y 7 de **US-023** por decisión del equipo, fusionó US-012 en US-023 y US-024 (decisión D-01) y reescribió el criterio 1 de **US-002**.
+- **Diego:** Optimizó la búsqueda de estaciones y retocó la interfaz. **US-020.** Implementó la comparación de indicadores entre dos periodos para el analista. **US-029.**
+- **Sergio:** Si no hay trenes, la búsqueda de rutas propone el primer tren disponible. **US-011.** Recuperó las pruebas unitarias de favoritas y rutas guardadas, que se habían borrado el 03/12 al dejar de compilar. **US-014 y US-015.**
+- **Sergio:** Aplicó en la wiki las decisiones D-02 a D-06, D-08, D-11 y D-12: las historias sin empezar se quedan en el Backlog, las posiciones arbitrarias de US-001 y US-020 pasan a `Won't`, se reescribe el criterio 6 de US-011 y se unifican las tallas de US-002 y US-020. Añadió la historia **US-038** y registró la medición del tiempo de cálculo de rutas de **US-010** (8.930 pares de estaciones, media de 0,026 s y máximo de 0,27 s).
+
+## 07/12/2026
+
+- **Sergio:** Ordenó las rutas por hora de llegada al «salir a partir de» y por la salida más tardía al «llegar antes de». **US-011.** Unificó el buscador con sugerencias en Llegadas y en el mapa. **US-020.**
+- **Sergio:** El aviso de cambio de horarios del análisis solo sale si el cambio ocurre entre los dos periodos; añadió 8 pruebas. **US-029.**
+- **Sergio:** El mapa muestra la hora de los datos de Renfe en vez de la de la descarga, y la web cita «Origen de los datos: Renfe Operadora». **US-003.** El indicador «En vivo» pasa a ámbar con datos de más de 2 minutos. **US-032.**
+- **Sergio:** Pasó a archivos de configuración los umbrales de la detección de incidencias (**US-017**) y los precios del billete (**US-034**), y añadió la zona de Vallecas con su código nuevo en los horarios de diciembre, que dejaba sin precio las rutas de la C2 y la C7. Añadió una prueba de que al borrar la cuenta se borran también las líneas frecuentes y el título. **US-013.**
+- **Sergio:** Tareas de mantenimiento: las pruebas usan una base de datos en memoria, se borran dos clases sin uso y se recuperan los comentarios borrados el 03/12 (TT-M.2, TT-M.4 y TT-M.6).
+- **Pit:** Corrigió criterios pendientes de las historias revisadas: avisos de la C4 en rutas por C4a y C4b, búsqueda una hora más tarde, avisos junto a cada campo del formulario, origen y hora del dato en todos los tramos, posiciones del mapa cada 20 s y comparación con el periodo anterior en el análisis de incidencias, con pruebas. **US-002, US-011, US-021, US-022, US-024 y US-030**, entre otras.
+- **Pit:** Mejoró la accesibilidad: contraste de los colores, uso con teclado, enlace «Saltar al contenido» y respuestas comprimidas para conexiones lentas. **US-026.**
+- **Sergio:** Puso al día en la wiki las tareas del Product Backlog y el recuento de tareas, creó la página «Fuentes de datos» y actualizó este diario con los commits visibles hasta el 07/12/2026.
 
 ---
 
