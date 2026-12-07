@@ -39,8 +39,6 @@
 | 2, 3 | Activar avisos con consentimiento | T-016.3 | ❌ | ✅ |
 | 4 | Verlas en «Mi cuenta» | T-016.4 | ❌ | ✅ |
 
-La review no encontró modelo, endpoint ni interfaz. El Kanban sigue con US-016 en Pendiente, aunque el código la cumple desde el commit del 30/11.
-
 ## US-017 — Detectar incidencias en las líneas · Should, L · técnica, completada en el backend
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
