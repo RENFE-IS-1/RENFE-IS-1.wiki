@@ -89,10 +89,10 @@ Se detectaron al revisar el código el 04/12/2026. Van antes que cualquier tarea
 
 | Orden | Tarea | Qué pasa | Historia afectada |
 |---|---|---|---|
-| 1 | **T-034.7** | Desde el commit de US-027 (`1fb7102`, 03/12), si una estación del viaje no tiene zona, el cálculo se la salta y da un precio con las demás. Incumple el criterio 5 de US-034. Falla la prueba `TarifasCercaniasTest.estacionSinZona_sinPrecio`. | US-034 |
-| 2 | **TT-M.8** | El mismo commit cambió el controlador de rutas y dos pruebas de `RutasControllerIntegrationTest` fallan porque su buscador falso solo reescribe los métodos antiguos. La app funciona; hay que corregir la prueba. | Ninguna (pruebas) |
+| 1 | **T-034.7** | Desde el commit de US-027 (`1fb7102`, 03/12), si una estación del viaje no tiene zona, el cálculo se la salta y da un precio con las demás. Incumple el criterio 5 de US-034. Falla la prueba `TarifasCercaniasTest.estacionSinZona_sinPrecio`. **Resuelta el 06/12/2026** (`aba945a`). | US-034 |
+| 2 | **TT-M.8** | El mismo commit cambió el controlador de rutas y dos pruebas de `RutasControllerIntegrationTest` fallan porque su buscador falso solo reescribe los métodos antiguos. La app funciona; hay que corregir la prueba. **Resuelta el 06/12/2026** (`aba945a`). | Ninguna (pruebas) |
 | 3 | **T-011.6** | El servidor vuelve a ordenar las rutas por duración después de buscarlas. En «salir a partir de» no salen por hora de llegada y en «llegar antes de» no salen de la salida más tardía a la más temprana. Incumple los criterios 3 y 4 de US-011. **Resuelta el 07/12/2026** (`58d0a55`). | US-011 |
-| 4 | **T-027.10** y **TT-M.7** | US-027 no tiene ninguna prueba automática y el mismo commit borró el archivo de pruebas de favoritas y rutas guardadas (`referenciasControllerUnitTest.java`). La Definición de Hecho exige pruebas. **TT-M.7 resuelta el 06/12/2026** (`c1456a7`): pruebas recuperadas en `PreferenciasControllerUnitTest.java`. | US-027, US-014, US-015 |
+| 4 | **T-027.10** y **TT-M.7** | US-027 no tiene ninguna prueba automática y el mismo commit borró el archivo de pruebas de favoritas y rutas guardadas (`referenciasControllerUnitTest.java`). La Definición de Hecho exige pruebas. **T-027.10 resuelta el 06/12/2026** (`aba945a`, 18 pruebas). **TT-M.7 resuelta el 06/12/2026** (`c1456a7`): pruebas recuperadas en `PreferenciasControllerUnitTest.java`. | US-027, US-014, US-015 |
 | 5 | **TT-M.6** | Los commits `1fb7102` y `0ac014e` borraron comentarios en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal`. La Definición de Hecho pide el código comentado. | Ninguna (calidad) |
 
 ---
@@ -342,7 +342,7 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 | TT-M.5 | Quitar el texto `mostrarIncidenciasEnRutas(rutas)` pegado a una línea de estilos de `index.html` | Lo dejó el commit `0ac014e`; el navegador lo ignora, pero es basura | ⬜ |
 | TT-M.6 | Recuperar los comentarios borrados en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal` | Los borraron los commits `1fb7102` y `0ac014e`; la Definición de Hecho pide el código comentado | ⬜ |
 | TT-M.7 | Recuperar o sustituir el archivo de pruebas borrado `referenciasControllerUnitTest.java` (y corregir el nombre, al que le falta la «P») | Lo borró el commit `1fb7102`; tenía las pruebas de favoritas y rutas guardadas | ✅ 06/12 (`c1456a7`): recuperado como `PreferenciasControllerUnitTest.java` (5 pruebas); se había borrado porque dejó de compilar al añadir `UsuarioRepository` al constructor |
-| TT-M.8 | Actualizar `ServicioRutasDePrueba` en `RutasControllerIntegrationTest` para que reescriba los métodos nuevos con título de transporte | Hoy fallan 2 pruebas | ⬜ |
+| TT-M.8 | Actualizar `ServicioRutasDePrueba` en `RutasControllerIntegrationTest` para que reescriba los métodos nuevos con título de transporte | Fallaban 2 pruebas; arreglado el 06/12 (`aba945a`) y la suite pasa entera | ✅ |
 
 ---
 
@@ -429,7 +429,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-034.4 | Billete de Zona Verde (8,70 €) sumado si el viaje usa la C9 | 4 | ✅ | `PRECIO_ZONA_VERDE` |
 | T-034.5 | Sin ninguna zona conocida, «Precio no disponible» y al final al ordenar por precio | 5 | ✅ | Prueba `sinZonasConocidas_laRutaNoTienePrecio` |
 | T-034.6 | *Mejora:* poner también los precios en un archivo de configuración (las zonas ya están en `zonas_cercanias.csv`) | — | ⬜ | Los precios siguen en el código |
-| T-034.7 | **Volver a devolver «Precio no disponible» cuando alguna estación del viaje no tiene zona** (fallo del 03/12) | 5 | ⬜ | `TarifasCercanias.calcular` hace `if (zona == null) continue;`; falla `TarifasCercaniasTest.estacionSinZona_sinPrecio` |
+| T-034.7 | **Volver a devolver «Precio no disponible» cuando alguna estación del viaje no tiene zona** (fallo del 03/12) | 5 | ✅ | `TarifasCercanias.calcular` hace `if (zona == null) continue;`; arreglado el 06/12 (`aba945a`); pasa `TarifasCercaniasTest.estacionSinZona_sinPrecio` |
 
 ### EP-04 — Administración de la red de transporte
 
@@ -715,7 +715,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-027.7 | Ver el título en «Mi cuenta» e interruptor para desactivar los avisos | 7 | ✅ | `tituloAvisosActivos` |
 | T-027.8 | Avisos «Título caducado», «Zona no configurada» y «Cobertura no verificable» | 8 | ✅ | |
 | T-027.9 | Aviso «No se puede comprobar tu título» con Bonotren o ida y vuelta sin trayecto guardado | 8 | ⬜ | Hoy la ruta no dice nada |
-| T-027.10 | Pruebas del título: guardar, datos erróneos (400), borrar, precio con abono y Bonotren, y ruta fuera de zona | 1–8 | ⬜ | No hay ninguna (sección 3) |
+| T-027.10 | Pruebas del título: guardar, datos erróneos (400), borrar, precio con abono y Bonotren, y ruta fuera de zona | 1–8 | ✅ | 18 pruebas añadidas el 06/12 (`aba945a`) en `PreferenciasControllerTest` y `ComprobadorTituloTransporteTest` |
 | T-027.11 | *Mejora:* mover la comprobación de cobertura al servidor para poder probarla | 4, 5, 8 | ⬜ | Hoy está solo en la web |
 
 #### 👤 US-016 — Elegir mis líneas frecuentes · Kanban: Pendiente
