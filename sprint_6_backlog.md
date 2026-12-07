@@ -105,7 +105,7 @@
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
-| 016 · 1 a 4 | Líneas frecuentes y avisos con consentimiento | T-016.1 a .5 | ✅ 30/11 (el Kanban la tiene en Pendiente) |
+| 016 · 1 a 4 | Líneas frecuentes y avisos con consentimiento | T-016.1 a .5 | ✅ 30/11  |
 | 031 · 1, 3 | Incidencias de mis líneas y volver al punto de partida | T-031.1, .3 | ✅ |
 
 ## Trabajo adicional de las historias
