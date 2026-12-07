@@ -67,7 +67,7 @@ US-014, US-015, US-016, US-018 y US-034. Todos sus criterios se podían responde
 | D-11 | ✅ **Decidido el 06/12/2026: la de la wiki (M) en los dos sitios.** **Tallas distintas en la wiki y el Kanban:** US-002 (M en la wiki, L en el Kanban) y US-020 (M en la wiki, L en el Kanban). | a) La de la wiki. b) La del Kanban. | Decidir el equipo y dejar la misma en los dos sitios. | Ninguno. | +6 puntos con b) |
 | D-12 | ✅ **Resuelto el 06/12/2026: recuperado** (`c1456a7`). El archivo se borró porque dejó de compilar al añadir `UsuarioRepository` al constructor del controlador; se recupera adaptado y con el nombre corregido, y pasan las 375 pruebas. **Commit `1fb7102` (US-027, 03/12).** Borró el archivo de pruebas de favoritas y rutas guardadas y muchos comentarios, y rompió el criterio 5 de US-034. ¿Fue a propósito (por ejemplo, porque la prueba ya no compilaba) o al resolver un conflicto? | a) Recuperar del commit anterior. b) Rehacer. | Preguntar a quien hizo el commit; según la respuesta, TT-M.6 y TT-M.7 son «recuperar» o «rehacer». | Ninguno. | Menos de 2 horas |
 | D-13 | **Cambios de columna en el Kanban** propuestos en [Estado de las historias, sección 5](estado_historias#5-diferencias-entre-el-kanban-y-el-código) (US-004 y US-016 a En revisión; US-034, US-027, US-020 y US-010 no pasar a Done hasta arreglarlas). | — | Revisarlas en la reunión del Sprint 6. | Sí, en el Kanban. | 0 |
-| D-14 | **Tarjeta duplicada de US-030** en Backlog. | — | Borrar la de Backlog. | Ninguno. | 0 |
+| D-14 | ✅ **Resuelto el 06/12/2026: tarjeta borrada.** **Tarjeta duplicada de US-030** en Backlog. | — | Borrar la de Backlog. | Ninguno. | 0 |
 
 **Resultado (06/12/2026):** solo se aplicó D-01. D-02, D-03 y D-04 no se aplican, así que US-035, US-036, US-037 y TEC-001 no se añaden; US-038 sí se añadió (ya estaba hecha). Lo que sigue es el balance que se calculó antes de decidir.
 
@@ -286,7 +286,7 @@ En orden de prioridad. Ninguna hace crecer el proyecto.
 6. **Apuntar las horas** dedicadas a cada historia. Todas las reflexiones sobre la estimación dicen que «no hay horas registradas», y sin horas no se puede comprobar si la talla era buena.
 7. **Investigación corta antes de estimar las historias de análisis pendientes** (2 horas como máximo cada una): es la letra de INVEST que más falla en EP-05.
 8. **Pasar a la configuración los números que hoy están en el código:** precios de US-034 (T-034.6) y umbrales de incidencias de US-017 (TT-017.7). Así los criterios no se quedan viejos si cambian.
-9. **Contraseñas fuera del código:** hacer US-035 o, como mínimo, TT-M.3.
+9. **Contraseñas fuera del código:** hacer US-035 o, como mínimo, TT-M.3. *El 07/12/2026 se decidió no hacerlo: la app no se va a publicar, así que queda como limitación conocida.*
 10. **Limpiar la wiki:** `sprint_6_retrospective.md` es una copia exacta de `sprint_6_planning.md`; hay que escribir la retrospectiva real.
 11. **Historias que se dejaron fuera** para no hacer crecer el proyecto (se pueden retomar si sobra tiempo): tabla de horarios de una línea, ruta con los retrasos ya aplicados, exportar los análisis y recuperar la contraseña.
 

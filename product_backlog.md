@@ -93,7 +93,7 @@ Se detectaron al revisar el código el 04/12/2026. Van antes que cualquier tarea
 | 2 | **TT-M.8** | El mismo commit cambió el controlador de rutas y dos pruebas de `RutasControllerIntegrationTest` fallan porque su buscador falso solo reescribe los métodos antiguos. La app funciona; hay que corregir la prueba. **Resuelta el 06/12/2026** (`aba945a`). | Ninguna (pruebas) |
 | 3 | **T-011.6** | El servidor vuelve a ordenar las rutas por duración después de buscarlas. En «salir a partir de» no salen por hora de llegada y en «llegar antes de» no salen de la salida más tardía a la más temprana. Incumple los criterios 3 y 4 de US-011. **Resuelta el 07/12/2026** (`58d0a55`). | US-011 |
 | 4 | **T-027.10** y **TT-M.7** | US-027 no tiene ninguna prueba automática y el mismo commit borró el archivo de pruebas de favoritas y rutas guardadas (`referenciasControllerUnitTest.java`). La Definición de Hecho exige pruebas. **T-027.10 resuelta el 06/12/2026** (`aba945a`, 18 pruebas). **TT-M.7 resuelta el 06/12/2026** (`c1456a7`): pruebas recuperadas en `PreferenciasControllerUnitTest.java`. | US-027, US-014, US-015 |
-| 5 | **TT-M.6** | Los commits `1fb7102` y `0ac014e` borraron comentarios en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal`. La Definición de Hecho pide el código comentado. | Ninguna (calidad) |
+| 5 | **TT-M.6** | Los commits `1fb7102` y `0ac014e` borraron comentarios en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal`. La Definición de Hecho pide el código comentado. **Resuelta el 07/12/2026** (`2a493b8`). | Ninguna (calidad) |
 
 ---
 
@@ -335,12 +335,12 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 
 | ID | Tarea técnica | Por qué | Estado |
 |---|---|---|---|
-| TT-M.1 | Cambiar `server.error.include-message=always` por `spring.web.error.include-message=always` | En Spring Boot 4 la propiedad cambió de nombre y los mensajes de error del servidor no llegan a la web (la web enseña uno genérico) | ⬜ |
-| TT-M.2 | Hacer que `BackendApiApplicationTests` y `PreferenciasControllerTest` usen la base de datos en memoria | Hoy escriben en la base de datos real `data/usuarios_db` | ⬜ |
-| TT-M.3 | Sacar las contraseñas iniciales de gestor y analista del código a variables de entorno | Están escritas en `ServicioUsuarios.java` y el repositorio es público | ⬜ |
-| TT-M.4 | Borrar las clases sin uso `GtfsRtFeed` y `DatosTiempoRealDto` | Nadie las usa | ⬜ |
-| TT-M.5 | Quitar el texto `mostrarIncidenciasEnRutas(rutas)` pegado a una línea de estilos de `index.html` | Lo dejó el commit `0ac014e`; el navegador lo ignora, pero es basura | ⬜ |
-| TT-M.6 | Recuperar los comentarios borrados en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal` | Los borraron los commits `1fb7102` y `0ac014e`; la Definición de Hecho pide el código comentado | ⬜ |
+| TT-M.1 | Cambiar `server.error.include-message=always` por `spring.web.error.include-message=always` | En Spring Boot 4 la propiedad cambió de nombre y los mensajes de error del servidor no llegan a la web (la web enseña uno genérico) | ✅ 07/12 (`3713661`) |
+| TT-M.2 | Hacer que `BackendApiApplicationTests` y `PreferenciasControllerTest` usen la base de datos en memoria | Escribían en la base de datos real `data/usuarios_db` | ✅ 07/12 (`629a596`) |
+| TT-M.3 | Sacar las contraseñas iniciales de gestor y analista del código a variables de entorno | Están escritas en `ServicioUsuarios.java` y el repositorio es público | ⬜ **No se hace (decisión del 07/12/2026):** la app no se va a publicar, así que se deja como limitación conocida. Antes de ponerla en uso real habría que sacarlas del código |
+| TT-M.4 | Borrar las clases sin uso `GtfsRtFeed` y `DatosTiempoRealDto` | Nadie las usaba | ✅ 07/12 (`eea03dc`) |
+| TT-M.5 | Quitar el texto `mostrarIncidenciasEnRutas(rutas)` pegado a una línea de estilos de `index.html` | Lo dejó el commit `0ac014e`; el navegador lo ignora, pero es basura | ✅ Ya lo había quitado el commit `1fb7102` (03/12) |
+| TT-M.6 | Recuperar los comentarios borrados en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal` | Los borraron los commits `1fb7102` y `0ac014e`; la Definición de Hecho pide el código comentado | ✅ 07/12 (`2a493b8`): solo los que siguen describiendo el código actual |
 | TT-M.7 | Recuperar o sustituir el archivo de pruebas borrado `referenciasControllerUnitTest.java` (y corregir el nombre, al que le falta la «P») | Lo borró el commit `1fb7102`; tenía las pruebas de favoritas y rutas guardadas | ✅ 06/12 (`c1456a7`): recuperado como `PreferenciasControllerUnitTest.java` (5 pruebas); se había borrado porque dejó de compilar al añadir `UsuarioRepository` al constructor |
 | TT-M.8 | Actualizar `ServicioRutasDePrueba` en `RutasControllerIntegrationTest` para que reescriba los métodos nuevos con título de transporte | Fallaban 2 pruebas; arreglado el 06/12 (`aba945a`) y la suite pasa entera | ✅ |
 
@@ -566,7 +566,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-021.5 | Botones desactivados mientras se calcula, para no enviar dos veces | 5 | ✅ | `botonBuscar.disabled = true` y `aria-busy` |
 | T-021.6 | Los resultados conservan los criterios usados | 6 | ✅ | `ultimaBusquedaRutas` |
 | T-021.7 | Si falla, conservar los datos y ofrecer reintentar | 7 | ✅ | Botón «Reintentar» (03/12) |
-| T-021.8 | *Mejora:* que el mensaje de error sea el del servidor y no uno genérico | 7 | ⬜ | Misma tarea que TT-M.1 |
+| T-021.8 | *Mejora:* que el mensaje de error sea el del servidor y no uno genérico | 7 | ✅ | Misma tarea que TT-M.1 (`3713661`) |
 
 #### 👤 US-022 — Ver los resultados de una ruta de forma comprensible · Kanban: En revisión
 
@@ -652,7 +652,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-032.4 | Aviso amarillo si los horarios van a caducar y rojo si han caducado | 4 | ✅ | Aviso de US-033 |
 | T-032.5 | *Mejora:* que el indicador de tiempo real cambie de color si el dato tiene más de 2 min | — | ⬜ | «En vivo · hace N s» sigue en verde aunque pasen horas. Misma tarea que T-024.4 |
 | T-032.6 | Mensajes leídos por lectores de pantalla (`role="alert"` o `aria-live`) | 5 | ✅ | 23 usos en `index.html` |
-| T-032.7 | *Mejora:* que lleguen los mensajes reales del servidor | 1 | ⬜ | Misma tarea que TT-M.1 |
+| T-032.7 | *Mejora:* que lleguen los mensajes reales del servidor | 1 | ✅ | Misma tarea que TT-M.1 (`3713661`) |
 
 #### 👤 US-038 — Avisar de una incidencia que estoy viendo · Kanban: Completada
 
@@ -677,7 +677,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-013.6 | Gestor y analista no se crean desde el registro público | 6 | ✅ | |
 | T-013.7 | Aceptar la política de privacidad al registrarse | 7 | ✅ | |
 | T-013.8 | `DELETE /api/usuarios/me` borra la cuenta y sus datos | 8 | 🔍 | Comprobar que también borra líneas frecuentes y título, añadidos después |
-| T-013.9 | *Mejora (no cambia el estado):* misma tarea que TT-M.3 | — | ⬜ | |
+| T-013.9 | *Mejora (no cambia el estado):* misma tarea que TT-M.3 | — | ⬜ | No se hace: limitación conocida (ver TT-M.3) |
 
 #### 👤 US-014 — Guardar estaciones favoritas · Kanban: Completada
 
