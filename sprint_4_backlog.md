@@ -26,7 +26,7 @@
 | 4 | Cierre de sesión y sesiones que caducan | T-013.4 | ✅ | ✅ |
 | 5 | Tipos de cuenta viajero, gestor y analista | T-013.5 | ✅ | ✅ |
 | 6 | Gestor y analista no se crean desde el registro público | T-013.6 | ✅ | ✅ |
-| 7 | Aceptar la política de privacidad | T-013.7 | ? | ✅ |
+| 7 | Aceptar la política de privacidad | T-013.7 | ❌ | ✅ |
 | 8 | Borrar la cuenta y sus datos | T-013.8 | ❌ | ✅ |
 
 ## US-023 — Explorar la red en un mapa interactivo · Should, L · terminada en el alcance del sprint
