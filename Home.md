@@ -1,4 +1,6 @@
-![Portada](https://cadenaser.com/resizer/AuT5wnQNJkzoYwmOyXwZqDhmcCU=/arc-photo-prisaradio/eu-central-1-prod/public/URAELDU2NRH27DGCJYUX2T3XHM.jpg)
+![Portada](./portada.jpg)
+
+*Imagen: [Cadena SER](https://cadenaser.com).*
 
 # 🚆 RENFE · Optimización de Rutas
 
@@ -81,6 +83,8 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 
 ---
 
-![Imagen](https://www.museodelferrocarril.org/img/ColeccionPermanente/ColVapor/images/ColVapor_09.jpg)
+![Locomotora de vapor](./locomotora_vapor.jpg)
+
+*Imagen: [Museo del Ferrocarril de Madrid](https://www.museodelferrocarril.org).*
 
 *Proyecto desarrollado para la asignatura de Ingeniería del Software I · Curso 2026/2027*
