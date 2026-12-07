@@ -64,9 +64,11 @@
 | Tarea | Detalle | Cierre |
 |---|---|:-:|
 | Backend Spring Boot | API REST y Swagger UI (22/10): estaciones, llegadas, rutas y estaciones por línea; la red se carga una sola vez al arrancar | ✅ |
-| Primeras pruebas del backend | 41 pruebas JUnit (31/10 y 01/11): cargador GTFS, estaciones, llegadas, buscador de rutas e integración de la API | ✅ |
-| Primer plan de gestión de riesgos | RSGR v1.0 (02/11), enlazado desde la wiki; la v1.1 baja R06 de alto a medio gracias a las pruebas | ✅ |
-| Documentación en la wiki | Memoria, sprints, presentaciones y historias movidos a la wiki; EP-10 (frontend) y prioridad y talla de las historias US-001 a US-026 | ✅ |
+| Primeras pruebas del backend | Primeras pruebas que se quedan en el proyecto: 41 pruebas JUnit (31/10 y 01/11) del cargador GTFS, estaciones, llegadas, buscador de rutas e integración de la API | ✅ |
+| Primera gestión de riesgos | Primera vez que se tratan los riesgos: tabla de riesgos del sprint en el planning (24/10) y plan de gestión de riesgos RSGR v1.0 (02/11), enlazado desde la wiki; la v1.1 baja R06 de alto a medio gracias a las pruebas | ✅ |
+| Primeras estimaciones | Primera vez que las historias tienen prioridad y tamaño (24/10): prioridad P0–P2 y tamaño en puntos (3, 5, 8, 13) para US-001 a US-026 | ✅ |
+| Primera definición de terminado | Apartado «Definición de terminado» del planning (24/10): criterios cumplidos, funciona en la web con datos reales, subido a `main` y probado por otra persona | ✅ |
+| Documentación en la wiki | Memoria, sprints, presentaciones e historias movidos a la wiki (18/10); épica de frontend EP-10 (US-019 a US-026); diario de trabajo (24/10); Product Backlog y Product Goal (02/11) | ✅ |
 | Repositorio | Reorganización de carpetas, instrucciones de instalación en el README y Git LFS para los horarios | ✅ |
 
 Fuera del sprint (planning): US-012 y US-024 pasan al Sprint 4, US-013 y US-014 no entran (P2) y US-026 se deja para cuando el frontend esté estable.

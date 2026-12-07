@@ -82,7 +82,9 @@ Los criterios 1 y 3 quedaron sin hacer porque dependían de US-016 y del flujo d
 | Selectores de incidencias | Quitar C8, que no existe como línea; sí existen C8a y C8b | ✅ |
 | Pruebas automáticas | Autenticación, gestión de usuarios, preferencias y mapa de trenes; revisión del código de cuentas (US-013) | ✅ |
 | Gestión de riesgos | RSGR v1.2 (30/11): R01 baja por la actualización automática de horarios, R09 se cierra al dejar Git LFS y R10 sube a alto por los problemas de entorno | ✅ |
-| Checklist de finalización | Definition of Done acordada en el planning del Sprint 5 | ✅ |
+| Checklist de finalización | La definición de terminado, que existe desde el Sprint 3, pasa a su propia página [Checklist de finalización](checklist_dod) (29/11) y el planning la enlaza | ✅ |
+| Tallas con horas | Tallas S, M, L y XL con su equivalencia en puntos y en horas, y límite de 14 h para dividir una historia (29/11) | ✅ |
+| Riesgos en las retrospectivas | Apartado «Actualización de riesgos» añadido a las retrospectivas (27/11) | ✅ |
 | Actas y documentación | Actas de revisión de los grupos Apuestas y Taller; UML nuevo; licencia Apache 2.0 | ✅ |
 
 Fuera del corte: US-007 (alternativa a US-008) y US-027 (alternativa en el planning).
