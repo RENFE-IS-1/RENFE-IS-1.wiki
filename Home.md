@@ -46,12 +46,12 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | 🏃 | [Sprint 4](sprint_4_planning) | Planificación del cuarto sprint |
 | 🏃 | [Sprint 5](sprint_5_planning) | Planificación del quinto sprint |
 | 🏃 | [Sprint 6](sprint_6_planning) | Planificación del sexto sprint |
-| 🏃 | [Sprint 1 Backlog](sprint_1_backlog) | Sprint backlog del primer sprint |
-| 🏃 | [Sprint 2 Backlog](sprint_2_backlog) | Sprint backlog del segundo sprint |
-| 🏃 | [Sprint 3 Backlog](sprint_3_backlog) | Sprint backlog del tercer sprint |
-| 🏃 | [Sprint 4 Backlog](sprint_4_backlog) | Sprint backlog del cuarto sprint |
-| 🏃 | [Sprint 5 Backlog](sprint_5_backlog) | Sprint backlog del quinto sprint |
-| 🏃 | [Sprint 6 Backlog](sprint_6_backlog) | Sprint backlog del sexto sprint |
+| 📋 | [Sprint 1 Backlog](sprint_1_backlog) | Sprint backlog del primer sprint |
+| 📋 | [Sprint 2 Backlog](sprint_2_backlog) | Sprint backlog del segundo sprint |
+| 📋 | [Sprint 3 Backlog](sprint_3_backlog) | Sprint backlog del tercer sprint |
+| 📋 | [Sprint 4 Backlog](sprint_4_backlog) | Sprint backlog del cuarto sprint |
+| 📋 | [Sprint 5 Backlog](sprint_5_backlog) | Sprint backlog del quinto sprint |
+| 📋 | [Sprint 6 Backlog](sprint_6_backlog) | Sprint backlog del sexto sprint |
 | 🗂️ | [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) | Estado de las historias y tareas |
 | ✅ | [Checklist de finalización](checklist_dod) | Criterios de Definition of Done |
 | ✅ | [Sprint 1 Review](sprint_1_review) | Revisión del primer sprint |
@@ -66,8 +66,8 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | 🔁 | [Sprint 4 Retrospective](sprint_4_retrospective) | Retrospectiva del cuarto sprint |
 | 🔁 | [Sprint 5 Retrospective](sprint_5_retrospective) | Retrospectiva del quinto sprint |
 | 🔁 | [Sprint 6 Retrospective](sprint_6_retrospective) | Retrospectiva del sexto sprint |
-| 📋 | [Acta del grupo Taller](Acta_RTF_Grupo_Taller) | Revisión interna de la wiki y el backlog |
-| 📋 | [Acta del grupo Apuestas](Acta_RTF_Grupo_Apuestas) | Revisión interna de la wiki y el backlog |
+| 📑 | [Acta del grupo Taller](Acta_RTF_Grupo_Taller) | Revisión interna de la wiki y el backlog |
+| 📑 | [Acta del grupo Apuestas](Acta_RTF_Grupo_Apuestas) | Revisión interna de la wiki y el backlog |
 | 👥 | [Equipo](#-equipo) | Integrantes y responsabilidades |
 | 🗄️ | [Archivo](archivo) | Documentos antiguos que se conservan como historial |
 
