@@ -270,6 +270,8 @@ Elemento técnico del Product Backlog: detectar solas las incidencias de cada l�
 
 **Reflexión sobre la estimación:** L (8 puntos) parece ajustada a la baja para integrar avisos externos, detectar umbrales de retraso, evitar duplicados, cerrar incidencias y probar casos límite. `586a1f2`, `1e04b02` y `e750d57` suman 1.073 altas y 27 bajas en código/pruebas; no hay horas registradas y las LOC no permiten traducir ese volumen directamente a esfuerzo.
 
+**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Hubo siete commits de tres personas (Pit, Íñigo y Sergio) entre el 22/11 y el 07/12. A los tres de arriba se suman los dos primeros de incidencias del 22/11 (`3b8138b` y `7f5a4e7`) y dos ajustes: `ba22bbd` (contar solo trenes de Madrid) y `1182a7d` (umbrales en la configuración). La próxima vez conviene dividirla en avisos de Renfe y detección por retraso.
+
 ---
 
 ## 5. Elementos técnicos solo de backlog
@@ -328,6 +330,8 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 | TT-033.6 | Pruebas de actualización correcta, sin cambios y copia inválida | 6 | ✅ | `ActualizadorHorariosTest`, `DescargadorGTFSTest`, `AlmacenGTFSTest` |
 
 **Reflexión sobre la estimación:** L (8 puntos) parece baja para automatizar descarga y validación del GTFS, conservar una copia válida ante fallos, exponer su estado y cubrir los casos con pruebas. `a9e139e` incluye 1.826 altas y 42 bajas en código/pruebas, además de cambios en datos GTFS; hubo 44 pruebas nuevas. Las líneas no miden horas y parte del diff corresponde a datos, no a implementación.
+
+**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Es un solo commit grande (`a9e139e`: 1.842 líneas, 981 de ellas de pruebas), pero obligó a trabajar a otros: Pit tuvo que arreglar la web, que no se recargaba al terminar la descarga (`35a1ab6`, 30/11, y `9bddd05`, 01/12), y el `pull` dejó a cada miembro sin horarios (riesgo R10). La próxima vez hay que contar también el trabajo que el cambio da a los demás.
 
 ### ⚙️ Tareas de mantenimiento
 

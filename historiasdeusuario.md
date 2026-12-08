@@ -61,6 +61,7 @@ El estado de cada historia se sigue en el [Kanban del proyecto](https://github.c
   - [US-027 — Indicar mi tarjeta y mi título de transporte](#us-027--indicar-mi-tarjeta-y-mi-título-de-transporte)
   - [US-016 — Elegir mis líneas frecuentes](#us-016--elegir-mis-líneas-frecuentes)
   - [US-018 — Recibir un email cuando hay una incidencia en mis líneas](#us-018--recibir-un-email-cuando-hay-una-incidencia-en-mis-líneas)
+- [Calibración de las tallas](#calibración-de-las-tallas)
 - [Registro de cambios](#registro-de-cambios)
 
 ## 2. Actores principales
@@ -119,6 +120,7 @@ Cada historia tiene estos apartados:
 - **Revisión del 04/12/2026:** qué era ambiguo, demasiado largo o técnico en la versión anterior y qué se ha cambiado.
 - **INVEST:** por qué cumple cada letra (Independiente, Negociable, Valiosa, Estimable, Pequeña, Testeable) o qué le falta.
 - **Reflexión sobre la estimación:** solo en las historias que ya la tenían.
+- **Estimada frente a real (08/12/2026):** en las historias completadas, la talla estimada comparada con el esfuerzo que se ve en Git. El resumen está en [Calibración de las tallas](#calibración-de-las-tallas).
 
 ---
 
@@ -623,6 +625,8 @@ Como analista de movilidad, quiero ver qué zonas tienen poco tren o quedan lejo
 
 **Reflexión sobre la estimación:** La talla L (8 puntos) parece ajustada a la baja: `9dba111` añadió 925 líneas de backend y pruebas, incluidas 21 pruebas nuevas, y `819f3f8` incorporó una interfaz compartida con US-030. Las líneas no miden horas y no hay un registro horario suficiente para cuantificar el desvío.
 
+**Estimada frente a real (08/12/2026):** L → L, pero en el límite. Rodrigo hizo el cálculo en un día (`9dba111`, 925 líneas con 21 pruebas) y Pit hizo la pantalla al día siguiente (`819f3f8`, compartida con US-030). El 07/12 hubo correcciones (`3713661`). Son 3 días con commits y 2 personas, cerca del máximo de una L. La próxima vez conviene separar el cálculo de la pantalla del analista.
+
 ### US-009 — Estudiar una parada nueva
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
@@ -819,6 +823,8 @@ Como viajero, quiero una pantalla de inicio con las funciones bien separadas par
 - **T:** sí. Lista de pestañas, color y anchos. El criterio 6 se comprueba en el navegador a los tres anchos.
 
 **Reflexión sobre la estimación:** El commit `7d9ef4b` añade 521 líneas al `index.html`, M (5 puntos) parece adecuada para la estimación.
+
+**Estimada frente a real (08/12/2026):** M → M, bien estimada. Salió del prototipo de la web del 22 y 23/10 (`03bd379` y `7d9ef4b`) y no hubo que rehacerla. El 07/12 solo se comprobaron los tres anchos (criterio 6).
 
 ### US-020 — Buscar estaciones y direcciones
 
@@ -1141,6 +1147,8 @@ Como usuario, quiero usar las funciones principales desde cualquier dispositivo 
 - **S:** justa. L que recorre todas las pestañas.
 - **T:** sí. Anchos, teclas, contraste y segundos.
 
+**Estimada frente a real (08/12/2026):** L → L, bien estimada, aunque casi todo el esfuerzo no está en el código. Solo hay dos commits pequeños (`84b27fb`, 15/11, y `342da87`, 07/12, unas 240 líneas en total). El resto fue revisión: Lighthouse en las seis pestañas, la prueba con «3G lenta» y tres commits en la wiki el 07/12 ([Revisión de accesibilidad](revision_accesibilidad)). En esta historia las líneas no sirven para medir el esfuerzo.
+
 ### US-031 — Ver avisos de incidencias dentro de la app
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
@@ -1186,6 +1194,8 @@ Como viajero, quiero ver en la app las incidencias de mis líneas para decidir s
 
 **Reflexión sobre la estimación:** L (8 puntos) parece razonable, aunque ajustada, para integrar y presentar incidencias con sus estados. Los commits `ce9ca22`, `48336ac`, `6bdf0e1`, `1cdec49` y `051b479` suman 868 altas y 23 bajas en código, interfaz y pruebas; no hay horas registradas y las LOC no permiten medir por sí solas el esfuerzo.
 
+**Estimada frente a real (08/12/2026):** L → L, bien estimada. Pit la hizo en tres días (del 29/11 al 01/12), con un commit por criterio (`ce9ca22`, `48336ac`, `6bdf0e1` y `1cdec49`). Son unas 870 líneas, unas 350 de ellas de pruebas, y después solo hubo pequeñas correcciones (`051b479` y `3713661`).
+
 ### US-032 — Entender los errores, los resultados vacíos y los datos antiguos
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
@@ -1230,6 +1240,8 @@ Como viajero, quiero entender qué pasa cuando una búsqueda no da resultados, f
 - **S:** justa. L que cruza varias pestañas.
 - **T:** sí. Botón, colores y textos concretos.
 
+**Estimada frente a real (08/12/2026):** L → M, la estimación fue alta. Reutiliza el aviso de horarios de US-033 (T-032.4) y los mensajes del servidor de TT-M.1 (T-032.7), así que tiene poco código propio (`0ac014e`, +94/−39, y `eac697d`, +10). Se trabajó en tres momentos (el 03/12 y dos veces el 07/12) porque el criterio del dato antiguo se hizo más estricto, no por su tamaño. T-032.3 sigue pendiente de comprobar.
+
 ### US-038 — Avisar de una incidencia que estoy viendo
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
@@ -1272,6 +1284,8 @@ Como viajero, quiero avisar de una incidencia que estoy viendo en una línea par
 - **T:** sí. Textos, límite de caracteres y etiqueta concretos; 25 pruebas automáticas.
 
 **Reflexión sobre la estimación:** se registra como S (3 puntos) por decisión del equipo. La propuesta inicial era M porque incluye la agrupación de declaraciones y el cierre por el gestor; como se estimó después de hacerla, la talla no sirve para medir la desviación.
+
+**Estimada frente a real (08/12/2026):** S → M, se quedó corta. La talla se puso después de hacerla: `394ba72` (24/11) añade 941 líneas, 539 de ellas de pruebas, y el 07/12 hubo correcciones (`3713661`). Por su volumen está entre una M y una L.
 
 ---
 
@@ -1327,6 +1341,8 @@ Como viajero, quiero crear una cuenta y entrar con ella para conservar mis estac
 
 **Reflexión sobre la estimación:** XL (13 puntos) parece defendible por el alcance de registro, autenticación, roles, sesiones y borrado seguro. `c96bad8` (701 altas) y `f986468` (+364/−29) mezclan cambios de US-013 con preferencias de US-014/015, así que las líneas no se pueden atribuir de forma exacta; tampoco hay horas registradas.
 
+**Estimada frente a real (08/12/2026):** XL → XL, bien estimada. Hubo 5 días con commits entre el 13/11 y el 07/12, de tres personas: la entrada y las cuentas (`affed6c` y `c96bad8`, Diego), la revisión y los casos límite (`f986468`, Íñigo), las pruebas del 22/11 y la prueba del borrado de la cuenta (`4c07462`, 07/12). Fue la historia más larga, pero no pasó del límite de una XL.
+
 ### US-014 — Guardar estaciones favoritas
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
@@ -1373,6 +1389,8 @@ Como viajero, quiero marcar estaciones como favoritas para ver rápido sus próx
 
 **Reflexión sobre la estimación:** S (3 puntos) parece corta para el recorrido completo de marcar, consultar y quitar favoritas desde la ficha o el mapa: `affed6c` modifica el frontend (+781/−231 líneas) y `c96bad8` concentra 701 altas de backend compartidas con US-013/015. Como esos cambios no se aíslan por HU y no hay horas registradas, S solo parece razonable si se estimó un alcance más limitado.
 
+**Estimada frente a real (08/12/2026):** S → M, se quedó corta. Comparte con US-013 y US-015 los commits de la entrada y las cuentas (`affed6c` y `c96bad8`). Además, sus pruebas se borraron el 03/12 y hubo que recuperarlas el 06/12 (`c1456a7`). Necesita servidor, «Mi cuenta» y la estrella en tres sitios, y eso es una M.
+
 ### US-015 — Guardar rutas habituales
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
@@ -1416,6 +1434,8 @@ Como viajero, quiero guardar las rutas que hago a menudo para no escribirlas cad
 - **T:** sí. Todos son sí o no.
 
 **Reflexión sobre la estimación:** S (3 puntos) parece optimista para guardar, seleccionar y recalcular una ruta, además de renombrarla y eliminarla. `affed6c` (+781/−231 líneas de frontend) y `c96bad8` (701 altas de backend) agrupan US-015 con autenticación y favoritos, por lo que las LOC no se aíslan por historia; no hay horas registradas para confirmar el esfuerzo.
+
+**Estimada frente a real (08/12/2026):** S → M, se quedó corta. Usa los mismos commits que US-014 y además permite renombrar, borrar y volver a calcular la ruta. Sus pruebas también se recuperaron el 06/12 (`c1456a7`), y el 07/12 hubo correcciones (`3713661`).
 
 ### US-027 — Indicar mi tarjeta y mi título de transporte
 
@@ -1560,6 +1580,45 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 
 ---
 
+## Calibración de las tallas
+
+**Fecha:** 08/12/2026. Se compara la talla de cada historia **completada** con el esfuerzo que se ve en Git. La talla original **no se cambia**: la columna «Talla a la vista de lo hecho» es la que pondríamos hoy.
+
+**Cómo se ha medido.** No hay horas registradas, así que el esfuerzo real es una **estimación**, no una medida. Se ha mirado en el repositorio del código y en la wiki: días con commits, personas, tareas, pruebas añadidas y correcciones después de darla por hecha. Las líneas de código solo se usan como apoyo. Los elementos técnicos (🔗 US-017 y ⚙️ US-033) tienen su comparación en el [Product Backlog](product_backlog).
+
+| Historia | Talla estimada | Lo que se ve en Git | Talla a la vista de lo hecho | Resultado |
+|---|:-:|---|:-:|---|
+| US-008 | L (8) | 3 días con commits, 2 personas, 21 pruebas; correcciones el 07/12 | L (8) | Bien, pero en el límite |
+| US-013 | XL (13) | 5 días con commits, 3 personas, del 13/11 al 07/12 | XL (13) | Bien |
+| US-014 | S (3) | Commits compartidos con US-013 y US-015; pruebas recuperadas el 06/12 | M (5) | Se quedó corta |
+| US-015 | S (3) | Igual que US-014, más renombrar y borrar; correcciones el 07/12 | M (5) | Se quedó corta |
+| US-019 | M (5) | Prototipo de la web del 22 y 23/10, sin retrabajo | M (5) | Bien |
+| US-026 | L (8) | Poco código; revisión con Lighthouse, «3G lenta» y página de la wiki | L (8) | Bien |
+| US-031 | L (8) | 3 días, un commit por criterio, unas 350 líneas de pruebas | L (8) | Bien |
+| US-032 | L (8) | Poco código propio; reutiliza piezas de US-033 y TT-M.1 | M (5) | Fue alta |
+| US-038 | S (3) | Un commit de 941 líneas (539 de pruebas); talla puesta después de hacerla | M (5) | Se quedó corta |
+| 🔗 US-017 | L (8) | 7 commits, 3 personas, del 22/11 al 07/12; dos ajustes después | XL (13) | Se quedó corta |
+| ⚙️ US-033 | L (8) | Un commit de 1.842 líneas (44 pruebas) y dos arreglos de otra persona en la web | XL (13) | Se quedó corta |
+| **Total** | **75** | | **88** | **13 puntos más (+17 %)** |
+
+**Qué se ve**
+
+- **5 de 11 bien estimadas** (US-008, US-013, US-019, US-026 y US-031), **5 se quedaron cortas** (US-014, US-015, US-038, US-017 y US-033) y **1 fue alta** (US-032).
+- Se quedaron cortas las historias S que necesitan servidor, pantalla y sesión iniciada (de S a M), y los elementos técnicos que dependen de los datos de Renfe (de L a XL).
+- 7 de las 9 historias de usuario tuvieron correcciones después de darse por hechas, el 06/12 (`c1456a7`) y el 07/12 (`3713661`); los dos elementos técnicos también tuvieron ajustes después.
+- Ninguna pasó del límite de XL (14 horas), así que no hizo falta dividir ninguna a mitad de camino.
+
+**Calibración para próximos trabajos**
+
+1. Una historia que necesita servidor, pantalla y sesión iniciada es como mínimo **M**. S solo para cambios en una sola parte (solo la pantalla o solo el servidor).
+2. Un elemento técnico que depende de los datos de Renfe (descargas, tiempo real, incidencias) empieza en **XL**, o se divide antes de empezar.
+3. Si la historia reutiliza piezas ya hechas, se baja una talla (como US-032).
+4. En las historias de revisión (accesibilidad, pruebas en varios anchos) se cuentan las pruebas a mano y la documentación, no las líneas de código.
+5. Al planificar cada sprint se deja un margen del 15–20 % para correcciones, parecido a los 13 puntos (+17 %) que les faltaron a las historias completadas.
+6. Apuntar las horas de cada historia (propuesta 6 de [Mejoras y decisiones](mejoras_y_decisiones)). Sin horas, esta tabla sigue siendo una estimación.
+
+---
+
 ## Registro de cambios
 
 | Versión | Fecha | Descripción |
@@ -1574,3 +1633,4 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 | 1.6 | 2026-12-06 | US-011: criterio 6 reescrito para indicar el primer tren disponible en lugar de los botones «desde las 06:00» y «día siguiente» (decisión D-08) |
 | 1.7 | 2026-12-06 | Nueva US-038 (avisar de una incidencia que estoy viendo), talla S, en EP-07. Ya estaba hecha en el código sin historia que la cubriera |
 | 1.8 | 2026-12-06 | US-001 (criterios 2, 3 y 5) y US-020 (direcciones de los criterios 1 y 2): `Won't` por la decisión D-06; las historias quedan para estaciones |
+| 1.9 | 2026-12-08 | Talla estimada frente a esfuerzo real en las historias completadas («Estimada frente a real») y nueva sección [Calibración de las tallas](#calibración-de-las-tallas). Las tallas originales no cambian |

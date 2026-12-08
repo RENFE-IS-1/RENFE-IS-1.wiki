@@ -248,6 +248,7 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 ## 08/12/2026
 
 - **Rodrigo:** Actualizó el RSGR a la versión 1.3: bajó R02 de intolerable a medio por la fuente en tiempo real conectada, R01 y R06 a bajo, cerró R05 al quitar `files/Java`, recalculó la proporción de Pareto y nombró en el Sprint 5 Planning el riesgo de cada punto, como pedía el acta del grupo Taller.
+- **Rodrigo:** Comparó la talla estimada de las 11 historias completadas con el esfuerzo que se ve en los commits (no hay horas registradas): 5 bien estimadas, 5 cortas (US-014, US-015, US-038, US-017 y US-033) y 1 alta (US-032). Añadió a cada una el apartado «Estimada frente a real» y la sección «Calibración de las tallas» en las historias de usuario.
 
 ---
 
