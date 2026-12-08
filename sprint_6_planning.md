@@ -37,7 +37,7 @@ Se aplica la [Checklist de finalización](checklist_dod). Para el cierre documen
 ## 5. Riesgos principales
 
 - **Diferencia entre Kanban y producto:** contrastar cada HU con criterios y evidencia antes de actualizar su estado.
-- **Alcance de cierre mayor que el tiempo disponible:** priorizar memoria, auditoría completa y correcciones que permitan cerrar HUs casi terminadas; dejar explícito el trabajo que siga pendiente.
+- **Alcance de cierre mayor que el tiempo disponible (R07):** priorizar memoria, auditoría completa y correcciones que permitan cerrar HUs casi terminadas; dejar explícito el trabajo que siga pendiente.
 - **Falta de registro horario:** no inventar horas; presentar claramente las estimaciones y sus límites.
 - **Documentación desactualizada respecto a los últimos commits:** revisar el trabajo del 1/12 y repetir las pruebas sobre la versión integrada antes de cerrar.
 - **Riesgos del proyecto sin sincronizar:** mantener las acciones y estado de riesgos alineados con [Gestión de riesgos](gestion_de_riesgos).

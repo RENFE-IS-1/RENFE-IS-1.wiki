@@ -245,6 +245,10 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 - **Pit:** Mejoró la accesibilidad: contraste de los colores, uso con teclado, enlace «Saltar al contenido» y respuestas comprimidas para conexiones lentas. **US-026.**
 - **Sergio:** Puso al día en la wiki las tareas del Product Backlog y el recuento de tareas, creó la página «Fuentes de datos» y actualizó este diario con los commits visibles hasta el 07/12/2026.
 
+## 08/12/2026
+
+- **Rodrigo:** Actualizó el RSGR a la versión 1.3: bajó R02 de intolerable a medio por la fuente en tiempo real conectada, R01 y R06 a bajo, cerró R05 al quitar `files/Java`, recalculó la proporción de Pareto y nombró en el Sprint 5 Planning el riesgo de cada punto, como pedía el acta del grupo Taller.
+
 ---
 
 ## Observaciones

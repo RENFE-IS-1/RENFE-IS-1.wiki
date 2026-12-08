@@ -43,8 +43,8 @@ La checklist común de terminado se mantiene en la página [Checklist de finaliz
 
 ## 6. Riesgos principales
 
-- **Alcance disperso:** confirmar un corte asumible en el Kanban y posponer lo que exceda la capacidad.
-- **Dependencias o fuentes de datos no disponibles:** comprobar su estado y disponer de datos locales o *fixtures* como alternativa.
-- **Errores en código asistido por IA:** revisión humana y pruebas de casos límite antes de integrar.
-- **Revisiones cruzadas tardías:** acordar un intercambio intermedio para dejar margen a correcciones.
-- **Datos insuficientes para el análisis de movilidad:** distinguir datos observados de estimaciones y documentar origen y supuestos.
+- **Alcance disperso (R07):** confirmar un corte asumible en el Kanban y posponer lo que exceda la capacidad.
+- **Dependencias o fuentes de datos no disponibles (R01 y R02):** comprobar su estado y disponer de datos locales o *fixtures* como alternativa.
+- **Errores en código asistido por IA (R11):** revisión humana y pruebas de casos límite antes de integrar.
+- **Revisiones cruzadas tardías (riesgo propio del sprint, no está en el plan de riesgos):** acordar un intercambio intermedio para dejar margen a correcciones.
+- **Datos insuficientes para el análisis de movilidad (relacionado con R02):** distinguir datos observados de estimaciones y documentar origen y supuestos.

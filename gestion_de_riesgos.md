@@ -3,7 +3,10 @@
 **Proyecto:** RENFE-IS-1, plataforma de movilidad de Cercanías Madrid
 **Autor:** Íñigo Cueto Hernández
 **Actualización 1.2:** Pedro
-**Versión:** 1.2 (30/11/2026, final del sprint 5)
+**Actualización 1.3:** Rodrigo
+**Versión:** 1.3 (08/12/2026, sprint 6)
+
+**Cambios respecto a la 1.2:** R02 baja de IN a M porque ya hay fuente en tiempo real (GTFS-RT de Renfe, integrada desde el 10/11) con aviso de datos antiguos; R05 se cierra porque `files/Java` se eliminó el 09/11 y solo queda `files/backendAPI`; R01 baja de M a L porque la descarga automática ha funcionado y los horarios actuales valen hasta el 28/12, después del final del proyecto; R06 baja de M a L con 404 pruebas automáticas sin servicios externos; se hace el cambio de propiedad de R10 previsto para el sprint 6, se añade la proporción de Pareto (apartado 2.2) y se marcan como hechas las acciones del sprint 4 ya cumplidas (apartado 4).
 
 **Cambios respecto a la 1.1:** R01 baja de IN a M porque la app ya descarga y valida los horarios sola (US-033); R09 se cierra al dejar de usar Git LFS; R10 sube de M a H por los problemas de entorno del 30/11 (horarios borrados al hacer `pull`, copias antiguas del proyecto y una propiedad de Spring Boot 4 que ya no funciona), y se le añade plan propio (apartado 3.9).
 
@@ -73,31 +76,39 @@ Ordenados por nivel de riesgo y, a igualdad, por exposición.
 
 | ID | Riesgo | Tipo | Evidencia | Probabilidad | Severidad | Nivel | Exp. |
 |---|---|---|---|---|---|:-:|:-:|
-| R02 | **Fuente en tiempo real no disponible o inestable.** La fuente de Renfe no responde, cambia de formato o no da posiciones o retrasos para todas las líneas (US-003, US-024) | Técnico (componente externo, tecnología desconocida) | Al final del sprint 3 todavía no hay ninguna fuente en tiempo real conectada, y forma parte del objetivo del proyecto | Probable | Crítica | **IN** | 16 |
 | R03 | **Reparto desigual del trabajo y dependencia de personas clave.** Si una persona concentra una parte, nadie más sabe continuarla | Proyecto (personal) | En el sprint 2 la carga de trabajo se repartió de forma desigual (señalado en la retrospectiva) | Frecuente | Seria | **H** | 15 |
 | R04 | **Integración conflictiva.** Trabajo duplicado, cambios simultáneos sobre el mismo código y reescritura del historial | Proyecto (planificación, participantes) | 07/10: dos versiones del buscador de rutas a la vez. 25/10: US-023 empezada por quien no la tenía asignada. 25/10: historial de `main` reescrito | Frecuente | Seria | **H** | 15 |
-| R05 | **Divergencia del código duplicado.** Las clases están copiadas en `files/Java` y en `files/backendAPI`, y los cambios se hacen solo en una de las dos | Técnico (diseño, mantenimiento) | Entre el 22 y el 25/10, tres cambios se hicieron solo en `files/backendAPI` | Frecuente | Seria | **H** | 15 |
 | R10 | **Problemas del entorno y de versiones.** Eclipse, Maven, dependencias incompatibles, copias locales desactualizadas y cambios de configuración que afectan a todos | Técnico (tecnologías desconocidas) | Errores de `.classpath` en el sprint 1; springdoc 2.x incompatible con Spring Boot 4. **30/11:** tras el `pull` de US-033 se borraron los horarios locales y la app arrancaba sin datos, y la web no se actualizaba al terminar la descarga (hasta media hora sin mostrar nada); en Eclipse se estaba ejecutando una copia antigua descargada como ZIP de GitHub (con punteros de Git LFS en vez de los horarios), y se vio que `server.error.include-message` ya no funciona en Spring Boot 4 (ahora es `spring.web.error.include-message`), por lo que la API no devuelve los mensajes de error | Frecuente | Seria | **H** | 15 |
 | R07 | **Alcance infraestimado.** El sprint compromete más de lo que se puede terminar | Proyecto y producto (planificación) | Sprint 2: se trabajó en historias fuera del backlog y US-003 quedó al 50 %. Sprint 3: 65 puntos, con US-010 de 13 | Probable | Seria | **H** | 12 |
 | R08 | **Menos disponibilidad de todo el equipo a la vez.** Todos cursamos el mismo grado, así que las entregas y exámenes de las demás asignaturas nos coinciden; a eso se suman ausencias puntuales (enfermedad) | Proyecto (personal) | Las semanas con más carga son las mismas para los cinco | Probable | Seria | **H** | 12 |
-| R06 | **Regresiones por pruebas automáticas insuficientes.** Un cambio rompe algo que funcionaba y no se detecta hasta la review | Técnico (verificación) | Las pruebas JUnit se quitaron en el sprint 1. Desde el 31/10 hay pruebas del cargador, las consultas, el buscador de rutas y la API, pero aún faltan pruebas de extremo a extremo y los trayectos comprobados con horarios oficiales | Ocasional | Seria | M | 9 |
+| R02 | **Fuente en tiempo real no disponible o inestable.** La fuente de Renfe no responde, cambia de formato o no da posiciones o retrasos para todas las líneas (US-003, US-024) | Técnico (componente externo, tecnología desconocida) | Al final del sprint 3 no había fuente conectada. **Desde el 10/11** la app lee el GTFS-RT de Renfe (posiciones, retrasos y avisos), lo pide cada 20 s y, si falla, reintenta a los 10 s; la web marca los datos antiguos (indicador «En vivo» en ámbar a partir de 2 minutos, US-032) y sigue mostrando los horarios planificados. Sigue dependiendo de un servicio externo que puede caerse o cambiar de formato | Ocasional | Seria | M | 9 |
 | R11 | **Código que el equipo no entiende.** Generado con IA o escrito por otra persona sin explicarlo | Técnico (mantenimiento) | Señalado en la retrospectiva del sprint 2 | Ocasional | Seria | M | 9 |
 | R12 | **Exposición de información sensible en el repositorio público.** Contraseñas, cookies, claves | Proyecto / técnico | 23/10: se subió `.metadata` de Eclipse con datos del navegador interno (ya eliminado del historial) | Ocasional | Seria | M | 9 |
 | R13 | **Interfaz que no se ajusta al usuario.** Difícil de usar, no responsive o no accesible (Boehm: desarrollo erróneo del interfaz de usuario) | Técnico (interfaz) | Primer prototipo de web del 22-25/10, sin revisar con usuarios | Ocasional | Seria | M | 9 |
 | R14 | **Rendimiento insuficiente al desplegar.** El backend carga unos 270 MB de horarios en memoria; un servidor gratuito puede no tener RAM suficiente | Técnico (rendimiento) | En local arranca en unos 5 s; no se ha probado en ningún servidor | Ocasional | Seria | M | 9 |
-| R01 | **Caducidad de los horarios GTFS.** Los datos de Renfe solo cubren un mes; si caducan, la aplicación no muestra trenes | Técnico (recursos de datos) | Los primeros datos caducaban el 04/11 y los siguientes el 21/11; se actualizaban a mano. **30/11, mitigado con US-033:** la app descarga, valida y cambia el GTFS sola al arrancar y cada día a las 04:00, con 7 días de margen, y avisa en la web y en `/api/estado-datos`. Los horarios actuales valen hasta el 29/12 | Remota | Crítica | M | 8 |
 | R15 | **Producto sin valor diferencial** frente a las apps existentes (Renfe Cercanías, Google Maps, Moovit) | Negocio (mercado) | Ya existen | Frecuente | Despreciable (proyecto académico) | M | 5 |
+| R06 | **Regresiones por pruebas automáticas insuficientes.** Un cambio rompe algo que funcionaba y no se detecta hasta la review | Técnico (verificación) | Las pruebas JUnit se quitaron en el sprint 1 y volvieron el 31/10. **08/12:** 404 pruebas de todo el backend (`mvnw.cmd test`), sin acceso a Internet ni a servicios externos. Siguen sin pruebas de extremo a extremo de la web, y los 5 trayectos comprobados con horarios oficiales están en `Won't` | Remota | Seria | L | 6 |
 | R16 | **Cambios de requisitos o de alcance.** Nuevas épicas o indicaciones del profesor | Proyecto y producto | 24/10: se añadió la EP-10 (frontend) | Ocasional | Menor | L | 6 |
 | R17 | **Uso de material de terceros sin licencia o sin citar** | Negocio (legal) | El mapa SVG del frontend no indica su fuente | Ocasional | Menor | L | 6 |
+| R01 | **Caducidad de los horarios GTFS.** Los datos de Renfe solo cubren un mes; si caducan, la aplicación no muestra trenes | Técnico (recursos de datos) | Los primeros datos caducaban el 04/11 y los siguientes el 21/11; se actualizaban a mano. **30/11, mitigado con US-033:** la app descarga, valida y cambia el GTFS sola al arrancar y cada día a las 04:00, con 7 días de margen, y avisa en la web y en `/api/estado-datos`. **08/12:** la descarga automática ha funcionado y los horarios actuales valen hasta el 28/12, después del final del proyecto (15/12) | Improbable | Crítica | L | 4 |
+| R05 | **Divergencia del código duplicado.** Las clases estaban copiadas en `files/Java` y en `files/backendAPI`, y los cambios se hacían solo en una de las dos | Técnico (diseño, mantenimiento) | Entre el 22 y el 25/10, tres cambios se hicieron solo en `files/backendAPI`. **09/11, cerrado:** se quitó la versión de terminal (`files/Java`) y solo queda una copia del código, en `files/backendAPI` | Improbable | Seria | T | 3 |
 | R09 | **Agotar la cuota de Git LFS.** Nadie puede clonar ni hacer `pull` de los horarios | Proyecto (recursos) | Límite de descarga mensual indicado en el README. El 25/10 se subió un `stop_times.txt` nuevo de 273 MB que descarga cada miembro. **30/11, cerrado:** US-033 deja de versionar los horarios y quita Git LFS; se descargan de Renfe (riesgo transferido) | Improbable | Seria | T | 3 |
 
 ### 2.2 Línea de corte
 
 Según SQAS-SEI, los riesgos **IN** deben gestionarse obligatoriamente. Los **H** deberían controlarse, supervisarse y tener plan de contingencia. Por eso la línea de corte se sitúa **debajo de los riesgos H**: los riesgos IN y H tienen plan detallado en el apartado 3.
 
-Siguiendo el principio de Pareto, la mayor parte del riesgo real se concentra en los cinco primeros (R02, R03, R04, R05 y R10). Son los que se repasan en **todas** las reuniones.
+**Proporción de Pareto (08/12).** Sin contar los dos riesgos cerrados (R05 y R09), quedan 15 riesgos abiertos con una exposición total de 141:
 
-R01 y R09 conservan su apartado (3.1 y 3.8) aunque ya están por debajo de la línea de corte: R01 porque de él depende la demo de cada review, y R09 para dejar constancia de cómo se cerró. Los demás riesgos M, L y T tienen una estrategia breve en el apartado 3.10.
+| Riesgos abiertos | Proporción de riesgos | Exposición | Proporción de la exposición |
+|---|:-:|:-:|:-:|
+| R03, R04 y R10 (los 3 primeros) | 20 % | 45 | 32 % |
+| Los 5 riesgos H (R03, R04, R10, R07 y R08) | 33 % | 69 | 49 % |
+| Los 10 primeros (hasta los M de exposición 9) | 67 % | 114 | 81 % |
+
+En la versión 1.2, los cinco primeros (R02, R03, R04, R05 y R10) eran el 31 % de los 16 riesgos abiertos y reunían el 45 % de la exposición (76 de 170). Ahora el riesgo está más repartido que en un 80/20: los riesgos técnicos más graves (R01, R02, R05) se han reducido, y lo que queda arriba son riesgos de organización del equipo y del entorno. Por eso en **todas** las reuniones se repasan los cinco H, que reúnen casi la mitad de la exposición.
+
+R01, R02, R05 y R09 conservan su apartado (3.1, 3.2, 3.5 y 3.8) aunque ya están por debajo de la línea de corte: R01 y R02 porque de ellos depende la demo de cada review, y R05 y R09 para dejar constancia de cómo se cerraron. Los demás riesgos M, L y T tienen una estrategia breve en el apartado 3.10.
 
 ---
 
@@ -110,7 +121,7 @@ Para cada riesgo se indica:
 - la **supervisión** (cómo sabremos si se está haciendo real);
 - la **gestión** (plan de contingencia si ocurre).
 
-### 3.1 R01 — Caducidad de los horarios GTFS (M; era IN hasta el 30/11)
+### 3.1 R01 — Caducidad de los horarios GTFS (L desde el 08/12; IN hasta el 30/11)
 
 **Estrategia:** controlar. Desde US-033 (30/11) la reducción es automática.
 
@@ -130,22 +141,23 @@ Para cada riesgo se indica:
 - Si no se puede descargar, copiar a mano los `.txt` del GTFS en `files/backendAPI/data/`: la app los usa al arrancar si no hay copia descargada.
 - Si Renfe no publica datos nuevos a tiempo, hacer la demo con una fecha dentro del periodo válido, con el parámetro `salida` de la API, y avisar en la review de que son horarios de esas fechas.
 
-### 3.2 R02 — Fuente en tiempo real no disponible o inestable (IN)
+### 3.2 R02 — Fuente en tiempo real no disponible o inestable (M desde el 08/12; era IN)
 
-**Estrategia:** controlar, con alternativa preparada.
+**Estrategia:** controlar, con alternativa preparada. **La fuente está conectada desde el 10/11.**
 
 **3.2.1 Reducción**
-- **Prototipo rápido** (*spike*) en los primeros días del sprint 4. Debe confirmar qué fuentes en tiempo real publica Renfe para Cercanías Madrid, si se pueden usar, su formato, cada cuánto se actualizan y qué líneas cubren. Es la técnica de Boehm para componentes externos: prototipado y comprobación antes de depender de ellos.
-- Aislar la fuente detrás de la interfaz `FuenteDatosExterna`. Si cambia, solo cambia esa clase.
-- Acordar el **contrato JSON** de los endpoints con quien desarrolle el mapa en tiempo real (US-024) antes de conectarlo, con ejemplos de respuesta.
+- Hecho: se usa el **GTFS-RT de Renfe** en JSON (`renfe.api.url.posiciones`, `.horarios` e `.incidencias` en `application.properties`), con posiciones de los trenes, retrasos por parada y avisos oficiales.
+- Hecho: la fuente está aislada en `ClienteApiRenfe`, que implementa la interfaz `FuenteDatosExterna`. Si cambia, solo cambia esa clase.
+- Hecho: `ActualizadorTiempoReal` pide los datos cada 20 s, con límite de espera, y si falla reintenta a los 10 s sin parar la app.
 
 **3.2.2 Supervisión**
-- Resultado del prototipo a mitad del sprint 4: funciona, funciona parcialmente o no está disponible.
-- Durante el uso: porcentaje de peticiones fallidas y antigüedad del último dato recibido.
+- Antigüedad del último dato: la web muestra la hora de los datos de Renfe (TT-003.6) y el indicador «En vivo» pasa a ámbar si tienen más de 2 minutos (US-032).
+- Alarma: indicador en ámbar durante mucho rato, errores repetidos de descarga en la consola del backend o trenes sin posición en el mapa.
 
 **3.2.3 Gestión**
-- Si la fuente falla, la aplicación sigue funcionando con los **horarios planificados**, marcados como «planificado», y muestra la antigüedad del último dato real. El objetivo del sprint ya dice «cuando la fuente lo permita».
-- Si no hay ninguna fuente utilizable, US-024 se replantea o pasa al sprint siguiente. Se decide en la reunión de mitad de sprint, no el día de la review.
+- Si la fuente falla, la aplicación sigue funcionando con los **horarios planificados** y muestra la antigüedad del último dato real.
+- Si Renfe cambia el formato o la dirección, adaptar `GtfsRtJsonDto` y `ClienteApiRenfe`, o las URL de `application.properties`.
+- Si Renfe no responde el día de una review, se hace la demo con los horarios planificados y se explica el aviso de datos antiguos.
 
 ### 3.3 R03 — Reparto desigual y dependencia de personas clave (H)
 
@@ -186,18 +198,11 @@ Todo el equipo trabaja directamente en `main` (no se usan ramas), así que la in
 - Si dos personas han hecho lo mismo, se decide en la reunión qué versión se queda y se documenta.
 - Si hay que reescribir el historial (por ejemplo, para borrar información sensible, R12), un administrador desactiva un momento el bloqueo del *force push* y se avisa a todos con los pasos para recuperar su copia: `git fetch` y `git reset --hard origin/main`, después de guardar sus cambios locales.
 
-### 3.5 R05 — Divergencia del código duplicado (H)
+### 3.5 R05 — Divergencia del código duplicado (T; cerrado el 09/11)
 
-**Estrategia:** evitar.
+**Estrategia:** evitar. **Aplicada el 09/11.**
 
-**3.5.1 Reducción**
-- Dejar **una única copia** del código. Puede ser todo en `files/backendAPI`, moviendo allí la terminal (`Main`) y eliminando `files/Java/src`, o un módulo Maven compartido por los dos proyectos.
-
-**3.5.2 Supervisión**
-- Mientras exista la copia, comparar las dos carpetas en cada review y comprobar que coinciden.
-
-**3.5.3 Gestión**
-- Si divergen, se unifican tomando la versión de `files/backendAPI` como referencia y revisando las diferencias una a una.
+Se hizo la medida prevista: dejar **una única copia** del código. Se quitó la versión de terminal (`files/Java`) y sus datos pasaron al backend, así que todo el código está en `files/backendAPI` y ya no hay dos carpetas que puedan divergir. El riesgo se mantiene en la tabla solo para dejar constancia.
 
 ### 3.6 R07 — Alcance infraestimado (H)
 
@@ -269,7 +274,7 @@ Queda un efecto secundario que se gestiona en R10: al hacer `git pull` de ese ca
 
 | ID | Nivel | Estrategia | Medida |
 |---|:-:|---|---|
-| R06 Pruebas insuficientes | M | Controlar | Ampliar las pruebas existentes con los **5 trayectos comprobados con horarios oficiales** (criterio 5 de US-010, en `Won't` desde el 06/12/2026) y pruebas de extremo a extremo; ejecutarlas antes de cada `git push`; ante una regresión, `git revert` del commit que la causa y una prueba que la reproduzca |
+| R06 Pruebas insuficientes | L | Controlar | Ejecutar las 404 pruebas (`mvnw.cmd test`) antes de cada `git push`; ante una regresión, `git revert` del commit que la causa y una prueba que la reproduzca. Quedan fuera las pruebas de extremo a extremo de la web y los 5 trayectos comprobados con horarios oficiales (criterio 5 de US-010, en `Won't` desde el 06/12/2026) |
 | R11 Código no entendido | M | Controlar | Quien sube código lo explica en el mensaje del commit o en la reunión; la revisión cruzada lo comprueba |
 | R12 Información sensible | M | Evitar | `.gitignore` con `.metadata/`, claves y archivos de entorno; revisar `git status` antes de cada commit; si se sube algo, cambiar contraseñas y limpiar el historial |
 | R13 Interfaz inadecuada | M | Controlar | Probar la web con compañeros ajenos al proyecto y revisar accesibilidad y móvil (US-026) |
@@ -288,32 +293,35 @@ Queda un efecto secundario que se gestiona en R10: al hacer `git pull` de ese ca
 | Hecho (31/10–01/11) | Primeras pruebas JUnit del backend | R06 |
 | Review y retrospectiva del sprint 3 (03/11) | Presentar el plan y acordar en el grupo las medidas que afectan a todos: `pull` antes de cada `push`, revisión cruzada de commits, bloquear el *force push* y código único | R04, R05 |
 | Planificación del sprint 4 | Marcar las semanas con entregas y exámenes de otras asignaturas y planificar con lo que realmente se terminó en el sprint 3 | R07, R08 |
-| Planificación del sprint 4 | Decidir cómo eliminar el código duplicado | R05 |
-| Sprint 4, primeros días | Prototipo de la fuente en tiempo real y contrato JSON acordado con el frontend | R02 |
+| Hecho (09/11; previsto en la planificación del sprint 4) | Eliminar el código duplicado: se quitó la versión de terminal (`files/Java`) y queda una sola copia del código | R05 |
+| Hecho (10/11; previsto para los primeros días del sprint 4) | Prototipo de la fuente en tiempo real: se integró el GTFS-RT de Renfe (posiciones, retrasos y avisos) detrás de `FuenteDatosExterna` | R02 |
 | Sprint 4, primeros días | Bloquear el *force push* en `main` y empezar la revisión cruzada de commits | R04 |
 | ~~Antes del 14/11/2026~~ | ~~Descargar y subir el GTFS nuevo (el actual caduca el 21/11)~~. Sustituido por la descarga automática de US-033 | R01, R09 |
 | Sprint 4, mitad | Integración conjunta; revisión de puntos terminados y del resultado del prototipo | R02, R03, R07 |
-| Sprint 4, final | Pruebas con los 5 trayectos de US-010 comprobados con horarios oficiales | R06 |
+| ~~Sprint 4, final~~ | ~~Pruebas con los 5 trayectos de US-010 comprobados con horarios oficiales~~. No se hizo: el criterio 5 de US-010 está en `Won't` desde el 06/12 | R06 |
 | Hecho (30/11) | US-033: descarga y validación automáticas del GTFS; los horarios dejan de versionarse y se quita Git LFS | R01, R09 |
 | Hecho (30/11) | La web se recarga sola cuando terminan de descargarse los horarios | R01, R10 |
 | Review y retrospectiva del sprint 5 (01/12) | Acordar avisar al grupo de los cambios que afectan al arranque o a la configuración, y añadir "arranca desde un clon limpio" a la definición de terminado | R10 |
-| Sprint 6, primeros días | Cambiar `server.error.include-message` por `spring.web.error.include-message` y comprobar que la web muestra los mensajes del servidor; revisar si hay más propiedades obsoletas de Spring Boot 4 | R10 |
-| Cada reunión semanal | Repasar R02 a R05 y R10 (unos 5 minutos), consultar `/api/estado-datos` (R01) y comprobar las alarmas de los demás | Todos |
+| Hecho (sprint 6) | Cambiado `server.error.include-message` por `spring.web.error.include-message`: la web muestra los mensajes del servidor | R10 |
+| Hecho (08/12) | 404 de 404 pruebas sin servicios externos | R06 |
+| Review y retrospectiva del sprint 6 (15/12) | Revisión final de los riesgos con la versión 1.3 | Todos |
+| Cada reunión semanal | Repasar los cinco H (R03, R04, R07, R08 y R10; unos 5 minutos), consultar `/api/estado-datos` (R01) y comprobar las alarmas de los demás | Todos |
 | Cada review y retrospectiva | Reevaluar probabilidad y severidad, añadir riesgos nuevos y actualizar este documento | Todos |
 
 ---
 
 ## 5. Resumen
 
-- Se han identificado **17 riesgos**: 1 intolerable, 6 altos, 7 medios, 2 bajos y 1 tolerable.
-- El más grave es la **dependencia de una fuente en tiempo real** (R02), de la que depende la parte de tiempo real del proyecto.
-- Les siguen tres riesgos de **organización del equipo**, que ya se han hecho reales: reparto desigual (R03), integración conflictiva (R04) y código duplicado (R05), y los **problemas de entorno** (R10), que subieron a H el 30/11 al quedarse la app sin horarios tras el `pull` de US-033 y al ejecutarse una copia antigua del proyecto.
+- Se han identificado **17 riesgos**: ninguno intolerable, 5 altos, 6 medios, 4 bajos y 2 tolerables (R05 y R09, cerrados).
+- Los más graves ya no son técnicos: son de **organización del equipo**, reparto desigual (R03), integración conflictiva (R04), alcance (R07) y disponibilidad (R08), y los **problemas de entorno** (R10). Los cinco H reúnen casi la mitad de la exposición (apartado 2.2).
 - Las medidas con más efecto y menos coste son:
-  - consultar `/api/estado-datos` cada semana;
   - hacer `pull` antes de cada `push`, con commits pequeños y revisados por otra persona;
   - avisar al grupo de los cambios que afectan al arranque o a la configuración, y trabajar siempre sobre el clon;
-  - dejar una sola copia del código.
+  - ejecutar las pruebas antes de cada `push`;
+  - consultar `/api/estado-datos` y el indicador «En vivo».
 - La monitorización ya ha tenido efecto:
-  - con las pruebas JUnit añadidas el 31/10, R06 bajó de H a M;
-  - con US-033 (30/11), R01 deja de ser intolerable (de IN a M) y R09 se cierra al transferir el riesgo a Renfe.
+  - con las pruebas JUnit añadidas el 31/10, R06 bajó de H a M, y con 404 pruebas (08/12), a L;
+  - al quitar `files/Java` (09/11), R05 se cierra;
+  - con el GTFS-RT conectado (10/11) y el aviso de datos antiguos, R02 deja de ser intolerable (de IN a M);
+  - con US-033 (30/11), R01 deja de ser intolerable (de IN a M, y a L el 08/12) y R09 se cierra al transferir el riesgo a Renfe.
 - El plan es un documento vivo: se revisa en cada reunión semanal y se actualiza en cada review y retrospectiva.
