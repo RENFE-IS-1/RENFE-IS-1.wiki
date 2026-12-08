@@ -2,7 +2,7 @@
 
 ## Criterio del diario
 
-Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **07/12/2026**. Se conservan también las entradas anteriores basadas en:
+Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **08/12/2026**. Se conservan también las entradas anteriores basadas en:
 
 - El repositorio anterior `pedrovipo2007-design/proyectoIS1`, desde el 29/09/2026.
 - El repositorio actual `RENFE-IS-1/RENFE-IS-1`, desde el 06/10/2026.
@@ -244,11 +244,17 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 - **Pit:** Corrigió criterios pendientes de las historias revisadas: avisos de la C4 en rutas por C4a y C4b, búsqueda una hora más tarde, avisos junto a cada campo del formulario, origen y hora del dato en todos los tramos, posiciones del mapa cada 20 s y comparación con el periodo anterior en el análisis de incidencias, con pruebas. **US-002, US-011, US-021, US-022, US-024 y US-030**, entre otras.
 - **Pit:** Mejoró la accesibilidad: contraste de los colores, uso con teclado, enlace «Saltar al contenido» y respuestas comprimidas para conexiones lentas. **US-026.**
 - **Sergio:** Puso al día en la wiki las tareas del Product Backlog y el recuento de tareas, creó la página «Fuentes de datos» y actualizó este diario con los commits visibles hasta el 07/12/2026.
+- **Pit:** Publicó la revisión de accesibilidad de la app y la prueba de rutas con conexión lenta, y dio por completada **US-026** (T-026.8 y T-026.9).
+- **Íñigo:** Redactó los Sprint Backlogs de los sprints 2 a 6: cada historia dividida en funcionalidades con sus criterios, su estado al cierre y hoy, y las tareas que no son historias.
+- **Sergio:** Creó el Sprint 1 Backlog y marcó en los demás cuándo aparecen por primera vez las pruebas, los riesgos, las estimaciones y la definición de terminado. Guardó en la wiki las imágenes de la portada, con su origen. Pasó a Done las tarjetas del acta del grupo Taller ya resueltas.
 
 ## 08/12/2026
 
 - **Rodrigo:** Actualizó el RSGR a la versión 1.3: bajó R02 de intolerable a medio por la fuente en tiempo real conectada, R01 y R06 a bajo, cerró R05 al quitar `files/Java`, recalculó la proporción de Pareto y nombró en el Sprint 5 Planning el riesgo de cada punto, como pedía el acta del grupo Taller.
 - **Rodrigo:** Comparó la talla estimada de las 11 historias completadas con el esfuerzo que se ve en los commits (no hay horas registradas): 5 bien estimadas, 5 cortas (US-014, US-015, US-038, US-017 y US-033) y 1 alta (US-032). Añadió a cada una el apartado «Estimada frente a real» y la sección «Calibración de las tallas» en las historias de usuario.
+- **Rodrigo:** Reescribió el README del repositorio: nombre, requisitos (Java 17 y Spring Boot 4.1.1), comandos para arrancar y probar, pruebas, licencia y origen de los datos.
+- **Diego:** Escribió la Sprint 6 Review y la Sprint 6 Retrospective, con la actualización de riesgos; añadió a la checklist de finalización su historial y la comprobación al cierre; cerró las decisiones D-07 y D-13, y creó la página «Archivo» con los documentos que salen del índice.
+- **Sergio:** Completó el archivo y el índice de Home, pasó el diagrama de clases y el mapa SVG antiguo del repositorio a la wiki, limpió el repositorio (`.claude` y `.gitignore`) y actualizó este diario hasta el 08/12/2026.
 
 ---
 
