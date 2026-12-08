@@ -12,6 +12,10 @@ Documentos que se conservan como historial y ya no están en el índice.
 
 - [Test 17/11/2026](test_1)
 
+## Mapa
+
+- [Mapa de Cercanías en SVG, versión del 04/11](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/cercanias-madrid.svg): la app usa ahora su propia copia en `files/backendAPI/src/main/resources/static/mapas`.
+
 ## Diapositivas
 
 - [Diapositivas 1](diapositivas_1)

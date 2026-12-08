@@ -10,6 +10,8 @@
 
 [Historias de usuario](historiasdeusuario)
 
+[Diagrama de clases](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/diagrama-uml.pdf)
+
 [Memoria](memoria)
 
 [Diario](diario_de_trabajo)

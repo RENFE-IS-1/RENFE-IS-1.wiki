@@ -303,4 +303,4 @@ En orden de prioridad. Ninguna hace crecer el proyecto.
 | Quitar Metro y EMT (Taller) | Quitadas las preguntas de otros transportes; el criterio 4 de US-010 se quitó el 06/12/2026 (decisión D-05). |
 | Índice en la wiki (Taller) | Las cuatro páginas tienen índice; el de historias enlaza cada historia. |
 | Revisar los riesgos R01, R02, R05 y R06 (Taller) | [Gestión de riesgos](gestion_de_riesgos), versión 1.3 (08/12/2026): R05 cerrado, R02 baja de IN a M, R06 baja a L y R01 baja a L. La proporción de Pareto se recalcula en el apartado 2.2, y los riesgos del [Sprint 5 Planning](sprint_5_planning) nombran su riesgo del plan. |
-| Actualizar el diario hasta los commits del 29/11 (Taller) | No se ha revisado en esta página. |
+| Actualizar el diario hasta los commits del 29/11 (Taller) | El [diario](diario_de_trabajo) recoge los commits del código y de la wiki hasta el 08/12/2026. |
