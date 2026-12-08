@@ -4,15 +4,11 @@
 
 [Fuentes de datos](fuentes_de_datos)
 
-[MUY IMPORTANTE](importante)
-
 [Product Goal](product_goal)
 
 [Product Backlog](product_backlog)
 
 [Historias de usuario](historiasdeusuario)
-
-[Estado Historias de usuario](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Estados-HU.pdf)
 
 [Memoria](memoria)
 
@@ -27,7 +23,6 @@
 <details>
 <summary><b>Pruebas del producto</b></summary>
 
-- [Test 11/17/2026](test_1)
 - [Sprint 4 - Tests](S4_Tests)
 - [Revisión de accesibilidad](revision_accesibilidad)
 
@@ -82,17 +77,6 @@
 </details>
 
 <details>
-<summary><b>Diapositivas</b></summary>
-
-- [Diapositivas 1](diapositivas_1)
-- [Diapositivas 2](diapositivas_2)
-- [Diapositivas 3](diapositivas_3)
-- [Diapositivas 4](diapositivas_4)
-
-
-</details>
-
-<details>
 <summary><b>Actas de revisión internas</b></summary>
 
 - [Grupo Apuestas](Acta_RTF_Grupo_Apuestas)
@@ -109,3 +93,5 @@
 
 
 </details>
+
+[Archivo](archivo)
