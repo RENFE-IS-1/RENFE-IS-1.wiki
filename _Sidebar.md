@@ -65,6 +65,7 @@
 - [Sprint 3 Review](sprint_3_review)
 - [Sprint 4 Review](sprint_4_review)
 - [Sprint 5 Review](sprint_5_review)
+- [Sprint 6 Review](sprint_6_review)
 
 </details>
 
@@ -76,6 +77,7 @@
 - [Sprint 3 Retrospective](sprint_3_retrospective)
 - [Sprint 4 Retrospective](sprint_4_retrospective)
 - [Sprint 5 Retrospective](sprint_5_retrospective)
+- [Sprint 6 Retrospective](sprint_6_retrospective)
 
 </details>
 
