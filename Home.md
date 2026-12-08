@@ -34,15 +34,19 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | 🚉 | [Recursos](recursos) | Documentación útil para el proyecto |
 | 📝 | [Product Backlog](product_backlog) | Conjunto de requisitos generales del producto |
 | 📝 | [Historias de usuario](historiasdeusuario) | Requisitos del sistema expresados desde el punto de vista del usuario |
+| 🧩 | [Diagrama de clases](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/diagrama-uml.pdf) | Diagrama UML de las clases del backend (PDF) |
+| 📡 | [Fuentes de datos](fuentes_de_datos) | Datos de Renfe que usa la app y sus condiciones de uso |
 | 👥 | [Diario](diario_de_trabajo) | Diario del proyecto con los cambios realizados |
 | ⚠️ | [Gestión de riesgos](gestion_de_riesgos) | Plan de reducción, supervisión y gestión del riesgo (RSGR) |
 | ⚠️ | [Evidencias de pruebas del Sprint 4](S4_Tests) | Resultados y trazabilidad de las pruebas del backend |
+| ♿ | [Revisión de accesibilidad](revision_accesibilidad) | Revisión WCAG de la app (US-026) |
 | 🏃 | [Sprint 1](sprint_1_planning) | Planificación del primer sprint |
 | 🏃 | [Sprint 2](sprint_2_planning) | Planificación del segundo sprint |
 | 🏃 | [Sprint 3](sprint_3_planning) | Planificación del tercer sprint |
 | 🏃 | [Sprint 4](sprint_4_planning) | Planificación del cuarto sprint |
 | 🏃 | [Sprint 5](sprint_5_planning) | Planificación del quinto sprint |
 | 🏃 | [Sprint 6](sprint_6_planning) | Planificación del sexto sprint |
+| 🏃 | [Sprint 1 Backlog](sprint_1_backlog) | Sprint backlog del primer sprint |
 | 🏃 | [Sprint 2 Backlog](sprint_2_backlog) | Sprint backlog del segundo sprint |
 | 🏃 | [Sprint 3 Backlog](sprint_3_backlog) | Sprint backlog del tercer sprint |
 | 🏃 | [Sprint 4 Backlog](sprint_4_backlog) | Sprint backlog del cuarto sprint |
@@ -55,12 +59,17 @@ La wiki recoge la documentación del sistema: historias de usuario, memoria y pl
 | ✅ | [Sprint 3 Review](sprint_3_review) | Revisión del tercer sprint |
 | ✅ | [Sprint 4 Review](sprint_4_review) | Revisión del cuarto sprint |
 | ✅ | [Sprint 5 Review](sprint_5_review) | Revisión del quinto sprint |
+| ✅ | [Sprint 6 Review](sprint_6_review) | Revisión del sexto sprint |
 | 🔁 | [Sprint 1 Retrospective](sprint_1_retrospective) | Retrospectiva del primer sprint |
 | 🔁 | [Sprint 2 Retrospective](sprint_2_retrospective) | Retrospectiva del segundo sprint |
 | 🔁 | [Sprint 3 Retrospective](sprint_3_retrospective) | Retrospectiva del tercer sprint |
 | 🔁 | [Sprint 4 Retrospective](sprint_4_retrospective) | Retrospectiva del cuarto sprint |
 | 🔁 | [Sprint 5 Retrospective](sprint_5_retrospective) | Retrospectiva del quinto sprint |
+| 🔁 | [Sprint 6 Retrospective](sprint_6_retrospective) | Retrospectiva del sexto sprint |
+| 📋 | [Acta del grupo Taller](Acta_RTF_Grupo_Taller) | Revisión interna de la wiki y el backlog |
+| 📋 | [Acta del grupo Apuestas](Acta_RTF_Grupo_Apuestas) | Revisión interna de la wiki y el backlog |
 | 👥 | [Equipo](#-equipo) | Integrantes y responsabilidades |
+| 🗄️ | [Archivo](archivo) | Documentos antiguos que se conservan como historial |
 
 ---
 
