@@ -5,6 +5,7 @@ Documentos que se conservan como historial y ya no están en el índice.
 ## Estado y notas
 
 - [Estado de las historias](estado_historias)
+- [Estado de las historias (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Estados-HU.pdf)
 - [Muy importante](importante)
 - [Errores (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/errores.pdf)
 
