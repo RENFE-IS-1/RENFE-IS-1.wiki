@@ -263,3 +263,32 @@ El diario agrupa cambios relacionados del mismo día, no enumera cada commit y o
 - Las fechas corresponden a la fecha de los commits visibles, no necesariamente al momento exacto en que se hizo cada push.
 - Un commit puede representar varios cambios realizados durante el mismo periodo de trabajo.
 - Las HUs indicadas expresamente en los mensajes de commit se han asociado directamente. En los demás casos se ha usado una asociación orientativa basada en los archivos modificados y el contenido del commit.
+
+---
+
+## Recuento de commits y líneas (09/12/2026)
+
+Sacado del historial de git de los dos repositorios (código, último commit `9f36c1e`; wiki, `dd08ac5`). Incluye a Sergio, cuyas contribuciones no aparecen ahora en la página de estadísticas de GitHub. No cuenta los commits de fusión (*merge*) ni los archivos binarios.
+
+### Commits
+
+| Persona | Código | Wiki | Total |
+|---|--:|--:|--:|
+| Sergio | 52 | 145 | 197 |
+| Rodrigo | 28 | 78 | 106 |
+| Pit | 34 | 27 | 61 |
+| Íñigo | 27 | 31 | 58 |
+| Diego | 25 | 12 | 37 |
+| **Total** | **166** | **293** | **459** |
+
+### Líneas añadidas y quitadas
+
+| Persona | Código, todo (añadidas / quitadas) | Código sin datos GTFS ni CSV (añadidas / quitadas) | Wiki (añadidas / quitadas) |
+|---|--:|--:|--:|
+| Sergio | 456.116 / 411.886 | 5.199 / 578 | 4.946 / 1.606 |
+| Rodrigo | 254.354 / 264.540 | 5.037 / 1.336 | 2.219 / 1.333 |
+| Pit | 8.358 / 1.300 | 8.351 / 1.293 | 3.256 / 739 |
+| Íñigo | 8.214 / 3.582 | 7.071 / 2.876 | 1.136 / 468 |
+| Diego | 19.853 / 15.244 | 19.852 / 15.243 | 122 / 56 |
+
+La columna «todo» es la que da GitHub: incluye los horarios GTFS (`.txt`), que se subían y se quitaban enteros con cada actualización, así que no mide trabajo. La columna sin datos es la más fiel al código escrito.
