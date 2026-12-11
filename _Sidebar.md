@@ -1,5 +1,3 @@
-**[📖 Guía de la wiki](guia_de_la_wiki)**
-
 [Home](Home)
 
 <details open>
@@ -11,6 +9,8 @@
 - [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro)
 
 </details>
+
+**[📖 Guía de la wiki](guia_de_la_wiki)**
 
 [Recursos](recursos)
 
