@@ -14,7 +14,7 @@ Esta checklist recoge los criterios de terminado acordados por el equipo. Debe c
 
 | Punto | Comprobación (08/12/2026) |
 |---|---|
-| Criterios de aceptación | En ✅ en el [Product Backlog](product_backlog#7-recuento-de-tareas) para lo empezado; queda por comprobar en la app T-032.3. Las historias no empezadas siguen en Backlog. |
+| Criterios de aceptación | Marcado con ✅ en el [Product Backlog](product_backlog#7-recuento-de-tareas) para lo empezado; quedan  historias no empezadas |
 | Pruebas | 404 de 404 sin servicios externos. |
 | Código asistido por IA | Revisado y comentado (TT-M.6). |
 | Integración | En `main`; compila y arranca. |
