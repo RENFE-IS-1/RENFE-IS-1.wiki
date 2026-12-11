@@ -30,6 +30,11 @@ La wiki recoge la documentación del sistema: historias de usuario, backlog, dia
 
 | | Sección | Descripción |
 |:-:|---|---|
+| 📖 | [Guía de la wiki](guia_de_la_wiki) | Cómo funciona la wiki y qué actualizar |
+| 🚆 | [Introducción](introduccion) | Qué es la app, con capturas |
+| 👥 | [Equipo y funcionamiento Scrum](equipo_y_scrum) | Roles, sprints y cómo fuimos incorporando prácticas |
+| 🔀 | [Uso de GitHub](uso_de_github) | Cómo hemos usado Git y GitHub |
+| 🚧 | [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro) | Lo que falta y lo que haríamos después |
 | 🚉 | [Product Goal](product_goal) | Objetivo del proyecto |
 | 🚉 | [Recursos](recursos) | Documentación útil para el proyecto |
 | 📝 | [Product Backlog](product_backlog) | Conjunto de requisitos generales del producto |

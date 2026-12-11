@@ -2,6 +2,16 @@
 
 [Home](Home)
 
+<details open>
+<summary><b>El proyecto</b></summary>
+
+- [Introducción](introduccion)
+- [Equipo y funcionamiento Scrum](equipo_y_scrum)
+- [Uso de GitHub](uso_de_github)
+- [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro)
+
+</details>
+
 [Recursos](recursos)
 
 [Fuentes de datos](fuentes_de_datos)
