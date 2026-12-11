@@ -91,6 +91,7 @@
 <summary><b>Actas de revisión externas</b></summary>
 
 - [Grupo Sombras](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras.pdf)
+- [Grupo Sombras Respuesta](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras2.pdf)
 - [Grupo Estudios](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Estudios.pdf)
 
 
