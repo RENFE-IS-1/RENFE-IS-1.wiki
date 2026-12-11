@@ -16,7 +16,7 @@
 
 ## 🎯 Descripción del proyecto
 
-Este proyecto tiene como objetivo **calcular y comparar distintas rutas ferroviarias** entre dos estaciones, de modo que el usuario pueda elegir el trayecto más adecuado en función del **parámetro que desee optimizar**: tiempo de viaje, distancia recorrida, número de transbordos o coste.
+Este proyecto tiene como objetivo **calcular y comparar distintas rutas ferroviarias** entre dos estaciones, de modo que el usuario pueda elegir el trayecto más adecuado en función del **parámetro que desee optimizar**: tiempo de viaje, distancia recorrida, número de transbordos o coste. También tiene como abjetivo entender el servicio y estudiar oportunidades de mejora, implementando funcionalidades en tiempo real y análisis avanzado 
 
 La wiki recoge la documentación del sistema: historias de usuario, memoria y planificación de los sprints.
 
