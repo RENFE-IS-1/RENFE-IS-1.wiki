@@ -67,6 +67,7 @@ Se quedan en el Backlog porque **no ha dado tiempo**, no porque no las queramos 
 - **No se registraron horas.** El esfuerzo se estima a partir de los commits, no se ha medido.
 - **Sin ramas ni pull requests.** La revisión entre miembros no queda escrita en GitHub (ver [Uso de GitHub](uso_de_github)).
 - **El Kanban y el código no siempre coincidieron**, sobre todo a principios del Sprint 6.
+- **Comunicación, trabajo de última hora y reparto de tareas** fallaron al principio. Han mejorado mucho (ver [Equipo y funcionamiento Scrum](equipo_y_scrum#5-lo-que-teníamos-que-mejorar-y-cuánto-hemos-mejorado)), pero siguen siendo lo primero que vigilaríamos en un proyecto nuevo.
 - **Riesgos que siguen altos** al cierre: reparto desigual del trabajo (R03), integración conflictiva (R04), alcance infraestimado (R07), poca disponibilidad a la vez por otras asignaturas (R08) y problemas de entorno (R10). Ver [Gestión de riesgos](gestion_de_riesgos).
 
 ---

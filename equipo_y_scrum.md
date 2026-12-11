@@ -9,7 +9,8 @@
 - [2. Cómo hemos aplicado Scrum](#2-cómo-hemos-aplicado-scrum)
 - [3. Los sprints](#3-los-sprints)
 - [4. Cómo fuimos incorporando prácticas](#4-cómo-fuimos-incorporando-prácticas)
-- [5. Qué aprendimos](#5-qué-aprendimos)
+- [5. Lo que teníamos que mejorar y cuánto hemos mejorado](#5-lo-que-teníamos-que-mejorar-y-cuánto-hemos-mejorado)
+- [6. Qué aprendimos](#6-qué-aprendimos)
 
 ---
 
@@ -19,7 +20,7 @@
 |---|---|---|
 | Sergio Vázquez Fernández | Product Owner y Developer | [@SergioVzFz](https://github.com/SergioVzFz) |
 | Rodrigo Antequera Díaz | Scrum Master y Developer | [@rodanteq](https://github.com/rodanteq) |
-| Pedro Vicente Polo | Developer | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
+| Pedro Vicente Polo (en Git y en el diario aparece como «Pit») | Developer | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
 | Iñigo Cueto Hernández | Developer | [@icuetoh](https://github.com/icuetoh) |
 | Diego Bañares Díez | Developer | [@Guito-b](https://github.com/Guito-b) |
 
@@ -77,11 +78,25 @@ No empezamos sabiendo Scrum: fuimos añadiendo prácticas cuando una retrospecti
 | **5** | Alcance del sprint sin registrar y riesgos poco revisados. | [Checklist de finalización](checklist_dod) como página propia. **Revisiones cruzadas** con otros grupos ([actas](Acta_RTF_Grupo_Apuestas)). Riesgos revisados en las reuniones (v1.2). Horarios descargados de forma automática (adiós a Git LFS). |
 | **6** | Criterios ambiguos y Kanban distinto del código. | Historias v1.4 con **criterios comprobables**. Product Backlog dividido en **tareas técnicas** (T-, TT-). Página de [Mejoras y decisiones](mejoras_y_decisiones). Comparación **estimado frente a real**. [Guía de la wiki](guia_de_la_wiki). |
 
-Además, el equipo se coordina en un **servidor de Discord** con canales por tema y un bot que avisa de cada commit. El grupo Apuestas destacó en su acta nuestra buena comunicación por Discord.
+Además, el equipo se coordina en un **servidor de Discord** con un canal para cada evento de Scrum (`#sprint-planning`, `#daily-scrum`, `#review`), otros para el backlog, las historias y los errores, y un bot que avisa de cada commit e issue. Los canales están explicados en la [Guía de la wiki](guia_de_la_wiki#6-servidor-de-discord). El grupo Apuestas destacó en su acta nuestra buena comunicación por Discord.
 
 ---
 
-## 5. Qué aprendimos
+## 5. Lo que teníamos que mejorar y cuánto hemos mejorado
+
+Tres cosas nos costaron al principio: **la comunicación**, **dejar las cosas para el último momento** y **cómo nos repartíamos el trabajo**. Las tres han mejorado mucho a lo largo del proyecto, y se nota en el historial de Git y en las retrospectivas.
+
+| Qué | Al principio | Ahora |
+|---|---|---|
+| **Comunicación** | En los Sprints 2 y 3 dos personas reescribieron a la vez el buscador de rutas, varios tocaban los mismos archivos sin avisar y un `pull` desde una copia antigua rompió la web. | Desde el Sprint 4 hay Daily Scrum y un canal de Discord para cada cosa, con un bot que avisa de cada commit. La [retrospectiva del Sprint 4](sprint_4_retrospective) ya dice que la comunicación «mejoró considerablemente», y el grupo Apuestas lo destacó en su acta. Desde entonces los choques han sido puntuales y se han resuelto rápido. |
+| **Dejar las cosas para el final** | En el Sprint 2 todos los commits son de solo **3 días** (6, 7 y 9 de octubre) y del 10 al 17 no hubo ninguno. En el Sprint 3, casi todo se hizo en dos tandas. | Los Sprints 3, 4 y 5 tienen commits en **8 o 9 días** distintos cada uno. En el Sprint 6 hubo trabajo en **6 de los primeros 8 días**, repartido en commits pequeños. |
+| **Reparto del trabajo** | Scrum dice que el equipo se organiza solo, pero al principio no había reparto (Sprints 1 y 2: nadie sabía quién hacía qué) y después pasamos a asignar tareas por persona o por área desde el planning (Sprints 3 a 5), lo que tampoco es lo que pide Scrum. | En el [Sprint 6](sprint_6_planning) ya no se asignan tareas en el planning: el equipo **se autoorganiza** y cada uno coge tareas del Kanban según avanza el sprint. |
+
+Todavía hay margen: el trabajo sigue sin estar repartido por igual (riesgo R03) y hay semanas con menos actividad por las entregas de otras asignaturas (riesgo R08). Pero la diferencia entre el Sprint 2 y el Sprint 6 es muy grande.
+
+---
+
+## 6. Qué aprendimos
 
 - **Planificar menos y terminar más.** Una historia con muchas dependencias hay que dividirla antes de empezar.
 - **El Kanban tiene que reflejar la realidad.** Si no se actualiza al terminar cada tarea, deja de servir.

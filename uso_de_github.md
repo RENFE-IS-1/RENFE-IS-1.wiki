@@ -24,7 +24,8 @@ Todo está en la organización **[RENFE-IS-1](https://github.com/RENFE-IS-1)**:
 | **GitHub Projects** ([Kanban](https://github.com/orgs/RENFE-IS-1/projects/1)) | El estado de cada historia y tarea: Backlog, In progress, In review y Done. Lo usamos desde el Sprint 4. |
 | **Etiquetas (tags)** | `version-terminal` guarda la versión antigua de terminal antes de quitarla del repositorio. |
 | **Git LFS** | Del 18/10 al 30/11, para guardar los horarios (`stop_times.txt` ocupa unos 270 MB). Se quitó cuando la app empezó a descargar los horarios sola (US-033). |
-| **Discord + bot** | Fuera de GitHub, pero conectado a él: un bot avisa en Discord de cada commit. |
+| **Issues** | Algunas tareas se crean como issues (por ejemplo, las correcciones pedidas en las actas, como «#35 [ACTA TALLER] Revisar riesgos») y se cierran al terminarlas. |
+| **Discord + bot** | Fuera de GitHub, pero conectado a él: el bot de GitHub publica en el canal `#github-newsletter` cada commit y cada issue que se abre o se cierra. |
 
 ---
 
@@ -36,6 +37,10 @@ Todo está en la organización **[RENFE-IS-1](https://github.com/RENFE-IS-1)**:
 - **Mensajes de commit con la historia.** Por ejemplo `US-033: horarios GTFS siempre actualizados...`. Así el [diario](diario_de_trabajo) y el Kanban se pueden cruzar con los commits.
 - **Wiki en local.** Para cambios grandes clonamos la wiki, editamos los `.md` y hacemos `push`; para cambios pequeños editamos desde la web.
 - **Nada sensible en el repositorio.** Carpetas de Eclipse (`.metadata`), bases de datos locales y horarios descargados están en `.gitignore`.
+
+Así se ven los avisos del bot en Discord:
+
+![Avisos del bot de GitHub en Discord](./capturas/discord_bot_github.png)
 
 Qué hay que actualizar después de cada cambio: ver la [Guía de la wiki](guia_de_la_wiki).
 
@@ -83,5 +88,5 @@ El número de commits **no mide cuánto ha trabajado cada uno**: un commit puede
 
 - **Una rama por historia y pull requests** para que otro miembro revise antes de juntar con `main`. Así la revisión queda escrita.
 - **GitHub Actions** para pasar las pruebas automáticamente en cada `push` y no depender de acordarse.
-- **Enlazar commits y tarjetas del Kanban** (por ejemplo, con issues) para que el estado se actualice solo.
+- **Usar issues para todas las tareas** y cerrarlas desde el commit (`Closes #35`), para que el Kanban se actualice solo.
 - **Proteger `main`** para que no se pueda reescribir su historial.

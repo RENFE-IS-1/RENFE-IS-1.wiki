@@ -139,14 +139,39 @@ Al cerrar un sprint hay que dejar la wiki y el Kanban coherentes entre sí. Orde
 
 ## 6. Servidor de Discord
 
-El equipo tiene un **servidor de Discord** organizado en **distintos apartados (canales)** para separar los temas: por ejemplo, el trabajo del código, la documentación y la wiki, las reuniones y los avisos generales. Usa el canal que toque para cada cosa, así luego es fácil encontrar las conversaciones.
+El equipo se comunica en un **servidor de Discord** con un canal para cada tema. Usa el canal que toque, así luego es fácil encontrar las conversaciones.
 
-Además hay un **bot que avisa automáticamente de cada commit** que se sube al repositorio. Sirve para que todos sepamos qué ha cambiado sin tener que mirar GitHub.
+<img src="./capturas/discord_canales.png" alt="Canales del servidor de Discord" width="240" align="right">
+
+| Canal | Para qué se usa |
+|---|---|
+| `#general` | Conversación general del equipo. |
+| `#bienvenida-y-normas` | Normas del servidor. |
+| `#anuncios` | Avisos importantes: entregas, reuniones, cambios de plan. |
+| `#consejos-top` | Consejos y trucos útiles para el proyecto. |
+| `#historias-de-usuario` | Dudas y cambios sobre las historias de usuario. |
+| `#backlog` | Prioridades y orden del Product Backlog. |
+| `#recursos` | Enlaces, apuntes y documentación. |
+| `#github-newsletter` | Avisos automáticos del bot de GitHub. Solo lectura. |
+| `#ideas` | Propuestas de mejoras o funciones nuevas. |
+| `#sprint-planning` | Preparar el planning de cada sprint. |
+| `#daily-scrum` | Lo que hizo cada uno, lo que va a hacer y qué le bloquea. |
+| `#review` | Preparar la Sprint Review y recoger lo que se enseña. |
+| `#errores-y-correcciones` | Fallos encontrados en la app y cómo se arreglan. |
+
+<br clear="right">
+
+### El bot de GitHub
+
+En `#github-newsletter` hay un **bot de GitHub que avisa automáticamente** de cada commit que se sube al repositorio y de las issues que se abren o cierran. Así todos sabemos qué ha cambiado sin tener que entrar en GitHub. En ese canal no se escribe: solo está el bot.
+
+![Avisos del bot de GitHub en Discord](./capturas/discord_bot_github.png)
 
 Cómo aprovecharlo:
 
-- El aviso del bot **no sustituye** a avisar tú: si el cambio afecta a otros (cambia una clase que usan, rompe algo, cambia datos), escríbelo en el canal.
-- Si el bot avisa de un commit con un mensaje poco claro, pregunta en ese momento; luego cuesta más saber qué se hizo.
+- El aviso del bot **no sustituye** a avisar tú: si el cambio afecta a otros (cambia una clase que usan, rompe algo, cambia datos), escríbelo en el canal que toque.
+- El bot enseña el principio del mensaje del commit. Si no se entiende, el commit está mal explicado: por eso el mensaje debe empezar por la historia o la tarea.
+- Si el bot avisa de un commit que no sabes qué hace, pregunta en ese momento; luego cuesta más saberlo.
 - Las decisiones que se tomen en Discord **hay que pasarlas a la wiki** (historias, decisiones, riesgos...). Lo que solo está en Discord no cuenta como documentación del proyecto.
 
 ---
