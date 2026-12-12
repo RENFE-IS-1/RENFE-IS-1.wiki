@@ -157,7 +157,7 @@ Elemento técnico del Product Backlog: obtener los horarios oficiales y los dato
 | TT-003.7 | Marcar cada dato como horario previsto o tiempo real | 6 | ✅ | `ConsultaLlegadas`; prueba `soloEsTiempoRealElTrenConDatosDeRenfe` |
 | TT-003.8 | Si Renfe no responde, seguir con los horarios guardados y avisar | 7 | ✅ | `ActualizadorTiempoReal`, `AlmacenGTFS`, `AvisoHorariosInterceptor` |
 
-**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. Las clases del tiempo real (`ClienteApiRenfe`, `ActualizadorTiempoReal`, `GtfsRtJsonDto`, `RetrasosTiempoReal`) tienen 16 commits en 9 días de 4 personas entre el 10/11 y el 07/12 (unas 1.300 líneas, 513 de pruebas), y la hora de los datos del mapa (TT-003.6) se hizo el último día. Confirma la regla 2 de la calibración.
+**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. Las clases del tiempo real (`ClienteApiRenfe`, `ActualizadorTiempoReal`, `GtfsRtJsonDto`, `RetrasosTiempoReal`) tienen 16 commits en 9 días de 4 personas entre el 10/11 (`d11ac73`) y el 07/12 (unas 1.300 líneas, 513 de pruebas), y la hora de los datos del mapa (TT-003.6, `4ac1993`) se hizo el último día. Confirma la regla 2 de la calibración.
 
 ### 🔗 US-010 — Calcular rutas con los horarios *(técnico vinculado)*
 
@@ -218,7 +218,7 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 | TT-010.5 | Prueba de tiempo: 50 pares de estaciones al azar con los horarios reales, cada uno en menos de 2 s | 4 | ✅ | Medición del 06/12/2026 con los 8.930 pares: máximo 0,27 s (ver «Decisión del 06/12/2026»). No queda como prueba automática porque necesita los horarios reales |
 | TT-010.6 | 5 pruebas con trayectos reales (por ejemplo, Fuenlabrada–Aeropuerto T4) comprobados a mano con el horario de Renfe de una fecha fija | 5 | `Won't` | Decisión del 06/12/2026 |
 
-**Estimada frente a real (12/12/2026):** XL → XL, bien estimada, pero en el límite. `ServicioBuscadorRutas` tiene 17 commits en 10 días de las 5 personas desde el 18/10 (unas 2.400 líneas, 564 de pruebas). El criterio 5 (trayectos comprobados a mano) pasó a `Won't` y el tiempo de cálculo se midió el 06/12 (máximo 0,27 s).
+**Estimada frente a real (12/12/2026):** XL → XL, bien estimada, pero en el límite. `ServicioBuscadorRutas` tiene 17 commits en 10 días de las 5 personas, desde la primera versión del 07/10 (`50eef1b`) (unas 2.400 líneas, 564 de pruebas). El criterio 5 (trayectos comprobados a mano) pasó a `Won't` y el tiempo de cálculo se midió el 06/12 (máximo 0,27 s).
 
 ### 🔗 US-017 — Detectar incidencias en las líneas *(técnico vinculado)*
 
