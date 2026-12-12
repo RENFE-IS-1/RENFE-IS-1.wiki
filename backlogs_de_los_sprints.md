@@ -3,75 +3,17 @@
 **Autor:** Sergio Vázquez Fernández
 **Fecha:** 12/12/2026
 
-Los Sprint Backlogs de los seis sprints del proyecto. Cada uno recoge las historias que se comprometieron en su planning, divididas en funcionalidades con el criterio de aceptación al que corresponden y su tarea del [Product Backlog](backlog_del_producto), y las tareas que no son de ninguna historia. Para cada funcionalidad se indica si estaba hecha al cierre del sprint y si lo está hoy. Los del Sprint 2 al 6 los redactó Íñigo y el del Sprint 1, Sergio. El contenido está copiado de las páginas de cada sprint en la wiki.
+Los Sprint Backlogs de los seis sprints del proyecto. Cada uno recoge las historias que se comprometieron en su planning, divididas en funcionalidades con el criterio de aceptación al que corresponden y su tarea del [Product Backlog](backlog_del_producto), y las tareas que no son de ninguna historia. Para cada funcionalidad se indica si estaba hecha al cierre del sprint y si lo está hoy. Los del Sprint 2 al 6 los redactó Íñigo y el del Sprint 1, Sergio. El contenido está copiado de las páginas de cada sprint en la wiki. En cada sprint se ve la relación con su planning, y el backlog completo se despliega con la flecha.
 
 ## Índice
 
 - [Primeras veces](#primeras-veces)
 - [Sprint 1](#sprint-1)
-  - [Relación con el planning](#relación-con-el-planning)
-  - [Tareas sin historia](#tareas-sin-historia)
 - [Sprint 2](#sprint-2)
-  - [Relación con el planning](#relación-con-el-planning-1)
-  - [US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial](#us-001--encontrar-una-ruta-entre-dos-lugares--must-xl--fase-inicial)
-  - [US-003 — Obtener los datos de Renfe · Must, L](#us-003--obtener-los-datos-de-renfe--must-l)
-  - [US-002 — Comparar rutas alternativas · Should, M · fuera del planning](#us-002--comparar-rutas-alternativas--should-m--fuera-del-planning)
-  - [US-004 — Consultar las próximas llegadas a una estación · Should, M · fuera del planning](#us-004--consultar-las-próximas-llegadas-a-una-estación--should-m--fuera-del-planning)
-  - [US-010 — Calcular rutas con los horarios · Must, XL · técnica · fuera del planning](#us-010--calcular-rutas-con-los-horarios--must-xl--técnica--fuera-del-planning)
-  - [US-011 — Planificar un viaje a una hora concreta · Should, L · fuera del planning](#us-011--planificar-un-viaje-a-una-hora-concreta--should-l--fuera-del-planning)
-  - [Tareas sin historia](#tareas-sin-historia-1)
 - [Sprint 3](#sprint-3)
-  - [Relación con el planning](#relación-con-el-planning-2)
-  - [US-002 — Comparar rutas alternativas · Should, M · continuación](#us-002--comparar-rutas-alternativas--should-m--continuación)
-  - [US-003 — Obtener los datos de Renfe · Must, L · continuación](#us-003--obtener-los-datos-de-renfe--must-l--continuación)
-  - [US-019 — Pantalla principal organizada · Must, M](#us-019--pantalla-principal-organizada--must-m)
-  - [US-020 — Buscar estaciones y direcciones · Must, M](#us-020--buscar-estaciones-y-direcciones--must-m)
-  - [US-021 — Formulario de búsqueda de ruta · Must, M · historia en curso al cierre](#us-021--formulario-de-búsqueda-de-ruta--must-m--historia-en-curso-al-cierre)
-  - [US-022 — Ver los resultados de una ruta de forma comprensible · Must, M · historia en curso al cierre](#us-022--ver-los-resultados-de-una-ruta-de-forma-comprensible--must-m--historia-en-curso-al-cierre)
-  - [US-023 — Explorar la red en un mapa interactivo · Should, L · historia en curso al cierre](#us-023--explorar-la-red-en-un-mapa-interactivo--should-l--historia-en-curso-al-cierre)
-  - [US-025 — Ver el detalle de una estación · Should, M · historia en curso al cierre](#us-025--ver-el-detalle-de-una-estación--should-m--historia-en-curso-al-cierre)
-  - [Tareas técnicas sin historia](#tareas-técnicas-sin-historia)
 - [Sprint 4](#sprint-4)
-  - [Relación con el planning](#relación-con-el-planning-3)
-  - [US-003 — Obtener los datos de Renfe · Must, L · T-API, terminada en el alcance del sprint](#us-003--obtener-los-datos-de-renfe--must-l--t-api-terminada-en-el-alcance-del-sprint)
-  - [US-013 — Crear una cuenta e iniciar sesión · Should, XL · terminada en el alcance del sprint](#us-013--crear-una-cuenta-e-iniciar-sesión--should-xl--terminada-en-el-alcance-del-sprint)
-  - [US-023 — Explorar la red en un mapa interactivo · Should, L · terminada en el alcance del sprint](#us-023--explorar-la-red-en-un-mapa-interactivo--should-l--terminada-en-el-alcance-del-sprint)
-  - [US-024 — Ver los trenes en tiempo real en el mapa · Should, L · retirada del sprint](#us-024--ver-los-trenes-en-tiempo-real-en-el-mapa--should-l--retirada-del-sprint)
-  - [US-012 — Ver la red y los trenes en un mapa · Should, XL · fuera del planning](#us-012--ver-la-red-y-los-trenes-en-un-mapa--should-xl--fuera-del-planning)
-  - [US-014 — Guardar estaciones favoritas · Could, S · fuera del planning](#us-014--guardar-estaciones-favoritas--could-s--fuera-del-planning)
-  - [US-015 — Guardar rutas habituales · Could, S · fuera del planning](#us-015--guardar-rutas-habituales--could-s--fuera-del-planning)
-  - [US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Must, L · fuera del planning](#us-026--usar-la-app-en-cualquier-dispositivo-y-con-ayudas-de-accesibilidad--must-l--fuera-del-planning)
-  - [Tareas técnicas sin historia](#tareas-técnicas-sin-historia-1)
 - [Sprint 5](#sprint-5)
-  - [Relación con el planning](#relación-con-el-planning-4)
-  - [US-008 — Identificar zonas mal comunicadas · Could, L · backend hecho, entrega parcial al cierre](#us-008--identificar-zonas-mal-comunicadas--could-l--backend-hecho-entrega-parcial-al-cierre)
-  - [US-014 — Guardar estaciones favoritas · Could, S · ya existía antes del sprint](#us-014--guardar-estaciones-favoritas--could-s--ya-existía-antes-del-sprint)
-  - [US-015 — Guardar rutas habituales · Could, S · ya existía antes del sprint](#us-015--guardar-rutas-habituales--could-s--ya-existía-antes-del-sprint)
-  - [US-016 — Elegir mis líneas frecuentes · Could, M · no implementada al cierre](#us-016--elegir-mis-líneas-frecuentes--could-m--no-implementada-al-cierre)
-  - [US-017 — Detectar incidencias en las líneas · Should, L · técnica, completada en el backend](#us-017--detectar-incidencias-en-las-líneas--should-l--técnica-completada-en-el-backend)
-  - [US-030 — Ver cómo afectan las incidencias al servicio · Should, M · añadida al corte, backend hecho](#us-030--ver-cómo-afectan-las-incidencias-al-servicio--should-m--añadida-al-corte-backend-hecho)
-  - [US-031 — Ver avisos de incidencias dentro de la app · Should, L · parcial al cierre](#us-031--ver-avisos-de-incidencias-dentro-de-la-app--should-l--parcial-al-cierre)
-  - [US-038 — Avisar de una incidencia que estoy viendo · Could, S · fuera del planning](#us-038--avisar-de-una-incidencia-que-estoy-viendo--could-s--fuera-del-planning)
-  - [Tareas técnicas sin historia](#tareas-técnicas-sin-historia-2)
 - [Sprint 6](#sprint-6)
-  - [Relación con el planning](#relación-con-el-planning-5)
-  - [US-001 — Encontrar una ruta entre dos lugares · Must, XL](#us-001--encontrar-una-ruta-entre-dos-lugares--must-xl)
-  - [US-002 — Comparar rutas alternativas · Should, M](#us-002--comparar-rutas-alternativas--should-m)
-  - [US-003 — Obtener los datos de Renfe · Must, L](#us-003--obtener-los-datos-de-renfe--must-l-1)
-  - [US-004 — Consultar las próximas llegadas a una estación · Should, M](#us-004--consultar-las-próximas-llegadas-a-una-estación--should-m)
-  - [US-008 — Identificar zonas mal comunicadas · Could, L](#us-008--identificar-zonas-mal-comunicadas--could-l)
-  - [US-010 — Calcular rutas con los horarios · Must, XL · técnica](#us-010--calcular-rutas-con-los-horarios--must-xl--técnica)
-  - [US-011 — Planificar un viaje a una hora concreta · Should, L](#us-011--planificar-un-viaje-a-una-hora-concreta--should-l)
-  - [US-012 — Ver la red y los trenes en un mapa · Should, XL](#us-012--ver-la-red-y-los-trenes-en-un-mapa--should-xl)
-  - [US-020 — Buscar estaciones y direcciones · Must, M](#us-020--buscar-estaciones-y-direcciones--must-m-1)
-  - [US-021 y US-022 — Formulario y resultados de ruta · Must, M](#us-021-y-us-022--formulario-y-resultados-de-ruta--must-m)
-  - [US-023 — Explorar la red en un mapa interactivo · Should, L](#us-023--explorar-la-red-en-un-mapa-interactivo--should-l)
-  - [US-024 — Ver los trenes en tiempo real en el mapa · Should, L](#us-024--ver-los-trenes-en-tiempo-real-en-el-mapa--should-l)
-  - [US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Must, L](#us-026--usar-la-app-en-cualquier-dispositivo-y-con-ayudas-de-accesibilidad--must-l)
-  - [US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Must, L](#us-032--entender-los-errores-los-resultados-vacíos-y-los-datos-antiguos--must-l)
-  - [US-016 y US-031 — Reexaminadas por el planning · Could, M · Should, L](#us-016-y-us-031--reexaminadas-por-el-planning--could-m--should-l)
-  - [Trabajo adicional de las historias](#trabajo-adicional-de-las-historias)
-  - [Tareas del planning sin historia](#tareas-del-planning-sin-historia)
 - [Resumen](#resumen)
 
 ---
@@ -93,6 +35,8 @@ En cada backlog están marcadas las tareas que aparecen por primera vez en el pr
 
 ## Sprint 1
 
+Documento original: [Sprint 1 Backlog](sprint_1_backlog)
+
 **Fechas del sprint:** 17/09/2026 – 02/10/2026 · [Planning](sprint_1_planning) · [Review](sprint_1_review) · [Retrospective](sprint_1_retrospective)
 
 > Sprint de puesta en marcha: el planning no selecciona historias de usuario, así que el backlog solo tiene tareas sin historia. Las fechas salen del [Diario de trabajo](diario_de_trabajo), que para este sprint se basa en el repositorio anterior (`pedrovipo2007-design/proyectoIS1`); el repositorio y la wiki actuales empiezan el 06/10. «Cierre» es el estado según la review. ✅ hecho · ◐ parcial · ❌ no hecho.
@@ -102,6 +46,9 @@ En cada backlog están marcadas las tareas que aparecen por primera vez en el pr
 El [planning](sprint_1_planning) no seleccionaba historias de usuario. Preveía cuatro tareas de puesta en marcha (definir el proyecto, organizar el equipo, preparar el Product Backlog y crear el repositorio), y las cuatro están en el backlog. Se añaden dos que surgieron al empezar: explorar los horarios GTFS, para saber con qué datos se iba a trabajar, y la presentación del sprint.
 
 Quedaron a medias la definición del proyecto y la presentación, que dependían de validar las fuentes de datos y de fijar las prioridades, dos cosas que el propio planning dejaba para más adelante. También la organización del equipo, porque el reparto de tareas no quedó documentado.
+
+<details>
+<summary><b>Ver el Sprint Backlog completo del Sprint 1</b></summary>
 
 ### Tareas sin historia
 
@@ -116,9 +63,13 @@ Quedaron a medias la definición del proyecto y la presentación, que dependían
 
 Fuera del sprint (planning): implementar funcionalidades, cerrar prioridades y estimaciones y validar las fuentes de datos externas.
 
+</details>
+
 ---
 
 ## Sprint 2
+
+Documento original: [Sprint 2 Backlog](sprint_2_backlog)
 
 **Fechas del sprint:** 02/10/2026 – 16/10/2026 · [Planning](sprint_2_planning) · [Review](sprint_2_review) · [Retrospective](sprint_2_retrospective)
 
@@ -129,6 +80,9 @@ Fuera del sprint (planning): implementar funcionalidades, cerrar prioridades y e
 El [planning](sprint_2_planning) seleccionaba dos historias con un alcance acotado: de US-003, tener los primeros datos y leer el archivo de estaciones; de US-001, solo la fase inicial de localizar estaciones. El backlog desglosa las dos por criterios. Lo comprometido estaba hecho al cierre, y en US-001 se llegó más lejos de lo previsto: ya se calculaba la ruta (criterio 4), que el planning no comprometía. El resto de criterios pasó a los sprints siguientes.
 
 Las tareas de estructura, entorno y documentación del planning están en las tareas sin historia. Las primeras pruebas automáticas no estaban previstas. Además se trabajó en cuatro historias que no estaban en el planning: US-002, US-004, US-010 y US-011. Aparecen como «fuera del planning», con los mismos criterios que las planificadas, y la [retrospectiva](sprint_2_retrospective) lo recoge como uno de los problemas del sprint.
+
+<details>
+<summary><b>Ver el Sprint Backlog completo del Sprint 2</b></summary>
 
 ### US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial
 
@@ -221,9 +175,13 @@ Las tareas de estructura, entorno y documentación del planning están en las ta
 
 US-002, US-004, US-010 y US-011 se hicieron sin estar en el planning («fuera del planning»); la [retrospectiva](sprint_2_retrospective) lo recoge como uno de los problemas del sprint. Su «Cierre» es lo que hacía la versión de terminal del 09/10.
 
+</details>
+
 ---
 
 ## Sprint 3
+
+Documento original: [Sprint 3 Backlog](sprint_3_backlog)
 
 **Fechas del sprint:** 20/10/2026 – 03/11/2026 · [Planning](sprint_3_planning) · [Review](sprint_3_review) · [Retrospective](sprint_3_retrospective)
 
@@ -234,6 +192,9 @@ US-002, US-004, US-010 y US-011 se hicieron sin estar en el planning («fuera de
 El [planning](sprint_3_planning) es el primero con prioridad, tamaño y reparto por persona: ocho historias (44 puntos), cada una con el alcance concreto de este sprint. El backlog lista solo los criterios de ese alcance, y todos estaban hechos al cierre. Por eso US-021, US-022, US-023 y US-025 aparecen «en curso»: el sprint solo comprometía una parte de sus criterios.
 
 Las tareas del reparto que no son de una historia (backend Spring Boot, primeras pruebas, repositorio, wiki, prioridades y tamaños, definición de terminado y plan de riesgos) también están todas. Lo que el planning dejaba fuera se respetó: US-024 y US-013 pasaron al Sprint 4 y US-026 se trabajó cuando el frontend ya estaba estable.
+
+<details>
+<summary><b>Ver el Sprint Backlog completo del Sprint 3</b></summary>
 
 ### US-002 — Comparar rutas alternativas · Should, M · continuación
 
@@ -304,9 +265,13 @@ Las tareas del reparto que no son de una historia (backend Spring Boot, primeras
 
 Fuera del sprint (planning): US-012 y US-024 pasan al Sprint 4, US-013 y US-014 no entran (P2) y US-026 se deja para cuando el frontend esté estable.
 
+</details>
+
 ---
 
 ## Sprint 4
+
+Documento original: [Sprint 4 Backlog](sprint_4_backlog)
 
 **Fechas del sprint:** 03/11/2026 – 17/11/2026 · [Planning](sprint_4_planning) · [Review](sprint_4_review) · [Retrospective](sprint_4_retrospective)
 
@@ -319,6 +284,9 @@ El [planning](sprint_4_planning) seleccionaba cuatro elementos (42 puntos): la i
 US-024 se retiró durante el sprint: dependía a la vez de la fuente, del formato común de los datos y del mapa, y su integración necesitaba más trabajo del previsto. La capa del mapa y el refresco quedaron preparados, y la historia se terminó en el Sprint 6.
 
 Las tareas sin historia salen del reparto del planning: lo que se encargó a Pit (pruebas, datos desactualizados, accesibilidad y evidencias para la review) y la persistencia que necesitaban las cuentas. Se añaden el paso a MoSCoW y el Kanban, que empiezan en este sprint. Fuera del planning se trabajó en cuatro historias, que aparecen con sus criterios como el resto: US-012, que el planning no estimaba aparte porque se solapa con el mapa y los trenes; US-014 y US-015, porque la persistencia de las cuentas ya incluía favoritas y rutas guardadas (por eso en el Sprint 5 aparecen como ya existentes), y US-026, la accesibilidad que el planning encargaba a Pit sin seleccionar la historia.
+
+<details>
+<summary><b>Ver el Sprint Backlog completo del Sprint 4</b></summary>
 
 ### US-003 — Obtener los datos de Renfe · Must, L · T-API, terminada en el alcance del sprint
 
@@ -431,9 +399,13 @@ El planning encargaba a Pit la accesibilidad, pero no seleccionaba la historia.
 
 Fuera del sprint (planning): favoritos, rutas guardadas, títulos y alertas, recuperación de contraseña, eliminación de cuenta, otros operadores y análisis de movilidad. De ellos, las favoritas y las rutas guardadas (US-014 y US-015) se hicieron igualmente, con la persistencia de las cuentas; junto con US-012 y US-026 aparecen como «fuera del planning».
 
+</details>
+
 ---
 
 ## Sprint 5
+
+Documento original: [Sprint 5 Backlog](sprint_5_backlog)
 
 **Fechas del sprint:** 17/11/2026 – 01/12/2026 · [Planning](sprint_5_planning) · [Review](sprint_5_review) · [Retrospective](sprint_5_retrospective)
 
@@ -446,6 +418,9 @@ El [planning](sprint_5_planning) no cerraba la selección: proponía un corte (U
 US-014 y US-015 ya existían antes del sprint, así que no cuentan como trabajo nuevo. US-016 no se implementó, y por eso US-031 quedó parcial: sus criterios 1 y 3 dependían de ella.
 
 Las responsabilidades del planning (pruebas con cada funcionalidad, riesgos en las reuniones, documentación, checklist de terminado y revisiones cruzadas) están en las tareas sin historia. Fuera del planning se añaden la actualización automática de horarios, que después sería US-033, como respuesta al riesgo R01, y tres arreglos de la web: el filtro por núcleo de Madrid, el arranque sin horarios y los selectores de incidencias. También se hizo, fuera del planning, la declaración de incidencias por los viajeros, que el 06/12 pasó a ser la historia US-038; aparece con sus criterios como las demás.
+
+<details>
+<summary><b>Ver el Sprint Backlog completo del Sprint 5</b></summary>
 
 ### US-008 — Identificar zonas mal comunicadas · Could, L · backend hecho, entrega parcial al cierre
 
@@ -543,9 +518,13 @@ Se hizo el 24/11 sin estar en el planning ni en las historias; la historia se es
 
 Fuera del corte: US-007 (alternativa a US-008) y US-027 (alternativa en el planning).
 
+</details>
+
 ---
 
 ## Sprint 6
+
+Documento original: [Sprint 6 Backlog](sprint_6_backlog)
 
 **Fechas del sprint:** 01/12/2026 – 15/12/2026 (en curso) · [Planning](sprint_6_planning) · [Estado de las historias](estado_historias)
 
@@ -556,6 +535,9 @@ Fuera del corte: US-007 (alternativa a US-008) y US-027 (alternativa en el plann
 El [planning](sprint_6_planning) no elegía historias nuevas. Mandaba auditar las historias parciales (US-001 a US-004, US-008, US-010 a US-012, US-020 a US-026 y US-030 a US-032), cerrar las que se pudieran y revisar de nuevo US-016 y US-031. El backlog sigue esa lista: cada historia aparece con los criterios que tenía pendientes al empezar. US-025 y US-030 no aparecen porque la auditoría no les encontró criterios pendientes.
 
 Las seis áreas de trabajo del planning (historias y Kanban, cierre funcional, actas, memoria, estimaciones y calidad) están en las tareas sin historia. Lo que no estaba en el planning va en «Trabajo adicional de las historias»: criterios de otras historias, como US-034, que entró en este sprint, la historia US-038 y el mantenimiento que salió de la auditoría. El código se cerró el 07/12; desde entonces solo queda la memoria.
+
+<details>
+<summary><b>Ver el Sprint Backlog completo del Sprint 6</b></summary>
 
 ### US-001 — Encontrar una ruta entre dos lugares · Must, XL
 
@@ -687,6 +669,8 @@ Las seis áreas de trabajo del planning (historias y Kanban, cierre funcional, a
 | Calidad y cierre | Suite completa sobre la versión integrada, flujos principales y checklist de finalización (DoD) | ✅ |
 
 La suite de pruebas pasaba 375 de 375 el 06/12 (ver [Estado de las historias](estado_historias)) y 404 de 404 el 07/12.
+
+</details>
 
 ---
 
