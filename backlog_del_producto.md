@@ -80,7 +80,7 @@ El Product Backlog es la lista ordenada de todo el trabajo del producto: las his
   - `TT-0XX.n`: tarea número *n* del elemento técnico US-0XX (por ejemplo, `TT-033.2`).
   - `TT-M.n`: tarea de mantenimiento sin historia ni elemento técnico.
 
-**Estado de cada tarea** (comprobado leyendo el código de la rama principal a 04/12/2026):
+**Estado de cada tarea** (comprobado leyendo el código de la rama principal; el código está cerrado desde el 07/12/2026, así que es el estado final):
 
 - ✅ **Hecha:** está en el código y se ha visto dónde.
 - ⬜ **Falta:** no hay código para ella, o el código no hace lo que pide el criterio.
