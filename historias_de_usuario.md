@@ -3,11 +3,13 @@
 **Autor:** Sergio Vázquez Fernández
 **Fecha:** 12/12/2026
 
-Todas las historias de usuario que ha tenido el proyecto, ordenadas por épica: las que forman parte del producto final, y la que se fusionó con otras (US-012). Después van las seis que se quedaron en el Backlog sin empezar, agrupadas por épica, y al final las que solo existen en el Product Backlog porque son elementos técnicos. El contenido está copiado de [Historias de usuario](historiasdeusuario) (versión 1.8) y de las secciones 4 y 5 del [Product Backlog](product_backlog); los cambios de cada versión están en el registro de cambios de esas páginas.
+Todas las historias de usuario que ha tenido el proyecto, ordenadas por épica: las que forman parte del producto final, y la que se fusionó con otras (US-012). Después van las seis que se quedaron en el Backlog sin empezar, agrupadas por épica, y al final las que solo existen en el Product Backlog porque son elementos técnicos. Termina con la calibración de las tallas y con lo que nos dijeron las revisiones de otros grupos. El contenido está copiado de [Historias de usuario](historiasdeusuario) (versión 1.10) y de las secciones 4 y 5 del [Product Backlog](product_backlog); los cambios de cada versión están en el registro de cambios de esas páginas.
 
 Las prioridades se expresan con **MoSCoW**: `Must`, `Should`, `Could` y `Won't` (fuera del alcance actual). No se usan `P0`, `P1` o `P2` para priorizar historias vigentes.
 
 El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia orientativa es S = 3, M = 5, L = 8 y XL = 13 puntos. Las horas son una referencia aproximada: S, menos de 2; M, de 2 a menos de 5; L, de 5 a 7; XL, más de 7 y hasta 14. Si una historia supera 14 horas o 13 puntos, se divide.
+
+Aunque la notación cambió a mitad de proyecto (en los Sprints 3 y 4 la talla se escribía en puntos Fibonacci y después se pasó a tallas de camiseta, como pidió el acta del grupo Taller), cada talla sigue valiendo un número de la serie: S = 3, M = 5, L = 8 y XL = 13. Por eso, para repartir el trabajo entre los cinco se siguieron usando esos puntos: lo que importa al repartir es cuánto pesa cada historia, no cómo se llama su talla.
 
 ## Índice
 
@@ -58,6 +60,14 @@ El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia o
   - [US-017 — Detectar incidencias en las líneas *(técnico vinculado)*](#us-017--detectar-incidencias-en-las-líneas-técnico-vinculado)
   - [US-033 — Mantener los horarios siempre al día *(técnico solo de backlog)*](#us-033--mantener-los-horarios-siempre-al-día-técnico-solo-de-backlog)
 - [Calibración de las tallas](#calibración-de-las-tallas)
+- [Lo que nos dijeron las revisiones](#lo-que-nos-dijeron-las-revisiones)
+  - [Sin palabras técnicas](#sin-palabras-técnicas)
+  - [Criterios que se cumplen o no se cumplen](#criterios-que-se-cumplen-o-no-se-cumplen)
+  - [Historias más pequeñas](#historias-más-pequeñas)
+  - [Sin dependencias entre historias](#sin-dependencias-entre-historias)
+  - [Épicas con descripción](#épicas-con-descripción)
+  - [Lo que pidió el grupo Taller](#lo-que-pidió-el-grupo-taller)
+  - [Lo que no se aplicó](#lo-que-no-se-aplicó)
 
 ---
 
@@ -1920,3 +1930,41 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 4. En las historias de revisión (accesibilidad, pruebas en varios anchos) se cuentan las pruebas a mano y la documentación, no las líneas de código.
 5. Al planificar cada sprint se deja un margen del 15–20 % para correcciones, parecido a los 29 puntos (+15 %) que les faltaron a las historias completadas.
 6. Apuntar las horas de cada historia (propuesta 6 de [Mejoras y decisiones](mejoras_y_decisiones)). Sin horas, esta tabla sigue siendo una estimación.
+
+---
+
+## Lo que nos dijeron las revisiones
+
+Dos grupos revisaron nuestras historias el 26 y el 27/11/2026: el grupo Apuestas ([acta](Acta_RTF_Grupo_Apuestas)) y el grupo Taller ([acta](Acta_RTF_Grupo_Taller)). Los dos destacaron que las historias estaban bien redactadas y tenían muchos criterios de aceptación, pero señalaron problemas de forma que arrastrábamos desde el Sprint 1. Casi todo se corrigió en la versión 1.4 de [Historias de usuario](historiasdeusuario) (04/12/2026) y en las decisiones D-01 a D-14 de [Mejoras y decisiones](mejoras_y_decisiones).
+
+### Sin palabras técnicas
+
+Las primeras versiones estaban escritas desde dentro del código: había historias que en realidad eran tareas técnicas y textos con palabras como «base de datos». Hubo que hacerlo en dos pasos. En la versión 1.2 (05/11) las historias técnicas salieron de la lista y pasaron al Product Backlog como elementos técnicos (las cuatro de la sección [Historias solo en el Product Backlog](#historias-solo-en-el-product-backlog)). Después, el grupo Apuestas pidió que no hubiera palabras técnicas ni en la historia ni en su descripción, y solo, si hacía falta, en los criterios. En la versión 1.4 se reescribieron todas desde el punto de vista del usuario y los términos técnicos se llevaron al glosario del [Product Backlog](product_backlog). El mismo comentario lo recibieron las Sprint Reviews, que también eran demasiado técnicas.
+
+### Criterios que se cumplen o no se cumplen
+
+El grupo Apuestas vio criterios ambiguos, que se podían dar por «parcialmente» hechos: expresiones como «los principales pasos», «cuando sea posible», «claramente» o «de forma razonable». Un criterio así no sirve para decidir si una historia está terminada. En la versión 1.4 cada criterio se responde con **sí o no**: se cambiaron las palabras vagas por listas cerradas, números (5 rutas, 2 minutos, 360 px) o el texto exacto que tiene que aparecer, y si un criterio tiene dos partes solo se cumple si se cumplen las dos. Cada historia guarda un apartado «Revisión del 04/12/2026» con lo que era ambiguo y cómo quedó.
+
+### Historias más pequeñas
+
+Las dos actas coincidieron en que las historias eran demasiado grandes. Apuestas propuso dividirlas, por ejemplo convirtiendo criterios en historias independientes, y relacionó con esto que los commits fueran tan grandes. Taller pidió poner un límite a XL, porque sin él una historia podía durar cualquier cosa. Desde el 29/11 una historia de más de 13 puntos o 14 horas se divide, y la calibración de arriba muestra que ninguna completada pasó de ese límite. Pero las grandes ya estaban empezadas o terminadas cuando llegó el comentario (US-001, US-013, US-027), y las divisiones que se propusieron para las que no estaban empezadas (US-005, US-006, US-007 y US-009, en la sección 4 de [Mejoras y decisiones](mejoras_y_decisiones#4-propuestas-de-división)) no se aplicaron porque esas historias se quedaron sin empezar. Es lo que más cambiaríamos: dividir desde el principio habría dado commits más pequeños y estimaciones más fiables.
+
+### Sin dependencias entre historias
+
+Cada historia tenía un campo «Dependencias» que apuntaba a otras historias. El grupo Apuestas explicó que una historia no puede depender de otra historia, solo de su épica. En la versión 1.4 ese campo se sustituyó por dos: **Épica** y **Se apoya en (backlog técnico)**. Lo que una historia necesita de verdad (los datos de Renfe, el cálculo de rutas, la detección de incidencias) está en los elementos técnicos US-003, US-010 y US-017, no en otra historia de usuario.
+
+### Épicas con descripción
+
+Las épicas eran solo encabezados que agrupaban historias. Apuestas pidió que tuvieran una definición formal, que es lo que permite que las historias dependan de ellas. Ahora cada épica tiene su objetivo, su actor principal, qué incluye y qué no, y cuándo se da por terminada (ver [Épicas](#épicas)), y algunas se fusionaron por el camino (versiones 1.2 y 1.3).
+
+### Lo que pidió el grupo Taller
+
+- **Razón de la talla y de la prioridad, y justificación INVEST:** cada historia tiene ahora las tres.
+- **Notación de tallas unificada:** US-002, US-019 y US-020 tenían tallas en dos notaciones. Se dejó una sola (tallas de camiseta) y los puntos de los Sprints 3 y 4 se conservan solo como historia; la diferencia entre la wiki y el Kanban en US-002 y US-020 se resolvió en D-11.
+- **Solapamiento entre US-012 y US-024:** US-012 se fusionó en US-023 y US-024 (D-01).
+- **Metro y EMT:** venían de cuando el proyecto iba a abarcar más transportes. Se quitaron, también el criterio 4 de US-010 (D-05).
+- **Índice:** esta página y la de historias lo tienen, con un enlace a cada historia.
+
+### Lo que no se aplicó
+
+Se aplicó casi todo. Lo que no, se dejó porque cambiaba la estructura del proyecto a pocas semanas del final: dividir historias ya empezadas habría cambiado su número, sus tarjetas del Kanban, los commits que las citan y los sprint backlogs ya cerrados; y sustituir las historias del gestor y del analista por otras nuevas (US-035 a US-037, decisiones D-02 a D-04) cambiaba el alcance. También quedó sin hacer apuntar las horas de cada historia, que habría convertido la calibración en una medida. Todo esto se tendrá en cuenta en un trabajo futuro (ver [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro)).
