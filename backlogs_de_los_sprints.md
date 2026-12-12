@@ -58,17 +58,17 @@ Los Sprint Backlogs de los seis sprints del proyecto. Cada uno recoge las histor
   - [US-001 — Encontrar una ruta entre dos lugares · Must, XL](#us-001--encontrar-una-ruta-entre-dos-lugares--must-xl)
   - [US-002 — Comparar rutas alternativas · Should, M](#us-002--comparar-rutas-alternativas--should-m)
   - [US-003 — Obtener los datos de Renfe · Must, L](#us-003--obtener-los-datos-de-renfe--must-l-1)
-  - [US-004 — Consultar las próximas llegadas a una estación · Must, M](#us-004--consultar-las-próximas-llegadas-a-una-estación--must-m)
+  - [US-004 — Consultar las próximas llegadas a una estación · Should, M](#us-004--consultar-las-próximas-llegadas-a-una-estación--should-m)
   - [US-008 — Identificar zonas mal comunicadas · Could, L](#us-008--identificar-zonas-mal-comunicadas--could-l)
   - [US-010 — Calcular rutas con los horarios · Must, XL · técnica](#us-010--calcular-rutas-con-los-horarios--must-xl--técnica)
   - [US-011 — Planificar un viaje a una hora concreta · Should, L](#us-011--planificar-un-viaje-a-una-hora-concreta--should-l)
-  - [US-012 — Ver la red y los trenes en un mapa · XL](#us-012--ver-la-red-y-los-trenes-en-un-mapa--xl)
+  - [US-012 — Ver la red y los trenes en un mapa · Should, XL](#us-012--ver-la-red-y-los-trenes-en-un-mapa--should-xl)
   - [US-020 — Buscar estaciones y direcciones · Must, M](#us-020--buscar-estaciones-y-direcciones--must-m-1)
   - [US-021 y US-022 — Formulario y resultados de ruta · Must, M](#us-021-y-us-022--formulario-y-resultados-de-ruta--must-m)
   - [US-023 — Explorar la red en un mapa interactivo · Should, L](#us-023--explorar-la-red-en-un-mapa-interactivo--should-l)
   - [US-024 — Ver los trenes en tiempo real en el mapa · Should, L](#us-024--ver-los-trenes-en-tiempo-real-en-el-mapa--should-l)
-  - [US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Should, L](#us-026--usar-la-app-en-cualquier-dispositivo-y-con-ayudas-de-accesibilidad--should-l)
-  - [US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Should, L](#us-032--entender-los-errores-los-resultados-vacíos-y-los-datos-antiguos--should-l)
+  - [US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Must, L](#us-026--usar-la-app-en-cualquier-dispositivo-y-con-ayudas-de-accesibilidad--must-l)
+  - [US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Must, L](#us-032--entender-los-errores-los-resultados-vacíos-y-los-datos-antiguos--must-l)
   - [US-016 y US-031 — Reexaminadas por el planning · Could, M · Should, L](#us-016-y-us-031--reexaminadas-por-el-planning--could-m--should-l)
   - [Trabajo adicional de las historias](#trabajo-adicional-de-las-historias)
   - [Tareas del planning sin historia](#tareas-del-planning-sin-historia)
@@ -576,7 +576,7 @@ Las seis áreas de trabajo del planning (historias y Kanban, cierre funcional, a
 | 2 | Página de la wiki con cada fuente de datos | TT-003.2 | ✅ 07/12 |
 | 5 | Guardar la hora real de las posiciones de los trenes | TT-003.6 | ✅ 07/12 |
 
-### US-004 — Consultar las próximas llegadas a una estación · Must, M
+### US-004 — Consultar las próximas llegadas a una estación · Should, M
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
@@ -602,7 +602,7 @@ Las seis áreas de trabajo del planning (historias y Kanban, cierre funcional, a
 | 3, 4 | No reordenar por duración: orden por hora de llegada o de salida | T-011.6 | ✅ 07/12 |
 | 6 | Sin trenes: primer tren disponible y botón «1 hora más tarde» | T-011.8 | ✅ |
 
-### US-012 — Ver la red y los trenes en un mapa · XL
+### US-012 — Ver la red y los trenes en un mapa · Should, XL
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
@@ -639,14 +639,14 @@ Las seis áreas de trabajo del planning (historias y Kanban, cierre funcional, a
 | 2, 5, 7 | Destino, ficha del tren (próxima parada y retraso) y leyenda sin tiempo real | T-024.2, .5, .7 | ✅ 06/12 |
 | 3, 4 | Hora de los datos de Renfe y atenuado de datos de más de 2 minutos | T-024.3, .4 | ✅ 07/12 |
 
-### US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Should, L
+### US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Must, L
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
 | 4 | Revisión con la norma de accesibilidad (WCAG 2.1 AA) | T-026.5, .9 | ✅ 07/12 |
 | 7 | Prueba de rutas con «Slow 3G» | T-026.8 | ✅ 07/12 |
 
-### US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Should, L
+### US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Must, L
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
