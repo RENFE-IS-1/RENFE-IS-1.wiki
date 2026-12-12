@@ -71,6 +71,8 @@ Algunas páginas de la memoria son copia de páginas que siguen existiendo en la
 La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 
 - **Diario de trabajo:** añadir los días que falten y **sustituir** el recuento de commits y líneas del final por uno nuevo. Solo hay un recuento, el del final; no se añade otro. Lo único que cambia de la cabecera es la línea «*Actualizado el …*» que hay debajo del título del recuento.
+- **Trabajo de cada miembro:** cada persona añade su reflexión al final de su sección (Rodrigo, Pit, Íñigo y Diego; la de Sergio ya está).
+- **Gestión de riesgos y revisiones técnicas formales (apartado 3):** crear su página y añadirla al desplegable «Memoria», entre Uso de GitHub y Código y pruebas.
 - **Sprint 6 Backlog:** pasar la fila «Memoria final» de «En curso» a ✅ y quitar «(en curso)» de las fechas del sprint, en la página original y en Sprint Backlogs.
 - **Nota para la evaluación de IS1:** la nota de Product Backlog (en «Cuándo se hizo cada historia») es una reflexión académica. Si el repositorio se publica fuera de la asignatura, se quita.
 
