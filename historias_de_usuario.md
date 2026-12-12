@@ -14,6 +14,7 @@ Aunque la notación cambió a mitad de proyecto (en los Sprints 3 y 4 la talla s
 ## Índice
 
 - [Organización de las historias](#organización-de-las-historias)
+  - [Cómo han ido cambiando las historias](#cómo-han-ido-cambiando-las-historias)
 - [EP-01 — Planificación de viajes y consulta de horarios](#ep-01--planificación-de-viajes-y-consulta-de-horarios)
   - [US-001 — Encontrar una ruta entre dos lugares](#us-001--encontrar-una-ruta-entre-dos-lugares)
   - [US-002 — Comparar rutas alternativas](#us-002--comparar-rutas-alternativas)
@@ -54,6 +55,7 @@ Aunque la notación cambió a mitad de proyecto (en los Sprints 3 y 4 la talla s
     - [US-009 — Estudiar una parada nueva](#us-009--estudiar-una-parada-nueva)
   - [EP-08 · Cuentas, personalización y alertas](#ep-08--cuentas-personalización-y-alertas)
     - [US-018 — Recibir un email cuando hay una incidencia en mis líneas](#us-018--recibir-un-email-cuando-hay-una-incidencia-en-mis-líneas)
+- [Historias propuestas que no entraron](#historias-propuestas-que-no-entraron)
 - [Historias solo en el Product Backlog](#historias-solo-en-el-product-backlog)
   - [US-003 — Obtener los datos de Renfe *(técnico vinculado)*](#us-003--obtener-los-datos-de-renfe-técnico-vinculado)
   - [US-010 — Calcular rutas con los horarios *(técnico vinculado)*](#us-010--calcular-rutas-con-los-horarios-técnico-vinculado)
@@ -130,6 +132,16 @@ Cada historia tiene estos apartados:
 - **INVEST:** por qué cumple cada letra (Independiente, Negociable, Valiosa, Estimable, Pequeña, Testeable) o qué le falta.
 - **Reflexión sobre la estimación:** solo en las historias que ya la tenían.
 - **Estimada frente a real (08/12/2026):** en las historias completadas, la talla estimada comparada con el esfuerzo que se ve en Git. El resumen está en [Calibración de las tallas](#calibración-de-las-tallas).
+
+### Cómo han ido cambiando las historias
+
+El primer borrador (29/09/2026) tenía 9 historias y ese mismo día pasó a 18, repartidas en nueve épicas; más tarde llegó a haber diez. Al final el proyecto ha tenido 38 identificadores, de US-001 a US-038, en cinco épicas. Los cambios importantes fueron tres:
+
+- **Menos épicas (versiones 1.2 y 1.3, 05/11/2026).** El equipo se dio cuenta de que muchas épicas tenían una o dos historias. No tenía sentido: una épica es una historia muy grande que hay que dividir, así que una épica con una sola historia no divide nada. Se fusionaron EP-01 con EP-03, EP-05 con EP-06, EP-07 con EP-10 y EP-08 con EP-09, y EP-02 desapareció.
+- **Las historias técnicas salen de la lista (versión 1.2).** Historias como obtener los datos de Renfe, calcular rutas con los horarios o detectar incidencias no tenían como objetivo al usuario sino al desarrollador. Al entender mejor qué es una historia de usuario, concluimos que no tenían cabida aquí y pasaron al Product Backlog como elementos técnicos (ver [Historias solo en el Product Backlog](#historias-solo-en-el-product-backlog)).
+- **La forma de escribirlas (versión 1.4, 04/12/2026).** Criterios que se cumplen o no, sin palabras técnicas, sin dependencias entre historias y con INVEST justificado. Para no repetirlo, se cuenta al final, en [Lo que nos dijeron las revisiones](#lo-que-nos-dijeron-las-revisiones).
+
+En la última semana se tomaron tres decisiones para cerrar el proyecto en condiciones: US-012 se fusionó en US-023 y US-024 porque repetía sus criterios (D-01), los criterios de direcciones de US-001 y US-020 pasaron a `Won't` porque necesitaban un servicio externo de mapas (D-06), y se añadió US-038, que ya estaba hecha en el código sin ninguna historia que la cubriera. El detalle de cada versión está en el registro de cambios del [Product Backlog](backlog_del_producto).
 
 ---
 
@@ -1630,6 +1642,21 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 - **E:** con dudas: falta decidir el servicio de correo.
 - **S:** sí. M.
 - **T:** sí. 10 minutos, un email por incidencia, 3 reintentos.
+
+---
+
+## Historias propuestas que no entraron
+
+Al revisar las historias para la versión 1.4 (justificar INVEST, reescribir los criterios, quitar las palabras técnicas y pasar todo al Product Backlog) aprovechamos para plantear algunas nuevas. Están descritas en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas):
+
+| Historia | Qué haría |
+|---|---|
+| US-035 | Gestionar las cuentas de gestores y analistas. |
+| US-036 | Revisar qué ha cambiado en los horarios nuevos (en lugar de US-005 y US-006). |
+| US-037 | Ver la puntualidad de cada línea por franja horaria (en lugar de US-007). |
+| TEC-001 | Guardar un resumen de los retrasos observados (elemento técnico de US-037). |
+
+No se añadieron al Product Backlog porque en ningún momento hubo intención de hacerlas antes del cierre. Si el proyecto continúa (por ejemplo, en IS2), se sumarán a las seis historias sin empezar.
 
 ---
 
