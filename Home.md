@@ -88,7 +88,7 @@ La wiki recoge la documentación del sistema: historias de usuario, backlog, dia
 | Sergio Vázquez Fernández | Developer & Product Owner | [@SergioVzFz](https://github.com/SergioVzFz) |
 | Rodrigo Antequera Díaz | Developer & Scrum Master | [@rodanteq](https://github.com/rodanteq) |
 | Pedro Vicente Polo | Developer | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
-| Iñigo Cueto Hernández | Developer | [@icuetoh](https://github.com/icuetoh) |
+| Íñigo Cueto Hernández | Developer | [@icuetoh](https://github.com/icuetoh) |
 | Diego Bañares Díez | Developer | [@Guito-b](https://github.com/Guito-b) |
 ---
 

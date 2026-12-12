@@ -21,7 +21,7 @@
 | Sergio Vázquez Fernández | Product Owner y Developer | [@SergioVzFz](https://github.com/SergioVzFz) |
 | Rodrigo Antequera Díaz | Scrum Master y Developer | [@rodanteq](https://github.com/rodanteq) |
 | Pedro Vicente Polo (en Git y en el [diario](diario_de_trabajo) aparece como «Pit») | Developer | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
-| Iñigo Cueto Hernández | Developer | [@icuetoh](https://github.com/icuetoh) |
+| Íñigo Cueto Hernández | Developer | [@icuetoh](https://github.com/icuetoh) |
 | Diego Bañares Díez | Developer | [@Guito-b](https://github.com/Guito-b) |
 
 **Qué hace cada rol en nuestro equipo:**
