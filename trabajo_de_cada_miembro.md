@@ -21,7 +21,7 @@ Todos hemos sido developers: todos hemos programado y documentado. Además, Serg
 
 | Persona | Rol | Trabajo principal |
 |---|---|---|
-| Sergio | Developer y Product Owner | Rutas y horarios, tiempo real de Renfe y búsqueda de estaciones; historias, backlog, Kanban, wiki y diario |
+| Sergio | Developer y Product Owner | Base del proyecto, horarios y tiempo real de Renfe, rutas y búsqueda de estaciones; historias, backlog, Kanban, revisiones recibidas, wiki, diario y organización de la memoria |
 | Rodrigo | Developer y Scrum Master | Repositorio, README y UML; análisis de US-008 y US-030; actualización automática de horarios (US-033); riesgos y estimaciones |
 | Pit | Developer | Pruebas automáticas; incidencias (US-017, US-031, US-038); accesibilidad (US-026); versión 1.4 de las historias |
 | Íñigo | Developer | Backend Spring Boot; llegadas, mapa y tiempo real; precio del billete (US-034); plan de riesgos y Sprint Backlogs |
@@ -32,32 +32,48 @@ Todos hemos sido developers: todos hemos programado y documentado. Además, Serg
 **Rol:** Developer y Product Owner.
 
 **Código**
-- **Sprint 2:** trasladó el proyecto al repositorio actual y creó la base Java que carga los horarios GTFS y modela estaciones, líneas, viajes y transbordos. Mejoró la búsqueda de rutas con varios transbordos y prioridad de resultados (US-001, US-002) y añadió la elección de hora con el primer tren real (US-011).
-- **Sprint 3:** primera versión del mapa de líneas (US-023).
-- **Sprint 4:** primera integración del tiempo real de Renfe (GTFS-RT): horarios, posiciones de los trenes y avisos (US-003).
-- **Sprint 6:**
+- **Base del proyecto (Sprint 2):** el primer proyecto Java, con la lectura de los horarios GTFS y el modelo de estaciones, líneas, viajes y transbordos, sobre el que empezó a trabajar el resto del equipo. Ayudó a los demás a clonar el repositorio y a ponerlo en marcha.
+- **Rutas (Sprints 2 y 3):** búsqueda con varios transbordos y prioridad de resultados (US-001, US-002) y elección de la hora con el primer tren real (US-011).
+- **Mapa (Sprint 3):** primera versión del mapa de líneas (US-023). El mapa definitivo lo diseñó con Íñigo, que lo implementó con su supervisión.
+- **Spring Boot (Sprint 3):** empezó el paso de la versión de terminal a Spring Boot; lo terminó Íñigo.
+- **Tiempo real (Sprint 4):** lectura de la API GTFS-RT de Renfe: horarios, posiciones de los trenes y avisos (US-003).
+- **Cierre (Sprint 6):**
   - tiempos mínimos de transbordo de Renfe en el cálculo de rutas (US-010);
-  - sugerencias y tolerancia a erratas en la búsqueda de estaciones, y un solo buscador en rutas, llegadas y mapa (US-020);
+  - sugerencias al escribir y tolerancia a erratas en la búsqueda de estaciones, y un solo buscador en rutas, llegadas y mapa (US-020);
   - tiempo real en las rutas, fecha y hora de salida, «llegar antes de», primer tren disponible y orden de los resultados (US-011, US-022);
-  - mejoras del análisis de incidencias (US-030) y del aviso de cambio de horarios (US-029);
-  - hora real de los datos de Renfe en el mapa (US-003, US-032);
+  - selección de incidencias en el análisis (US-030) y aviso de cambio de horarios (US-029);
+  - decisiones de diseño de la web, como los colores, y hora real de los datos de Renfe en el mapa (US-003, US-032);
   - umbrales de incidencias y precios en archivos de configuración y zona de Vallecas (US-017, US-034);
-  - recuperar las pruebas de favoritas y rutas guardadas (US-014, US-015) y tareas de mantenimiento (TT-M).
+  - pruebas de favoritas y rutas guardadas recuperadas (US-014, US-015) y tareas de mantenimiento (TT-M).
 
-**Gestión y documentación**
-- Como Product Owner: épica de frontend EP-10 con US-019 a US-026, primera prioridad y tamaño de todas las historias (Sprint 3), notación MoSCoW y de tallas (Sprint 5), US-033 y US-038 en el backlog y las decisiones del Sprint 6 sobre qué se queda fuera.
-- Plannings de los Sprints 4, 5 y 6.
-- Recibió las dos revisiones técnicas formales internas, de los grupos Apuestas y Taller, las pasó a la wiki y coordinó sus correcciones.
-- Kanban: lo llevó casi entero, desde que cada historia pasó a ser una issue hasta el cierre ([Kanban](kanban)).
-- Wiki: navegación, portada, Archivo, Checklist de finalización, Fuentes de datos; diario de trabajo y recuento de commits; licencia Apache 2.0.
+**Product Owner**
+- Propuso varias de las funcionalidades del producto: estaciones y rutas favoritas, guardar la tarjeta de transporte en la cuenta (US-014, US-015, US-027) y el precio del billete, que detectó que faltaba y encargó a Íñigo (US-034).
+- Épica de frontend EP-10, con US-019 a US-026.
+- Primera estimación de todas las historias, con prioridades P0, P1… y puntos Fibonacci (Sprint 3), y después el paso a MoSCoW y tallas (Sprint 5).
+- US-033 y US-038 en el backlog y, en el Sprint 6, las decisiones sobre qué se terminaba, qué quedaba en Backlog y qué pasaba a `Won't`.
+
+**Scrum y gestión**
+- Seguimiento de los plannings, reviews y retrospectivas de todos los sprints. Los documentos de los Sprints 3 y 4 los hizo enteros con Íñigo; los plannings de los Sprints 4, 5 y 6 los creó él; y, tras las revisiones técnicas, reescribió los de los Sprints 1, 2 y 4.
+- Sprint Backlogs con Íñigo. Pasó la definición de terminado a su propia página, la [Checklist de finalización](checklist_dod).
+- [Kanban](kanban): lo llevó desde que se empezó a usar hasta el cierre.
+- Recibió las dos revisiones técnicas formales internas, de los grupos Apuestas y Taller, las pasó a la wiki y se encargó de sus correcciones: hizo la mayoría y repartió y organizó el resto.
+- Organizó el trabajo del Sprint 6.
+- Relación con los profesores: consultó al profesor sobre la licencia, escribió a la profesora de IS2 sobre la continuidad del proyecto e hizo la mitad de las exposiciones en clase.
+
+**Repositorio y documentación**
+- Estructura inicial del repositorio y primer README; licencia MIT al principio y Apache 2.0 después.
+- Wiki: en los Sprints 5 y 6, navegación, portada, Archivo, Checklist de finalización, Fuentes de datos y orden general.
+- [Diario de trabajo](diario_de_trabajo) y recuento de commits.
 - Sprint 1 Backlog y las marcas de «primera vez» en los demás.
-- Memoria: [Historias de usuario](historias_de_usuario), [Product Backlog](backlog_del_producto), [Sprint Backlogs](backlogs_de_los_sprints), [Kanban](kanban) y esta página.
+- Memoria: la organizó, la dividió en apartados y repartió los apartados con el acuerdo de cada uno. Escribió [Historias de usuario](historias_de_usuario), [Product Backlog](backlog_del_producto), [Sprint Backlogs](backlogs_de_los_sprints), [Kanban](kanban) y esta página.
 
 **Reflexión**
 
-Ser Product Owner y developer a la vez me ha obligado a mirar el proyecto desde dos lados: decidir qué era más importante para el usuario sin dejar de programar mi parte. Al principio el Product Backlog era sobre todo una lista de historias, y me costó entender cómo mantenerlo vivo. Las dos revisiones técnicas que recibimos, de los grupos Apuestas y Taller, me ayudaron mucho: nos enseñaron a escribir criterios que se cumplen o no se cumplen, a dividir las historias grandes, a quitar dependencias entre historias y a priorizar con MoSCoW. A partir de ellas implementamos y mejoramos la especificación técnica de cada historia, y eso me dio una forma clara de decidir qué entraba en cada sprint y qué se quedaba fuera.
+Mi papel ha sido doble: programar y, como Product Owner, decidir qué se hacía y en qué orden. En los primeros sprints me centré sobre todo en el código: la base del proyecto, la lectura de los horarios y del tiempo real de Renfe y las rutas. A partir del Sprint 5 me fui moviendo hacia la gestión, porque vi que el proyecto lo necesitaba: el backlog, el Kanban y la wiki no reflejaban bien lo que estábamos haciendo. En el Sprint 6 me encargué de organizar el cierre y de terminar los criterios que quedaban.
 
-También aprendí que el Kanban solo sirve si refleja la realidad. Lo llevé casi entero, y cuando cada historia pasó a ser una tarjeta con su talla, sus puntos y su prioridad, el estado del proyecto se podía ver de un vistazo y comparar con el código. Si empezara de nuevo, usaría el Kanban desde el primer sprint, registraría en él qué historias entran en cada sprint y escribiría los criterios comprobables desde la primera versión de las historias. Me llevo, sobre todo, la importancia de recoger bien lo que piden el cliente y las revisiones: muchas de las mejores decisiones del backlog salieron de ahí.
+He usado la IA como herramienta de trabajo, no para que pensara por mí: dedicaba mucho tiempo a decidir qué quería, lo hablaba con ella, le pedía que lo implementara y después probaba la web o leía la wiki para corregir lo que no se ajustaba a lo que buscaba.
+
+Lo que más me llevo es una lección sobre el reparto. Tiendo a hacer más de lo que me toca y a cubrir lo que queda sin hacer, y en este proyecto lo he hecho a menudo. A corto plazo ayuda, pero concentrar trabajo en una persona es justo el riesgo R03 que identificamos: si esa persona falla, nadie más sabe continuar. En el próximo proyecto quiero delegar antes y mejor, dejar que cada uno se haga cargo de su parte hasta el final y usar el Kanban para que el trabajo de todos se vea, no solo para seguirlo yo.
 
 ## 3. Rodrigo Antequera Díaz
 
