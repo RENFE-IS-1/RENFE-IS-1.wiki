@@ -180,7 +180,7 @@ Como viajero, quiero indicar de dónde salgo y adónde voy para saber qué trene
 - **S — Pequeña:** no del todo. Es XL (7 a 14 horas), dentro del límite, pero es la primera candidata a dividirse.
 - **T — Testeable:** sí. Cada criterio tiene un dato concreto (1 km, 3 estaciones, lista de datos de cada tramo).
 
-**Estimada frente a real (12/12/2026):** XL → L, fue alta. Los criterios 2, 3 y 5 (direcciones, estaciones cercanas y tramos andando) pasaron a `Won't` (D-06) y eran la mitad del trabajo; lo que queda es la ruta de estación a estación, que se apoya en US-010. En Git y en el diario: la primera búsqueda el 06/10 y retoques en 4 días de 2 personas, hasta el 06/12.
+**Estimada frente a real (12/12/2026):** XL → L, fue alta. Los criterios 2, 3 y 5 (direcciones, estaciones cercanas y tramos andando) pasaron a `Won't` (D-06) y eran la mitad del trabajo; lo que queda es la ruta de estación a estación, que se apoya en US-010. En Git y en el diario: la primera búsqueda el 06/10 y retoques de Diego y Sergio en 4 días, hasta el 06/12.
 
 ### US-002 — Comparar rutas alternativas
 
@@ -235,7 +235,7 @@ Como viajero, quiero ver varias formas de hacer el mismo viaje para elegir la qu
 - **S:** sí. M, 6 criterios.
 - **T:** sí. Cada criterio es comprobable con una búsqueda: número de rutas, etiquetas, orden.
 
-**Estimada frente a real (12/12/2026):** M → L, se quedó corta. Los comparadores de ruta tienen 8 commits en 6 días desde el 18/10, y las etiquetas «Más rápida», «Más barata», «Menos cambios» y «Sin tramos a pie» llegaron al final (4 commits de 3 personas, unas 1.050 líneas, 307 de pruebas). El criterio 1 se reescribió el 06/12.
+**Estimada frente a real (12/12/2026):** M → L, se quedó corta. Los comparadores de ruta tienen 8 commits en 6 días desde el 18/10, y las etiquetas «Más rápida», «Más barata», «Menos cambios» y «Sin tramos a pie» llegaron al final (`e9c101a`, 07/10; `868f38f`, Íñigo, 06/12; `58d0a55` y `3713661`, 07/12: unas 1.050 líneas, 307 de pruebas). El criterio 1 se reescribió el 06/12.
 
 ### US-011 — Planificar un viaje a una hora concreta
 
@@ -292,7 +292,7 @@ Como viajero, quiero decir a qué hora quiero salir o llegar para saber qué tre
 - **S:** sí. L, aunque justa por tener dos modos.
 - **T:** sí. Orden, número de rutas y botones son comprobables.
 
-**Estimada frente a real (12/12/2026):** L → L, bien estimada. Empezó el 09/10 y se cerró el 06–07/12 con 3 commits de 2 personas (unas 740 líneas, 259 de pruebas): orden por hora de llegada o de salida y primer tren disponible.
+**Estimada frente a real (12/12/2026):** L → L, bien estimada. Empezó el 09/10 y se cerró el 06–07/12 con 3 commits de 2 personas (`e441fea`, `58d0a55` y `3713661`: unas 740 líneas, 259 de pruebas): orden por hora de llegada o de salida y primer tren disponible.
 
 ### US-004 — Consultar las próximas llegadas a una estación
 
@@ -338,7 +338,7 @@ Como viajero, quiero ver cuándo llegan los próximos trenes a una estación par
 - **S:** sí. M.
 - **T:** sí. Número de trenes, formato de hora, etiquetas y textos de los motivos.
 
-**Estimada frente a real (12/12/2026):** M → L, se quedó corta. Fue la primera historia con código (5 commits el 06/10, unas 800 líneas) y sus clases (`ConsultaLlegadas`, `LlegadaDTO`, `MotivoSinLlegadas`) se tocaron en 11 commits de 4 personas hasta el 03/12, sobre todo para añadir el tiempo real y los motivos de «sin llegadas».
+**Estimada frente a real (12/12/2026):** M → L, se quedó corta. Fue la primera historia con código (5 commits de Íñigo el 06/10, entre ellos `09908d2` y `fa4edc6`, unas 800 líneas) y sus clases (`ConsultaLlegadas`, `LlegadaDTO`, `MotivoSinLlegadas`) se tocaron en 11 commits de 4 personas hasta el 03/12, sobre todo para añadir el tiempo real y los motivos de «sin llegadas».
 
 ### US-034 — Ver el precio del billete de una ruta
 
@@ -392,7 +392,7 @@ Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta para sa
 **Reflexión sobre la estimación:** S (3 puntos) parece razonable, aunque ajustada, para calcular y mostrar tarifas por zonas y tratar casos especiales como la C9 o estaciones sin zona. `4ad46b8` añade 334 líneas de implementación/pruebas y 101 filas de datos de zonas; ese volumen no equivale directamente a tiempo y no hay horas registradas para confirmar la estimación.
 
 
-**Estimada frente a real (12/12/2026):** S → M, se quedó corta. 4 commits de 2 personas entre el 02/12 y el 07/12 (unas 1.000 líneas, 470 de pruebas). Después de darla por hecha hubo tres arreglos: «Precio no disponible» sin zona (T-034.5), precios en un archivo de configuración (T-034.6) y la zona de Vallecas con su código nuevo en los horarios de diciembre.
+**Estimada frente a real (12/12/2026):** S → M, se quedó corta. 4 commits de 2 personas entre el 02/12 y el 07/12 (`4ad46b8`, `aba945a`, `c906d98` y `7096115`: unas 1.000 líneas, 470 de pruebas). Después de darla por hecha hubo tres arreglos: «Precio no disponible» sin zona (T-034.5), precios en un archivo de configuración (T-034.6, `c906d98`) y la zona de Vallecas con su código nuevo en los horarios de diciembre (`7096115`).
 
 ---
 
@@ -494,7 +494,7 @@ Como analista de movilidad, quiero comparar dos periodos para ver si el servicio
 - **S:** sí. L; reutilizando los cálculos existentes podría bajar a M.
 - **T:** sí. Tabla, porcentaje y textos fijos.
 
-**Estimada frente a real (12/12/2026):** L → L, bien estimada. Se hizo en 2 días (06–07/12) por 2 personas: unas 600 líneas, 185 de pruebas, con el aviso de cambio de horarios corregido al final (T-029.4).
+**Estimada frente a real (12/12/2026):** L → L, bien estimada. Se hizo en 2 días (06–07/12) por Diego y Sergio (`f2b3d55`): unas 600 líneas, 185 de pruebas, con el aviso de cambio de horarios corregido al final (T-029.4).
 
 ### US-030 — Ver cómo afectan las incidencias al servicio
 
@@ -540,7 +540,7 @@ Como analista de movilidad, quiero ver cuánto tiempo han estado afectadas las l
 - **T:** sí. Cuatro indicadores y una regla de comparación fija.
 
 
-**Estimada frente a real (12/12/2026):** M → L, se quedó corta. 6 commits de 3 personas entre el 29/11 y el 07/12 (unas 2.400 líneas, 718 de pruebas) y una pantalla compartida con US-008; la comparación con el periodo anterior llegó al final.
+**Estimada frente a real (12/12/2026):** M → L, se quedó corta. 6 commits de 3 personas entre el 29/11 y el 07/12 (de `ae4318e` a `3713661`: unas 2.400 líneas, 718 de pruebas) y una pantalla compartida con US-008; la comparación con el periodo anterior llegó al final.
 
 ---
 
@@ -660,7 +660,7 @@ Como viajero, quiero buscar una estación o una dirección y que me salgan suger
 - **S:** sí. M, aunque con 8 criterios es justa.
 - **T:** casi. Números (2 letras, 8 sugerencias) y ejemplo de errata; los criterios 3 y 6 se cerrarán del todo al responder las cuestiones pendientes.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. `BuscadorEstaciones` tiene 11 commits en 6 días desde el 18/10, pero son cambios pequeños (unas 440 líneas); el buscador común con sugerencias se hizo el 06–07/12. La parte de direcciones pasó a `Won't` (D-06), lo que compensó el trabajo de unificar el buscador.
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. `BuscadorEstaciones` tiene 11 commits en 6 días desde el 18/10, pero son cambios pequeños (unas 440 líneas); el buscador común con sugerencias se hizo el 06–07/12 (`0532eba` y `73796b7`). La parte de direcciones pasó a `Won't` (D-06), lo que compensó el trabajo de unificar el buscador.
 
 ### US-021 — Formulario de búsqueda de ruta
 
@@ -707,7 +707,7 @@ Como viajero, quiero un formulario sencillo para indicar origen, destino, hora y
 - **S:** sí. M.
 - **T:** sí. Cada criterio es un comportamiento visible.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. El formulario existía desde el prototipo del Sprint 3; los avisos junto a cada campo y el bloqueo mientras calcula se cerraron en un commit el 07/12, compartido con US-022.
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. El formulario existía desde el prototipo del Sprint 3; los avisos junto a cada campo y el bloqueo mientras calcula se cerraron el 07/12 (`3713661`, Pit), en un commit compartido con US-022.
 
 ### US-022 — Ver los resultados de una ruta de forma comprensible
 
@@ -754,7 +754,7 @@ Como viajero, quiero ver la ruta ordenada y fácil de leer para entender los tra
 - **S:** sí. M, 7 criterios.
 - **T:** sí. Datos de cada tramo y lista cerrada de motivos.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. Las tarjetas de ruta vienen del Sprint 3; el 03/12 se añadieron los motivos de «sin ruta» y el 07/12 el origen y la hora del dato en todos los tramos (commit compartido con US-021).
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. Las tarjetas de ruta vienen del Sprint 3; el 03/12 se añadieron los motivos de «sin ruta» y el 07/12 el origen y la hora del dato en todos los tramos (`3713661`, compartido con US-021).
 
 ### US-023 — Explorar la red en un mapa interactivo
 
@@ -803,7 +803,7 @@ Como viajero, quiero moverme por un mapa de la red para encontrar estaciones, l�
 - **S:** sí. L, 5 criterios.
 - **T:** sí. Botones y comportamientos concretos.
 
-**Estimada frente a real (12/12/2026):** L → M, fue alta. Los criterios 6 y 7 se retiraron por decisión del equipo; el resto se hizo en un commit grande el 11/11 (unas 470 líneas) y retoques en 3 días de 2 personas.
+**Estimada frente a real (12/12/2026):** L → M, fue alta. Los criterios 6 y 7 se retiraron por decisión del equipo; el resto se hizo en un commit grande el 11/11 (`c4d4044`, unas 470 líneas) y retoques de Íñigo y Sergio en 3 días.
 
 ### US-024 — Ver los trenes en tiempo real en el mapa
 
@@ -851,7 +851,7 @@ Como viajero, quiero ver en el mapa dónde están ahora los trenes para decidir 
 - **S:** sí. L con 7 criterios.
 - **T:** sí. 30 segundos, 2 minutos y texto fijo.
 
-**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. Se retiró del Sprint 4 y volvió después; absorbió los criterios 3 a 6 de US-012 (D-01) y depende del tiempo real de Renfe. En Git: 4 commits de 2 personas entre el 11/11 y el 07/12 (unas 1.300 líneas, 240 de pruebas) y la hora de los datos de Renfe (TT-003.6) al final. Confirma la regla 2 de la calibración.
+**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. Se retiró del Sprint 4 y volvió después; absorbió los criterios 3 a 6 de US-012 (D-01) y depende del tiempo real de Renfe. En Git: 4 commits de 2 personas entre el 11/11 y el 07/12 (`c4d4044`, `becc6aa`, `2ebf614` y `3713661`: unas 1.300 líneas, 240 de pruebas) y la hora de los datos de Renfe (TT-003.6) al final. Confirma la regla 2 de la calibración.
 
 ### US-025 — Ver el detalle de una estación
 
@@ -897,7 +897,7 @@ Como viajero, quiero abrir una estación desde el buscador o el mapa y ver en un
 - **S:** sí. M.
 - **T:** sí. Botones y textos concretos.
 
-**Estimada frente a real (12/12/2026):** M → S, fue alta. Reutiliza las llegadas de US-004 y las incidencias de US-017: en Git solo se ve `DetalleEstacion` (un commit de 35 líneas el 03/12) y la vista en la web. Confirma la regla 3 de la calibración.
+**Estimada frente a real (12/12/2026):** M → S, fue alta. Reutiliza las llegadas de US-004 y las incidencias de US-017: en Git solo se ve `DetalleEstacion` (`f235af2`, 35 líneas, 03/12) y la vista en la web. Confirma la regla 3 de la calibración.
 
 ### US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad
 
@@ -1286,7 +1286,7 @@ Como viajero, quiero guardar qué tarjeta y qué título de transporte uso para 
 - **S:** justa. L con 8 criterios; en la práctica roza XL.
 - **T:** sí. Listas cerradas y avisos concretos.
 
-**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. 4 commits de 3 personas entre el 03/12 y el 06/12 (unas 1.500 líneas, 505 de pruebas). El primero (`1fb7102`) borró pruebas y comentarios y rompió un criterio de US-034, y hubo que rehacer las pruebas (T-027.10, 18 pruebas nuevas) y recuperar lo borrado (D-12).
+**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. 4 commits de 3 personas entre el 03/12 y el 06/12 (`1fb7102`, `aba945a`, `868f38f` y `c1456a7`: unas 1.500 líneas, 505 de pruebas). El primero (`1fb7102`) borró pruebas y comentarios y rompió un criterio de US-034, y hubo que rehacer las pruebas (T-027.10, 18 pruebas nuevas) y recuperar lo borrado (D-12).
 
 ### US-016 — Elegir mis líneas frecuentes
 
@@ -1329,7 +1329,7 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 - **S:** sí. M.
 - **T:** sí. Todos son sí o no.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pit el 30/11 (unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pit el 30/11 (`427a65b`: unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
 
 ---
 
@@ -1685,7 +1685,7 @@ Elemento técnico del Product Backlog: obtener los horarios oficiales y los dato
 | TT-003.7 | Marcar cada dato como horario previsto o tiempo real | 6 | ✅ | `ConsultaLlegadas`; prueba `soloEsTiempoRealElTrenConDatosDeRenfe` |
 | TT-003.8 | Si Renfe no responde, seguir con los horarios guardados y avisar | 7 | ✅ | `ActualizadorTiempoReal`, `AlmacenGTFS`, `AvisoHorariosInterceptor` |
 
-**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. Las clases del tiempo real (`ClienteApiRenfe`, `ActualizadorTiempoReal`, `GtfsRtJsonDto`, `RetrasosTiempoReal`) tienen 16 commits en 9 días de 4 personas entre el 10/11 y el 07/12 (unas 1.300 líneas, 513 de pruebas), y la hora de los datos del mapa (TT-003.6) se hizo el último día. Confirma la regla 2 de la calibración.
+**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. Las clases del tiempo real (`ClienteApiRenfe`, `ActualizadorTiempoReal`, `GtfsRtJsonDto`, `RetrasosTiempoReal`) tienen 16 commits en 9 días de 4 personas entre el 10/11 (`d11ac73`) y el 07/12 (unas 1.300 líneas, 513 de pruebas), y la hora de los datos del mapa (TT-003.6, `4ac1993`) se hizo el último día. Confirma la regla 2 de la calibración.
 
 ### US-010 — Calcular rutas con los horarios *(técnico vinculado)*
 
@@ -1746,7 +1746,7 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 | TT-010.5 | Prueba de tiempo: 50 pares de estaciones al azar con los horarios reales, cada uno en menos de 2 s | 4 | ✅ | Medición del 06/12/2026 con los 8.930 pares: máximo 0,27 s (ver «Decisión del 06/12/2026»). No queda como prueba automática porque necesita los horarios reales |
 | TT-010.6 | 5 pruebas con trayectos reales (por ejemplo, Fuenlabrada–Aeropuerto T4) comprobados a mano con el horario de Renfe de una fecha fija | 5 | `Won't` | Decisión del 06/12/2026 |
 
-**Estimada frente a real (12/12/2026):** XL → XL, bien estimada, pero en el límite. `ServicioBuscadorRutas` tiene 17 commits en 10 días de las 5 personas desde el 18/10 (unas 2.400 líneas, 564 de pruebas). El criterio 5 (trayectos comprobados a mano) pasó a `Won't` y el tiempo de cálculo se midió el 06/12 (máximo 0,27 s).
+**Estimada frente a real (12/12/2026):** XL → XL, bien estimada, pero en el límite. `ServicioBuscadorRutas` tiene 17 commits en 10 días de las 5 personas, desde la primera versión del 07/10 (`50eef1b`) (unas 2.400 líneas, 564 de pruebas). El criterio 5 (trayectos comprobados a mano) pasó a `Won't` y el tiempo de cálculo se midió el 06/12 (máximo 0,27 s).
 
 ### US-017 — Detectar incidencias en las líneas *(técnico vinculado)*
 
@@ -1873,34 +1873,34 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 
 | Historia | Talla estimada | Lo que se ve en Git | Talla a la vista de lo hecho | Resultado |
 |---|:-:|---|:-:|---|
-| US-008 | L (8) | 3 días con commits, 2 personas, 21 pruebas; correcciones el 07/12 | L (8) | Bien, pero en el límite |
-| US-013 | XL (13) | 5 días con commits, 3 personas, del 13/11 al 07/12 | XL (13) | Bien |
-| US-014 | S (3) | Commits compartidos con US-013 y US-015; pruebas recuperadas el 06/12 | M (5) | Se quedó corta |
-| US-015 | S (3) | Igual que US-014, más renombrar y borrar; correcciones el 07/12 | M (5) | Se quedó corta |
-| US-019 | M (5) | Prototipo de la web del 22 y 23/10, sin retrabajo | M (5) | Bien |
-| US-026 | L (8) | Poco código; revisión con Lighthouse, «3G lenta» y página de la wiki | L (8) | Bien |
-| US-031 | L (8) | 3 días, un commit por criterio, unas 350 líneas de pruebas | L (8) | Bien |
-| US-032 | L (8) | Poco código propio; reutiliza piezas de US-033 y TT-M.1 | M (5) | Fue alta |
-| US-038 | S (3) | Un commit de 941 líneas (539 de pruebas); talla puesta después de hacerla | M (5) | Se quedó corta |
-| 🔗 US-017 | L (8) | 7 commits, 3 personas, del 22/11 al 07/12; dos ajustes después | XL (13) | Se quedó corta |
-| ⚙️ US-033 | L (8) | Un commit de 1.842 líneas (44 pruebas) y dos arreglos de otra persona en la web | XL (13) | Se quedó corta |
 | US-001 | XL (13) | Primera versión el 06/10; 3 criterios a `Won't` (D-06) | L (8) | Fue alta |
 | US-002 | M (5) | Comparadores desde el 18/10 y etiquetas al final, 3 personas | L (8) | Se quedó corta |
 | US-004 | M (5) | Primera historia con código; 11 commits de 4 personas hasta el 03/12 | L (8) | Se quedó corta |
+| US-008 | L (8) | 3 días con commits, 2 personas, 21 pruebas; correcciones el 07/12 | L (8) | Bien, pero en el límite |
 | US-011 | L (8) | Del 09/10 al 07/12; cierre con 259 líneas de pruebas | L (8) | Bien |
+| US-013 | XL (13) | 5 días con commits, 3 personas, del 13/11 al 07/12 | XL (13) | Bien |
+| US-014 | S (3) | Commits compartidos con US-013 y US-015; pruebas recuperadas el 06/12 | M (5) | Se quedó corta |
+| US-015 | S (3) | Igual que US-014, más renombrar y borrar; correcciones el 07/12 | M (5) | Se quedó corta |
 | US-016 | M (5) | Un commit con 309 líneas de pruebas, sin retrabajo | M (5) | Bien |
+| US-019 | M (5) | Prototipo de la web del 22 y 23/10, sin retrabajo | M (5) | Bien |
 | US-020 | M (5) | Cambios pequeños desde el 18/10; direcciones a `Won't` | M (5) | Bien |
 | US-021 | M (5) | Prototipo del Sprint 3 y cierre el 07/12 | M (5) | Bien |
 | US-022 | M (5) | Prototipo del Sprint 3, motivos el 03/12 y cierre el 07/12 | M (5) | Bien |
 | US-023 | L (8) | Un commit grande el 11/11; 2 criterios retirados | M (5) | Fue alta |
 | US-024 | L (8) | Del 11/11 al 07/12; absorbió criterios de US-012 | XL (13) | Se quedó corta |
 | US-025 | M (5) | Reutiliza llegadas e incidencias; 35 líneas propias | S (3) | Fue alta |
+| US-026 | L (8) | Poco código; revisión con Lighthouse, «3G lenta» y página de la wiki | L (8) | Bien |
 | US-027 | L (8) | 3 personas, 505 líneas de pruebas; rehacer pruebas y recuperar lo borrado | XL (13) | Se quedó corta |
 | US-029 | L (8) | 2 días, 2 personas, 185 líneas de pruebas | L (8) | Bien |
 | US-030 | M (5) | 6 commits de 3 personas, 718 líneas de pruebas | L (8) | Se quedó corta |
+| US-031 | L (8) | 3 días, un commit por criterio, unas 350 líneas de pruebas | L (8) | Bien |
+| US-032 | L (8) | Poco código propio; reutiliza piezas de US-033 y TT-M.1 | M (5) | Fue alta |
 | US-034 | S (3) | 470 líneas de pruebas y 3 arreglos después de darla por hecha | M (5) | Se quedó corta |
+| US-038 | S (3) | Un commit de 941 líneas (539 de pruebas); talla puesta después de hacerla | M (5) | Se quedó corta |
 | 🔗 US-003 | L (8) | 16 commits en 9 días de 4 personas | XL (13) | Se quedó corta |
 | 🔗 US-010 | XL (13) | 17 commits en 10 días de las 5 personas | XL (13) | Bien, en el límite |
+| 🔗 US-017 | L (8) | 7 commits, 3 personas, del 22/11 al 07/12; dos ajustes después | XL (13) | Se quedó corta |
+| ⚙️ US-033 | L (8) | Un commit de 1.842 líneas (44 pruebas) y dos arreglos de otra persona en la web | XL (13) | Se quedó corta |
 | **Total** | **192** | | **221** | **29 puntos más (+15 %)** |
 
 **Qué se ve**
