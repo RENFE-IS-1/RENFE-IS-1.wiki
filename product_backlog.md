@@ -47,31 +47,31 @@ Cuando dos historias necesitan el mismo trabajo, la tarea aparece en las dos con
 | Orden | ID | Título | Tipo | Prioridad | Talla | Estado (Kanban) | Se apoya en / Da soporte a |
 |---|---|---|---|---|---|---|---|
 | 1 | US-033 | Mantener los horarios siempre al día | ⚙️ Solo backlog | Must | L | Completada | Origen: riesgo R01 |
-| 2 | US-003 | Obtener los datos de Renfe | 🔗 Vinculado | Must | L | En curso | Da soporte a US-004, 012, 023, 024, 025, 032 |
-| 3 | US-010 | Calcular rutas con los horarios | 🔗 Vinculado | Must | XL | En revisión | Da soporte a US-001, 002, 011, 022, 027, 028, 034 |
-| 4 | US-001 | Encontrar una ruta entre dos lugares | 👤 Historia | Must | XL | En curso | Se apoya en US-010 |
-| 5 | US-020 | Buscar estaciones y direcciones | 👤 Historia | Must | M | En revisión | — |
-| 6 | US-021 | Formulario de búsqueda de ruta | 👤 Historia | Must | M | En revisión | — |
-| 7 | US-022 | Ver los resultados de una ruta de forma comprensible | 👤 Historia | Must | M | En revisión | Se apoya en US-010 |
+| 2 | US-003 | Obtener los datos de Renfe | 🔗 Vinculado | Must | L | Completada | Da soporte a US-004, 012, 023, 024, 025, 032 |
+| 3 | US-010 | Calcular rutas con los horarios | 🔗 Vinculado | Must | XL | Completada | Da soporte a US-001, 002, 011, 022, 027, 028, 034 |
+| 4 | US-001 | Encontrar una ruta entre dos lugares | 👤 Historia | Must | XL | Completada | Se apoya en US-010 |
+| 5 | US-020 | Buscar estaciones y direcciones | 👤 Historia | Must | M | Completada | — |
+| 6 | US-021 | Formulario de búsqueda de ruta | 👤 Historia | Must | M | Completada | — |
+| 7 | US-022 | Ver los resultados de una ruta de forma comprensible | 👤 Historia | Must | M | Completada | Se apoya en US-010 |
 | 8 | US-026 | Usar la app en cualquier dispositivo y con ayudas de accesibilidad | 👤 Historia | Must | L | Completada | — |
 | 9 | US-019 | Pantalla principal organizada | 👤 Historia | Must | M | Completada | — |
 | 10 | US-032 | Entender los errores, los resultados vacíos y los datos antiguos | 👤 Historia | Must | L | Completada | Se apoya en US-003 |
-| 11 | US-011 | Planificar un viaje a una hora concreta | 👤 Historia | Should | L | En curso | Se apoya en US-010 |
-| 12 | US-002 | Comparar rutas alternativas | 👤 Historia | Should | M | En curso | Se apoya en US-010 |
-| 13 | US-004 | Consultar las próximas llegadas a una estación | 👤 Historia | Should | M | En curso | Se apoya en US-003 |
-| 14 | US-023 | Explorar la red en un mapa interactivo | 👤 Historia | Should | L | En curso | Se apoya en US-003 y US-017 |
-| 15 | US-024 | Ver los trenes en tiempo real en el mapa | 👤 Historia | Should | L | En curso | Se apoya en US-003 |
+| 11 | US-011 | Planificar un viaje a una hora concreta | 👤 Historia | Should | L | Completada | Se apoya en US-010 |
+| 12 | US-002 | Comparar rutas alternativas | 👤 Historia | Should | M | Completada | Se apoya en US-010 |
+| 13 | US-004 | Consultar las próximas llegadas a una estación | 👤 Historia | Should | M | Completada | Se apoya en US-003 |
+| 14 | US-023 | Explorar la red en un mapa interactivo | 👤 Historia | Should | L | Completada | Se apoya en US-003 y US-017 |
+| 15 | US-024 | Ver los trenes en tiempo real en el mapa | 👤 Historia | Should | L | Completada | Se apoya en US-003 |
 | 16 | US-012 | Ver la red y los trenes en un mapa | 👤 Historia | Should | XL | Fusionada | Fusionada el 06/12/2026 en US-023 y US-024 (D-01); no suma puntos |
-| 17 | US-034 | Ver el precio del billete de una ruta | 👤 Historia | Should | S | En revisión | Se apoya en US-010 |
-| 18 | US-027 | Indicar mi tarjeta y mi título de transporte | 👤 Historia | Should | L | En revisión | Se apoya en US-010 |
-| 19 | US-025 | Ver el detalle de una estación | 👤 Historia | Should | M | En revisión | Se apoya en US-003 y US-017 |
-| 20 | US-030 | Ver cómo afectan las incidencias al servicio | 👤 Historia | Should | M | En revisión | Se apoya en US-017 |
+| 17 | US-034 | Ver el precio del billete de una ruta | 👤 Historia | Should | S | Completada | Se apoya en US-010 |
+| 18 | US-027 | Indicar mi tarjeta y mi título de transporte | 👤 Historia | Should | L | Completada | Se apoya en US-010 |
+| 19 | US-025 | Ver el detalle de una estación | 👤 Historia | Should | M | Completada | Se apoya en US-003 y US-017 |
+| 20 | US-030 | Ver cómo afectan las incidencias al servicio | 👤 Historia | Should | M | Completada | Se apoya en US-017 |
 | 21 | US-017 | Detectar incidencias en las líneas | 🔗 Vinculado | Should | L | Completada | Da soporte a US-018, 023, 025, 029, 030, 031 |
 | 22 | US-031 | Ver avisos de incidencias dentro de la app | 👤 Historia | Should | L | Completada | Se apoya en US-017 |
 | 23 | US-013 | Crear una cuenta e iniciar sesión | 👤 Historia | Should | XL | Completada | — |
-| 24 | US-029 | Comparar indicadores entre dos periodos | 👤 Historia | Should | L | Pendiente | Se apoya en US-017 |
+| 24 | US-029 | Comparar indicadores entre dos periodos | 👤 Historia | Should | L | Completada | Se apoya en US-017 |
 | 25 | US-028 | Buscar rutas que se ajusten a mis necesidades de accesibilidad | 👤 Historia | Should | M | Pendiente | Se apoya en US-010 |
-| 26 | US-016 | Elegir mis líneas frecuentes | 👤 Historia | Could | M | Pendiente | — |
+| 26 | US-016 | Elegir mis líneas frecuentes | 👤 Historia | Could | M | Completada | — |
 | 27 | US-018 | Recibir un email cuando hay una incidencia en mis líneas | 👤 Historia | Could | M | Pendiente | Se apoya en US-017 |
 | 28 | US-008 | Identificar zonas mal comunicadas | 👤 Historia | Could | L | Completada | — |
 | 29 | US-014 | Guardar estaciones favoritas | 👤 Historia | Could | S | Completada | — |
@@ -362,7 +362,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 
 ### EP-01 — Planificación de viajes y consulta de horarios
 
-#### 👤 US-001 — Encontrar una ruta entre dos lugares · Kanban: En curso
+#### 👤 US-001 — Encontrar una ruta entre dos lugares · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -376,7 +376,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-001.8 | En la web, elegir el punto tocando el mapa **o** con la ubicación del dispositivo (basta una) | 2 | `Won't` | D-06 |
 | T-001.9 | Prueba: desde un punto a 300 m de una estación conocida sale un tramo andando más el tren | 2, 3, 5 | `Won't` | D-06 |
 
-#### 👤 US-002 — Comparar rutas alternativas · Kanban: En curso
+#### 👤 US-002 — Comparar rutas alternativas · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -392,7 +392,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-002.10 | *Mejora opcional:* ordenar también por minutos andando | — | ⬜ | |
 | T-002.11 | Si dos rutas empatan en el criterio elegido, va primero la que llega antes | — | ✅ | La lista se ordena primero por llegada y el segundo orden lo respeta |
 
-#### 👤 US-011 — Planificar un viaje a una hora concreta · Kanban: En curso
+#### 👤 US-011 — Planificar un viaje a una hora concreta · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -418,7 +418,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-028.5 | Si ninguna ruta cumple, mensaje «Ninguna ruta cumple tus opciones» y botón «Quitar opciones» | 4 | ⬜ |
 | T-028.6 | Casillas en el formulario, etiqueta por estación y pruebas de los tres valores | 1–4 | ⬜ |
 
-#### 👤 US-004 — Consultar las próximas llegadas a una estación · Kanban: En curso
+#### 👤 US-004 — Consultar las próximas llegadas a una estación · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -429,7 +429,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-004.5 | Prueba: una llegada sin datos de Renfe sale como horario previsto | 6 | ✅ | `ConsultaLlegadasTest.soloEsTiempoRealElTrenConDatosDeRenfe` |
 | T-004.6 | Si no hay llegadas, decir por qué (cuatro motivos) | 7 | ✅ | `MotivoSinLlegadas` |
 
-#### 👤 US-034 — Ver el precio del billete de una ruta · Kanban: En revisión
+#### 👤 US-034 — Ver el precio del billete de una ruta · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -502,7 +502,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-009.4 | Texto fijo «Resultado aproximado…» | 5 | ⬜ |
 | T-009.5 | Pantalla y pruebas | 1–5 | ⬜ |
 
-#### 👤 US-029 — Comparar indicadores entre dos periodos · Kanban: Pendiente
+#### 👤 US-029 — Comparar indicadores entre dos periodos · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado |
 |---|---|---|---|
@@ -512,7 +512,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-029.4 | Avisar si los horarios oficiales cambiaron entre los dos periodos. 07/12 (`f2b3d55`): solo si el inicio de validez o la descarga de los horarios cae entre los dos periodos. **Limitación:** la app solo conoce los horarios cargados ahora, no guarda los anteriores | 4 | ✅ |
 | T-029.5 | Tabla comparativa con el texto fijo, control de acceso y pruebas (`ServicioComparacionPeriodosTest`, 8 pruebas) | 5, 6 | ✅ |
 
-#### 👤 US-030 — Ver cómo afectan las incidencias al servicio · Kanban: En revisión
+#### 👤 US-030 — Ver cómo afectan las incidencias al servicio · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -550,7 +550,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-019.5 | Cambiar de pestaña sin perder lo escrito | 5 | ✅ |
 | T-019.6 | Comprobar a 360, 768 y 1280 px con las seis pestañas | 6 | ✅ |
 
-#### 👤 US-020 — Buscar estaciones y direcciones · Kanban: En revisión
+#### 👤 US-020 — Buscar estaciones y direcciones · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -565,7 +565,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-020.9 | Botón «✕» para borrar el campo | 6 | ✅ | Revisado el 07/12: se borra o cambia escribiendo y el resto del formulario se conserva. D-09: no se añade botón «✕» |
 | T-020.10 | Usar el mismo buscador en origen, destino, llegadas y mapa | 7 | ✅ | 07/12 (`73796b7`): `activarSugerenciasEstacion` en origen, destino, llegadas y mapa |
 
-#### 👤 US-021 — Formulario de búsqueda de ruta · Kanban: En revisión
+#### 👤 US-021 — Formulario de búsqueda de ruta · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -578,7 +578,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-021.7 | Si falla, conservar los datos y ofrecer reintentar | 7 | ✅ | Botón «Reintentar» (03/12) |
 | T-021.8 | *Mejora:* que el mensaje de error sea el del servidor y no uno genérico | 7 | ✅ | Misma tarea que TT-M.1 (`3713661`) |
 
-#### 👤 US-022 — Ver los resultados de una ruta de forma comprensible · Kanban: En revisión
+#### 👤 US-022 — Ver los resultados de una ruta de forma comprensible · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -590,7 +590,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-022.6 | Tramos desplegables dentro de la tarjeta | 6 | ✅ | |
 | T-022.7 | Motivo cuando no hay ruta y botones para cambiar la búsqueda | 7 | ✅ | `MotivoSinRuta`, `ACCIONES_SIN_RUTA`; prueba `explicaElMotivoCuandoNoHayRuta` |
 
-#### 👤 US-023 — Explorar la red en un mapa interactivo · Kanban: En curso
+#### 👤 US-023 — Explorar la red en un mapa interactivo · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -603,7 +603,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-023.7 | Si los horarios han caducado, marcar el mapa con un aviso de texto | — | ✅ | El aviso de horarios caducados de US-033 sale encima de todas las pestañas, también la del mapa |
 | T-023.8 | Medir con toda la red visible: aparece en menos de 3 s y responde en menos de 1 s | 7 | `Retirada` | El equipo quitó el criterio 7 el 06/12/2026 |
 
-#### 👤 US-024 — Ver los trenes en tiempo real en el mapa · Kanban: En curso
+#### 👤 US-024 — Ver los trenes en tiempo real en el mapa · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -616,7 +616,7 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-024.7 | Leyenda «sin tiempo real» para las líneas sin datos | 7 | ✅ | `mostrarLineasSinTrenes` |
 | T-024.8 | Pruebas de `obsoleto` y `destino` en `MapaTrenesUnitTest` | 2, 4 | ✅ | `MapaTrenesUnitTest` (destino, próxima parada, datos antiguos y hora de los datos) |
 
-#### 👤 US-025 — Ver el detalle de una estación · Kanban: En revisión
+#### 👤 US-025 — Ver el detalle de una estación · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -714,7 +714,7 @@ Resultados en [Revisión de accesibilidad](revision_accesibilidad).
 | T-015.5 | Sin sesión, invitar a iniciarla | 5 | ✅ | |
 | T-015.6 | *Mejora (no cambia el estado):* misma tarea que TT-M.7 | — | ✅ | `PreferenciasControllerUnitTest` |
 
-#### 👤 US-027 — Indicar mi tarjeta y mi título de transporte · Kanban: En revisión
+#### 👤 US-027 — Indicar mi tarjeta y mi título de transporte · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|
@@ -730,7 +730,7 @@ Resultados en [Revisión de accesibilidad](revision_accesibilidad).
 | T-027.10 | Pruebas del título: guardar, datos erróneos (400), borrar, precio con abono y Bonotren, y ruta fuera de zona | 1–8 | ✅ | 18 pruebas añadidas el 06/12 (`aba945a`) en `PreferenciasControllerTest` y `ComprobadorTituloTransporteTest` |
 | T-027.11 | *Mejora:* mover la comprobación de cobertura al servidor para poder probarla | 4, 5, 8 | ✅ | `aba945a`: `ComprobadorTituloTransporte` en el servidor, con `ComprobadorTituloTransporteTest`; la web solo lo dibuja |
 
-#### 👤 US-016 — Elegir mis líneas frecuentes · Kanban: Pendiente
+#### 👤 US-016 — Elegir mis líneas frecuentes · Kanban: Completada
 
 | ID | Tarea técnica | Criterio | Estado | Dónde |
 |---|---|---|---|---|

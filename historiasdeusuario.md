@@ -109,7 +109,7 @@ Estas definiciones se usan en los criterios de aceptación para que no se puedan
 Cada historia tiene estos apartados:
 
 - **Tipo:** 👤 historia de usuario. Los elementos técnicos no son historias y están en el [Product Backlog](product_backlog) con dos marcas: 🔗 *técnico vinculado a historias* (US-003, US-010, US-017) y ⚙️ *técnico solo de backlog* (US-033 y mantenimiento).
-- **Épica** y **estado en el Kanban** a 04/12/2026 (Pendiente, En curso, En revisión o Completada). El detalle está en [Estado de las historias](estado_historias).
+- **Épica** y **estado en el Kanban** a 12/12/2026 (Pendiente, En curso, En revisión o Completada). El detalle está en [Estado de las historias](estado_historias).
 - **Historia de usuario:** quién, qué y para qué, sin palabras técnicas.
 - **Prioridad** y **talla**, cada una con su razón.
 - **Criterios de aceptación:** cada uno se responde con **sí o no**. Si un criterio tiene dos partes, se cumple solo si se cumplen las dos.
@@ -128,7 +128,7 @@ Cada historia tiene estos apartados:
 
 ### US-001 — Encontrar una ruta entre dos lugares
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -185,7 +185,7 @@ Como viajero, quiero indicar de dónde salgo y adónde voy para saber qué trene
 
 ### US-002 — Comparar rutas alternativas
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -240,7 +240,7 @@ Como viajero, quiero ver varias formas de hacer el mismo viaje para elegir la qu
 
 ### US-011 — Planificar un viaje a una hora concreta
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -341,7 +341,7 @@ Como viajero con movilidad reducida, quiero indicar qué necesito para que solo 
 
 ### US-004 — Consultar las próximas llegadas a una estación
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -387,7 +387,7 @@ Como viajero, quiero ver cuándo llegan los próximos trenes a una estación par
 
 ### US-034 — Ver el precio del billete de una ruta
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -682,7 +682,7 @@ Como analista de movilidad, quiero probar qué pasaría si se añade una parada 
 
 ### US-029 — Comparar indicadores entre dos periodos
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -728,7 +728,7 @@ Como analista de movilidad, quiero comparar dos periodos para ver si el servicio
 
 ### US-030 — Ver cómo afectan las incidencias al servicio
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -842,7 +842,7 @@ Como viajero, quiero una pantalla de inicio con las funciones bien separadas par
 
 ### US-020 — Buscar estaciones y direcciones
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -893,7 +893,7 @@ Como viajero, quiero buscar una estación o una dirección y que me salgan suger
 
 ### US-021 — Formulario de búsqueda de ruta
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -940,7 +940,7 @@ Como viajero, quiero un formulario sencillo para indicar origen, destino, hora y
 
 ### US-022 — Ver los resultados de una ruta de forma comprensible
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -987,7 +987,7 @@ Como viajero, quiero ver la ruta ordenada y fácil de leer para entender los tra
 
 ### US-023 — Explorar la red en un mapa interactivo
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -1036,7 +1036,7 @@ Como viajero, quiero moverme por un mapa de la red para encontrar estaciones, l�
 
 ### US-024 — Ver los trenes en tiempo real en el mapa
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -1084,7 +1084,7 @@ Como viajero, quiero ver en el mapa dónde están ahora los trenes para decidir 
 
 ### US-025 — Ver el detalle de una estación
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -1465,7 +1465,7 @@ Como viajero, quiero guardar las rutas que hago a menudo para no escribirlas cad
 
 ### US-027 — Indicar mi tarjeta y mi título de transporte
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
 
 **Propuesta por:** Gonzalo.
 
@@ -1519,7 +1519,7 @@ Como viajero, quiero guardar qué tarjeta y qué título de transporte uso para 
 
 ### US-016 — Elegir mis líneas frecuentes
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Pendiente
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -1684,3 +1684,4 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 | 1.8 | 2026-12-06 | US-001 (criterios 2, 3 y 5) y US-020 (direcciones de los criterios 1 y 2): `Won't` por la decisión D-06; las historias quedan para estaciones |
 | 1.9 | 2026-12-08 | Talla estimada frente a esfuerzo real en las historias completadas («Estimada frente a real») y nueva sección [Calibración de las tallas](#calibración-de-las-tallas). Las tallas originales no cambian |
 | 1.10 | 2026-12-12 | «Estimada frente a real» y filas de la [Calibración de las tallas](#calibración-de-las-tallas) para las 17 historias y elementos técnicos completados después del 08/12 (US-001, 002, 003, 004, 010, 011, 016, 020 a 025, 027, 029, 030 y 034) |
+| 1.11 | 2026-12-12 | «Estado en el Kanban» de cada historia actualizado al Kanban a 12/12/2026 (antes, a 04/12/2026) |
