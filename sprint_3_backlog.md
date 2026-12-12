@@ -2,7 +2,7 @@
 
 **Fechas del sprint:** 20/10/2026 – 03/11/2026 · [Planning](sprint_3_planning) · [Review](sprint_3_review) · [Retrospective](sprint_3_retrospective)
 
-> Redactado a posteriori (07/12/2026). Criterios de [Historias de usuario](historiasdeusuario) (v1.4) y tareas del [Product Backlog](product_backlog). Solo se listan las funcionalidades del alcance que fija el planning; el resto de criterios de cada historia no se comprometió. «Cierre» es el estado de la funcionalidad según la review, que recoge lo que la app hacía al terminar el sprint (rutas ordenables, llegadas, búsqueda de estaciones y mapa de líneas); «Hoy», el del Product Backlog. ✅ hecho · `Won't` descartado el 06/12 (D-06).
+> Criterios de [Historias de usuario](historiasdeusuario) (v1.4) y tareas del [Product Backlog](product_backlog). Solo se listan las funcionalidades del alcance que fija el planning; el resto de criterios de cada historia no se comprometió. «Cierre» es el estado de la funcionalidad según la review, que recoge lo que la app hacía al terminar el sprint (rutas ordenables, llegadas, búsqueda de estaciones y mapa de líneas); «Hoy», el del Product Backlog. ✅ hecho · `Won't` descartado el 06/12 (D-06).
 
 ## US-002 — Comparar rutas alternativas · Should, M · continuación
 

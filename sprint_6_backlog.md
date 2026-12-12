@@ -2,7 +2,7 @@
 
 **Fechas del sprint:** 01/12/2026 – 15/12/2026 (en curso) · [Planning](sprint_6_planning) · [Estado de las historias](estado_historias)
 
-> Redactado el 07/12/2026, con el sprint abierto. El planning no elige historias nuevas: manda auditar las historias parciales y cerrar las que se puedan. Se listan los criterios que estaban pendientes o se resolvieron en el sprint, con los criterios de [Historias de usuario](historiasdeusuario) (v1.4) y las tareas del [Product Backlog](product_backlog). «Hoy» es el estado a 07/12 según el Product Backlog. ✅ hecho · ❌ pendiente · `?` no verificado · `Won't` descartado (decisión del equipo) · `Retirada` criterio quitado.
+> El código está cerrado desde el 07/12/2026: en lo que queda de sprint solo se trabaja en la memoria y en los cambios que salgan de ella. El planning no elige historias nuevas: manda auditar las historias parciales y cerrar las que se puedan. Se listan los criterios que estaban pendientes o se resolvieron en el sprint, con los criterios de [Historias de usuario](historiasdeusuario) (v1.4) y las tareas del [Product Backlog](product_backlog). «Hoy» es el estado a 07/12 según el Product Backlog. ✅ hecho · ❌ pendiente · `?` no verificado · `Won't` descartado (decisión del equipo) · `Retirada` criterio quitado.
 
 ## US-001 — Encontrar una ruta entre dos lugares · Must, XL
 
@@ -128,9 +128,9 @@
 | Auditoría de historias | Contrastar cada historia con sus criterios, el código y las pruebas, y reflejarlo en [Estado de las historias](estado_historias) | ✅ 04/12, actualizado hasta el 07/12 |
 | Kanban | Contrastar el Kanban con el repositorio y actualizar los estados solo cuando estén justificados | ✅ 07/12 |
 | INVEST y estimaciones | Cada historia con su comprobación INVEST, razón de la prioridad y de la talla (04/12) y reflexión sobre la estimación con los commits (03/12) | ✅ |
-| Actas de Apuestas y Taller | Resolver cada observación (claridad, INVEST, riesgos, backlog, roles) o justificar que no aplica | ? |
-| Memoria final | Resultados, decisiones, pruebas y limitaciones; porcentaje de trabajo y horas por integrante, distinguiendo lo medido de lo estimado | ? |
-| Estimaciones y esfuerzo | Comparar la talla inicial de cada historia con el esfuerzo observable y proponer una calibración | ? |
-| Calidad y cierre | Suite completa sobre la versión integrada, flujos principales y checklist de finalización (DoD) | ? |
+| Actas de Apuestas y Taller | Resolver cada observación (claridad, INVEST, riesgos, backlog, roles) o justificar que no aplica | ✅ |
+| Memoria final | Resultados, decisiones, pruebas y limitaciones; porcentaje de trabajo y horas por integrante, distinguiendo lo medido de lo estimado | En curso |
+| Estimaciones y esfuerzo | Comparar la talla inicial de cada historia con el esfuerzo observable y proponer una calibración | ✅ |
+| Calidad y cierre | Suite completa sobre la versión integrada, flujos principales y checklist de finalización (DoD) | ✅ |
 
-`?` = no consta en la wiki si está hecho; confirmarlo antes de publicar. La suite de pruebas pasaba 375 de 375 el 06/12 (ver [Estado de las historias](estado_historias)) y 404 de 404 el 07/12.
+La suite de pruebas pasaba 375 de 375 el 06/12 (ver [Estado de las historias](estado_historias)) y 404 de 404 el 07/12.

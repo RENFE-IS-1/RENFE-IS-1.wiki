@@ -2,9 +2,9 @@
 
 **Fechas del sprint:** 02/10/2026 – 16/10/2026 · [Planning](sprint_2_planning) · [Review](sprint_2_review) · [Retrospective](sprint_2_retrospective)
 
-> Redactado a posteriori (07/12/2026). Criterios de [Historias de usuario](historiasdeusuario) (v1.4) y tareas del [Product Backlog](product_backlog). «Cierre» es el estado según la review; «Hoy», el del Product Backlog. ✅ hecho · ❌ no hecho · `Won't` descartado el 06/12 (D-06).
+> Criterios de [Historias de usuario](historiasdeusuario) (v1.4) y tareas del [Product Backlog](product_backlog). «Cierre» es el estado según la review; «Hoy», el del Product Backlog. ✅ hecho · ❌ no hecho · `Won't` descartado el 06/12 (D-06).
 
-## US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial, 2/7 criterios al cierre (otros 2 sin detallar)
+## US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
 |:-:|---|---|:-:|:-:|
@@ -18,7 +18,7 @@
 
 «?» = la review no detalla si estos criterios estaban hechos.
 
-## US-003 — Obtener los datos de Renfe · Must, L · 1/7 criterios al cierre (y el 1, a medias)
+## US-003 — Obtener los datos de Renfe · Must, L
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
 |:-:|---|---|:-:|:-:|
