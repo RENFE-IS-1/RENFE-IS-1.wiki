@@ -3,7 +3,7 @@
 **Autor:** Sergio Vázquez Fernández
 **Fecha:** 12/12/2026
 
-Esta página describe qué ha hecho cada miembro del equipo a lo largo del proyecto y cuál ha sido su contribución. Sale del [diario de trabajo](diario_de_trabajo), del historial de commits del repositorio y de la wiki, de los plannings y de las páginas de la memoria. No se registraron horas, así que no se dan horas ni porcentajes. El [recuento de commits y líneas](diario_de_trabajo#recuento-de-commits-y-líneas) de cada persona está al final del diario; sirve de indicador, pero no mide por sí solo cuánto ha trabajado cada uno.
+Esta página describe qué ha hecho cada miembro del equipo a lo largo del proyecto y cuál ha sido su contribución. Sale del [diario de trabajo](diario_de_trabajo), del historial de commits del repositorio y de la wiki, de los plannings y de las páginas de la memoria. No se registraron horas, así que no se dan horas ni porcentajes. Cada persona añade a su sección una reflexión sobre su trabajo, escrita por ella misma. El [recuento de commits y líneas](diario_de_trabajo#recuento-de-commits-y-líneas) de cada persona está al final del diario; sirve de indicador, pero no mide por sí solo cuánto ha trabajado cada uno.
 
 ## Índice
 
@@ -46,11 +46,18 @@ Todos hemos sido developers: todos hemos programado y documentado. Además, Serg
 
 **Gestión y documentación**
 - Como Product Owner: épica de frontend EP-10 con US-019 a US-026, primera prioridad y tamaño de todas las historias (Sprint 3), notación MoSCoW y de tallas (Sprint 5), US-033 y US-038 en el backlog y las decisiones del Sprint 6 sobre qué se queda fuera.
-- Plannings de los Sprints 4, 5 y 6; actas de revisión recibidas de los grupos Apuestas y Taller y sus correcciones.
+- Plannings de los Sprints 4, 5 y 6.
+- Recibió las dos revisiones técnicas formales internas, de los grupos Apuestas y Taller, las pasó a la wiki y coordinó sus correcciones.
 - Kanban: lo llevó casi entero, desde que cada historia pasó a ser una issue hasta el cierre ([Kanban](kanban)).
 - Wiki: navegación, portada, Archivo, Checklist de finalización, Fuentes de datos; diario de trabajo y recuento de commits; licencia Apache 2.0.
 - Sprint 1 Backlog y las marcas de «primera vez» en los demás.
 - Memoria: [Historias de usuario](historias_de_usuario), [Product Backlog](backlog_del_producto), [Sprint Backlogs](backlogs_de_los_sprints), [Kanban](kanban) y esta página.
+
+**Reflexión**
+
+Ser Product Owner y developer a la vez me ha obligado a mirar el proyecto desde dos lados: decidir qué era más importante para el usuario sin dejar de programar mi parte. Al principio el Product Backlog era sobre todo una lista de historias, y me costó entender cómo mantenerlo vivo. Las dos revisiones técnicas que recibimos, de los grupos Apuestas y Taller, me ayudaron mucho: nos enseñaron a escribir criterios que se cumplen o no se cumplen, a dividir las historias grandes, a quitar dependencias entre historias y a priorizar con MoSCoW. A partir de ellas implementamos y mejoramos la especificación técnica de cada historia, y eso me dio una forma clara de decidir qué entraba en cada sprint y qué se quedaba fuera.
+
+También aprendí que el Kanban solo sirve si refleja la realidad. Lo llevé casi entero, y cuando cada historia pasó a ser una tarjeta con su talla, sus puntos y su prioridad, el estado del proyecto se podía ver de un vistazo y comparar con el código. Si empezara de nuevo, usaría el Kanban desde el primer sprint, registraría en él qué historias entran en cada sprint y escribiría los criterios comprobables desde la primera versión de las historias. Me llevo, sobre todo, la importancia de recoger bien lo que piden el cliente y las revisiones: muchas de las mejores decisiones del backlog salieron de ahí.
 
 ## 3. Rodrigo Antequera Díaz
 
