@@ -64,7 +64,7 @@ Su papel de Product Owner se reflejó, entre otras cosas, en su proactividad a l
   - creó los plannings de los Sprints 4, 5 y 6;
   - tras las revisiones técnicas, reescribió los documentos de los Sprints 1, 2 y 4 (Sprint 5).
 - Pasó la definición de terminado a su propia página, la [Checklist de finalización](checklist_dod) (Sprint 5), y redactó los Sprint Backlogs con Íñigo (Sprint 6).
-- [Kanban](kanban): lo llevó desde el Sprint 5 hasta el cierre.
+- [Kanban](kanban): creó 35 de las 43 tarjetas y llevó el estado del tablero desde el Sprint 5 hasta el cierre.
 - Recibió las dos revisiones técnicas formales internas, de los grupos Apuestas y Taller, las pasó a la wiki (Sprint 5) y se encargó de sus correcciones (Sprints 5 y 6): hizo la mayoría y repartió y organizó el resto.
 - Organizó el trabajo del Sprint 6.
 - Relación con los profesores: consultó al profesor sobre la licencia (Sprint 5), escribió a la profesora de IS2 sobre la continuidad del proyecto e hizo la mitad de las exposiciones en clase.
