@@ -5,6 +5,7 @@
 
 - [Introducción](introduccion)
 - [Equipo y funcionamiento Scrum](equipo_y_scrum)
+- [Historias de usuario](historias_de_usuario)
 - [Uso de GitHub](uso_de_github)
 - [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro)
 - [Código y pruebas](codigo_y_pruebas)
