@@ -10,7 +10,7 @@
 - [1. Herramientas y tecnologías](#1-herramientas-y-tecnologías)
 - [2. Cómo está organizado el código](#2-cómo-está-organizado-el-código)
 - [3. Estrategia de pruebas](#3-estrategia-de-pruebas)
-- [4. Cobertura con JaCoCo](#4-cobertura-con-jacoco)
+- [4. Cobertura de las pruebas](#4-cobertura-de-las-pruebas)
 - [5. Evolución de las pruebas sprint a sprint](#5-evolución-de-las-pruebas-sprint-a-sprint)
 - [6. Problemas y qué aprendimos](#6-problemas-y-qué-aprendimos)
 
@@ -56,7 +56,6 @@ Más detalle en [Fuentes de datos](fuentes_de_datos).
 | **Mockito** | Simular dependencias (repositorios, otros servicios) en las pruebas unitarias. |
 | **MockMvc** | Hacer peticiones HTTP a la API dentro de las pruebas, sin arrancar un servidor real. |
 | **MockRestServiceServer** | Simular las respuestas de Renfe para que las pruebas no dependan de Internet. |
-| **JaCoCo** | Medir la cobertura de las pruebas (ver [apartado 4](#4-cobertura-con-jacoco)). |
 
 ### Entorno de trabajo
 
@@ -83,9 +82,9 @@ Más detalle en [Fuentes de datos](fuentes_de_datos).
 
 *Pendiente: tipos de prueba con ejemplos, reglas que seguimos y cómo se ejecutan.*
 
-## 4. Cobertura con JaCoCo
+## 4. Cobertura de las pruebas
 
-*Pendiente: cómo se mide, resultados por paquete, captura del informe e interpretación.*
+*Pendiente: qué partes del código tienen pruebas y cuáles no, y cómo lo comprobamos sin herramienta de cobertura.*
 
 ## 5. Evolución de las pruebas sprint a sprint
 
