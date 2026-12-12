@@ -238,7 +238,7 @@ Al compartir calendario, el riesgo no es que falte una persona, sino que baje la
 - Avisos en el grupo si alguien va a faltar.
 
 **3.7.3 Gestión**
-- Si la carga de otras asignaturas impide avanzar, se reduce el alcance del sprint (ver 3.6.3) en vez de retrasar las historias P0.
+- Si la carga de otras asignaturas impide avanzar, se reduce el alcance del sprint (ver 3.6.3) en vez de retrasar las historias Must.
 - Si falta una persona, el suplente continúa su historia.
 
 ### 3.8 R09 — Agotar la cuota de Git LFS (T; cerrado el 30/11)
