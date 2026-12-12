@@ -4,7 +4,7 @@
 
 > Redactado a posteriori (07/12/2026). Criterios de [Historias de usuario](historiasdeusuario) (v1.4) y tareas del [Product Backlog](product_backlog). «Cierre» es el estado según la review; «Hoy», el del Product Backlog. ✅ hecho · ❌ no hecho · `Won't` descartado el 06/12 (D-06).
 
-## US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial, 55 % al cierre
+## US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial, 2/7 criterios al cierre (otros 2 sin detallar)
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
 |:-:|---|---|:-:|:-:|
@@ -16,9 +16,9 @@
 | 6 | Avisar cuando no hay ruta, con el motivo | T-001.3 | ? | ✅ |
 | 7 | Mostrar todos los tramos de la ruta | T-001.4 | ? | ✅ |
 
-«?» = la review da el 55 % de la historia y no detalla qué criterios son parciales.
+«?» = la review no detalla si estos criterios estaban hechos.
 
-## US-003 — Obtener los datos de Renfe · Must, L · 50 % al cierre
+## US-003 — Obtener los datos de Renfe · Must, L · 1/7 criterios al cierre (y el 1, a medias)
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
 |:-:|---|---|:-:|:-:|
