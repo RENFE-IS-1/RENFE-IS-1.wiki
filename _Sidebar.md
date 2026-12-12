@@ -1,7 +1,7 @@
 [Home](Home)
 
 <details open>
-<summary><b>El proyecto</b></summary>
+<summary><a href="memoria"><b>Memoria</b></a></summary>
 
 - [Introducción](introduccion)
 - [Equipo y funcionamiento Scrum](equipo_y_scrum)
@@ -32,8 +32,6 @@
 [Historias de usuario](historiasdeusuario)
 
 [Diagrama de clases](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/diagrama-uml.pdf)
-
-[Memoria](memoria)
 
 [Diario](diario_de_trabajo)
 
