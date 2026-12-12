@@ -202,7 +202,7 @@ Como viajero, quiero indicar de dónde salgo y adónde voy para saber qué trene
 - **S — Pequeña:** no del todo. Es XL (7 a 14 horas), dentro del límite, pero es la primera candidata a dividirse.
 - **T — Testeable:** sí. Cada criterio tiene un dato concreto (1 km, 3 estaciones, lista de datos de cada tramo).
 
-**Estimada frente a real (12/12/2026):** XL → L, fue alta. Los criterios 2, 3 y 5 (direcciones, estaciones cercanas y tramos andando) pasaron a `Won't` (D-06) y eran la mitad del trabajo; lo que queda es la ruta de estación a estación, que se apoya en US-010. En Git y en el diario: la primera búsqueda el 06/10 y retoques de Diego y Sergio en 4 días, hasta el 06/12.
+**Estimada frente a real (12/12/2026):** XL → L, fue alta. Los criterios 2, 3 y 5 (direcciones, estaciones cercanas y tramos andando) pasaron a `Won't` (D-06) y eran la mitad del trabajo; lo que queda es la ruta de estación a estación, que se apoya en US-010. En Git y en el [diario](diario_de_trabajo): la primera búsqueda el 06/10 y retoques de Diego y Sergio en 4 días, hasta el 06/12.
 
 ### US-002 — Comparar rutas alternativas
 

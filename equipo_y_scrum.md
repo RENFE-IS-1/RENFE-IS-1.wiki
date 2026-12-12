@@ -20,7 +20,7 @@
 |---|---|---|
 | Sergio Vázquez Fernández | Product Owner y Developer | [@SergioVzFz](https://github.com/SergioVzFz) |
 | Rodrigo Antequera Díaz | Scrum Master y Developer | [@rodanteq](https://github.com/rodanteq) |
-| Pedro Vicente Polo (en Git y en el diario aparece como «Pit») | Developer | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
+| Pedro Vicente Polo (en Git y en el [diario](diario_de_trabajo) aparece como «Pit») | Developer | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
 | Iñigo Cueto Hernández | Developer | [@icuetoh](https://github.com/icuetoh) |
 | Diego Bañares Díez | Developer | [@Guito-b](https://github.com/Guito-b) |
 
@@ -73,7 +73,7 @@ No empezamos sabiendo Scrum: fuimos añadiendo prácticas cuando una retrospecti
 |---|---|---|
 | **1** | Plan sin responsables ni forma de comprobar el resultado. | Primer Product Backlog e historias de usuario (v0.2). |
 | **2** | Se trabajó fuera del sprint, en pocos días y con trabajo duplicado. Sin pruebas por problemas con Eclipse. | README con instalación. Se compara el resultado con los datos reales de Renfe. |
-| **3** | Commits sin explicar, conflictos al trabajar todos en `main`, datos sensibles subidos. | Documentación a la **wiki** con **diario** de trabajo. **Pruebas JUnit** (41). Prioridad y talla de todas las historias. **Plan de riesgos** (RSGR). Git LFS para los horarios y `.gitignore` revisado. |
+| **3** | Commits sin explicar, conflictos al trabajar todos en `main`, datos sensibles subidos. | Documentación a la **wiki** con **[diario](diario_de_trabajo)** de trabajo. **Pruebas JUnit** (41). Prioridad y talla de todas las historias. **Plan de riesgos** (RSGR). Git LFS para los horarios y `.gitignore` revisado. |
 | **4** | Sprint con demasiado trabajo y dependencias mal vistas. | **Kanban** en GitHub Projects. **Daily Scrum**. **Definition of Done** ampliada. Pruebas sin Internet (respuestas simuladas). Revisar el código hecho con IA. |
 | **5** | Alcance del sprint sin registrar y riesgos poco revisados. | [Checklist de finalización](checklist_dod) como página propia. **Revisiones cruzadas** con otros grupos ([actas](Acta_RTF_Grupo_Apuestas)). Riesgos revisados en las reuniones (v1.2). Horarios descargados de forma automática (adiós a Git LFS). |
 | **6** | Criterios ambiguos y Kanban distinto del código. | Historias v1.4 con **criterios comprobables**. Product Backlog dividido en **tareas técnicas** (T-, TT-). Página de [Mejoras y decisiones](mejoras_y_decisiones). Comparación **estimado frente a real**. [Guía de la wiki](guia_de_la_wiki). |
