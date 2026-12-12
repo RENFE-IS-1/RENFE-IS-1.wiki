@@ -3,7 +3,7 @@
 **Autor:** Sergio Vázquez Fernández
 **Fecha:** 12/12/2026
 
-Todas las historias de usuario que ha tenido el proyecto, ordenadas por épica: las que forman parte del producto final, las que se quedaron en el Backlog sin empezar y la que se fusionó con otras (US-012). Al final están los elementos técnicos, que no son historias de usuario y solo existen en el Product Backlog. El contenido está copiado de [Historias de usuario](historiasdeusuario) (versión 1.8) y de las secciones 4 y 5 del [Product Backlog](product_backlog); los cambios de cada versión están en el registro de cambios de esas páginas.
+Todas las historias de usuario que ha tenido el proyecto, ordenadas por épica: las que forman parte del producto final, y la que se fusionó con otras (US-012). Después van las seis que se quedaron en el Backlog sin empezar, agrupadas por épica, y al final los elementos técnicos, que no son historias de usuario y solo existen en el Product Backlog. El contenido está copiado de [Historias de usuario](historiasdeusuario) (versión 1.8) y de las secciones 4 y 5 del [Product Backlog](product_backlog); los cambios de cada versión están en el registro de cambios de esas páginas.
 
 Las prioridades se expresan con **MoSCoW**: `Must`, `Should`, `Could` y `Won't` (fuera del alcance actual). No se usan `P0`, `P1` o `P2` para priorizar historias vigentes.
 
@@ -16,16 +16,10 @@ El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia o
   - [US-001 — Encontrar una ruta entre dos lugares](#us-001--encontrar-una-ruta-entre-dos-lugares)
   - [US-002 — Comparar rutas alternativas](#us-002--comparar-rutas-alternativas)
   - [US-011 — Planificar un viaje a una hora concreta](#us-011--planificar-un-viaje-a-una-hora-concreta)
-  - [US-028 — Buscar rutas que se ajusten a mis necesidades de accesibilidad](#us-028--buscar-rutas-que-se-ajusten-a-mis-necesidades-de-accesibilidad)
   - [US-004 — Consultar las próximas llegadas a una estación](#us-004--consultar-las-próximas-llegadas-a-una-estación)
   - [US-034 — Ver el precio del billete de una ruta](#us-034--ver-el-precio-del-billete-de-una-ruta)
-- [EP-04 — Administración de la red de transporte](#ep-04--administración-de-la-red-de-transporte)
-  - [US-005 — Añadir líneas y estaciones](#us-005--añadir-líneas-y-estaciones)
-  - [US-006 — Modificar y retirar estaciones y conexiones](#us-006--modificar-y-retirar-estaciones-y-conexiones)
 - [EP-05 — Análisis y mejora de la movilidad](#ep-05--análisis-y-mejora-de-la-movilidad)
-  - [US-007 — Analizar los viajes más buscados](#us-007--analizar-los-viajes-más-buscados)
   - [US-008 — Identificar zonas mal comunicadas](#us-008--identificar-zonas-mal-comunicadas)
-  - [US-009 — Estudiar una parada nueva](#us-009--estudiar-una-parada-nueva)
   - [US-029 — Comparar indicadores entre dos periodos](#us-029--comparar-indicadores-entre-dos-periodos)
   - [US-030 — Ver cómo afectan las incidencias al servicio](#us-030--ver-cómo-afectan-las-incidencias-al-servicio)
 - [EP-07 — Interfaz de movilidad y seguimiento en tiempo real](#ep-07--interfaz-de-movilidad-y-seguimiento-en-tiempo-real)
@@ -47,7 +41,17 @@ El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia o
   - [US-015 — Guardar rutas habituales](#us-015--guardar-rutas-habituales)
   - [US-027 — Indicar mi tarjeta y mi título de transporte](#us-027--indicar-mi-tarjeta-y-mi-título-de-transporte)
   - [US-016 — Elegir mis líneas frecuentes](#us-016--elegir-mis-líneas-frecuentes)
-  - [US-018 — Recibir un email cuando hay una incidencia en mis líneas](#us-018--recibir-un-email-cuando-hay-una-incidencia-en-mis-líneas)
+- [Historias sin empezar (en el Backlog)](#historias-sin-empezar-en-el-backlog)
+  - [EP-01 · Planificación de viajes y consulta de horarios](#ep-01--planificación-de-viajes-y-consulta-de-horarios)
+    - [US-028 — Buscar rutas que se ajusten a mis necesidades de accesibilidad](#us-028--buscar-rutas-que-se-ajusten-a-mis-necesidades-de-accesibilidad)
+  - [EP-04 · Administración de la red de transporte](#ep-04--administración-de-la-red-de-transporte)
+    - [US-005 — Añadir líneas y estaciones](#us-005--añadir-líneas-y-estaciones)
+    - [US-006 — Modificar y retirar estaciones y conexiones](#us-006--modificar-y-retirar-estaciones-y-conexiones)
+  - [EP-05 · Análisis y mejora de la movilidad](#ep-05--análisis-y-mejora-de-la-movilidad)
+    - [US-007 — Analizar los viajes más buscados](#us-007--analizar-los-viajes-más-buscados)
+    - [US-009 — Estudiar una parada nueva](#us-009--estudiar-una-parada-nueva)
+  - [EP-08 · Cuentas, personalización y alertas](#ep-08--cuentas-personalización-y-alertas)
+    - [US-018 — Recibir un email cuando hay una incidencia en mis líneas](#us-018--recibir-un-email-cuando-hay-una-incidencia-en-mis-líneas)
 - [Elementos técnicos (solo en el Product Backlog)](#elementos-técnicos-solo-en-el-product-backlog)
   - [US-003 — Obtener los datos de Renfe *(técnico vinculado)*](#us-003--obtener-los-datos-de-renfe-técnico-vinculado)
   - [US-010 — Calcular rutas con los horarios *(técnico vinculado)*](#us-010--calcular-rutas-con-los-horarios-técnico-vinculado)
@@ -285,50 +289,6 @@ Como viajero, quiero decir a qué hora quiero salir o llegar para saber qué tre
 - **S:** sí. L, aunque justa por tener dos modos.
 - **T:** sí. Orden, número de rutas y botones son comprobables.
 
-### US-028 — Buscar rutas que se ajusten a mis necesidades de accesibilidad
-
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Pendiente
-
-**Historia de usuario**
-
-Como viajero con movilidad reducida, quiero indicar qué necesito para que solo me salgan rutas que pueda hacer.
-
-**Prioridad:** Should — hoy la app no da ninguna ayuda a personas con movilidad reducida.
-
-**Talla:** M — dos opciones de búsqueda y una etiqueta por estación, con un dato que Renfe ya publica.
-
-**Criterios de aceptación**
-
-1. En la búsqueda hay dos opciones: «Solo estaciones accesibles en silla de ruedas» y «Sin tramos a pie de más de X minutos» (X: 5, 10 o 15).
-2. Cada estación de la ruta muestra «Accesible», «No accesible» o «Accesibilidad desconocida».
-3. Con la primera opción marcada, no se muestra ninguna ruta con estaciones «No accesible» o «Accesibilidad desconocida».
-4. Si ninguna ruta cumple las opciones, el mensaje visible dice «Ninguna ruta cumple tus opciones» y un botón «Quitar opciones» repite la búsqueda sin ellas.
-
-**Requisitos y definiciones**
-
-- La accesibilidad de cada estación se toma del dato que publica Renfe en sus horarios oficiales. Si no lo tiene, es «Accesibilidad desconocida».
-
-**Cuestiones pendientes**
-
-- ¿Se puede saber si una estación tiene escaleras o ascensor? Los horarios de Renfe solo dicen si es accesible en silla de ruedas; «evitar escaleras» queda fuera mientras no haya ese dato.
-
-**Se apoya en (backlog técnico):** 🔗 US-010.
-
-**Tareas técnicas:** T-028.1 a T-028.6.
-
-**Revisión del 04/12/2026**
-
-- **Ambigua:** «necesidades relevantes, como…» era una lista abierta; «limitar los tramos a pie» no tenía límite; «relajar sus preferencias» no decía cómo. Ahora hay dos opciones cerradas, tres valores de X y un botón concreto.
-
-**INVEST**
-
-- **I:** sí. Se prueba sobre el resultado de una búsqueda cualquiera; no depende de otras historias.
-- **N:** sí. Dice la necesidad, no la solución; los valores de X se pueden negociar.
-- **V:** sí. Da servicio a personas con movilidad reducida.
-- **E:** sí. Se sabe de dónde sale el dato (horarios oficiales de Renfe).
-- **S:** sí. M, 4 criterios.
-- **T:** sí. Cada criterio se comprueba con una búsqueda y una estación conocida.
-
 ### US-004 — Consultar las próximas llegadas a una estación
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
@@ -426,152 +386,9 @@ Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta para sa
 
 ---
 
-## EP-04 — Administración de la red de transporte
-
-> Se propuso sustituir US-005 y US-006 por una historia nueva (US-036, «Revisar qué ha cambiado en los horarios nuevos»), porque la red llega entera en los horarios oficiales y la actualización automática (US-033) borraría los cambios hechos a mano. El 06/12/2026 se decidió no sustituirlas: se quedan en el Backlog como no completadas por falta de tiempo (D-02 en [Mejoras y decisiones](mejoras_y_decisiones)). Si se retoman, habrá que resolver ese choque con US-033.
-
-### US-005 — Añadir líneas y estaciones
-
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-04 · **Estado en el Kanban:** Pendiente
-
-**Historia de usuario**
-
-Como gestor de la red, quiero añadir líneas y estaciones nuevas para que la app refleje los cambios de la red.
-
-**Prioridad:** Could — la red ya llega completa en los horarios oficiales; esto solo cubre cambios que Renfe aún no ha publicado.
-
-**Talla:** L — formulario de alta, comprobaciones y publicación de borradores.
-
-**Criterios de aceptación**
-
-1. Solo una cuenta de gestor puede usar el formulario de alta. Las demás reciben acceso denegado.
-2. Una estación nueva necesita nombre, código de 5 cifras, latitud y longitud. Una línea nueva necesita nombre corto (por ejemplo, C11), nombre largo y color.
-3. Al crear una línea, el gestor elige sus estaciones en orden de recorrido de entre las que ya existen.
-4. No se puede guardar una línea con una estación que no existe.
-5. No se puede guardar una estación con un código repetido ni con un campo obligatorio vacío. El mensaje dice qué campo falla.
-6. Lo creado queda como «borrador» y no aparece en rutas ni en el mapa hasta que un gestor pulsa «Publicar».
-7. Las cuentas de gestor no se pueden crear desde el registro público.
-
-**Cuestiones pendientes**
-
-- ¿Cómo se representarán las líneas con distintos ramales?
-- ¿Qué pasa con lo creado a mano cuando llegan horarios nuevos de Renfe?
-
-**Se apoya en (backlog técnico):** ninguno.
-
-**Tareas técnicas:** T-005.1 a T-005.7.
-
-**Revisión del 04/12/2026**
-
-- **Ambigua:** «los atributos necesarios», «posibles duplicados», «pueden revisarse» (¿quién?), «verificados» (¿qué es?). Ahora: lista de campos, código de 5 cifras, borrador y botón «Publicar».
-- **Demasiado larga:** 7 criterios que mezclan alta, comprobaciones y publicación, y se solapaba con US-006 en el orden de las paradas (ahora el orden está solo aquí).
-- **Técnica:** se quitaron «base de datos», «identificador» y «referencias».
-
-**INVEST**
-
-- **I:** sí. Solo necesita cuentas de gestor, que ya existen.
-- **N:** sí. Los ramales y la convivencia con los horarios de Renfe quedan abiertos.
-- **V:** sí, aunque baja: el gestor refleja una línea o estación antes de que salga en los datos oficiales.
-- **E:** sí. Campos y comprobaciones cerrados.
-- **S:** no del todo. L con 7 criterios; si se mantiene, conviene dividirla (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
-- **T:** sí. Cada criterio es un sí o no (campo vacío, código repetido, borrador no visible).
-
-### US-006 — Modificar y retirar estaciones y conexiones
-
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-04 · **Estado en el Kanban:** Pendiente
-
-**Historia de usuario**
-
-Como gestor de la red, quiero cambiar o retirar estaciones y conexiones para mantener la red al día.
-
-**Prioridad:** Could — mismo motivo que US-005.
-
-**Talla:** L — cambios, retiradas, aviso de lo afectado e historial.
-
-**Criterios de aceptación**
-
-1. Un gestor puede cambiar el nombre, la ubicación y las líneas de una estación.
-2. Un gestor puede indicar entre qué dos estaciones se puede hacer un cambio andando y cuántos minutos se tarda.
-3. Un gestor puede retirar una estación o una línea. Lo retirado deja de salir en rutas y en el mapa, pero no se borra.
-4. Antes de retirar algo, la app muestra cuántas líneas, conexiones y rutas guardadas lo usan y pide confirmación.
-5. Cada cambio guarda quién lo hizo, cuándo y el valor anterior. El gestor ve los últimos 50 cambios.
-6. Solo las cuentas de gestor pueden hacer estos cambios; las demás reciben acceso denegado.
-
-**Cuestiones pendientes**
-
-- ¿Se permitirá que un gestor cree una red hipotética además de modificar la existente? (Eso es US-009.)
-- ¿Se podrá volver a una versión anterior de la red, o basta con el historial del criterio 5?
-
-**Se apoya en (backlog técnico):** ninguno.
-
-**Tareas técnicas:** T-006.1 a T-006.6.
-
-**Revisión del 04/12/2026**
-
-- **Ambigua:** «relacionar paradas», «representar conexiones», «se comprueba si afecta» (¿y si afecta?), «quedan registrados» (¿dónde?). Ahora: minutos de cambio, confirmación con recuento e historial de 50 cambios.
-- **Solapamiento:** el orden de las paradas de una línea pasa a US-005.
-- **Técnica:** se quitó «base de datos».
-
-**INVEST**
-
-- **I:** sí. Se prueba sobre cualquier estación existente; no necesita que US-005 esté hecha.
-- **N:** sí. La vuelta atrás queda abierta.
-- **V:** sí. Mantener la red al día.
-- **E:** sí, desde que se decide guardar solo un historial y no versiones completas.
-- **S:** no del todo. L con 6 criterios; si se mantiene, conviene dividirla.
-- **T:** sí. Cada criterio es comprobable con un cambio concreto.
-
----
-
 ## EP-05 — Análisis y mejora de la movilidad
 
 > En esta épica lo que más falla es la **E** de INVEST: varias historias no saben de dónde salen sus datos. Las que siguen pendientes llevan como primera tarea una investigación corta (2 horas como máximo). Hay propuestas para sustituir US-007 por US-037 («Ver la puntualidad de cada línea») y para pasar US-009 a `Won't`, pendientes de decisión en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
-
-### US-007 — Analizar los viajes más buscados
-
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
-
-**Historia de usuario**
-
-Como analista de movilidad, quiero saber entre qué estaciones se buscan más viajes y cuánto duran para entender cómo se mueve la gente.
-
-**Prioridad:** Could — no hay datos reales de viajes; se usan las búsquedas de la propia app.
-
-**Talla:** XL — guardar búsquedas sin datos personales, agruparlas y mostrar duraciones por franja.
-
-**Criterios de aceptación**
-
-1. Cada búsqueda de ruta guarda solo estación de origen, estación de destino, fecha y hora. No se guarda quién la hizo.
-2. Solo una cuenta de analista puede ver el análisis; las demás reciben acceso denegado.
-3. El analista elige un periodo y ve los 10 pares origen–destino más buscados, con su número de búsquedas.
-4. Para cada par se muestra la duración media según el horario previsto, en minutos.
-5. Los resultados se pueden ver por franja horaria: 7–9, 11–13, 17–19 y 21–23 h (las mismas que usa US-008).
-6. Se muestra el total de búsquedas del periodo. Si son menos de 30, se avisa: «Muestra pequeña: los resultados pueden no ser representativos».
-7. El texto aclara que las duraciones son del horario previsto, no tiempos reales.
-8. La política de privacidad dice que se guardan búsquedas sin datos personales.
-
-**Cuestiones pendientes**
-
-- ¿Cuánto tiempo se conservan las búsquedas guardadas?
-
-**Se apoya en (backlog técnico):** ninguno.
-
-**Tareas técnicas:** T-007.1 a T-007.7.
-
-**Revisión del 04/12/2026**
-
-- **Ambigua:** «fuentes autorizadas», «zonas agregadas», «otros criterios disponibles», «restricciones de privacidad aplicables». Ningún criterio se podía comprobar. Ahora: qué se guarda, 10 pares, 4 franjas y umbral de 30 búsquedas.
-- **Demasiado larga:** XL. Como no está empezada, se propone dividirla en tres (guardar búsquedas; ver los más buscados; duración por franja). Ver [Mejoras y decisiones pendientes](mejoras_y_decisiones).
-- **Alcance:** los viajes «puerta a puerta» con datos reales no están al alcance; las búsquedas de la app sí. Era la idea apuntada en las cuestiones de la versión anterior.
-
-**INVEST**
-
-- **I:** sí. No depende de otras historias.
-- **N:** sí. Franjas y umbrales se pueden negociar.
-- **V:** sí. El analista ve qué trayectos interesan más.
-- **E:** sí, desde que se decide usar las búsquedas de la app como fuente.
-- **S:** no. XL que mezcla tres trabajos separables.
-- **T:** sí. Número de pares, franjas, aviso de muestra pequeña.
 
 ### US-008 — Identificar zonas mal comunicadas
 
@@ -622,49 +439,6 @@ Como analista de movilidad, quiero ver qué zonas tienen poco tren o quedan lejo
 **Reflexión sobre la estimación:** La talla L (8 puntos) parece ajustada a la baja: `9dba111` añadió 925 líneas de backend y pruebas, incluidas 21 pruebas nuevas, y `819f3f8` incorporó una interfaz compartida con US-030. Las líneas no miden horas y no hay un registro horario suficiente para cuantificar el desvío.
 
 **Estimada frente a real (08/12/2026):** L → L, pero en el límite. Rodrigo hizo el cálculo en un día (`9dba111`, 925 líneas con 21 pruebas) y Pit hizo la pantalla al día siguiente (`819f3f8`, compartida con US-030). El 07/12 hubo correcciones (`3713661`). Son 3 días con commits y 2 personas, cerca del máximo de una L. La próxima vez conviene separar el cálculo de la pantalla del analista.
-
-### US-009 — Estudiar una parada nueva
-
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
-
-**Historia de usuario**
-
-Como analista de movilidad, quiero probar qué pasaría si se añade una parada a una línea para ver si mejora la comunicación de una zona.
-
-**Prioridad:** Could — es la más cara del proyecto y la de menos valor para el viajero.
-
-**Talla:** XL — copia de la red, edición del escenario y comparación.
-
-**Criterios de aceptación**
-
-1. El analista crea un «escenario» con nombre: una copia de la red que no cambia lo que ven los viajeros.
-2. En el escenario añade una parada entre dos estaciones seguidas de una línea, con nombre, ubicación y minutos desde la anterior.
-3. La app repite el análisis de zonas mal comunicadas con la red actual y con el escenario, para las zonas que elija el analista.
-4. Se muestra una tabla con cada zona, sus indicadores antes y después, y si deja de estar mal comunicada.
-5. La pantalla dice «Resultado aproximado: no tiene en cuenta la demanda, los costes ni las obras».
-
-**Cuestiones pendientes**
-
-- ¿Cómo se estimaría la demanda de una parada que no existe? Mientras no haya respuesta, la historia se limita a indicadores de comunicación.
-- ¿Se permitirán también líneas nuevas completas? (Si se añade, la talla supera el límite y hay que dividir.)
-
-**Se apoya en (backlog técnico):** ninguno.
-
-**Tareas técnicas:** T-009.1 a T-009.5.
-
-**Revisión del 04/12/2026**
-
-- **Ambigua:** «cuando el modelo y los datos lo permiten», «se explicitan los supuestos», «zonas que podrían beneficiarse».
-- **Demasiado larga:** XL con 7 criterios. Se limita a **una parada nueva en una línea existente** y reutiliza el cálculo de zonas, que ya está hecho. Propuesta de división en dos (crear escenario; comparar) en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
-
-**INVEST**
-
-- **I:** sí. Reutiliza un cálculo que ya existe, sin esperar a ninguna historia pendiente.
-- **N:** sí. El alcance (parada o línea) queda abierto.
-- **V:** sí, para el analista; baja para el viajero.
-- **E:** con dudas. Se puede estimar solo porque se ha limitado a una parada.
-- **S:** no. XL.
-- **T:** sí. Tabla antes/después y texto fijo.
 
 ### US-029 — Comparar indicadores entre dos periodos
 
@@ -1526,7 +1300,247 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 - **S:** sí. M.
 - **T:** sí. Todos son sí o no.
 
-### US-018 — Recibir un email cuando hay una incidencia en mis líneas
+---
+
+## Historias sin empezar (en el Backlog)
+
+Seis historias no se llegaron a empezar por falta de tiempo y se quedan en el Backlog (decisiones D-02 a D-04 del 06/12/2026 en [Mejoras y decisiones](mejoras_y_decisiones)). Se agrupan aquí por la épica a la que pertenecen.
+
+### EP-01 · Planificación de viajes y consulta de horarios
+
+#### US-028 — Buscar rutas que se ajusten a mis necesidades de accesibilidad
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como viajero con movilidad reducida, quiero indicar qué necesito para que solo me salgan rutas que pueda hacer.
+
+**Prioridad:** Should — hoy la app no da ninguna ayuda a personas con movilidad reducida.
+
+**Talla:** M — dos opciones de búsqueda y una etiqueta por estación, con un dato que Renfe ya publica.
+
+**Criterios de aceptación**
+
+1. En la búsqueda hay dos opciones: «Solo estaciones accesibles en silla de ruedas» y «Sin tramos a pie de más de X minutos» (X: 5, 10 o 15).
+2. Cada estación de la ruta muestra «Accesible», «No accesible» o «Accesibilidad desconocida».
+3. Con la primera opción marcada, no se muestra ninguna ruta con estaciones «No accesible» o «Accesibilidad desconocida».
+4. Si ninguna ruta cumple las opciones, el mensaje visible dice «Ninguna ruta cumple tus opciones» y un botón «Quitar opciones» repite la búsqueda sin ellas.
+
+**Requisitos y definiciones**
+
+- La accesibilidad de cada estación se toma del dato que publica Renfe en sus horarios oficiales. Si no lo tiene, es «Accesibilidad desconocida».
+
+**Cuestiones pendientes**
+
+- ¿Se puede saber si una estación tiene escaleras o ascensor? Los horarios de Renfe solo dicen si es accesible en silla de ruedas; «evitar escaleras» queda fuera mientras no haya ese dato.
+
+**Se apoya en (backlog técnico):** 🔗 US-010.
+
+**Tareas técnicas:** T-028.1 a T-028.6.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «necesidades relevantes, como…» era una lista abierta; «limitar los tramos a pie» no tenía límite; «relajar sus preferencias» no decía cómo. Ahora hay dos opciones cerradas, tres valores de X y un botón concreto.
+
+**INVEST**
+
+- **I:** sí. Se prueba sobre el resultado de una búsqueda cualquiera; no depende de otras historias.
+- **N:** sí. Dice la necesidad, no la solución; los valores de X se pueden negociar.
+- **V:** sí. Da servicio a personas con movilidad reducida.
+- **E:** sí. Se sabe de dónde sale el dato (horarios oficiales de Renfe).
+- **S:** sí. M, 4 criterios.
+- **T:** sí. Cada criterio se comprueba con una búsqueda y una estación conocida.
+
+### EP-04 · Administración de la red de transporte
+
+> Se propuso sustituir US-005 y US-006 por una historia nueva (US-036, «Revisar qué ha cambiado en los horarios nuevos»), porque la red llega entera en los horarios oficiales y la actualización automática (US-033) borraría los cambios hechos a mano. El 06/12/2026 se decidió no sustituirlas: se quedan en el Backlog como no completadas por falta de tiempo (D-02 en [Mejoras y decisiones](mejoras_y_decisiones)). Si se retoman, habrá que resolver ese choque con US-033.
+
+#### US-005 — Añadir líneas y estaciones
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-04 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como gestor de la red, quiero añadir líneas y estaciones nuevas para que la app refleje los cambios de la red.
+
+**Prioridad:** Could — la red ya llega completa en los horarios oficiales; esto solo cubre cambios que Renfe aún no ha publicado.
+
+**Talla:** L — formulario de alta, comprobaciones y publicación de borradores.
+
+**Criterios de aceptación**
+
+1. Solo una cuenta de gestor puede usar el formulario de alta. Las demás reciben acceso denegado.
+2. Una estación nueva necesita nombre, código de 5 cifras, latitud y longitud. Una línea nueva necesita nombre corto (por ejemplo, C11), nombre largo y color.
+3. Al crear una línea, el gestor elige sus estaciones en orden de recorrido de entre las que ya existen.
+4. No se puede guardar una línea con una estación que no existe.
+5. No se puede guardar una estación con un código repetido ni con un campo obligatorio vacío. El mensaje dice qué campo falla.
+6. Lo creado queda como «borrador» y no aparece en rutas ni en el mapa hasta que un gestor pulsa «Publicar».
+7. Las cuentas de gestor no se pueden crear desde el registro público.
+
+**Cuestiones pendientes**
+
+- ¿Cómo se representarán las líneas con distintos ramales?
+- ¿Qué pasa con lo creado a mano cuando llegan horarios nuevos de Renfe?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-005.1 a T-005.7.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «los atributos necesarios», «posibles duplicados», «pueden revisarse» (¿quién?), «verificados» (¿qué es?). Ahora: lista de campos, código de 5 cifras, borrador y botón «Publicar».
+- **Demasiado larga:** 7 criterios que mezclan alta, comprobaciones y publicación, y se solapaba con US-006 en el orden de las paradas (ahora el orden está solo aquí).
+- **Técnica:** se quitaron «base de datos», «identificador» y «referencias».
+
+**INVEST**
+
+- **I:** sí. Solo necesita cuentas de gestor, que ya existen.
+- **N:** sí. Los ramales y la convivencia con los horarios de Renfe quedan abiertos.
+- **V:** sí, aunque baja: el gestor refleja una línea o estación antes de que salga en los datos oficiales.
+- **E:** sí. Campos y comprobaciones cerrados.
+- **S:** no del todo. L con 7 criterios; si se mantiene, conviene dividirla (ver [Mejoras y decisiones pendientes](mejoras_y_decisiones)).
+- **T:** sí. Cada criterio es un sí o no (campo vacío, código repetido, borrador no visible).
+
+#### US-006 — Modificar y retirar estaciones y conexiones
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-04 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como gestor de la red, quiero cambiar o retirar estaciones y conexiones para mantener la red al día.
+
+**Prioridad:** Could — mismo motivo que US-005.
+
+**Talla:** L — cambios, retiradas, aviso de lo afectado e historial.
+
+**Criterios de aceptación**
+
+1. Un gestor puede cambiar el nombre, la ubicación y las líneas de una estación.
+2. Un gestor puede indicar entre qué dos estaciones se puede hacer un cambio andando y cuántos minutos se tarda.
+3. Un gestor puede retirar una estación o una línea. Lo retirado deja de salir en rutas y en el mapa, pero no se borra.
+4. Antes de retirar algo, la app muestra cuántas líneas, conexiones y rutas guardadas lo usan y pide confirmación.
+5. Cada cambio guarda quién lo hizo, cuándo y el valor anterior. El gestor ve los últimos 50 cambios.
+6. Solo las cuentas de gestor pueden hacer estos cambios; las demás reciben acceso denegado.
+
+**Cuestiones pendientes**
+
+- ¿Se permitirá que un gestor cree una red hipotética además de modificar la existente? (Eso es US-009.)
+- ¿Se podrá volver a una versión anterior de la red, o basta con el historial del criterio 5?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-006.1 a T-006.6.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «relacionar paradas», «representar conexiones», «se comprueba si afecta» (¿y si afecta?), «quedan registrados» (¿dónde?). Ahora: minutos de cambio, confirmación con recuento e historial de 50 cambios.
+- **Solapamiento:** el orden de las paradas de una línea pasa a US-005.
+- **Técnica:** se quitó «base de datos».
+
+**INVEST**
+
+- **I:** sí. Se prueba sobre cualquier estación existente; no necesita que US-005 esté hecha.
+- **N:** sí. La vuelta atrás queda abierta.
+- **V:** sí. Mantener la red al día.
+- **E:** sí, desde que se decide guardar solo un historial y no versiones completas.
+- **S:** no del todo. L con 6 criterios; si se mantiene, conviene dividirla.
+- **T:** sí. Cada criterio es comprobable con un cambio concreto.
+
+### EP-05 · Análisis y mejora de la movilidad
+
+#### US-007 — Analizar los viajes más buscados
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como analista de movilidad, quiero saber entre qué estaciones se buscan más viajes y cuánto duran para entender cómo se mueve la gente.
+
+**Prioridad:** Could — no hay datos reales de viajes; se usan las búsquedas de la propia app.
+
+**Talla:** XL — guardar búsquedas sin datos personales, agruparlas y mostrar duraciones por franja.
+
+**Criterios de aceptación**
+
+1. Cada búsqueda de ruta guarda solo estación de origen, estación de destino, fecha y hora. No se guarda quién la hizo.
+2. Solo una cuenta de analista puede ver el análisis; las demás reciben acceso denegado.
+3. El analista elige un periodo y ve los 10 pares origen–destino más buscados, con su número de búsquedas.
+4. Para cada par se muestra la duración media según el horario previsto, en minutos.
+5. Los resultados se pueden ver por franja horaria: 7–9, 11–13, 17–19 y 21–23 h (las mismas que usa US-008).
+6. Se muestra el total de búsquedas del periodo. Si son menos de 30, se avisa: «Muestra pequeña: los resultados pueden no ser representativos».
+7. El texto aclara que las duraciones son del horario previsto, no tiempos reales.
+8. La política de privacidad dice que se guardan búsquedas sin datos personales.
+
+**Cuestiones pendientes**
+
+- ¿Cuánto tiempo se conservan las búsquedas guardadas?
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-007.1 a T-007.7.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «fuentes autorizadas», «zonas agregadas», «otros criterios disponibles», «restricciones de privacidad aplicables». Ningún criterio se podía comprobar. Ahora: qué se guarda, 10 pares, 4 franjas y umbral de 30 búsquedas.
+- **Demasiado larga:** XL. Como no está empezada, se propone dividirla en tres (guardar búsquedas; ver los más buscados; duración por franja). Ver [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+- **Alcance:** los viajes «puerta a puerta» con datos reales no están al alcance; las búsquedas de la app sí. Era la idea apuntada en las cuestiones de la versión anterior.
+
+**INVEST**
+
+- **I:** sí. No depende de otras historias.
+- **N:** sí. Franjas y umbrales se pueden negociar.
+- **V:** sí. El analista ve qué trayectos interesan más.
+- **E:** sí, desde que se decide usar las búsquedas de la app como fuente.
+- **S:** no. XL que mezcla tres trabajos separables.
+- **T:** sí. Número de pares, franjas, aviso de muestra pequeña.
+
+#### US-009 — Estudiar una parada nueva
+
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
+
+**Historia de usuario**
+
+Como analista de movilidad, quiero probar qué pasaría si se añade una parada a una línea para ver si mejora la comunicación de una zona.
+
+**Prioridad:** Could — es la más cara del proyecto y la de menos valor para el viajero.
+
+**Talla:** XL — copia de la red, edición del escenario y comparación.
+
+**Criterios de aceptación**
+
+1. El analista crea un «escenario» con nombre: una copia de la red que no cambia lo que ven los viajeros.
+2. En el escenario añade una parada entre dos estaciones seguidas de una línea, con nombre, ubicación y minutos desde la anterior.
+3. La app repite el análisis de zonas mal comunicadas con la red actual y con el escenario, para las zonas que elija el analista.
+4. Se muestra una tabla con cada zona, sus indicadores antes y después, y si deja de estar mal comunicada.
+5. La pantalla dice «Resultado aproximado: no tiene en cuenta la demanda, los costes ni las obras».
+
+**Cuestiones pendientes**
+
+- ¿Cómo se estimaría la demanda de una parada que no existe? Mientras no haya respuesta, la historia se limita a indicadores de comunicación.
+- ¿Se permitirán también líneas nuevas completas? (Si se añade, la talla supera el límite y hay que dividir.)
+
+**Se apoya en (backlog técnico):** ninguno.
+
+**Tareas técnicas:** T-009.1 a T-009.5.
+
+**Revisión del 04/12/2026**
+
+- **Ambigua:** «cuando el modelo y los datos lo permiten», «se explicitan los supuestos», «zonas que podrían beneficiarse».
+- **Demasiado larga:** XL con 7 criterios. Se limita a **una parada nueva en una línea existente** y reutiliza el cálculo de zonas, que ya está hecho. Propuesta de división en dos (crear escenario; comparar) en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
+
+**INVEST**
+
+- **I:** sí. Reutiliza un cálculo que ya existe, sin esperar a ninguna historia pendiente.
+- **N:** sí. El alcance (parada o línea) queda abierto.
+- **V:** sí, para el analista; baja para el viajero.
+- **E:** con dudas. Se puede estimar solo porque se ha limitado a una parada.
+- **S:** no. XL.
+- **T:** sí. Tabla antes/después y texto fijo.
+
+### EP-08 · Cuentas, personalización y alertas
+
+#### US-018 — Recibir un email cuando hay una incidencia en mis líneas
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Pendiente
 
