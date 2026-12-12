@@ -209,7 +209,7 @@ Se hizo la medida prevista: dejar **una única copia** del código. Se quitó la
 **Estrategia:** controlar.
 
 **3.6.1 Reducción**
-- Terminar primero las historias P0 y después las P1.
+- Terminar primero las historias Must y después las Should.
 - Dividir las historias grandes en tareas, como US-010 (13 puntos).
 - Hacer la integración conjunta a mitad de sprint, como ya prevé la planificación del sprint 3.
 - Planificar con lo que realmente se terminó en el sprint anterior (velocidad), no con lo que se querría hacer.
@@ -219,7 +219,7 @@ Se hizo la medida prevista: dejar **una única copia** del código. Se quitó la
 - Alarma: menos del 40 % hecho a mitad de sprint.
 
 **3.6.3 Gestión**
-- Sacar del sprint las historias P1 menos avanzadas y llevarlas al siguiente, y entregar completas las P0.
+- Sacar del sprint las historias Should menos avanzadas y llevarlas al siguiente, y entregar completas las Must.
 - Que quede reflejado en la review como trabajo pendiente.
 
 ### 3.7 R08 — Menos disponibilidad de todo el equipo a la vez (H)
@@ -230,7 +230,7 @@ Al compartir calendario, el riesgo no es que falte una persona, sino que baje la
 
 **3.7.1 Reducción**
 - Marcar en la planificación las semanas con entregas o exámenes de otras asignaturas, y comprometer menos puntos en los sprints que las incluyan.
-- Adelantar el trabajo de esas semanas: terminar las historias P0 antes y dejar para después las tareas que se pueden aplazar (estilos, mejoras).
+- Adelantar el trabajo de esas semanas: terminar las historias Must antes y dejar para después las tareas que se pueden aplazar (estilos, mejoras).
 - Para ausencias individuales (enfermedad), cada historia tiene un **suplente**: la persona que la revisa.
 
 **3.7.2 Supervisión**
