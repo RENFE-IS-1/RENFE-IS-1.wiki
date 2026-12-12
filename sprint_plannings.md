@@ -151,7 +151,7 @@ Estas funcionalidades aparecen en el trabajo y las propuestas posteriores, pero 
 
 </details>
 
-**Comentario.** Fue el primer sprint con historias: US-003 y la fase inicial de US-001, todavía sin prioridad, estimación ni criterios de aceptación para ese corte. De las cinco acciones de la [retrospectiva 1](sprint_1_retrospective) solo se aplicó una, trabajar con los datos reales de Renfe. Seguía sin haber responsables ni una forma acordada de comprobar si algo estaba terminado. Sin esos límites, el equipo trabajó en cuatro historias que no estaban en el sprint (US-002, US-004, US-010 y US-011) y US-003 se quedó al 50 %. Tareas: [Sprint 2 Backlog](sprint_2_backlog).
+**Comentario.** Fue el primer sprint con historias: US-003 y la fase inicial de US-001, todavía sin prioridad, estimación ni criterios de aceptación para ese corte. De las cinco acciones de la [retrospectiva 1](sprint_1_retrospective) solo se aplicó una, trabajar con los datos reales de Renfe. Seguía sin haber responsables ni una forma acordada de comprobar si algo estaba terminado. Sin esos límites, el equipo trabajó en cuatro historias que no estaban en el sprint (US-002, US-004, US-010 y US-011) y US-003 quedó a medias. Tareas: [Sprint 2 Backlog](sprint_2_backlog).
 
 ---
 
@@ -485,7 +485,7 @@ Se aplica la [Checklist de finalización](checklist_dod). Para el cierre documen
 | Sprint | Técnica de estimación | Compromiso | HU comprometidas | HU terminadas en el alcance del sprint | Qué cambió por la review o retro anterior |
 |---|---|---|:-:|---|---|
 | [1](sprint_1_planning) | Ninguna | Tareas de preparación | 0 | 0 | — |
-| [2](sprint_2_planning) | Ninguna | 2 HU, una solo en fase inicial | 2 | Fase inicial de US-001; US-003 al 50 % | Trabajar con los datos reales |
+| [2](sprint_2_planning) | Ninguna | 2 HU, una solo en fase inicial | 2 | Fase inicial de US-001; US-003 a medias | Trabajar con los datos reales |
 | [3](sprint_3_planning) | Puntos Fibonacci (3/5/8/13) y prioridad P0–P2 | 44 puntos | 8 | 2 (US-019, US-020) y un criterio de US-002 y de US-003 | Responsables, DoD, riesgos, continuaciones acotadas |
 | [4](sprint_4_planning) | Talla de camiseta, puntos y MoSCoW | 42 puntos | 4 | 3 (T-API, US-023, US-013); US-024 retirada | Daily, dependencias explícitas, DoD ampliada |
 | [5](sprint_5_planning) | Tallas, sin sumarlas | Corte propuesto, sin selección registrada | 6 propuestas | US-017 en backend; US-031, US-008 y US-030 parciales; US-016 sin hacer | Acuerdos de pruebas, IA, Kanban y riesgos; Checklist de finalización |

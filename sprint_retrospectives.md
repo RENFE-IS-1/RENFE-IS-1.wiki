@@ -89,7 +89,7 @@ Documento original: [Sprint 2 Retrospective](sprint_2_retrospective)
 #### Qué ha fallado
 
 - *No se planteo bien la división de trabajo.*
-- *No se respetó el sprint backlog.* El sprint comprometía US-001 (fase inicial) y US-003. Se trabajó además en US-002, US-004, US-010 y US-011, mientras US-003 quedó al 50 %. El ritmo de avance no es sostenible: a dos meses del final, buena parte de las historias ya está empezada.
+- *No se respetó el sprint backlog.* El sprint comprometía US-001 (fase inicial) y US-003. Se trabajó además en US-002, US-004, US-010 y US-011, mientras US-003 quedó a medias. El ritmo de avance no es sostenible: a dos meses del final, buena parte de las historias ya está empezada.
 - *La planificación no asignaba responsables.* La página de planificación lista tareas genéricas (estructura de carpetas, README, lectura del archivo) sin decir quién hace qué ni a qué historia pertenecen.
 - *El trabajo se concentró en tres días.* Todos los commits del sprint son del 6, 7 y 9 de octubre. Del 10 al 17 no hubo ninguno.
 - *Hubo trabajo duplicado.* El 07/10, dos personas reescribieron a la vez el buscador de rutas (ServicioBuscadorRutas) con soluciones distintas, y una de las dos se descartó.

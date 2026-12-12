@@ -87,16 +87,14 @@ Documento original: [Sprint 2 Review](sprint_2_review)
 
 #### Historias de usuario
 
-El porcentaje es la parte de los criterios de aceptación cumplidos (un criterio parcial cuenta ½).
-
-| Historia | Estado | Hecho |
-|---|---|---|
-| US-001 Encontrar una ruta entre dos ubicaciones (fase inicial: identificar estaciones) | Fase inicial terminada | 55 % |
-| US-003 Obtener datos de servicios externos | No terminada | 50 % |
-| US-004 Consultar las próximas llegadas a una estación | Terminada salvo el criterio 5 | 90 % |
-| US-002 Comparar rutas alternativas | En curso | 60 % |
-| US-010 Calcular rutas según los horarios (técnica) | En curso | 55 % |
-| US-011 Planificar un viaje a una hora determinada | En curso | 55 % |
+| Historia | Estado |
+|---|---|
+| US-001 Encontrar una ruta entre dos ubicaciones (fase inicial: identificar estaciones) | Fase inicial terminada |
+| US-003 Obtener datos de servicios externos | No terminada |
+| US-004 Consultar las próximas llegadas a una estación | Terminada salvo el criterio 5 |
+| US-002 Comparar rutas alternativas | En curso |
+| US-010 Calcular rutas según los horarios (técnica) | En curso |
+| US-011 Planificar un viaje a una hora determinada | En curso |
 
 *Qué falta en las historias empezadas:*
 
@@ -120,7 +118,7 @@ No se registraron comentarios concretos en la review.
 
 </details>
 
-**Comentario.** Primera review con producto. El objetivo era leer las estaciones y mostrarlas por terminal, y se superó con rutas y llegadas calculadas con trenes reales. Pero ese éxito está fuera de lo comprometido: US-003 se quedó al 50 % y la historia más avanzada, US-004 (90 %), no estaba en el sprint.
+**Comentario.** Primera review con producto. El objetivo era leer las estaciones y mostrarlas por terminal, y se superó con rutas y llegadas calculadas con trenes reales. Pero ese éxito está fuera de lo comprometido: US-003 quedó a medias y la historia más avanzada, US-004, terminada salvo un criterio, no estaba en el sprint.
 
 ---
 
