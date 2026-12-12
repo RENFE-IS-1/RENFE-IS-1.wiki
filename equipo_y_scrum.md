@@ -32,6 +32,8 @@
 
 Como somos cinco y todos programamos, los roles de Product Owner y Scrum Master no son a tiempo completo: se suman al trabajo de desarrollo.
 
+El profesor no forma parte del equipo Scrum: hace de cliente. Revisa el producto en cada review, y sus recomendaciones las recoge el Product Owner en el backlog (por ejemplo, US-027 entró por su recomendación en la review del Sprint 3).
+
 El reparto concreto cambió en cada sprint. Por ejemplo, en el [Sprint 5](sprint_5_planning) Sergio llevó Kanban, documentación y riesgos; Diego e Íñigo, desarrollo con pruebas y la revisión a otro grupo; Pedro y Rodrigo, el alcance en el Kanban y la otra revisión cruzada.
 
 ---
