@@ -254,7 +254,25 @@ Que una clase aparezca en una prueba no quiere decir que se prueben todos sus m�
 
 ## 5. Evolución de las pruebas sprint a sprint
 
-*Pendiente: tabla con el número de pruebas en cada sprint y qué pasó.*
+*(Aquí va la gráfica `evolucion_pruebas.png`.)*
+
+Los números son las pruebas que había en `main` en cada momento, contadas en el historial de commits. Pueden diferir en una o dos de las que dice algún mensaje de commit, porque esas se ejecutaron antes de juntar los cambios de otros compañeros.
+
+| Sprint | Fechas | Pruebas al final | Qué pasó |
+|---|---|---:|---|
+| 1 | 17/09 – 02/10 | 0 | Propuesta, requisitos e historias de usuario. Todavía no había código. |
+| 2 | 02/10 – 16/10 | 0 | El 06/10 se subieron 18 pruebas JUnit de US-004 y se quitaron ese mismo día: Eclipse daba errores con el `.classpath` y la carpeta `data/`. La [retrospectiva](sprint_2_retrospective) lo recoge como uno de los problemas del sprint. |
+| 3 | 20/10 – 03/11 | 41 | Pedro recupera las pruebas automáticas: cargador GTFS, búsqueda de estaciones, próximas llegadas, buscador de rutas y la API. Se documenta cómo ejecutarlas. Llegan a `main` el 04/11. |
+| 4 | 03/11 – 17/11 | 48 | Pruebas del cliente de Renfe con respuestas simuladas, sin Internet. El backend llegó a no compilar y hubo que corregirlo junto con las pruebas de integración de llegadas ([evidencias](S4_Tests)). La [retrospectiva](sprint_4_retrospective) fija que ninguna prueba dependa de Internet. |
+| 5 | 17/11 – 01/12 | 297 | El gran salto: cada historia nueva llega con sus pruebas. Cuentas y preferencias (Diego, 22/11), incidencias (Pit, 22–29/11), análisis para analistas (Rodrigo, 29/11) y horarios automáticos con el GTFS de prueba (US-033, 30/11). |
+| 6 | 01/12 – 15/12 | 404 | Precio por zonas y título de transporte (Íñigo y Diego), criterios pendientes de las historias revisadas (Pit). El 03/12 se borraron pruebas de favoritas y rutas guardadas, que se recuperaron el 06/12. |
+
+### Qué se ve en la evolución
+
+- **Sprints 2 a 4: pocas pruebas y tarde.** Las primeras se quitaron en el Sprint 2 por problemas de Eclipse, y hasta el Sprint 4 solo hubo las 41 que escribió Pedro sobre código ya hecho, más unas pocas del cliente de Renfe.
+- **Sprint 5: de 48 a 297.** El cambio coincide con la regla de que cada integrante incluye las pruebas de lo que implementa, y con el uso de H2 en memoria, que hizo fácil probar las cuentas y las incidencias sin una base de datos real.
+- **Sprint 6: de 297 a 404.** Sobre todo pruebas de las historias nuevas del sprint y de los criterios de aceptación que quedaban pendientes en historias anteriores.
+- **El número nunca bajó entre un sprint y el siguiente**, pero sí hubo un borrado puntual (03/12) que rompió un criterio de US-034 y obligó a recuperar las pruebas. Lo contamos en el [apartado 6](#6-problemas-y-qué-aprendimos).
 
 ## 6. Problemas y qué aprendimos
 
