@@ -58,5 +58,12 @@ La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 
 ## 6. Después de fusionar
 
-- Las páginas sueltas de «El proyecto» se quitan del menú lateral y se enlaza el documento fusionado.
+- **Dos formas de leer la memoria:** entera, en el documento fusionado, o por partes, en las páginas sueltas. Las páginas sueltas se quedan en el menú lateral, porque desde ahí es más fácil ir a una parte concreta.
+- **Menú lateral:** el desplegable «El proyecto» pasa a llamarse «Memoria» y su título enlaza al documento fusionado. Al pulsar el título se abre la memoria entera; al pulsar la flecha se despliegan las partes. En `_Sidebar.md` solo cambia la línea del título:
+
+  ```html
+  <summary><a href="memoria_final"><b>Memoria</b></a></summary>
+  ```
+
+- **Nombre del documento:** ya existe una página `memoria` (la memoria antigua de los Sprints 1 a 5, enlazada más abajo en el menú). El documento fusionado necesita otro nombre, por ejemplo `memoria_final`, y la memoria antigua pasa a [Archivo](archivo) para que no haya dos «Memoria» en el menú.
 - Esta página se queda en [Archivo](archivo).
