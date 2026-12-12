@@ -180,6 +180,8 @@ Como viajero, quiero indicar de dónde salgo y adónde voy para saber qué trene
 - **S — Pequeña:** no del todo. Es XL (7 a 14 horas), dentro del límite, pero es la primera candidata a dividirse.
 - **T — Testeable:** sí. Cada criterio tiene un dato concreto (1 km, 3 estaciones, lista de datos de cada tramo).
 
+**Estimada frente a real (12/12/2026):** XL → L, fue alta. Los criterios 2, 3 y 5 (direcciones, estaciones cercanas y tramos andando) pasaron a `Won't` (D-06) y eran la mitad del trabajo; lo que queda es la ruta de estación a estación, que se apoya en US-010. En Git y en el diario: la primera búsqueda el 06/10 y retoques en 4 días de 2 personas, hasta el 06/12.
+
 ### US-002 — Comparar rutas alternativas
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
@@ -232,6 +234,8 @@ Como viajero, quiero ver varias formas de hacer el mismo viaje para elegir la qu
 - **E:** sí. Lista cerrada de etiquetas y de criterios de orden.
 - **S:** sí. M, 6 criterios.
 - **T:** sí. Cada criterio es comprobable con una búsqueda: número de rutas, etiquetas, orden.
+
+**Estimada frente a real (12/12/2026):** M → L, se quedó corta. Los comparadores de ruta tienen 8 commits en 6 días desde el 18/10, y las etiquetas «Más rápida», «Más barata», «Menos cambios» y «Sin tramos a pie» llegaron al final (4 commits de 3 personas, unas 1.050 líneas, 307 de pruebas). El criterio 1 se reescribió el 06/12.
 
 ### US-011 — Planificar un viaje a una hora concreta
 
@@ -288,6 +292,8 @@ Como viajero, quiero decir a qué hora quiero salir o llegar para saber qué tre
 - **S:** sí. L, aunque justa por tener dos modos.
 - **T:** sí. Orden, número de rutas y botones son comprobables.
 
+**Estimada frente a real (12/12/2026):** L → L, bien estimada. Empezó el 09/10 y se cerró el 06–07/12 con 3 commits de 2 personas (unas 740 líneas, 259 de pruebas): orden por hora de llegada o de salida y primer tren disponible.
+
 ### US-004 — Consultar las próximas llegadas a una estación
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
@@ -331,6 +337,8 @@ Como viajero, quiero ver cuándo llegan los próximos trenes a una estación par
 - **E:** sí. Alcance cerrado y conocido.
 - **S:** sí. M.
 - **T:** sí. Número de trenes, formato de hora, etiquetas y textos de los motivos.
+
+**Estimada frente a real (12/12/2026):** M → L, se quedó corta. Fue la primera historia con código (5 commits el 06/10, unas 800 líneas) y sus clases (`ConsultaLlegadas`, `LlegadaDTO`, `MotivoSinLlegadas`) se tocaron en 11 commits de 4 personas hasta el 03/12, sobre todo para añadir el tiempo real y los motivos de «sin llegadas».
 
 ### US-034 — Ver el precio del billete de una ruta
 
@@ -382,6 +390,9 @@ Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta para sa
 - **T:** sí. Es la historia más testeable: cada criterio tiene cifras exactas. Sirve de modelo para las demás.
 
 **Reflexión sobre la estimación:** S (3 puntos) parece razonable, aunque ajustada, para calcular y mostrar tarifas por zonas y tratar casos especiales como la C9 o estaciones sin zona. `4ad46b8` añade 334 líneas de implementación/pruebas y 101 filas de datos de zonas; ese volumen no equivale directamente a tiempo y no hay horas registradas para confirmar la estimación.
+
+
+**Estimada frente a real (12/12/2026):** S → M, se quedó corta. 4 commits de 2 personas entre el 02/12 y el 07/12 (unas 1.000 líneas, 470 de pruebas). Después de darla por hecha hubo tres arreglos: «Precio no disponible» sin zona (T-034.5), precios en un archivo de configuración (T-034.6) y la zona de Vallecas con su código nuevo en los horarios de diciembre.
 
 ---
 
@@ -483,6 +494,8 @@ Como analista de movilidad, quiero comparar dos periodos para ver si el servicio
 - **S:** sí. L; reutilizando los cálculos existentes podría bajar a M.
 - **T:** sí. Tabla, porcentaje y textos fijos.
 
+**Estimada frente a real (12/12/2026):** L → L, bien estimada. Se hizo en 2 días (06–07/12) por 2 personas: unas 600 líneas, 185 de pruebas, con el aviso de cambio de horarios corregido al final (T-029.4).
+
 ### US-030 — Ver cómo afectan las incidencias al servicio
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Completada
@@ -525,6 +538,9 @@ Como analista de movilidad, quiero ver cuánto tiempo han estado afectadas las l
 - **E:** sí. Indicadores cerrados.
 - **S:** sí. M.
 - **T:** sí. Cuatro indicadores y una regla de comparación fija.
+
+
+**Estimada frente a real (12/12/2026):** M → L, se quedó corta. 6 commits de 3 personas entre el 29/11 y el 07/12 (unas 2.400 líneas, 718 de pruebas) y una pantalla compartida con US-008; la comparación con el periodo anterior llegó al final.
 
 ---
 
@@ -644,6 +660,8 @@ Como viajero, quiero buscar una estación o una dirección y que me salgan suger
 - **S:** sí. M, aunque con 8 criterios es justa.
 - **T:** casi. Números (2 letras, 8 sugerencias) y ejemplo de errata; los criterios 3 y 6 se cerrarán del todo al responder las cuestiones pendientes.
 
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. `BuscadorEstaciones` tiene 11 commits en 6 días desde el 18/10, pero son cambios pequeños (unas 440 líneas); el buscador común con sugerencias se hizo el 06–07/12. La parte de direcciones pasó a `Won't` (D-06), lo que compensó el trabajo de unificar el buscador.
+
 ### US-021 — Formulario de búsqueda de ruta
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
@@ -689,6 +707,8 @@ Como viajero, quiero un formulario sencillo para indicar origen, destino, hora y
 - **S:** sí. M.
 - **T:** sí. Cada criterio es un comportamiento visible.
 
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. El formulario existía desde el prototipo del Sprint 3; los avisos junto a cada campo y el bloqueo mientras calcula se cerraron en un commit el 07/12, compartido con US-022.
+
 ### US-022 — Ver los resultados de una ruta de forma comprensible
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
@@ -733,6 +753,8 @@ Como viajero, quiero ver la ruta ordenada y fácil de leer para entender los tra
 - **E:** sí.
 - **S:** sí. M, 7 criterios.
 - **T:** sí. Datos de cada tramo y lista cerrada de motivos.
+
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. Las tarjetas de ruta vienen del Sprint 3; el 03/12 se añadieron los motivos de «sin ruta» y el 07/12 el origen y la hora del dato en todos los tramos (commit compartido con US-021).
 
 ### US-023 — Explorar la red en un mapa interactivo
 
@@ -781,6 +803,8 @@ Como viajero, quiero moverme por un mapa de la red para encontrar estaciones, l�
 - **S:** sí. L, 5 criterios.
 - **T:** sí. Botones y comportamientos concretos.
 
+**Estimada frente a real (12/12/2026):** L → M, fue alta. Los criterios 6 y 7 se retiraron por decisión del equipo; el resto se hizo en un commit grande el 11/11 (unas 470 líneas) y retoques en 3 días de 2 personas.
+
 ### US-024 — Ver los trenes en tiempo real en el mapa
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
@@ -827,6 +851,8 @@ Como viajero, quiero ver en el mapa dónde están ahora los trenes para decidir 
 - **S:** sí. L con 7 criterios.
 - **T:** sí. 30 segundos, 2 minutos y texto fijo.
 
+**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. Se retiró del Sprint 4 y volvió después; absorbió los criterios 3 a 6 de US-012 (D-01) y depende del tiempo real de Renfe. En Git: 4 commits de 2 personas entre el 11/11 y el 07/12 (unas 1.300 líneas, 240 de pruebas) y la hora de los datos de Renfe (TT-003.6) al final. Confirma la regla 2 de la calibración.
+
 ### US-025 — Ver el detalle de una estación
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
@@ -870,6 +896,8 @@ Como viajero, quiero abrir una estación desde el buscador o el mapa y ver en un
 - **E:** sí.
 - **S:** sí. M.
 - **T:** sí. Botones y textos concretos.
+
+**Estimada frente a real (12/12/2026):** M → S, fue alta. Reutiliza las llegadas de US-004 y las incidencias de US-017: en Git solo se ve `DetalleEstacion` (un commit de 35 líneas el 03/12) y la vista en la web. Confirma la regla 3 de la calibración.
 
 ### US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad
 
@@ -1258,6 +1286,8 @@ Como viajero, quiero guardar qué tarjeta y qué título de transporte uso para 
 - **S:** justa. L con 8 criterios; en la práctica roza XL.
 - **T:** sí. Listas cerradas y avisos concretos.
 
+**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. 4 commits de 3 personas entre el 03/12 y el 06/12 (unas 1.500 líneas, 505 de pruebas). El primero (`1fb7102`) borró pruebas y comentarios y rompió un criterio de US-034, y hubo que rehacer las pruebas (T-027.10, 18 pruebas nuevas) y recuperar lo borrado (D-12).
+
 ### US-016 — Elegir mis líneas frecuentes
 
 **Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
@@ -1298,6 +1328,8 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 - **E:** sí.
 - **S:** sí. M.
 - **T:** sí. Todos son sí o no.
+
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pit el 30/11 (unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
 
 ---
 
@@ -1653,6 +1685,8 @@ Elemento técnico del Product Backlog: obtener los horarios oficiales y los dato
 | TT-003.7 | Marcar cada dato como horario previsto o tiempo real | 6 | ✅ | `ConsultaLlegadas`; prueba `soloEsTiempoRealElTrenConDatosDeRenfe` |
 | TT-003.8 | Si Renfe no responde, seguir con los horarios guardados y avisar | 7 | ✅ | `ActualizadorTiempoReal`, `AlmacenGTFS`, `AvisoHorariosInterceptor` |
 
+**Estimada frente a real (12/12/2026):** L → XL, se quedó corta. Las clases del tiempo real (`ClienteApiRenfe`, `ActualizadorTiempoReal`, `GtfsRtJsonDto`, `RetrasosTiempoReal`) tienen 16 commits en 9 días de 4 personas entre el 10/11 y el 07/12 (unas 1.300 líneas, 513 de pruebas), y la hora de los datos del mapa (TT-003.6) se hizo el último día. Confirma la regla 2 de la calibración.
+
 ### US-010 — Calcular rutas con los horarios *(técnico vinculado)*
 
 **Da soporte a:** US-001, US-002, US-011, US-022, US-027, US-028 y US-034.
@@ -1711,6 +1745,8 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 | ~~TT-010.4~~ | ~~Modelo preparado para varias fuentes de Cercanías~~ | — | Retirada | Criterio retirado el 06/12/2026 (D-05) |
 | TT-010.5 | Prueba de tiempo: 50 pares de estaciones al azar con los horarios reales, cada uno en menos de 2 s | 4 | ✅ | Medición del 06/12/2026 con los 8.930 pares: máximo 0,27 s (ver «Decisión del 06/12/2026»). No queda como prueba automática porque necesita los horarios reales |
 | TT-010.6 | 5 pruebas con trayectos reales (por ejemplo, Fuenlabrada–Aeropuerto T4) comprobados a mano con el horario de Renfe de una fecha fija | 5 | `Won't` | Decisión del 06/12/2026 |
+
+**Estimada frente a real (12/12/2026):** XL → XL, bien estimada, pero en el límite. `ServicioBuscadorRutas` tiene 17 commits en 10 días de las 5 personas desde el 18/10 (unas 2.400 líneas, 564 de pruebas). El criterio 5 (trayectos comprobados a mano) pasó a `Won't` y el tiempo de cálculo se midió el 06/12 (máximo 0,27 s).
 
 ### US-017 — Detectar incidencias en las líneas *(técnico vinculado)*
 
@@ -1831,9 +1867,9 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 
 ## Calibración de las tallas
 
-**Fecha:** 08/12/2026. Se compara la talla de cada historia **completada** con el esfuerzo que se ve en Git. La talla original **no se cambia**: la columna «Talla a la vista de lo hecho» es la que pondríamos hoy.
+**Fecha:** 08/12/2026, ampliada el 12/12/2026 con las 17 historias y elementos técnicos que se completaron después. Se compara la talla de cada historia **completada** con el esfuerzo que se ve en Git. La talla original **no se cambia**: la columna «Talla a la vista de lo hecho» es la que pondríamos hoy.
 
-**Cómo se ha medido.** No hay horas registradas, así que el esfuerzo real es una **estimación**, no una medida. Se ha mirado en el repositorio del código y en la wiki: días con commits, personas, tareas, pruebas añadidas y correcciones después de darla por hecha. Las líneas de código solo se usan como apoyo. Los elementos técnicos (🔗 US-017 y ⚙️ US-033) tienen su comparación en el [Product Backlog](product_backlog).
+**Cómo se ha medido.** No hay horas registradas, así que el esfuerzo real es una **estimación**, no una medida. Se ha mirado en el repositorio del código y en la wiki: días con commits, personas, tareas, pruebas añadidas y correcciones después de darla por hecha. Las líneas de código solo se usan como apoyo. Los elementos técnicos (🔗 US-003, 🔗 US-010, 🔗 US-017 y ⚙️ US-033) tienen su comparación en el [Product Backlog](product_backlog). Las seis historias sin empezar no se pueden comparar.
 
 | Historia | Talla estimada | Lo que se ve en Git | Talla a la vista de lo hecho | Resultado |
 |---|:-:|---|:-:|---|
@@ -1848,13 +1884,32 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 | US-038 | S (3) | Un commit de 941 líneas (539 de pruebas); talla puesta después de hacerla | M (5) | Se quedó corta |
 | 🔗 US-017 | L (8) | 7 commits, 3 personas, del 22/11 al 07/12; dos ajustes después | XL (13) | Se quedó corta |
 | ⚙️ US-033 | L (8) | Un commit de 1.842 líneas (44 pruebas) y dos arreglos de otra persona en la web | XL (13) | Se quedó corta |
-| **Total** | **75** | | **88** | **13 puntos más (+17 %)** |
+| US-001 | XL (13) | Primera versión el 06/10; 3 criterios a `Won't` (D-06) | L (8) | Fue alta |
+| US-002 | M (5) | Comparadores desde el 18/10 y etiquetas al final, 3 personas | L (8) | Se quedó corta |
+| US-004 | M (5) | Primera historia con código; 11 commits de 4 personas hasta el 03/12 | L (8) | Se quedó corta |
+| US-011 | L (8) | Del 09/10 al 07/12; cierre con 259 líneas de pruebas | L (8) | Bien |
+| US-016 | M (5) | Un commit con 309 líneas de pruebas, sin retrabajo | M (5) | Bien |
+| US-020 | M (5) | Cambios pequeños desde el 18/10; direcciones a `Won't` | M (5) | Bien |
+| US-021 | M (5) | Prototipo del Sprint 3 y cierre el 07/12 | M (5) | Bien |
+| US-022 | M (5) | Prototipo del Sprint 3, motivos el 03/12 y cierre el 07/12 | M (5) | Bien |
+| US-023 | L (8) | Un commit grande el 11/11; 2 criterios retirados | M (5) | Fue alta |
+| US-024 | L (8) | Del 11/11 al 07/12; absorbió criterios de US-012 | XL (13) | Se quedó corta |
+| US-025 | M (5) | Reutiliza llegadas e incidencias; 35 líneas propias | S (3) | Fue alta |
+| US-027 | L (8) | 3 personas, 505 líneas de pruebas; rehacer pruebas y recuperar lo borrado | XL (13) | Se quedó corta |
+| US-029 | L (8) | 2 días, 2 personas, 185 líneas de pruebas | L (8) | Bien |
+| US-030 | M (5) | 6 commits de 3 personas, 718 líneas de pruebas | L (8) | Se quedó corta |
+| US-034 | S (3) | 470 líneas de pruebas y 3 arreglos después de darla por hecha | M (5) | Se quedó corta |
+| 🔗 US-003 | L (8) | 16 commits en 9 días de 4 personas | XL (13) | Se quedó corta |
+| 🔗 US-010 | XL (13) | 17 commits en 10 días de las 5 personas | XL (13) | Bien, en el límite |
+| **Total** | **192** | | **221** | **29 puntos más (+15 %)** |
 
 **Qué se ve**
 
-- **5 de 11 bien estimadas** (US-008, US-013, US-019, US-026 y US-031), **5 se quedaron cortas** (US-014, US-015, US-038, US-017 y US-033) y **1 fue alta** (US-032).
-- Se quedaron cortas las historias S que necesitan servidor, pantalla y sesión iniciada (de S a M), y los elementos técnicos que dependen de los datos de Renfe (de L a XL).
-- 7 de las 9 historias de usuario tuvieron correcciones después de darse por hechas, el 06/12 (`c1456a7`) y el 07/12 (`3713661`); los dos elementos técnicos también tuvieron ajustes después.
+- **12 de 28 bien estimadas** (US-008, US-010, US-011, US-013, US-016, US-019, US-020, US-021, US-022, US-026, US-029 y US-031), **12 se quedaron cortas** (US-002, US-003, US-004, US-014, US-015, US-017, US-024, US-027, US-030, US-033, US-034 y US-038) y **4 fueron altas** (US-001, US-023, US-025 y US-032).
+- Se quedaron cortas las historias S que necesitan servidor, pantalla y sesión iniciada (de S a M), y todo lo que depende de los datos de Renfe (US-003, US-017, US-024 y US-033, de L a XL).
+- Las que fueron altas son las que perdieron criterios (`Won't` o retirados: US-001 y US-023) o reutilizaron piezas hechas (US-025 y US-032).
+- Las que tocaron mucha gente o rompieron algo al subirse (US-027, US-030) se quedaron cortas: el retrabajo no estaba en la talla.
+- De las 11 comparadas el 08/12, 7 de las 9 historias de usuario tuvieron correcciones después de darse por hechas, el 06/12 (`c1456a7`) y el 07/12 (`3713661`); los dos elementos técnicos también tuvieron ajustes después.
 - Ninguna pasó del límite de XL (14 horas), así que no hizo falta dividir ninguna a mitad de camino.
 
 **Calibración para próximos trabajos**
@@ -1863,5 +1918,5 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 2. Un elemento técnico que depende de los datos de Renfe (descargas, tiempo real, incidencias) empieza en **XL**, o se divide antes de empezar.
 3. Si la historia reutiliza piezas ya hechas, se baja una talla (como US-032).
 4. En las historias de revisión (accesibilidad, pruebas en varios anchos) se cuentan las pruebas a mano y la documentación, no las líneas de código.
-5. Al planificar cada sprint se deja un margen del 15–20 % para correcciones, parecido a los 13 puntos (+17 %) que les faltaron a las historias completadas.
+5. Al planificar cada sprint se deja un margen del 15–20 % para correcciones, parecido a los 29 puntos (+15 %) que les faltaron a las historias completadas.
 6. Apuntar las horas de cada historia (propuesta 6 de [Mejoras y decisiones](mejoras_y_decisiones)). Sin horas, esta tabla sigue siendo una estimación.
