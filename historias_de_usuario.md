@@ -3,7 +3,7 @@
 **Autor:** Sergio Vázquez Fernández
 **Fecha:** 12/12/2026
 
-Todas las historias de usuario que ha tenido el proyecto, ordenadas por épica: las que forman parte del producto final, y la que se fusionó con otras (US-012). Después van las seis que se quedaron en el Backlog sin empezar, agrupadas por épica, y al final los elementos técnicos, que no son historias de usuario y solo existen en el Product Backlog. El contenido está copiado de [Historias de usuario](historiasdeusuario) (versión 1.8) y de las secciones 4 y 5 del [Product Backlog](product_backlog); los cambios de cada versión están en el registro de cambios de esas páginas.
+Todas las historias de usuario que ha tenido el proyecto, ordenadas por épica: las que forman parte del producto final, y la que se fusionó con otras (US-012). Después van las seis que se quedaron en el Backlog sin empezar, agrupadas por épica, y al final las que solo existen en el Product Backlog porque son elementos técnicos. El contenido está copiado de [Historias de usuario](historiasdeusuario) (versión 1.8) y de las secciones 4 y 5 del [Product Backlog](product_backlog); los cambios de cada versión están en el registro de cambios de esas páginas.
 
 Las prioridades se expresan con **MoSCoW**: `Must`, `Should`, `Could` y `Won't` (fuera del alcance actual). No se usan `P0`, `P1` o `P2` para priorizar historias vigentes.
 
@@ -41,7 +41,7 @@ El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia o
   - [US-015 — Guardar rutas habituales](#us-015--guardar-rutas-habituales)
   - [US-027 — Indicar mi tarjeta y mi título de transporte](#us-027--indicar-mi-tarjeta-y-mi-título-de-transporte)
   - [US-016 — Elegir mis líneas frecuentes](#us-016--elegir-mis-líneas-frecuentes)
-- [Historias sin empezar (en el Backlog)](#historias-sin-empezar-en-el-backlog)
+- [Historias sin empezar](#historias-sin-empezar)
   - [EP-01 · Planificación de viajes y consulta de horarios](#ep-01--planificación-de-viajes-y-consulta-de-horarios)
     - [US-028 — Buscar rutas que se ajusten a mis necesidades de accesibilidad](#us-028--buscar-rutas-que-se-ajusten-a-mis-necesidades-de-accesibilidad)
   - [EP-04 · Administración de la red de transporte](#ep-04--administración-de-la-red-de-transporte)
@@ -52,12 +52,11 @@ El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia o
     - [US-009 — Estudiar una parada nueva](#us-009--estudiar-una-parada-nueva)
   - [EP-08 · Cuentas, personalización y alertas](#ep-08--cuentas-personalización-y-alertas)
     - [US-018 — Recibir un email cuando hay una incidencia en mis líneas](#us-018--recibir-un-email-cuando-hay-una-incidencia-en-mis-líneas)
-- [Elementos técnicos (solo en el Product Backlog)](#elementos-técnicos-solo-en-el-product-backlog)
+- [Historias solo en el Product Backlog](#historias-solo-en-el-product-backlog)
   - [US-003 — Obtener los datos de Renfe *(técnico vinculado)*](#us-003--obtener-los-datos-de-renfe-técnico-vinculado)
   - [US-010 — Calcular rutas con los horarios *(técnico vinculado)*](#us-010--calcular-rutas-con-los-horarios-técnico-vinculado)
   - [US-017 — Detectar incidencias en las líneas *(técnico vinculado)*](#us-017--detectar-incidencias-en-las-líneas-técnico-vinculado)
   - [US-033 — Mantener los horarios siempre al día *(técnico solo de backlog)*](#us-033--mantener-los-horarios-siempre-al-día-técnico-solo-de-backlog)
-  - [Tareas de mantenimiento](#tareas-de-mantenimiento)
 - [Calibración de las tallas](#calibración-de-las-tallas)
 
 ---
@@ -109,7 +108,7 @@ Estas definiciones se usan en los criterios de aceptación para que no se puedan
 Cada historia tiene estos apartados:
 
 - **Tipo:** 👤 historia de usuario. Los elementos técnicos no son historias y están en el [Product Backlog](product_backlog) con dos marcas: 🔗 *técnico vinculado a historias* (US-003, US-010, US-017) y ⚙️ *técnico solo de backlog* (US-033 y mantenimiento).
-- **Épica** y **estado en el Kanban** a 04/12/2026 (Pendiente, En curso, En revisión o Completada). El detalle está en [Estado de las historias](estado_historias).
+- **Épica** y **estado en el Kanban** a 12/12/2026 (Pendiente, En curso, En revisión o Completada). El detalle está en [Estado de las historias](estado_historias).
 - **Historia de usuario:** quién, qué y para qué, sin palabras técnicas.
 - **Prioridad** y **talla**, cada una con su razón.
 - **Criterios de aceptación:** cada uno se responde con **sí o no**. Si un criterio tiene dos partes, se cumple solo si se cumplen las dos.
@@ -128,7 +127,7 @@ Cada historia tiene estos apartados:
 
 ### US-001 — Encontrar una ruta entre dos lugares
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -183,7 +182,7 @@ Como viajero, quiero indicar de dónde salgo y adónde voy para saber qué trene
 
 ### US-002 — Comparar rutas alternativas
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -236,7 +235,7 @@ Como viajero, quiero ver varias formas de hacer el mismo viaje para elegir la qu
 
 ### US-011 — Planificar un viaje a una hora concreta
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -291,7 +290,7 @@ Como viajero, quiero decir a qué hora quiero salir o llegar para saber qué tre
 
 ### US-004 — Consultar las próximas llegadas a una estación
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -335,7 +334,7 @@ Como viajero, quiero ver cuándo llegan los próximos trenes a una estación par
 
 ### US-034 — Ver el precio del billete de una ruta
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-01 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -442,7 +441,7 @@ Como analista de movilidad, quiero ver qué zonas tienen poco tren o quedan lejo
 
 ### US-029 — Comparar indicadores entre dos periodos
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Pendiente
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -486,7 +485,7 @@ Como analista de movilidad, quiero comparar dos periodos para ver si el servicio
 
 ### US-030 — Ver cómo afectan las incidencias al servicio
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-05 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -598,7 +597,7 @@ Como viajero, quiero una pantalla de inicio con las funciones bien separadas par
 
 ### US-020 — Buscar estaciones y direcciones
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -647,7 +646,7 @@ Como viajero, quiero buscar una estación o una dirección y que me salgan suger
 
 ### US-021 — Formulario de búsqueda de ruta
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -692,7 +691,7 @@ Como viajero, quiero un formulario sencillo para indicar origen, destino, hora y
 
 ### US-022 — Ver los resultados de una ruta de forma comprensible
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -737,7 +736,7 @@ Como viajero, quiero ver la ruta ordenada y fácil de leer para entender los tra
 
 ### US-023 — Explorar la red en un mapa interactivo
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -784,7 +783,7 @@ Como viajero, quiero moverme por un mapa de la red para encontrar estaciones, l�
 
 ### US-024 — Ver los trenes en tiempo real en el mapa
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En curso
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -830,7 +829,7 @@ Como viajero, quiero ver en el mapa dónde están ahora los trenes para decidir 
 
 ### US-025 — Ver el detalle de una estación
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-07 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -1209,7 +1208,7 @@ Como viajero, quiero guardar las rutas que hago a menudo para no escribirlas cad
 
 ### US-027 — Indicar mi tarjeta y mi título de transporte
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** En revisión
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
 
 **Propuesta por:** Gonzalo.
 
@@ -1261,7 +1260,7 @@ Como viajero, quiero guardar qué tarjeta y qué título de transporte uso para 
 
 ### US-016 — Elegir mis líneas frecuentes
 
-**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Pendiente
+**Tipo:** 👤 Historia de usuario · **Épica:** EP-08 · **Estado en el Kanban:** Completada
 
 **Historia de usuario**
 
@@ -1302,7 +1301,7 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 
 ---
 
-## Historias sin empezar (en el Backlog)
+## Historias sin empezar
 
 Seis historias no se llegaron a empezar por falta de tiempo y se quedan en el Backlog (decisiones D-02 a D-04 del 06/12/2026 en [Mejoras y decisiones](mejoras_y_decisiones)). Se agrupan aquí por la épica a la que pertenecen.
 
@@ -1592,9 +1591,9 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 
 ---
 
-## Elementos técnicos (solo en el Product Backlog)
+## Historias solo en el Product Backlog
 
-Los elementos técnicos no son historias de usuario: no los pide ningún usuario, pero hacen posibles otras historias (🔗 *técnico vinculado*) o evitan un riesgo (⚙️ *técnico solo de backlog*). Tienen la misma estructura que las historias.
+Estas cuatro no aparecen en [Historias de usuario](historiasdeusuario), solo en el [Product Backlog](product_backlog), porque son elementos técnicos: no las pide ningún usuario, pero hacen posibles otras historias (🔗 *técnico vinculado*) o evitan un riesgo (⚙️ *técnico solo de backlog*). Tienen la misma estructura que las demás. Las tareas de mantenimiento, que no son historias, están en el Product Backlog.
 
 ### US-003 — Obtener los datos de Renfe *(técnico vinculado)*
 
@@ -1602,7 +1601,7 @@ Los elementos técnicos no son historias de usuario: no los pide ningún usuario
 
 **Alias:** T-API.
 
-**Estado en el Kanban:** En curso.
+**Estado en el Kanban:** Completada.
 
 **Descripción**
 
@@ -1658,7 +1657,7 @@ Elemento técnico del Product Backlog: obtener los horarios oficiales y los dato
 
 **Da soporte a:** US-001, US-002, US-011, US-022, US-027, US-028 y US-034.
 
-**Estado en el Kanban:** En revisión.
+**Estado en el Kanban:** Completada.
 
 **Descripción**
 
@@ -1827,21 +1826,6 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 **Reflexión sobre la estimación:** L (8 puntos) parece baja para automatizar descarga y validación del GTFS, conservar una copia válida ante fallos, exponer su estado y cubrir los casos con pruebas. `a9e139e` incluye 1.826 altas y 42 bajas en código/pruebas, además de cambios en datos GTFS; hubo 44 pruebas nuevas. Las líneas no miden horas y parte del diff corresponde a datos, no a implementación.
 
 **Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Es un solo commit grande (`a9e139e`: 1.842 líneas, 981 de ellas de pruebas), pero obligó a trabajar a otros: Pit tuvo que arreglar la web, que no se recargaba al terminar la descarga (`35a1ab6`, 30/11, y `9bddd05`, 01/12), y el `pull` dejó a cada miembro sin horarios (riesgo R10). La próxima vez hay que contar también el trabajo que el cambio da a los demás.
-
-### Tareas de mantenimiento
-
-**Origen:** revisión del código del 04/12/2026. No cambian el estado de ninguna historia. Cada una lleva menos de 1 hora.
-
-| ID | Tarea técnica | Por qué | Estado |
-|---|---|---|---|
-| TT-M.1 | Cambiar `server.error.include-message=always` por `spring.web.error.include-message=always` | En Spring Boot 4 la propiedad cambió de nombre y los mensajes de error del servidor no llegan a la web (la web enseña uno genérico) | ✅ 07/12 (`3713661`) |
-| TT-M.2 | Hacer que `BackendApiApplicationTests` y `PreferenciasControllerTest` usen la base de datos en memoria | Escribían en la base de datos real `data/usuarios_db` | ✅ 07/12 (`629a596`) |
-| TT-M.3 | Sacar las contraseñas iniciales de gestor y analista del código a variables de entorno | Están escritas en `ServicioUsuarios.java` y el repositorio es público | `No se hace` (decisión del 07/12/2026): la app no se va a publicar, así que se deja como limitación conocida. Antes de ponerla en uso real habría que sacarlas del código |
-| TT-M.4 | Borrar las clases sin uso `GtfsRtFeed` y `DatosTiempoRealDto` | Nadie las usaba | ✅ 07/12 (`eea03dc`) |
-| TT-M.5 | Quitar el texto `mostrarIncidenciasEnRutas(rutas)` pegado a una línea de estilos de `index.html` | Lo dejó el commit `0ac014e`; el navegador lo ignora, pero es basura | ✅ Ya lo había quitado el commit `1fb7102` (03/12) |
-| TT-M.6 | Recuperar los comentarios borrados en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal` | Los borraron los commits `1fb7102` y `0ac014e`; la Definición de Hecho pide el código comentado | ✅ 07/12 (`2a493b8`): solo los que siguen describiendo el código actual |
-| TT-M.7 | Recuperar o sustituir el archivo de pruebas borrado `referenciasControllerUnitTest.java` (y corregir el nombre, al que le falta la «P») | Lo borró el commit `1fb7102`; tenía las pruebas de favoritas y rutas guardadas | ✅ 06/12 (`c1456a7`): recuperado como `PreferenciasControllerUnitTest.java` (5 pruebas); se había borrado porque dejó de compilar al añadir `UsuarioRepository` al constructor |
-| TT-M.8 | Actualizar `ServicioRutasDePrueba` en `RutasControllerIntegrationTest` para que reescriba los métodos nuevos con título de transporte | Fallaban 2 pruebas; arreglado el 06/12 (`aba945a`) y la suite pasa entera | ✅ |
 
 ---
 
