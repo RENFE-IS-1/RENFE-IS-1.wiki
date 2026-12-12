@@ -90,6 +90,6 @@ Con sesión iniciada, el perfil guarda estaciones favoritas, rutas habituales, l
 
 ## Más información
 
-- Lo que pide cada función: [Historias de usuario](historiasdeusuario).
+- Lo que pide cada función: [Historias de usuario](historias_de_usuario).
 - De dónde salen los datos y su licencia: [Fuentes de datos](fuentes_de_datos).
 - Lo que falta o no hace la app: [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro).
