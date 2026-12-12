@@ -10,7 +10,7 @@ Este diario resume los cambios relevantes identificados en los commits visibles.
 
 El diario agrupa cambios relacionados del mismo día, no enumera cada commit y omite correcciones triviales, pruebas temporales y cambios puramente mecánicos. Solo se incluyen commits visibles. No se infieren tareas o acuerdos que no aparezcan en el historial. Las asociaciones entre commits e historias de usuario son orientativas cuando el mensaje del commit no menciona una HU de forma explícita.
 
-Al final del diario está el [recuento de commits y líneas](#recuento-de-commits-y-líneas-09122026) de cada miembro del equipo, sumando el repositorio y la wiki.
+Al final del diario está el [recuento de commits y líneas](#recuento-de-commits-y-líneas) de cada miembro del equipo, sumando el repositorio y la wiki.
 
 ---
 
@@ -268,7 +268,9 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 
 ---
 
-## Recuento de commits y líneas (09/12/2026)
+## Recuento de commits y líneas
+
+*Actualizado el 09/12/2026.*
 
 Sacado del historial de git de los dos repositorios (código, último commit `9f36c1e`; wiki, `dd08ac5`). Incluye a Sergio, cuyas contribuciones no aparecen ahora en la página de estadísticas de GitHub. No cuenta los commits de fusión (*merge*) ni los archivos binarios.
 
