@@ -276,4 +276,31 @@ Los números son las pruebas que había en `main` en cada momento, contadas en e
 
 ## 6. Problemas y qué aprendimos
 
-*Pendiente: problemas con las pruebas y lecciones. Ver también [Uso de GitHub](uso_de_github).*
+### Problemas que tuvimos
+
+| Cuándo | Problema | Qué hicimos |
+|---|---|---|
+| Sprint 2 (06/10) | Las primeras 18 pruebas de US-004 daban errores en Eclipse (`.classpath`, carpeta `data/`) y **se quitaron el mismo día**. El proyecto estuvo casi un mes sin pruebas automáticas. | En el Sprint 3 se pasó a un proyecto Maven con el wrapper (`mvnw`), se explicó en el README cómo ejecutar las pruebas y Pedro escribió las 41 primeras. |
+| Sprints 2 a 4 | **Las pruebas se escribían después del código** (sin TDD), y las primeras se hicieron sobre métodos que ya llevaban semanas implementados. | Desde el Sprint 5 cada integrante sube sus pruebas junto con lo que implementa. Aun así, se seguían escribiendo después del código. |
+| Sprint 4 | **El backend de `main` llegó a no compilar**, y las pruebas de integración de llegadas estaban desactualizadas. | Se corrigió antes de la review, junto con las pruebas ([evidencias](S4_Tests)). |
+| Sprint 4 | Las pruebas **dependían de Internet y de los datos reales de Renfe**: si Renfe no respondía o cambiaba los horarios, fallaban sin que el código estuviera mal. | Respuestas de Renfe simuladas desde el Sprint 4 y, desde el 30/11, un GTFS inventado para las pruebas. Quedó en la Definition of Done. |
+| Sprint 5 | El feed de Renfe trae trenes de toda España. **Líneas con el mismo nombre en Sevilla o Valencia** (C1, C3…) creaban incidencias falsas en Madrid y aparecían en el mapa. Ninguna prueba lo detectó porque los datos de prueba solo tenían trenes de Madrid. | Se corrigió el filtro y se añadieron pruebas con trenes de otros núcleos (`trenesDeOtrosNucleos_noCuentanComoDeMadrid`, `endpointTrenesMapaIgnoraTrenesDeOtrosNucleos`…). |
+| Sprint 6 (03/12) | **Se borraron pruebas** de favoritas y rutas guardadas que habían dejado de compilar, junto con comentarios del código. Una historia (US-034) dejó de cumplir un criterio. | Se recuperaron el 06/12 y se acordó pasar las pruebas antes de cada `push` (ver [Uso de GitHub](uso_de_github)). |
+
+### Qué aprendimos
+
+1. **Una prueba que falla no se borra: se arregla o se arregla el código.** Lo hicimos dos veces (06/10 y 03/12), y las dos veces perdimos trabajo y tuvimos que recuperarlo.
+2. **Las pruebas no pueden depender de cosas que no controlamos.** Desde que Renfe se simula y usamos un GTFS inventado, las pruebas tardan poco, funcionan sin conexión y siempre dan el mismo resultado.
+3. **Los datos de prueba tienen que parecerse a los reales.** El error de los trenes de Sevilla y Valencia solo apareció con los datos de Renfe, porque nuestros datos de prueba eran demasiado «limpios».
+4. **Escribir la prueba antes que el código (TDD) nos habría ahorrado errores.** Al escribirlas después, las pruebas comprobaban lo que el código ya hacía, no lo que pedían los criterios de aceptación.
+5. **Las pruebas solo sirven si se ejecutan.** Sin nada que las lance automáticamente, dependíamos de acordarnos de pasarlas antes de subir, y no siempre lo hicimos.
+6. **Cuando cada uno prueba lo suyo, el número de pruebas crece rápido** (de 48 a 297 en el Sprint 5), pero hace falta que otro revise que las pruebas comprueban lo que deben.
+
+### Qué haríamos distinto
+
+- **TDD desde el principio**, al menos para la lógica de rutas, llegadas y tarifas, partiendo de los criterios de aceptación de cada historia.
+- **Pruebas desde el Sprint 2**, arreglando la configuración de Eclipse en lugar de quitarlas.
+- **Ejecutar las pruebas automáticamente en cada `push`** con GitHub Actions (ver [Uso de GitHub](uso_de_github)).
+- **Medir la cobertura con JaCoCo** desde el Sprint 3, para ver a tiempo qué partes no tenían pruebas.
+- **Pruebas automáticas de la web**, por ejemplo con Selenium o Playwright, para los recorridos principales: buscar una ruta, consultar llegadas e iniciar sesión.
+- **Datos de prueba con casos reales difíciles**: trenes de otros núcleos, retrasos grandes y horarios de días festivos.
