@@ -59,6 +59,7 @@ El Product Backlog es la lista ordenada de todo el trabajo del producto: las his
 - [Recuento de tareas](#recuento-de-tareas)
 - [Fallos que se arreglaron primero](#fallos-que-se-arreglaron-primero)
 - [Glosario de términos técnicos](#glosario-de-términos-técnicos)
+- [Resumen](#resumen)
 
 ---
 
@@ -160,7 +161,7 @@ Al terminar la especificación técnica general nos dimos cuenta de que las hist
 
 Hasta las revisiones de los grupos Apuestas y Taller (26 y 27/11) no entendíamos bien el uso del Product Backlog. La información la teníamos de forma interna, en el Kanban y en los plannings, pero no supimos cómo reflejarla bien en el backlog. Por eso, entre mediados de noviembre y las revisiones, el backlog casi no cambia aunque el desarrollo siguió.
 
-A raíz de las revisiones, el 29/11 las prioridades pasaron a MoSCoW (`Must`, `Should`, `Could`, `Won't`) y los tamaños a tallas de camiseta con su equivalencia en horas y un límite de 14 horas para dividir una historia.
+A raíz de las revisiones, el 29/11 las prioridades pasaron a MoSCoW (`Must`, `Should`, `Could`, `Won't`) y los tamaños a tallas de camiseta con su equivalencia en horas y un límite de 14 horas para dividir una historia. La prioridad y la talla de cada historia, con su justificación, el uso de Fibonacci y la comparación con el esfuerzo real, se discuten en detalle en [Historias de usuario](historias_de_usuario) y su [Calibración de las tallas](historias_de_usuario#calibración-de-las-tallas).
 
 ### Sprint 6 (01/12 – 15/12): especificación técnica y cierre
 
@@ -718,3 +719,9 @@ Palabras que salen en las tareas técnicas, explicadas en lenguaje sencillo. En 
 | **WCAG** | Norma internacional de accesibilidad web. El nivel AA es el que se exige habitualmente. |
 | **Lighthouse / axe** | Herramientas del navegador que revisan la accesibilidad de una página y dan una puntuación. |
 | **GreenMail** | Servidor de correo falso para probar el envío de emails sin enviarlos de verdad. |
+
+---
+
+## Resumen
+
+El backlog cambió tanto como nuestra forma de entender el proyecto. Empezó con las 18 historias originales y fue creciendo con lo que pedía cada etapa: la web en el Sprint 3, la tarjeta de transporte por la recomendación del profesor y el análisis como apuesta diferencial en el Sprint 4, y la gestión del riesgo de los horarios y el precio en el Sprint 6. Al entender mejor qué es una historia de usuario, las técnicas salieron de la lista y pasaron a ser elementos del backlog, y tras las revisiones de otros grupos se implementó y mejoró la especificación técnica: cada historia está dividida en tareas ligadas a sus criterios y al código. La parte que peor llevamos fue mantener el backlog y el Kanban al día, lo que hizo que hasta el Sprint 6 no viéramos cuántas historias estaban a medias. Al cierre, 28 historias y elementos técnicos están completados, una se fusionó, seis se quedan en el backlog para un trabajo futuro, y el backlog refleja el estado real del producto.
