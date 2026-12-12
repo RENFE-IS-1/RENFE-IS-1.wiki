@@ -7,11 +7,12 @@ Los Sprint Backlogs de los seis sprints del proyecto. Cada uno recoge las histor
 
 ## Índice
 
+- [Primeras veces](#primeras-veces)
 - [Sprint 1](#sprint-1)
   - [Tareas sin historia](#tareas-sin-historia)
 - [Sprint 2](#sprint-2)
-  - [US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial, 2/7 criterios al cierre (otros 2 sin detallar)](#us-001--encontrar-una-ruta-entre-dos-lugares--must-xl--fase-inicial-27-criterios-al-cierre-otros-2-sin-detallar)
-  - [US-003 — Obtener los datos de Renfe · Must, L · 1/7 criterios al cierre (y el 1, a medias)](#us-003--obtener-los-datos-de-renfe--must-l--17-criterios-al-cierre-y-el-1-a-medias)
+  - [US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial](#us-001--encontrar-una-ruta-entre-dos-lugares--must-xl--fase-inicial)
+  - [US-003 — Obtener los datos de Renfe · Must, L](#us-003--obtener-los-datos-de-renfe--must-l)
   - [Tareas sin historia](#tareas-sin-historia-1)
 - [Sprint 3](#sprint-3)
   - [US-002 — Comparar rutas alternativas · Should, M · continuación](#us-002--comparar-rutas-alternativas--should-m--continuación)
@@ -41,7 +42,7 @@ Los Sprint Backlogs de los seis sprints del proyecto. Cada uno recoge las histor
 - [Sprint 6](#sprint-6)
   - [US-001 — Encontrar una ruta entre dos lugares · Must, XL](#us-001--encontrar-una-ruta-entre-dos-lugares--must-xl)
   - [US-002 — Comparar rutas alternativas · Should, M](#us-002--comparar-rutas-alternativas--should-m)
-  - [US-003 — Obtener los datos de Renfe · Must, L](#us-003--obtener-los-datos-de-renfe--must-l)
+  - [US-003 — Obtener los datos de Renfe · Must, L](#us-003--obtener-los-datos-de-renfe--must-l-1)
   - [US-004 — Consultar las próximas llegadas a una estación · Must, M](#us-004--consultar-las-próximas-llegadas-a-una-estación--must-m)
   - [US-008 — Identificar zonas mal comunicadas · Could, L](#us-008--identificar-zonas-mal-comunicadas--could-l)
   - [US-010 — Calcular rutas con los horarios · Must, XL · técnica](#us-010--calcular-rutas-con-los-horarios--must-xl--técnica)
@@ -59,6 +60,21 @@ Los Sprint Backlogs de los seis sprints del proyecto. Cada uno recoge las histor
 
 ---
 
+## Primeras veces
+
+En cada backlog están marcadas las tareas que aparecen por primera vez en el proyecto. Aquí se reúnen para que se vea cómo fue creciendo el trabajo de cada sprint:
+
+| Qué | Primera vez | Después |
+|---|---|---|
+| Historias de usuario | [Sprint 1](#sprint-1) (29/09): versión 0.2, con criterios de aceptación | — |
+| Pruebas automáticas | [Sprint 2](#sprint-2) (06/10): pruebas JUnit de US-004, retiradas el mismo día | [Sprint 3](#sprint-3) (31/10 y 01/11): 41 pruebas que ya se quedan |
+| Gestión de riesgos | [Sprint 3](#sprint-3) (24/10): tabla de riesgos en el planning | Plan de gestión de riesgos v1.0 (02/11) |
+| Estimaciones | [Sprint 3](#sprint-3) (24/10): prioridad P0–P2 y puntos Fibonacci | [Sprint 5](#sprint-5) (29/11): MoSCoW y tallas con horas |
+| Definición de terminado | [Sprint 3](#sprint-3) (24/10): apartado del planning | [Sprint 5](#sprint-5) (29/11): página propia, la Checklist de finalización |
+| Kanban y reuniones diarias | [Sprint 4](#sprint-4) | — |
+
+---
+
 ## Sprint 1
 
 **Fechas del sprint:** 17/09/2026 – 02/10/2026 · [Planning](sprint_1_planning) · [Review](sprint_1_review) · [Retrospective](sprint_1_retrospective)
@@ -71,7 +87,7 @@ Los Sprint Backlogs de los seis sprints del proyecto. Cada uno recoge las histor
 |---|---|:-:|
 | Definir el proyecto | Elegir la propuesta y acordar el alcance: plataforma de movilidad para Madrid con planificación de rutas y análisis de cómo se conectan los servicios (presentación v0.2) | ◐ |
 | Organizar el equipo | Acordar los grupos de trabajo; no consta cómo se repartieron ni quién era responsable de cada tarea | ◐ |
-| Primeras historias de usuario | Documento de historias v0.2 (29/09): creado por Pedro, revisado por Pit y ampliado por Íñigo. Ya agrupa el trabajo en nueve áreas, que serán las épicas EP-01 a EP-09, y cada historia tiene criterios de aceptación | ✅ |
+| Primeras historias de usuario | Documento de historias v0.2 (29/09): creado y revisado por Pit y ampliado por Íñigo. Ya agrupa el trabajo en nueve áreas, que serán las épicas EP-01 a EP-09, y cada historia tiene criterios de aceptación | ✅ |
 | Repositorio inicial | Base del repositorio y README (29/09), primera subida completa (01/10) y carpetas con memoria y planificación del Sprint 1 (02/10) | ✅ |
 | Explorar los datos | Primeros horarios GTFS de Cercanías y un programa de prueba para consultarlos (30/09 y 01/10); exploración, no funcionalidad | ✅ |
 | Presentación del Sprint 1 | Presentación v0.2 en borrador, con la validación de las fuentes y la prioridad del backlog para más adelante | ◐ |
@@ -86,7 +102,7 @@ Fuera del sprint (planning): implementar funcionalidades, cerrar prioridades y e
 
 > Criterios de [Historias de usuario](historias_de_usuario) (v1.4) y tareas del [Product Backlog](backlog_del_producto). «Cierre» es el estado según la review; «Hoy», el del Product Backlog. ✅ hecho · ❌ no hecho · `Won't` descartado el 06/12 (D-06).
 
-### US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial, 2/7 criterios al cierre (otros 2 sin detallar)
+### US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
 |:-:|---|---|:-:|:-:|
@@ -100,7 +116,7 @@ Fuera del sprint (planning): implementar funcionalidades, cerrar prioridades y e
 
 «?» = la review no detalla si estos criterios estaban hechos.
 
-### US-003 — Obtener los datos de Renfe · Must, L · 1/7 criterios al cierre (y el 1, a medias)
+### US-003 — Obtener los datos de Renfe · Must, L
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
 |:-:|---|---|:-:|:-:|
@@ -373,7 +389,7 @@ Fuera del corte: US-007 (alternativa a US-008) y US-027 (alternativa en el plann
 
 **Fechas del sprint:** 01/12/2026 – 15/12/2026 (en curso) · [Planning](sprint_6_planning) · [Estado de las historias](estado_historias)
 
-> Redactado con el sprint abierto. El planning no elige historias nuevas: manda auditar las historias parciales y cerrar las que se puedan. Se listan los criterios que estaban pendientes o se resolvieron en el sprint, con los criterios de [Historias de usuario](historias_de_usuario) (v1.4) y las tareas del [Product Backlog](backlog_del_producto). «Hoy» es el estado a 07/12 según el Product Backlog. ✅ hecho · ❌ pendiente · `?` no verificado · `Won't` descartado (decisión del equipo) · `Retirada` criterio quitado.
+> El código está cerrado desde el 07/12/2026: en lo que queda de sprint solo se trabaja en la memoria y en los cambios que salgan de ella. El planning no elige historias nuevas: manda auditar las historias parciales y cerrar las que se puedan. Se listan los criterios que estaban pendientes o se resolvieron en el sprint, con los criterios de [Historias de usuario](historias_de_usuario) (v1.4) y las tareas del [Product Backlog](backlog_del_producto). «Hoy» es el estado a 07/12 según el Product Backlog. ✅ hecho · ❌ pendiente · `?` no verificado · `Won't` descartado (decisión del equipo) · `Retirada` criterio quitado.
 
 ### US-001 — Encontrar una ruta entre dos lugares · Must, XL
 
@@ -499,9 +515,9 @@ Fuera del corte: US-007 (alternativa a US-008) y US-027 (alternativa en el plann
 | Auditoría de historias | Contrastar cada historia con sus criterios, el código y las pruebas, y reflejarlo en [Estado de las historias](estado_historias) | ✅ 04/12, actualizado hasta el 07/12 |
 | Kanban | Contrastar el Kanban con el repositorio y actualizar los estados solo cuando estén justificados | ✅ 07/12 |
 | INVEST y estimaciones | Cada historia con su comprobación INVEST, razón de la prioridad y de la talla (04/12) y reflexión sobre la estimación con los commits (03/12) | ✅ |
-| Actas de Apuestas y Taller | Resolver cada observación (claridad, INVEST, riesgos, backlog, roles) o justificar que no aplica | ? |
-| Memoria final | Resultados, decisiones, pruebas y limitaciones; porcentaje de trabajo y horas por integrante, distinguiendo lo medido de lo estimado | ? |
-| Estimaciones y esfuerzo | Comparar la talla inicial de cada historia con el esfuerzo observable y proponer una calibración | ? |
-| Calidad y cierre | Suite completa sobre la versión integrada, flujos principales y checklist de finalización (DoD) | ? |
+| Actas de Apuestas y Taller | Resolver cada observación (claridad, INVEST, riesgos, backlog, roles) o justificar que no aplica | ✅ |
+| Memoria final | Resultados, decisiones, pruebas y limitaciones; porcentaje de trabajo y horas por integrante, distinguiendo lo medido de lo estimado | En curso |
+| Estimaciones y esfuerzo | Comparar la talla inicial de cada historia con el esfuerzo observable y proponer una calibración | ✅ |
+| Calidad y cierre | Suite completa sobre la versión integrada, flujos principales y checklist de finalización (DoD) | ✅ |
 
-`?` = no consta en la wiki si está hecho; confirmarlo antes de publicar. La suite de pruebas pasaba 375 de 375 el 06/12 (ver [Estado de las historias](estado_historias)) y 404 de 404 el 07/12.
+La suite de pruebas pasaba 375 de 375 el 06/12 (ver [Estado de las historias](estado_historias)) y 404 de 404 el 07/12.
