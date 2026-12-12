@@ -1306,6 +1306,8 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 
 Seis historias no se llegaron a empezar por falta de tiempo y se quedan en el Backlog (decisiones D-02 a D-04 del 06/12/2026 en [Mejoras y decisiones](mejoras_y_decisiones)). Se agrupan aquí por la épica a la que pertenecen.
 
+*Ver también [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro#1-historias-sin-empezar), donde se explica por qué no se empezaron.*
+
 ### EP-01 · Planificación de viajes y consulta de horarios
 
 #### US-028 — Buscar rutas que se ajusten a mis necesidades de accesibilidad
