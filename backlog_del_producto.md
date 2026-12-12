@@ -16,6 +16,7 @@ El Product Backlog es la lista ordenada de todo el trabajo del producto: las his
   - [Sprint 4 (03/11 – 17/11): la tarjeta de transporte y el análisis](#sprint-4-0311--1711-la-tarjeta-de-transporte-y-el-análisis)
   - [Sprint 5 (17/11 – 01/12): las revisiones](#sprint-5-1711--0112-las-revisiones)
   - [Sprint 6 (01/12 – 15/12): especificación técnica y cierre](#sprint-6-0112--1512-especificación-técnica-y-cierre)
+  - [Cuándo se hizo cada historia](#cuándo-se-hizo-cada-historia)
   - [Registro de cambios de las historias](#registro-de-cambios-de-las-historias)
 - [Tareas técnicas de cada historia de usuario](#tareas-técnicas-de-cada-historia-de-usuario)
   - [EP-01 · Planificación de viajes y consulta de horarios](#ep-01--planificación-de-viajes-y-consulta-de-horarios)
@@ -168,6 +169,56 @@ A raíz de las revisiones, el 29/11 las prioridades pasaron a MoSCoW (`Must`, `S
 - **Especificación técnica de cada historia (04/12).** El acta del grupo Apuestas pidió transformar cada historia en funcionalidades técnicas para guiar el desarrollo. Tras el acta se implementó y mejoró la especificación técnica de las historias: cada una se dividió en tareas técnicas numeradas (`T-0XX.n`) con el criterio que cumplen y dónde están en el código, los elementos técnicos tienen las suyas (`TT-0XX.n`) y se añadieron las tareas de mantenimiento y el glosario. Es la [sección de tareas técnicas](#tareas-técnicas-de-cada-historia-de-usuario) de esta página. Al hacerlo salieron cinco fallos que se pusieron por delante de todo lo demás ([Fallos que se arreglaron primero](#fallos-que-se-arreglaron-primero)). Ese mismo día se publicó la versión 1.4 de las historias, que se cuenta en [Lo que nos dijeron las revisiones](historias_de_usuario#lo-que-nos-dijeron-las-revisiones).
 - **Decisiones finales (06/12).** Para cerrar el proyecto en condiciones: US-012 se fusionó en US-023 y US-024 (D-01); las seis historias sin empezar se quedan en el backlog (D-02 a D-04); salieron el criterio 4 de US-010 (D-05) y los criterios de direcciones de US-001 y US-020, que pasaron a `Won't` (D-06); y entró **US-038**, que ya estaba hecha en el código sin historia que la cubriera. Las historias que se propusieron en esa revisión y no entraron están en [Historias propuestas que no entraron](historias_de_usuario#historias-propuestas-que-no-entraron). Todas las decisiones están en [Mejoras y decisiones](mejoras_y_decisiones).
 - **Cierre (07/12).** Se actualizaron todas las tareas y el recuento, y se arreglaron los fallos.
+
+### Cuándo se hizo cada historia
+
+Por el mal manejo del Kanban y del backlog, hasta el Sprint 6 no fuimos conscientes de cuántas historias estaban a medias. Sabíamos que algunas lo estaban, pero no cuántas: al empezar el Sprint 6 el recuento era de 5 completas, 18 parciales y 9 pendientes ([Sprint 6 Planning](sprint_6_planning)). Una causa fueron los criterios de aceptación ambiguos, que permitían dar una historia por hecha «a medias» (ver [Criterios que se cumplen o no se cumplen](historias_de_usuario#criterios-que-se-cumplen-o-no-se-cumplen)).
+
+Terminar las parciales se fue posponiendo. A medida que avanzaba el curso aparecían tareas nuevas que aumentaban el trabajo de cada sprint (la gestión de riesgos, las pruebas, las estimaciones, las revisiones), y a eso se sumaba que queríamos seguir añadiendo funcionalidades. Hasta las actas y el cierre del proyecto no se le dio la prioridad debida: en el Sprint 6, después de reescribir los criterios (04/12), se terminaron casi todas en dos días.
+
+Por eso cada historia tiene tres fechas:
+
+- **Entrada:** el día del primer commit de la historia.
+- **Salida:** el día del último commit de su desarrollo, sin contar el cierre. Muchas veces coincide con la entrada.
+- **Cierre:** los días en que se terminaron sus criterios pendientes en el Sprint 6 (06 y 07/12), si hizo falta.
+
+Las fechas salen del historial de git y del [diario de trabajo](diario_de_trabajo). Un commit que toca varias historias cuenta para todas.
+
+| Historia | Entrada | Salida | Cierre |
+|---|---|---|---|
+| US-001 | 06/10 | 07/10 | — |
+| US-002 | 06/10 | 09/10 | 06–07/12 |
+| 🔗 US-003 | 06/10 | 01/12 | 07/12 |
+| US-004 | 06/10 | 06/10 | — |
+| US-008 | 29/11 | 30/11 | 07/12 |
+| 🔗 US-010 | 06/10 | 02/12 | 06/12 |
+| US-011 | 09/10 | 03/12 | 06–07/12 |
+| US-012 | 11/11 | 16/11 | Fusionada el 06/12 en US-023 y US-024 |
+| US-013 | 13/11 | 22/11 | 07/12 |
+| US-014 | 16/11 | 16/11 | 06/12 |
+| US-015 | 16/11 | 16/11 | 06–07/12 |
+| US-016 | 30/11 | 30/11 | — |
+| 🔗 US-017 | 22/11 | 30/11 | 07/12 |
+| US-019 | 22/10 | 23/10 | 07/12 |
+| US-020 | 22/10 | 02/12 | 06–07/12 |
+| US-021 | 22/10 | 23/10 | 07/12 |
+| US-022 | 22/10 | 03/12 | 07/12 |
+| US-023 | 24/10 | 11/11 | — |
+| US-024 | 11/11 | 16/11 | 06–07/12 |
+| US-025 | 22/10 | 03/12 | — |
+| US-026 | 15/11 | 15/11 | 07/12 |
+| US-027 | 03/12 | 03/12 | 06/12 |
+| US-029 | 06/12 | 07/12 | — |
+| US-030 | 29/11 | 02/12 | 07/12 |
+| US-031 | 29/11 | 01/12 | 07/12 |
+| US-032 | 03/12 | 03/12 | 07/12 |
+| ⚙️ US-033 | 30/11 | 30/11 | — |
+| US-034 | 02/12 | 02/12 | 06–07/12 |
+| US-038 | 24/11 | 24/11 | 07/12 |
+
+US-005, US-006, US-007, US-009, US-018 y US-028 no tienen fechas porque no se empezaron.
+
+> **Nota para la evaluación de IS1** *(es una reflexión académica; si el repositorio se publica, se quita)*. Somos conscientes de que esta forma de llevar las historias no fue la óptima, pero de eso trata la asignatura. No empezamos sabiendo gestionar un proyecto de forma ideal: su propio avance nos enseñó a dar prioridad a cosas que creíamos secundarias, como mantener el backlog y el Kanban al día o cerrar una historia antes de empezar otra. Es lo que aplicaremos en el segundo cuatrimestre.
 
 ### Registro de cambios de las historias
 
