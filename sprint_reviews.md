@@ -400,13 +400,13 @@ El trabajo funcional previsto para las historias empezadas está hecho. Quedan s
 | [1](sprint_1_review) | Parcial | 0 / 0 | — | 0 |
 | [2](sprint_2_review) | Superado | Fase inicial de US-001 / 2 | 4 HU trabajadas sin estar en el sprint | 0 |
 | [3](sprint_3_review) | Cumplido | 2 / 8 | — | 41 |
-| [4](sprint_4_review) | Parcial | 3 / 4 | US-024 retirada | 48 |
-| [5](sprint_5_review) | Parcial | US-017 (backend) / 6 propuestas | US-030 añadida; US-016 sin hacer | 260 |
+| [4](sprint_4_review) | Parcial | 3 / 4 | US-024 retirada; US-012, US-014, US-015 y US-026 trabajadas sin estar en el planning | 48 |
+| [5](sprint_5_review) | Parcial | US-017 (backend) / 6 propuestas | US-030 añadida; US-016 sin hacer; US-038 trabajada sin estar en el planning | 260 |
 | [6](sprint_6_review) | Cumplido en lo empezado | 6 HU a Done | 6 HU sin empezar | 404 |
 
 Los resultados mejoran en tres aspectos:
 
-1. **Cumplir lo comprometido.** Se pasa de trabajar fuera del sprint (Sprint 2) y de cerrar 2 de 8 historias (Sprint 3) a cerrar 3 de 4 (Sprint 4). En el Sprint 5 no se puede medir porque el compromiso no se registró, que es justo lo que corrige el Sprint 6.
+1. **Cumplir lo comprometido.** Se pasa de trabajar fuera del sprint (Sprint 2) y de cerrar 2 de 8 historias (Sprint 3) a cerrar 3 de 4 (Sprint 4), aunque se siguió trabajando en historias fuera del planning. En el Sprint 5 no se puede medir porque el compromiso no se registró, que es justo lo que corrige el Sprint 6.
 2. **Evaluar con más rigor.** La review 2 da el objetivo por «cumplido y superado» aunque una de las dos historias comprometidas no se terminó. Desde la review 5 se separa backend, interfaz y extremo a extremo, y se dan pruebas de cada afirmación (commits y suite ejecutada sobre una copia limpia). Las reviews dicen menos «terminado», pero lo que dicen es más fiable.
 3. **Calidad.** Las pruebas automáticas pasan de 0 a 41, 48, 260 y 404, y desde el Sprint 4 no dependen de Internet.
 
