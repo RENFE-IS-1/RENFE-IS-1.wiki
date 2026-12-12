@@ -47,6 +47,9 @@ Todos hemos sido developers: todos hemos programado y documentado. Además, Serg
   - pruebas de favoritas y rutas guardadas recuperadas (US-014, US-015) y tareas de mantenimiento (TT-M).
 
 **Product Owner**
+
+Su papel de Product Owner se reflejó, entre otras cosas, en su proactividad a lo largo de todo el trabajo: propuso funcionalidades, detectó lo que faltaba en el producto y lo llevó al backlog.
+
 - Propuso varias funcionalidades del producto:
   - estaciones y rutas favoritas, en las primeras historias (Sprint 1; US-014, US-015);
   - guardar la tarjeta de transporte en la cuenta, a partir de la recomendación del profesor en la review del Sprint 3 (Sprint 4; US-027);
