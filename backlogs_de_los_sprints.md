@@ -72,6 +72,7 @@ Los Sprint Backlogs de los seis sprints del proyecto. Cada uno recoge las histor
   - [US-016 y US-031 — Reexaminadas por el planning · Could, M · Should, L](#us-016-y-us-031--reexaminadas-por-el-planning--could-m--should-l)
   - [Trabajo adicional de las historias](#trabajo-adicional-de-las-historias)
   - [Tareas del planning sin historia](#tareas-del-planning-sin-historia)
+- [Resumen](#resumen)
 
 ---
 
@@ -686,3 +687,9 @@ Las seis áreas de trabajo del planning (historias y Kanban, cierre funcional, a
 | Calidad y cierre | Suite completa sobre la versión integrada, flujos principales y checklist de finalización (DoD) | ✅ |
 
 La suite de pruebas pasaba 375 de 375 el 06/12 (ver [Estado de las historias](estado_historias)) y 404 de 404 el 07/12.
+
+---
+
+## Resumen
+
+Los Sprint Backlogs muestran cómo fue cambiando nuestra forma de planificar. El Sprint 1 solo tenía tareas de puesta en marcha. En el Sprint 2 hubo dos historias con un alcance pequeño, pero se trabajó en otras cuatro que no estaban en el planning. Desde el Sprint 3 cada historia entra con el alcance concreto del sprint, su prioridad y su tamaño, y lo comprometido se cumplió: en el Sprint 3, entero; en el Sprint 4, todo salvo US-024, que se retiró a tiempo en lugar de darla por terminada a medias, y en el Sprint 5, todo salvo US-016 y la parte de US-031 que dependía de ella. El trabajo fuera del planning no desapareció del todo (cuatro historias en el Sprint 4 y una en el Sprint 5), pero dejó de ser trabajo sin control: está recogido con sus criterios igual que el planificado. Muchas historias quedaron parciales de un sprint a otro porque cada sprint solo comprometía una parte de sus criterios; el Sprint 6 se dedicó a auditarlas y a cerrar las que se podían, y el código quedó cerrado el 07/12.
