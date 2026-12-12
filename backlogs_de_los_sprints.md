@@ -3,4 +3,505 @@
 **Autor:** Sergio Vázquez Fernández
 **Fecha:** 12/12/2026
 
-*Pendiente: los Sprint Backlogs de los seis sprints. Los de trabajo están en la sección «Sprint Backlog» de la barra lateral.*
+Los Sprint Backlogs de los seis sprints del proyecto. Cada uno recoge las historias que se comprometieron en su planning, divididas en funcionalidades con el criterio de aceptación al que corresponden y su tarea del [Product Backlog](backlog_del_producto), y las tareas que no son de ninguna historia. Para cada funcionalidad se indica si estaba hecha al cierre del sprint y si lo está hoy. Los del Sprint 2 al 6 los redactó Íñigo y el del Sprint 1, Sergio. El contenido está copiado de las páginas de cada sprint en la wiki.
+
+## Índice
+
+- [Sprint 1](#sprint-1)
+  - [Tareas sin historia](#tareas-sin-historia)
+- [Sprint 2](#sprint-2)
+  - [US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial, 2/7 criterios al cierre (otros 2 sin detallar)](#us-001--encontrar-una-ruta-entre-dos-lugares--must-xl--fase-inicial-27-criterios-al-cierre-otros-2-sin-detallar)
+  - [US-003 — Obtener los datos de Renfe · Must, L · 1/7 criterios al cierre (y el 1, a medias)](#us-003--obtener-los-datos-de-renfe--must-l--17-criterios-al-cierre-y-el-1-a-medias)
+  - [Tareas sin historia](#tareas-sin-historia-1)
+- [Sprint 3](#sprint-3)
+  - [US-002 — Comparar rutas alternativas · Should, M · continuación](#us-002--comparar-rutas-alternativas--should-m--continuación)
+  - [US-003 — Obtener los datos de Renfe · Must, L · continuación](#us-003--obtener-los-datos-de-renfe--must-l--continuación)
+  - [US-019 — Pantalla principal organizada · Must, M](#us-019--pantalla-principal-organizada--must-m)
+  - [US-020 — Buscar estaciones y direcciones · Must, M](#us-020--buscar-estaciones-y-direcciones--must-m)
+  - [US-021 — Formulario de búsqueda de ruta · Must, M · historia en curso al cierre](#us-021--formulario-de-búsqueda-de-ruta--must-m--historia-en-curso-al-cierre)
+  - [US-022 — Ver los resultados de una ruta de forma comprensible · Must, M · historia en curso al cierre](#us-022--ver-los-resultados-de-una-ruta-de-forma-comprensible--must-m--historia-en-curso-al-cierre)
+  - [US-023 — Explorar la red en un mapa interactivo · Should, L · historia en curso al cierre](#us-023--explorar-la-red-en-un-mapa-interactivo--should-l--historia-en-curso-al-cierre)
+  - [US-025 — Ver el detalle de una estación · Should, M · historia en curso al cierre](#us-025--ver-el-detalle-de-una-estación--should-m--historia-en-curso-al-cierre)
+  - [Tareas técnicas sin historia](#tareas-técnicas-sin-historia)
+- [Sprint 4](#sprint-4)
+  - [US-003 — Obtener los datos de Renfe · Must, L · T-API, terminada en el alcance del sprint](#us-003--obtener-los-datos-de-renfe--must-l--t-api-terminada-en-el-alcance-del-sprint)
+  - [US-013 — Crear una cuenta e iniciar sesión · Should, XL · terminada en el alcance del sprint](#us-013--crear-una-cuenta-e-iniciar-sesión--should-xl--terminada-en-el-alcance-del-sprint)
+  - [US-023 — Explorar la red en un mapa interactivo · Should, L · terminada en el alcance del sprint](#us-023--explorar-la-red-en-un-mapa-interactivo--should-l--terminada-en-el-alcance-del-sprint)
+  - [US-024 — Ver los trenes en tiempo real en el mapa · Should, L · retirada del sprint](#us-024--ver-los-trenes-en-tiempo-real-en-el-mapa--should-l--retirada-del-sprint)
+  - [Tareas técnicas sin historia](#tareas-técnicas-sin-historia-1)
+- [Sprint 5](#sprint-5)
+  - [US-008 — Identificar zonas mal comunicadas · Could, L · backend hecho, entrega parcial al cierre](#us-008--identificar-zonas-mal-comunicadas--could-l--backend-hecho-entrega-parcial-al-cierre)
+  - [US-014 — Guardar estaciones favoritas · Could, S · ya existía antes del sprint](#us-014--guardar-estaciones-favoritas--could-s--ya-existía-antes-del-sprint)
+  - [US-015 — Guardar rutas habituales · Could, S · ya existía antes del sprint](#us-015--guardar-rutas-habituales--could-s--ya-existía-antes-del-sprint)
+  - [US-016 — Elegir mis líneas frecuentes · Could, M · no implementada al cierre](#us-016--elegir-mis-líneas-frecuentes--could-m--no-implementada-al-cierre)
+  - [US-017 — Detectar incidencias en las líneas · Should, L · técnica, completada en el backend](#us-017--detectar-incidencias-en-las-líneas--should-l--técnica-completada-en-el-backend)
+  - [US-030 — Ver cómo afectan las incidencias al servicio · Should, M · añadida al corte, backend hecho](#us-030--ver-cómo-afectan-las-incidencias-al-servicio--should-m--añadida-al-corte-backend-hecho)
+  - [US-031 — Ver avisos de incidencias dentro de la app · Should, L · parcial al cierre](#us-031--ver-avisos-de-incidencias-dentro-de-la-app--should-l--parcial-al-cierre)
+  - [Tareas técnicas sin historia](#tareas-técnicas-sin-historia-2)
+- [Sprint 6](#sprint-6)
+  - [US-001 — Encontrar una ruta entre dos lugares · Must, XL](#us-001--encontrar-una-ruta-entre-dos-lugares--must-xl)
+  - [US-002 — Comparar rutas alternativas · Should, M](#us-002--comparar-rutas-alternativas--should-m)
+  - [US-003 — Obtener los datos de Renfe · Must, L](#us-003--obtener-los-datos-de-renfe--must-l)
+  - [US-004 — Consultar las próximas llegadas a una estación · Must, M](#us-004--consultar-las-próximas-llegadas-a-una-estación--must-m)
+  - [US-008 — Identificar zonas mal comunicadas · Could, L](#us-008--identificar-zonas-mal-comunicadas--could-l)
+  - [US-010 — Calcular rutas con los horarios · Must, XL · técnica](#us-010--calcular-rutas-con-los-horarios--must-xl--técnica)
+  - [US-011 — Planificar un viaje a una hora concreta · Should, L](#us-011--planificar-un-viaje-a-una-hora-concreta--should-l)
+  - [US-012 — Ver la red y los trenes en un mapa · XL](#us-012--ver-la-red-y-los-trenes-en-un-mapa--xl)
+  - [US-020 — Buscar estaciones y direcciones · Must, M](#us-020--buscar-estaciones-y-direcciones--must-m-1)
+  - [US-021 y US-022 — Formulario y resultados de ruta · Must, M](#us-021-y-us-022--formulario-y-resultados-de-ruta--must-m)
+  - [US-023 — Explorar la red en un mapa interactivo · Should, L](#us-023--explorar-la-red-en-un-mapa-interactivo--should-l)
+  - [US-024 — Ver los trenes en tiempo real en el mapa · Should, L](#us-024--ver-los-trenes-en-tiempo-real-en-el-mapa--should-l)
+  - [US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Should, L](#us-026--usar-la-app-en-cualquier-dispositivo-y-con-ayudas-de-accesibilidad--should-l)
+  - [US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Should, L](#us-032--entender-los-errores-los-resultados-vacíos-y-los-datos-antiguos--should-l)
+  - [US-016 y US-031 — Reexaminadas por el planning · Could, M · Should, L](#us-016-y-us-031--reexaminadas-por-el-planning--could-m--should-l)
+  - [Trabajo adicional de las historias](#trabajo-adicional-de-las-historias)
+  - [Tareas del planning sin historia](#tareas-del-planning-sin-historia)
+
+---
+
+## Sprint 1
+
+**Fechas del sprint:** 17/09/2026 – 02/10/2026 · [Planning](sprint_1_planning) · [Review](sprint_1_review) · [Retrospective](sprint_1_retrospective)
+
+> Sprint de puesta en marcha: el planning no selecciona historias de usuario, así que el backlog solo tiene tareas sin historia. Las fechas salen del [Diario de trabajo](diario_de_trabajo), que para este sprint se basa en el repositorio anterior (`pedrovipo2007-design/proyectoIS1`); el repositorio y la wiki actuales empiezan el 06/10. «Cierre» es el estado según la review. ✅ hecho · ◐ parcial · ❌ no hecho.
+
+### Tareas sin historia
+
+| Tarea | Detalle | Cierre |
+|---|---|:-:|
+| Definir el proyecto | Elegir la propuesta y acordar el alcance: plataforma de movilidad para Madrid con planificación de rutas y análisis de cómo se conectan los servicios (presentación v0.2) | ◐ |
+| Organizar el equipo | Acordar los grupos de trabajo; no consta cómo se repartieron ni quién era responsable de cada tarea | ◐ |
+| Primeras historias de usuario | Documento de historias v0.2 (29/09): creado por Pedro, revisado por Pit y ampliado por Íñigo. Ya agrupa el trabajo en nueve áreas, que serán las épicas EP-01 a EP-09, y cada historia tiene criterios de aceptación | ✅ |
+| Repositorio inicial | Base del repositorio y README (29/09), primera subida completa (01/10) y carpetas con memoria y planificación del Sprint 1 (02/10) | ✅ |
+| Explorar los datos | Primeros horarios GTFS de Cercanías y un programa de prueba para consultarlos (30/09 y 01/10); exploración, no funcionalidad | ✅ |
+| Presentación del Sprint 1 | Presentación v0.2 en borrador, con la validación de las fuentes y la prioridad del backlog para más adelante | ◐ |
+
+Fuera del sprint (planning): implementar funcionalidades, cerrar prioridades y estimaciones y validar las fuentes de datos externas.
+
+---
+
+## Sprint 2
+
+**Fechas del sprint:** 02/10/2026 – 16/10/2026 · [Planning](sprint_2_planning) · [Review](sprint_2_review) · [Retrospective](sprint_2_retrospective)
+
+> Criterios de [Historias de usuario](historias_de_usuario) (v1.4) y tareas del [Product Backlog](backlog_del_producto). «Cierre» es el estado según la review; «Hoy», el del Product Backlog. ✅ hecho · ❌ no hecho · `Won't` descartado el 06/12 (D-06).
+
+### US-001 — Encontrar una ruta entre dos lugares · Must, XL · fase inicial, 2/7 criterios al cierre (otros 2 sin detallar)
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Elegir estación de origen y destino | T-001.1, .2 | ✅ | ✅ |
+| 2 | Origen o destino que no son estación | T-001.5, .8 | ❌ | `Won't` |
+| 3 | Proponer estaciones a 1 km o menos | T-001.6 | ❌ | `Won't` |
+| 4 | Calcular la ruta con datos de Cercanías Madrid | T-001.1 | ✅ | ✅ |
+| 5 | Tramo andando hasta la estación | T-001.7, .9 | ❌ | `Won't` |
+| 6 | Avisar cuando no hay ruta, con el motivo | T-001.3 | ? | ✅ |
+| 7 | Mostrar todos los tramos de la ruta | T-001.4 | ? | ✅ |
+
+«?» = la review no detalla si estos criterios estaban hechos.
+
+### US-003 — Obtener los datos de Renfe · Must, L · 1/7 criterios al cierre (y el 1, a medias)
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Cargar los horarios GTFS y consultar estaciones por terminal | — | ✅ | ✅ |
+| 1 | Datos en tiempo real (posiciones, retrasos, avisos) | TT-003.1 | ❌ | ✅ |
+| 2 | Documentar cada fuente | TT-003.2 | ❌ | ✅ |
+| 3 | Convertir el GTFS a objetos de la app | — | ✅ | ✅ |
+| 4 | Tolerar datos mal formados y caídas de Renfe | TT-003.4 | ❌ | ✅ |
+| 5 | Guardar la hora de actualización de los datos | TT-003.5 | ❌ | ✅ |
+| 6 | Marcar «Horario previsto» o «Tiempo real» | TT-003.7 | ❌ | ✅ |
+| 7 | Seguir con datos locales si falla una fuente | TT-003.8 | ❌ | ✅ |
+
+### Tareas sin historia
+
+| Tarea | Detalle | Cierre |
+|---|---|:-:|
+| Estructura inicial del repositorio | Proyecto trasladado al repositorio actual el 06/10; código Java y datos en carpetas separadas el 18/10 | ✅ |
+| Entorno de desarrollo | Configuración de Eclipse (`.classpath`, carpeta `data/`) documentada en el README; Git LFS para el GTFS, de unos 400 MB | ✅ |
+| Documentación inicial | README, memoria y planning del Sprint 1; desde el 18/10 la documentación pasa a la wiki | ✅ |
+| Primeras pruebas automáticas | Primera vez que hay pruebas en el proyecto (06/10): pruebas JUnit de US-004, retiradas el mismo día porque fallaban en Eclipse. Las primeras que se quedan llegan en el Sprint 3 | ❌ |
+
+Fuera del sprint backlog (retrospectiva): US-004, US-002, US-010 y US-011.
+
+---
+
+## Sprint 3
+
+**Fechas del sprint:** 20/10/2026 – 03/11/2026 · [Planning](sprint_3_planning) · [Review](sprint_3_review) · [Retrospective](sprint_3_retrospective)
+
+> Criterios de [Historias de usuario](historias_de_usuario) (v1.4) y tareas del [Product Backlog](backlog_del_producto). Solo se listan las funcionalidades del alcance que fija el planning; el resto de criterios de cada historia no se comprometió. «Cierre» es el estado de la funcionalidad según la review, que recoge lo que la app hacía al terminar el sprint (rutas ordenables, llegadas, búsqueda de estaciones y mapa de líneas); «Hoy», el del Product Backlog. ✅ hecho · `Won't` descartado el 06/12 (D-06).
+
+### US-002 — Comparar rutas alternativas · Should, M · continuación
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 5 | Ordenar las rutas por tiempo, precio o transbordos | T-002.4 | ✅ | ✅ |
+
+### US-003 — Obtener los datos de Renfe · Must, L · continuación
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 4 | Cargador GTFS robusto: UTF-8, campos entre comillas y columnas por cabecera | — | ✅ | ✅ |
+| — | Actualizar los horarios GTFS | — | ✅ | ✅ (automático, US-033) |
+
+### US-019 — Pantalla principal organizada · Must, M
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Pestañas de navegación: rutas, llegadas, estaciones y mapa | T-019.1 | ✅ | ✅ (seis pestañas) |
+
+### US-020 — Buscar estaciones y direcciones · Must, M
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Buscar por nombre sin distinguir tildes ni mayúsculas | T-020.1 | ✅ | ✅ (direcciones `Won't`) |
+| 2 | Sugerencias de estaciones mientras se escribe | T-020.3 | ✅ | ✅ |
+| 3 | Distinguir nombres parecidos cuando el nombre es ambiguo | T-020.6 | ✅ | ✅ |
+| 8 | Tolerar erratas de una letra | T-020.2 | ✅ | ✅ |
+
+### US-021 — Formulario de búsqueda de ruta · Must, M · historia en curso al cierre
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Origen y destino con botón para intercambiarlos | T-021.1 | ✅ | ✅ |
+| 3 | Elegir el criterio de orden en el formulario | T-021.3 | ✅ | ✅ |
+
+### US-022 — Ver los resultados de una ruta de forma comprensible · Must, M · historia en curso al cierre
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 2 | Tramos en orden, con sentido y esperas en cada cambio | T-022.2 | ✅ | ✅ |
+| 3 | Línea con nombre escrito y tramo andando distinguido | T-022.3 | ✅ | ✅ |
+| 4 | Duración, precio y cambios juntos en cada ruta | T-022.4 | ✅ | ✅ |
+
+### US-023 — Explorar la red en un mapa interactivo · Should, L · historia en curso al cierre
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Mapa de líneas con el recorrido y las estaciones de cada línea | T-023.1 | ✅ | ✅ |
+
+### US-025 — Ver el detalle de una estación · Should, M · historia en curso al cierre
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 2 | Pestaña de llegadas con filtro por línea y número de trenes | T-025.2 | ✅ | ✅ |
+
+### Tareas técnicas sin historia
+
+| Tarea | Detalle | Cierre |
+|---|---|:-:|
+| Backend Spring Boot | API REST y Swagger UI (22/10): estaciones, llegadas, rutas y estaciones por línea; la red se carga una sola vez al arrancar | ✅ |
+| Primeras pruebas del backend | Primeras pruebas que se quedan en el proyecto: 41 pruebas JUnit (31/10 y 01/11) del cargador GTFS, estaciones, llegadas, buscador de rutas e integración de la API | ✅ |
+| Primera gestión de riesgos | Primera vez que se tratan los riesgos: tabla de riesgos del sprint en el planning (24/10) y plan de gestión de riesgos RSGR v1.0 (02/11), enlazado desde la wiki; la v1.1 baja R06 de alto a medio gracias a las pruebas | ✅ |
+| Primeras estimaciones | Primera vez que las historias tienen prioridad y tamaño (24/10): prioridad P0–P2 y tamaño en puntos (3, 5, 8, 13) para US-001 a US-026 | ✅ |
+| Primera definición de terminado | Apartado «Definición de terminado» del planning (24/10): criterios cumplidos, funciona en la web con datos reales, subido a `main` y probado por otra persona | ✅ |
+| Documentación en la wiki | Memoria, sprints, presentaciones e historias movidos a la wiki (18/10); épica de frontend EP-10 (US-019 a US-026); diario de trabajo (24/10); Product Backlog y Product Goal (02/11) | ✅ |
+| Repositorio | Reorganización de carpetas, instrucciones de instalación en el README y Git LFS para los horarios | ✅ |
+
+Fuera del sprint (planning): US-012 y US-024 pasan al Sprint 4, US-013 y US-014 no entran (P2) y US-026 se deja para cuando el frontend esté estable.
+
+---
+
+## Sprint 4
+
+**Fechas del sprint:** 03/11/2026 – 17/11/2026 · [Planning](sprint_4_planning) · [Review](sprint_4_review) · [Retrospective](sprint_4_retrospective)
+
+> Criterios de [Historias de usuario](historias_de_usuario) (v1.4) y tareas del [Product Backlog](backlog_del_producto). «Cierre» es el estado según la review; «Hoy», el del Product Backlog. ✅ hecho · ◐ parcial · ❌ no hecho ·`Retirada` criterio quitado por el equipo el 06/12.
+
+### US-003 — Obtener los datos de Renfe · Must, L · T-API, terminada en el alcance del sprint
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Cliente de Renfe con datos en tiempo real (posiciones, retrasos y avisos) | TT-003.1 | ✅ | ✅ |
+| 2 | Documentar cada fuente | TT-003.2 | ❌ | ✅ |
+| 3 | Convertir los datos de Renfe a clases propias | TT-003.3 | ✅ | ✅ |
+| 4 | Límites de espera y tratamiento de errores, con pruebas sin Internet | TT-003.4 | ✅ | ✅ |
+| 5 | Guardar la hora real de actualización de los datos | TT-003.5, .6 | ◐ | ✅ |
+| 6 | Marcar «Horario previsto» o «Tiempo real» | TT-003.7 | ✅ | ✅ |
+| 7 | Seguir con los horarios GTFS si falla el tiempo real | TT-003.8 | ✅ | ✅ |
+
+### US-013 — Crear una cuenta e iniciar sesión · Should, XL · terminada en el alcance del sprint
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Registro público de viajeros | T-013.1 | ✅ | ✅ |
+| 2 | Contraseñas guardadas con BCrypt | T-013.2 | ✅ | ✅ |
+| 3 | Inicio de sesión con un único mensaje de error | T-013.3 | ✅ | ✅ |
+| 4 | Cierre de sesión y sesiones que caducan | T-013.4 | ✅ | ✅ |
+| 5 | Tipos de cuenta viajero, gestor y analista | T-013.5 | ✅ | ✅ |
+| 6 | Gestor y analista no se crean desde el registro público | T-013.6 | ✅ | ✅ |
+| 7 | Aceptar la política de privacidad | T-013.7 | ❌ | ✅ |
+| 8 | Borrar la cuenta y sus datos | T-013.8 | ❌ | ✅ |
+
+### US-023 — Explorar la red en un mapa interactivo · Should, L · terminada en el alcance del sprint
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Mapa con líneas, estaciones y leyenda | T-023.1 | ✅ | ✅ |
+| 2 | Zoom, desplazamiento, centrado y «ver todo» | T-023.2 | ✅ | ✅ |
+| 3 | Ficha de estación con sus líneas | T-023.3 | ✅ | ✅ |
+| 4 | Buscar una estación desde el mapa | T-023.4 | ✅ | ✅ |
+| 5 | Filtrar las líneas visibles | T-023.5 | ✅ | ✅ |
+| 6 | Marcar las estaciones con incidencia | T-023.6 | ❌ | `Retirada` |
+| 7 | Rendimiento con toda la red visible | T-023.8 | ❌ | `Retirada` |
+
+### US-024 — Ver los trenes en tiempo real en el mapa · Should, L · retirada del sprint
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Trenes en el mapa con símbolo propio | T-024.1 | ◐ | ✅ |
+| 2 | Destino de cada tren | T-024.2 | ❌ | ✅ |
+| 3 | Refresco automático y hora de la última actualización | T-024.3 | ◐ | ✅ |
+| 4 | Atenuar los trenes con datos de más de 2 minutos | T-024.4 | ❌ | ✅ |
+| 5 | Ficha del tren: línea, próxima parada y retraso | T-024.5 | ❌ | ✅ |
+| 6 | Botón para mostrar u ocultar los trenes | T-024.6 | ❌ | ✅ |
+| 7 | Leyenda «sin tiempo real» en las líneas sin datos | T-024.7 | ❌ | ✅ |
+
+◐ en US-024: según la review, la capa visual y el refresco periódico quedaron preparados.
+
+### Tareas técnicas sin historia
+
+| Tarea | Detalle | Cierre |
+|---|---|:-:|
+| Validación de datos de Renfe | Descartar posiciones incompletas o con coordenadas inválidas; pruebas de fallos de actualización sin Internet | ✅ |
+| Normalización de llegadas | Distinguir hora planificada, estimada, retraso y origen del dato | ✅ |
+| Persistencia de usuarios | JPA con H2 y consultas de perfil, favoritos y rutas guardadas | ✅ |
+| Accesibilidad de la interfaz | Foco visible, teclado, etiquetas ARIA, mensajes de estado y diálogos accesibles | ✅ |
+| Evidencias de pruebas | Suite del backend ejecutada y recogida en la página [Evidencias de pruebas del Sprint 4](S4_Tests) (15/11) | ✅ |
+| Prioridad MoSCoW | Las prioridades P0–P2 pasan a Must, Should, Could y Won't (06/11) | ✅ |
+| Gestión del sprint | Primera vez con Kanban en GitHub Projects y reuniones diarias; diagramas UML de clases del backend (06/11); retirada de la versión de terminal (09/11) | ✅ |
+
+Fuera del sprint (planning): favoritos, rutas guardadas, títulos y alertas, recuperación de contraseña, eliminación de cuenta, otros operadores y análisis de movilidad. US-012 se fusionó después en US-023 y US-024.
+
+---
+
+## Sprint 5
+
+**Fechas del sprint:** 17/11/2026 – 01/12/2026 · [Planning](sprint_5_planning) · [Review](sprint_5_review) · [Retrospective](sprint_5_retrospective)
+
+> Criterios de [Historias de usuario](historias_de_usuario) (v1.4) y tareas del [Product Backlog](backlog_del_producto). El planning propuso un corte recomendado, no una selección confirmada: se listan sus historias más US-030, que se añadió. «Cierre» es el estado según la review; «Hoy», el del Product Backlog. ✅ hecho · ❌ no hecho.
+
+### US-008 — Identificar zonas mal comunicadas · Could, L · backend hecho, entrega parcial al cierre
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Análisis de accesibilidad solo para analistas | T-008.1 | ✅ | ✅ |
+| 2, 3 | Indicadores por zona: estaciones, líneas, trenes por hora y tiempo hasta el destino | T-008.2 | ✅ | ✅ |
+| 4 | Marcar las zonas mal comunicadas con el umbral que incumplen | T-008.3 | ✅ | ✅ |
+| 5 | Comparar zonas y franjas | T-008.4 | ✅ | ✅ |
+| 6, 7 | Explicar indicadores, umbrales y supuestos | T-008.5 | ✅ | ✅ |
+| 8 | Pantalla del analista | T-008.6 | ✅ | ✅ |
+
+### US-014 — Guardar estaciones favoritas · Could, S · ya existía antes del sprint
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1, 4 | Añadir y quitar favoritas | T-014.1, .4 | ✅ | ✅ |
+| 2, 3 | Lista en «Mi cuenta» y acceso a sus llegadas | T-014.2, .3 | ✅ | ✅ |
+| 5, 6 | Guardado en el servidor e invitación a iniciar sesión | T-014.5, .6 | ✅ | ✅ |
+
+### US-015 — Guardar rutas habituales · Could, S · ya existía antes del sprint
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1, 2 | Guardar origen, destino y criterio con un nombre | T-015.1, .2 | ✅ | ✅ |
+| 3, 4 | Recalcular al elegirla, renombrar y borrar | T-015.3, .4 | ✅ | ✅ |
+| 5 | Invitar a iniciar sesión | T-015.5 | ✅ | ✅ |
+
+### US-016 — Elegir mis líneas frecuentes · Could, M · no implementada al cierre
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Guardar las líneas frecuentes del usuario | T-016.1, .2 | ❌ | ✅ |
+| 2, 3 | Activar avisos con consentimiento | T-016.3 | ❌ | ✅ |
+| 4 | Verlas en «Mi cuenta» | T-016.4 | ❌ | ✅ |
+
+### US-017 — Detectar incidencias en las líneas · Should, L · técnica, completada en el backend
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Registrar los avisos oficiales de Renfe como incidencias de línea | TT-017.1 | ✅ | ✅ |
+| 2 | Detectar incidencias por retrasos (umbral de trenes y retraso) | TT-017.2 | ✅ | ✅ |
+| 3, 4 | No duplicar incidencias y cerrarlas cuando dejan de detectarse | TT-017.3, .4 | ✅ | ✅ |
+| 5 | Guardar línea, tipo, descripción, origen, inicio y fin | TT-017.5 | ✅ | ✅ |
+| 1, 2 | Contar solo trenes del núcleo de Madrid (corregido el 30/11) | TT-017.6 | ✅ | ✅ |
+
+### US-030 — Ver cómo afectan las incidencias al servicio · Should, M · añadida al corte, backend hecho
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Análisis filtrable por periodo, línea e incidencias | T-030.1 | ✅ | ✅ |
+| 2 | Indicadores por línea sin contar dos veces los solapes | T-030.2 | ✅ | ✅ |
+| 3 | Comparar con el periodo anterior | T-030.3 | ✅ | ✅ |
+| 4 | Líneas y estaciones afectadas y cobertura de datos | T-030.4 | ✅ | ✅ |
+| 5 | Marcar OBSERVADO o ESTIMADO y escribir las limitaciones | T-030.5 | ✅ | ✅ |
+| — | Pantalla del analista | T-030.6 | ✅ | ✅ |
+
+### US-031 — Ver avisos de incidencias dentro de la app · Should, L · parcial al cierre
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1 | Incidencias de las líneas del usuario | T-031.1 | ❌ | ✅ |
+| 2 | Aviso con línea, descripción, inicio y última actualización | T-031.2 | ✅ | ✅ |
+| 3 | Abrir el detalle y volver donde estaba el usuario | T-031.3 | ❌ | ✅ |
+| 4 | Separar incidencias activas y finalizadas | T-031.4 | ✅ | ✅ |
+| 5 | Mensaje si no hay incidencias o no se pudieron consultar | T-031.5 | ✅ | ✅ |
+
+Los criterios 1 y 3 quedaron sin hacer porque dependían de US-016 y del flujo de volver a los resultados de ruta.
+
+### Tareas técnicas sin historia
+
+| Tarea | Detalle | Cierre |
+|---|---|:-:|
+| US-033: horarios al día | Descarga, validación y sustitución automática del GTFS, con copia válida si falla la fuente y endpoint de estado | ✅ |
+| Filtro por núcleo de Madrid | Misma regla en la detección de incidencias y en el mapa; ya no cuentan trenes de Sevilla o Valencia con líneas homónimas | ✅ |
+| Arranque sin horarios | La web consulta cada 10 s y se recarga al estar listos (antes esperaba media hora) | ✅ |
+| Selectores de incidencias | Quitar C8, que no existe como línea; sí existen C8a y C8b | ✅ |
+| Pruebas automáticas | Autenticación, gestión de usuarios, preferencias y mapa de trenes; revisión del código de cuentas (US-013) | ✅ |
+| Gestión de riesgos | RSGR v1.2 (30/11): R01 baja por la actualización automática de horarios, R09 se cierra al dejar Git LFS y R10 sube a alto por los problemas de entorno | ✅ |
+| Checklist de finalización | La definición de terminado, que existe desde el Sprint 3, pasa a su propia página [Checklist de finalización](checklist_dod) (29/11) y el planning la enlaza | ✅ |
+| Tallas con horas | Tallas S, M, L y XL con su equivalencia en puntos y en horas, y límite de 14 h para dividir una historia (29/11) | ✅ |
+| Riesgos en las retrospectivas | Apartado «Actualización de riesgos» añadido a las retrospectivas (27/11) | ✅ |
+| Actas y documentación | Actas de revisión de los grupos Apuestas y Taller; UML nuevo; licencia Apache 2.0 | ✅ |
+
+Fuera del corte: US-007 (alternativa a US-008) y US-027 (alternativa en el planning).
+
+---
+
+## Sprint 6
+
+**Fechas del sprint:** 01/12/2026 – 15/12/2026 (en curso) · [Planning](sprint_6_planning) · [Estado de las historias](estado_historias)
+
+> Redactado con el sprint abierto. El planning no elige historias nuevas: manda auditar las historias parciales y cerrar las que se puedan. Se listan los criterios que estaban pendientes o se resolvieron en el sprint, con los criterios de [Historias de usuario](historias_de_usuario) (v1.4) y las tareas del [Product Backlog](backlog_del_producto). «Hoy» es el estado a 07/12 según el Product Backlog. ✅ hecho · ❌ pendiente · `?` no verificado · `Won't` descartado (decisión del equipo) · `Retirada` criterio quitado.
+
+### US-001 — Encontrar una ruta entre dos lugares · Must, XL
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 2, 3, 5 | Origen o destino que no son estación, estaciones cercanas y tramo andando | T-001.5 a .9 | `Won't` (D-06, 06/12) |
+
+### US-002 — Comparar rutas alternativas · Should, M
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 1 | Etiquetas de ventaja de cada alternativa | T-002.5, .6 | ✅ 06/12 |
+| 4 | Incidencias activas de las líneas de cada alternativa | T-002.7, .8 | ✅ 02/12 |
+
+### US-003 — Obtener los datos de Renfe · Must, L
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 2 | Página de la wiki con cada fuente de datos | TT-003.2 | ✅ 07/12 |
+| 5 | Guardar la hora real de las posiciones de los trenes | TT-003.6 | ✅ 07/12 |
+
+### US-004 — Consultar las próximas llegadas a una estación · Must, M
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 1 a 7 | Todos los criterios cumplidos  | T-004.1 a .6 | ✅ 03/12 |
+
+### US-008 — Identificar zonas mal comunicadas · Could, L
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 8 | Análisis completo desde la pestaña «Análisis» | T-008.6 | Por comprobar |
+
+### US-010 — Calcular rutas con los horarios · Must, XL · técnica
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 4 | Tiempo de cálculo: 8.930 pares de estaciones, máximo 0,27 s | TT-010.5 | ✅ 06/12 |
+| 5 | Cinco trayectos reales comprobados a mano | TT-010.6 | `Won't` (06/12) |
+
+### US-011 — Planificar un viaje a una hora concreta · Should, L
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 3, 4 | No reordenar por duración: orden por hora de llegada o de salida | T-011.6 | ✅ 07/12 |
+| 6 | Sin trenes: primer tren disponible y botón «1 hora más tarde» | T-011.8 | ✅ |
+
+### US-012 — Ver la red y los trenes en un mapa · XL
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| — | Fusionada en US-023 y US-024 (D-01, 06/12) | T-012.7 | No se traslada |
+
+### US-020 — Buscar estaciones y direcciones · Must, M
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 1, 2 | Buscar direcciones con un servicio de direcciones | T-020.4 | `Won't` (D-06) |
+| 3 | Líneas en cada sugerencia para distinguir nombres parecidos | T-020.6 | ✅ 07/12 |
+| 6 | Borrar el campo de búsqueda | T-020.9 | ✅ 07/12 (D-09) |
+| 7 | Mismo buscador en origen, destino, llegadas y mapa | T-020.10 | ✅ 07/12 |
+| 8 | Tolerar erratas de una letra | T-020.2 | ✅ 02/12 |
+
+### US-021 y US-022 — Formulario y resultados de ruta · Must, M
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 21 · 7 | Conservar los datos y «Reintentar» si falla; mensaje de error del servidor | T-021.7, .8 | ✅ 03/12 |
+| 22 · 1 a 7 | Todos los criterios cumplidos | T-022.1 a .7 | ✅ 03/12 |
+
+### US-023 — Explorar la red en un mapa interactivo · Should, L
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 6 | Marcar estaciones con incidencia | T-023.6 | `Retirada` (06/12) |
+| 7 | Rendimiento con toda la red visible | T-023.8 | `Retirada` (06/12) |
+
+### US-024 — Ver los trenes en tiempo real en el mapa · Should, L
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 2, 5, 7 | Destino, ficha del tren (próxima parada y retraso) y leyenda sin tiempo real | T-024.2, .5, .7 | ✅ 06/12 |
+| 3, 4 | Hora de los datos de Renfe y atenuado de datos de más de 2 minutos | T-024.3, .4 | ✅ 07/12 |
+
+### US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Should, L
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 4 | Revisión con la norma de accesibilidad (WCAG 2.1 AA) | T-026.5, .9 | ✅ 07/12 |
+| 7 | Prueba de rutas con «Slow 3G» | T-026.8 | ✅ 07/12 |
+
+### US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Should, L
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 3 | «Sin resultados» y «fallo» distintos en todas las pestañas | T-032.3 | Por comprobar |
+| — | Indicador «En vivo» en ámbar si el dato tiene más de 2 minutos | T-032.5 | ✅ 07/12 |
+
+### US-016 y US-031 — Reexaminadas por el planning · Could, M · Should, L
+
+| Criterio | Funcionalidad | Tarea | Hoy |
+|:-:|---|---|:-:|
+| 016 · 1 a 4 | Líneas frecuentes y avisos con consentimiento | T-016.1 a .5 | ✅ 30/11  |
+| 031 · 1, 3 | Incidencias de mis líneas y volver al punto de partida | T-031.1, .3 | ✅ |
+
+### Trabajo adicional de las historias
+
+| Historia | Funcionalidad | Tarea | Hoy |
+|---|---|---|:-:|
+| US-013 · 8 | Borrar la cuenta borra también líneas, favoritas y título | T-013.8 | ✅ 07/12 |
+| US-017 | Umbrales de detección en `application.properties` | TT-017.7 | ✅ 07/12 |
+| US-027 · 2, 5, 6, 8 | Título de transporte corregido con 18 pruebas nuevas | T-027.10 | ✅ 06/12 |
+| US-029 · 4 | Avisar si los horarios cambiaron entre dos periodos | T-029.4 | ✅ 07/12 |
+| US-034 · 5 | «Precio no disponible» sin zona; precios en un archivo de configuración | T-034.6, .7 | ✅ 07/12 |
+| US-038 | Avisar de una incidencia que estoy viendo (añadida ya hecha) | — | ✅ 06/12 |
+| Mantenimiento | Pruebas con base en memoria, clases sin uso, comentarios y pruebas recuperadas | TT-M.1 a .8 | ✅ 07/12 |
+| Mantenimiento | Contraseñas iniciales fuera del código | TT-M.3 | `Won't` (07/12) |
+
+### Tareas del planning sin historia
+
+| Tarea | Detalle | Hoy |
+|---|---|:-:|
+| Auditoría de historias | Contrastar cada historia con sus criterios, el código y las pruebas, y reflejarlo en [Estado de las historias](estado_historias) | ✅ 04/12, actualizado hasta el 07/12 |
+| Kanban | Contrastar el Kanban con el repositorio y actualizar los estados solo cuando estén justificados | ✅ 07/12 |
+| INVEST y estimaciones | Cada historia con su comprobación INVEST, razón de la prioridad y de la talla (04/12) y reflexión sobre la estimación con los commits (03/12) | ✅ |
+| Actas de Apuestas y Taller | Resolver cada observación (claridad, INVEST, riesgos, backlog, roles) o justificar que no aplica | ? |
+| Memoria final | Resultados, decisiones, pruebas y limitaciones; porcentaje de trabajo y horas por integrante, distinguiendo lo medido de lo estimado | ? |
+| Estimaciones y esfuerzo | Comparar la talla inicial de cada historia con el esfuerzo observable y proponer una calibración | ? |
+| Calidad y cierre | Suite completa sobre la versión integrada, flujos principales y checklist de finalización (DoD) | ? |
+
+`?` = no consta en la wiki si está hecho; confirmarlo antes de publicar. La suite de pruebas pasaba 375 de 375 el 06/12 (ver [Estado de las historias](estado_historias)) y 404 de 404 el 07/12.
