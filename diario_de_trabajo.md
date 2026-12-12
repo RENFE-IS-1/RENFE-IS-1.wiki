@@ -10,6 +10,8 @@ Este diario resume los cambios relevantes identificados en los commits visibles.
 
 El diario agrupa cambios relacionados del mismo día, no enumera cada commit y omite correcciones triviales, pruebas temporales y cambios puramente mecánicos. Solo se incluyen commits visibles. No se infieren tareas o acuerdos que no aparezcan en el historial. Las asociaciones entre commits e historias de usuario son orientativas cuando el mensaje del commit no menciona una HU de forma explícita.
 
+Al final del diario está el [recuento de commits y líneas](#recuento-de-commits-y-líneas-09122026) de cada miembro del equipo, sumando el repositorio y la wiki.
+
 ---
 
 ## 29/09/2026
