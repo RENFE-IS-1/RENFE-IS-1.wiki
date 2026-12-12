@@ -62,8 +62,7 @@ Más detalle en [Fuentes de datos](fuentes_de_datos).
 
 | Herramienta | Para qué la usamos |
 |---|---|
-| **Eclipse** | IDE de [COMPLETAR: quién]. Se importa `files/backendAPI` como proyecto Maven. |
-| **[COMPLETAR: otros IDE]** | [COMPLETAR] |
+| **Eclipse** | IDE de todo el equipo. Se importa `files/backendAPI` como proyecto Maven y las pruebas se lanzan con *Run As → Maven test*. |
 | **Git y GitHub** | Código, wiki y Kanban. Ver [Uso de GitHub](uso_de_github). |
 | **Git LFS** (Sprints 3 a 5) | Guardar los horarios GTFS, que ocupan cientos de MB. Se quitó el 30/11, cuando US-033 empezó a descargarlos sola. |
 | **Asistentes de IA** | Ver [Uso de IA](uso_de_ia). |
