@@ -11,6 +11,8 @@ La memoria final está repartida en las páginas del desplegable «Memoria» del
 - [2. Enlaces](#2-enlaces)
 - [3. Formato](#3-formato)
 - [4. Páginas que son copia de otras](#4-páginas-que-son-copia-de-otras)
+  - [4.1 Comprobar que coinciden](#41-comprobar-que-coinciden)
+  - [4.2 Si cambia algo antes de la entrega](#42-si-cambia-algo-antes-de-la-entrega)
 - [5. Antes de la release](#5-antes-de-la-release)
 - [6. Después de fusionar](#6-después-de-fusionar)
 
@@ -55,16 +57,36 @@ La memoria final está repartida en las páginas del desplegable «Memoria» del
 
 ## 4. Páginas que son copia de otras
 
-Algunas páginas de la memoria son copia de páginas que siguen existiendo en la wiki. Si se cambia algo en una, hay que cambiarlo también en la otra:
+Algunas páginas de la memoria copian páginas que siguen existiendo en la wiki. Si se cambia algo en una, hay que cambiarlo también en la otra. Las copias se hicieron con scripts que ya no existen, así que cualquier cambio se hace a mano en las dos.
 
-| Página de la memoria | Copia de |
+### 4.1 Comprobar que coinciden
+
+Antes de fusionar, comprobar que cada copia coincide 1:1 con su original. A 12/12/2026 coinciden todas. Al comparar, **no son diferencias** (y no hay que «corregirlas»):
+
+- el nivel de los encabezados (en las copias bajan uno o dos niveles);
+- las líneas `---`;
+- en las copias de Sergio, los enlaces `historiasdeusuario` → `historias_de_usuario` y `product_backlog` → `backlog_del_producto`, que llevan a las páginas de la memoria.
+
+| Página de la memoria (autor) | Original | Qué es copia | Qué es texto propio de la memoria |
+|---|---|---|---|
+| [Sprint Plannings](sprint_plannings) (Íñigo) | `sprint_1_planning` a `sprint_6_planning` | El contenido de cada desplegable «Ver el planning completo del Sprint N» | «Comentario.» de cada sprint y secciones 7 y 8 |
+| [Sprint Reviews](sprint_reviews) (Íñigo) | `sprint_1_review` a `sprint_6_review` | El contenido de cada desplegable | «Comentario.» de cada sprint y secciones 7 y 8 |
+| [Sprint Retrospectives](sprint_retrospectives) (Íñigo) | `sprint_1_retrospective` a `sprint_6_retrospective` | El contenido de cada desplegable | «Comentario.» de cada sprint y secciones 7 a 9 |
+| [Sprint Backlogs](backlogs_de_los_sprints) (Sergio) | `sprint_1_backlog` a `sprint_6_backlog` | Cada original sin su título: la línea de fechas y la cita, a la vista, y el resto dentro del desplegable «Ver el Sprint Backlog completo del Sprint N» | Introducción, «Primeras veces», «Documento original», «Relación con el planning» de cada sprint y «Resumen» |
+| [Historias de usuario](historias_de_usuario) (Sergio) | [historiasdeusuario](historiasdeusuario) y secciones 4 y 5 de [product_backlog](product_backlog) | Actores y forma de las historias («Organización de las historias», sin numerar), épicas con sus historias, tallas, calibración y los elementos técnicos US-003, US-010, US-017 y US-033 («Historias solo en el Product Backlog», sin emojis en los títulos) | «Cómo han ido cambiando las historias», «Historias propuestas que no entraron» y «Lo que nos dijeron las revisiones». Las 6 historias sin empezar están agrupadas por épica en su propia sección, no dentro de cada épica |
+| [Product Backlog](backlog_del_producto) (Sergio) | [product_backlog](product_backlog) y el registro de cambios de [historiasdeusuario](historiasdeusuario) | Tipos de elemento, backlog ordenado, tareas de cada historia (sin emojis en los títulos y con `EP-xx · ` en vez de `EP-xx — `), mantenimiento, recuento, fallos, glosario y registro de cambios | «Evolución del backlog» (incluida «Cuándo se hizo cada historia») y «Resumen». En el backlog ordenado, los IDs de los elementos técnicos enlazan a su sección de Historias de usuario |
+
+**Los estados son la única diferencia de contenido a propósito.** En Historias de usuario («Estado en el Kanban» de cada historia) y en Product Backlog (columna de estado del backlog ordenado y títulos de las tareas de cada historia), el estado es el del **Kanban a 12/12/2026**, que es la fuente oficial. Los originales (`historiasdeusuario`, `product_backlog`, `estado_historias`) conservan sus estados y **no se tocan**. Si no coinciden, no es un error.
+
+### 4.2 Si cambia algo antes de la entrega
+
+| Si cambia… | Hay que cambiarlo también en |
 |---|---|
-| [Historias de usuario](historias_de_usuario) | [historiasdeusuario](historiasdeusuario) |
-| [Product Backlog](backlog_del_producto) | [product_backlog](product_backlog) |
-| [Sprint Backlogs](backlogs_de_los_sprints) | `sprint_1_backlog` a `sprint_6_backlog` |
-| [Sprint Plannings](sprint_plannings) | `sprint_1_planning` a `sprint_6_planning` |
-| [Sprint Reviews](sprint_reviews) | `sprint_1_review` a `sprint_6_review` |
-| [Sprint Retrospectives](sprint_retrospectives) | `sprint_1_retrospective` a `sprint_6_retrospective` |
+| Un Sprint Planning, Review, Retrospective o Backlog original (por ejemplo, la review y la retrospectiva del Sprint 6 al cerrar el sprint) | Su copia en el desplegable de la página de la memoria. Si cambia lo que se comprometió o lo que se hizo, revisar también el «Comentario.» (Íñigo) o la «Relación con el planning» y el «Resumen» (Sergio) |
+| El estado de una tarjeta del Kanban | «Estado en el Kanban» de la historia en Historias de usuario; su estado en el backlog ordenado y en el título de sus tareas en Product Backlog; la tabla «Estado al cierre» de [Kanban](kanban) (tarjetas y puntos de cada columna). Los originales no se tocan |
+| Una historia, criterio o talla en `historiasdeusuario` | Historias de usuario; si cambia la talla, también la calibración y la suma de puntos de [Kanban](kanban) |
+| Una tarea o elemento técnico en `product_backlog` | Product Backlog y, si es US-003, US-010, US-017 o US-033, Historias de usuario |
+| El número de pruebas (hoy 404; el código está cerrado, así que no debería cambiar) | Todas las páginas que lo citan: buscar «404» en la wiki |
 
 ## 5. Antes de la release
 
@@ -80,5 +102,5 @@ La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 
 - **Dos formas de leer la memoria:** entera, en el documento fusionado, o por partes, en las páginas sueltas. Las páginas sueltas se quedan en el menú lateral, porque desde ahí es más fácil ir a una parte concreta.
 - **Dónde va:** el documento fusionado sustituye el contenido de la página [Memoria](memoria), que ahora tiene la memoria antigua de los Sprints 1 a 5. En el menú lateral, el título del desplegable «Memoria» ya enlaza a esa página: al pulsar el título se abre la memoria entera y al pulsar la flecha se despliegan las partes.
-- **Kanban:** la tarjeta «Redactar la memoria final» ([issue #43](https://github.com/RENFE-IS-1/RENFE-IS-1/issues/43)) pasa de In progress a Done y se coloca en la segunda posición de la columna Done, justo debajo de «Hacer front-end» y encima de las tarjetas del acta del grupo Taller.
+- **Kanban:** la tarjeta «Redactar la memoria final» ([issue #43](https://github.com/RENFE-IS-1/RENFE-IS-1/issues/43)) pasa de In progress a Done y se coloca en la segunda posición de la columna Done, justo debajo de «Hacer front-end» y encima de las tarjetas del acta del grupo Taller. En la página [Kanban](kanban), en «Estado al cierre», Done pasa de 35 a 36 tarjetas (los puntos no cambian, porque la tarjeta no tiene estimación) y el texto de debajo añade la tarjeta de la memoria. La captura del tablero es anterior a esta tarjeta; se puede repetir para que salga.
 - **Esta página:** se quita del menú lateral (está justo debajo del desplegable «Memoria») y se añade a [Archivo](archivo), en «Estado y notas».
