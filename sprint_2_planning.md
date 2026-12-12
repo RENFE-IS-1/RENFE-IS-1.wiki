@@ -12,7 +12,7 @@ Establecer la estructura inicial del proyecto, preparar el entorno de desarrollo
 
 > Dejar una primera base de la aplicación capaz de leer los datos disponibles de Cercanías y mostrarlos desde la terminal, con el repositorio y la documentación preparados para continuar el desarrollo.
 
-El planning original no formula un Sprint Goal separado; esta frase resume el objetivo y el alcance previsto, no es una cita literal.
+El Sprint Goal resume el objetivo y el alcance previsto.
 
 ---
 
@@ -23,7 +23,7 @@ El planning original no formula un Sprint Goal separado; esta frase resume el ob
 | **US-003 — Obtener datos de servicios externos de transporte** | Empezar a disponer de datos de transporte y procesar el archivo inicial de estaciones. La selección no especifica todavía varias fuentes ni una actualización automática. |
 | **US-001 — Encontrar una ruta entre dos ubicaciones** | Fase inicial: identificar o localizar estaciones. No se compromete todavía el cálculo completo de rutas entre ubicaciones cualesquiera. |
 
-El documento original no recoge prioridades, estimaciones ni criterios de aceptación detallados para este corte; no se añaden valores que no estén documentados.
+En este sprint las historias todavía no tenían prioridad ni estimación.
 
 ---
 

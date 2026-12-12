@@ -12,7 +12,7 @@ Definir el proyecto y el modo de trabajo del equipo antes de comprometer funcion
 
 > Al terminar el sprint, el equipo habrá acordado una primera visión y alcance del proyecto, creado un borrador del Product Backlog y dejado preparado un repositorio con documentación inicial para comenzar el desarrollo en una iteración posterior.
 
-El documento original no formula un Sprint Goal separado; esta frase sintetiza su objetivo y las tareas previstas, no es una cita literal.
+El Sprint Goal resume el objetivo y las tareas previstas.
 
 Este es un sprint de puesta en marcha y adaptación a Scrum. No se plantea cerrar una funcionalidad completa de cara a los usuarios.
 

@@ -9,7 +9,7 @@
 | Tarea | Detalle | Cierre |
 |---|---|:-:|
 | Definir el proyecto | Elegir la propuesta y acordar el alcance: plataforma de movilidad para Madrid con planificación de rutas y análisis de cómo se conectan los servicios (presentación v0.2) | ◐ |
-| Organizar el equipo | Acordar los grupos de trabajo; no consta cómo se repartieron ni quién era responsable de cada tarea | ◐ |
+| Organizar el equipo | Acordar los grupos de trabajo; el reparto de tareas no quedó documentado | ◐ |
 | Primeras historias de usuario | Documento de historias v0.2 (29/09): creado y revisado por Pit y ampliado por Íñigo. Ya agrupa el trabajo en nueve áreas, que serán las épicas EP-01 a EP-09, y cada historia tiene criterios de aceptación | ✅ |
 | Repositorio inicial | Base del repositorio y README (29/09), primera subida completa (01/10) y carpetas con memoria y planificación del Sprint 1 (02/10) | ✅ |
 | Explorar los datos | Primeros horarios GTFS de Cercanías y un programa de prueba para consultarlos (30/09 y 01/10); exploración, no funcionalidad | ✅ |

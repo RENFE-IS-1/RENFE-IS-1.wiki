@@ -2,7 +2,7 @@
 
 **Fechas del sprint:** 01/12/2026 – 15/12/2026 (en curso) · [Planning](sprint_6_planning) · [Estado de las historias](estado_historias)
 
-> El código está cerrado desde el 07/12/2026: en lo que queda de sprint solo se trabaja en la memoria y en los cambios que salgan de ella. El planning no elige historias nuevas: manda auditar las historias parciales y cerrar las que se puedan. Se listan los criterios que estaban pendientes o se resolvieron en el sprint, con los criterios de [Historias de usuario](historiasdeusuario) (v1.4) y las tareas del [Product Backlog](product_backlog). «Hoy» es el estado a 07/12 según el Product Backlog. ✅ hecho · ❌ pendiente · `?` no verificado · `Won't` descartado (decisión del equipo) · `Retirada` criterio quitado.
+> El código está cerrado desde el 07/12/2026: en lo que queda de sprint solo se trabaja en la memoria y en los cambios que salgan de ella. El planning no elige historias nuevas: manda auditar las historias parciales y cerrar las que se puedan. Se listan los criterios que estaban pendientes o se resolvieron en el sprint, con los criterios de [Historias de usuario](historiasdeusuario) (v1.4) y las tareas del [Product Backlog](product_backlog). «Hoy» es el estado a 07/12 según el Product Backlog. ✅ hecho · ❌ pendiente · `Won't` descartado (decisión del equipo) · `Retirada` criterio quitado.
 
 ## US-001 — Encontrar una ruta entre dos lugares · Must, XL
 
