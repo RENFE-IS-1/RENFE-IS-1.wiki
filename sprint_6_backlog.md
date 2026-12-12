@@ -24,7 +24,7 @@
 | 2 | Página de la wiki con cada fuente de datos | TT-003.2 | ✅ 07/12 |
 | 5 | Guardar la hora real de las posiciones de los trenes | TT-003.6 | ✅ 07/12 |
 
-## US-004 — Consultar las próximas llegadas a una estación · Must, M
+## US-004 — Consultar las próximas llegadas a una estación · Should, M
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
@@ -50,7 +50,7 @@
 | 3, 4 | No reordenar por duración: orden por hora de llegada o de salida | T-011.6 | ✅ 07/12 |
 | 6 | Sin trenes: primer tren disponible y botón «1 hora más tarde» | T-011.8 | ✅ |
 
-## US-012 — Ver la red y los trenes en un mapa · XL
+## US-012 — Ver la red y los trenes en un mapa · Should, XL
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
@@ -87,14 +87,14 @@
 | 2, 5, 7 | Destino, ficha del tren (próxima parada y retraso) y leyenda sin tiempo real | T-024.2, .5, .7 | ✅ 06/12 |
 | 3, 4 | Hora de los datos de Renfe y atenuado de datos de más de 2 minutos | T-024.3, .4 | ✅ 07/12 |
 
-## US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Should, L
+## US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Must, L
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
 | 4 | Revisión con la norma de accesibilidad (WCAG 2.1 AA) | T-026.5, .9 | ✅ 07/12 |
 | 7 | Prueba de rutas con «Slow 3G» | T-026.8 | ✅ 07/12 |
 
-## US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Should, L
+## US-032 — Entender los errores, los resultados vacíos y los datos antiguos · Must, L
 
 | Criterio | Funcionalidad | Tarea | Hoy |
 |:-:|---|---|:-:|
