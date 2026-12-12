@@ -34,7 +34,7 @@ Todos hemos sido developers: todos hemos programado y documentado. Además, Serg
 **Código**
 - **Base del proyecto (Sprint 2):** el primer proyecto Java, con la lectura de los horarios GTFS y el modelo de estaciones, líneas, viajes y transbordos, sobre el que empezó a trabajar el resto del equipo. Ayudó a los demás a clonar el repositorio y a ponerlo en marcha.
 - **Rutas (Sprints 2 y 3):** búsqueda con varios transbordos y prioridad de resultados (US-001, US-002) y elección de la hora con el primer tren real (US-011).
-- **Mapa (Sprint 3):** primera versión del mapa de líneas (US-023). El mapa definitivo lo diseñó con Íñigo, que lo implementó con su supervisión.
+- **Mapa (Sprints 3 y 4):** primera versión del mapa de líneas en el Sprint 3 (US-023). El mapa definitivo lo diseñó con Íñigo en el Sprint 4, e Íñigo lo implementó con su supervisión.
 - **Spring Boot (Sprint 3):** empezó el paso de la versión de terminal a Spring Boot; lo terminó Íñigo.
 - **Tiempo real (Sprint 4):** lectura de la API GTFS-RT de Renfe: horarios, posiciones de los trenes y avisos (US-003).
 - **Cierre (Sprint 6):**
@@ -47,25 +47,31 @@ Todos hemos sido developers: todos hemos programado y documentado. Además, Serg
   - pruebas de favoritas y rutas guardadas recuperadas (US-014, US-015) y tareas de mantenimiento (TT-M).
 
 **Product Owner**
-- Propuso varias de las funcionalidades del producto: estaciones y rutas favoritas, guardar la tarjeta de transporte en la cuenta (US-014, US-015, US-027) y el precio del billete, que detectó que faltaba y encargó a Íñigo (US-034).
-- Épica de frontend EP-10, con US-019 a US-026.
-- Primera estimación de todas las historias, con prioridades P0, P1… y puntos Fibonacci (Sprint 3), y después el paso a MoSCoW y tallas (Sprint 5).
-- US-033 y US-038 en el backlog y, en el Sprint 6, las decisiones sobre qué se terminaba, qué quedaba en Backlog y qué pasaba a `Won't`.
+- Propuso varias funcionalidades del producto:
+  - estaciones y rutas favoritas, en las primeras historias (Sprint 1; US-014, US-015);
+  - guardar la tarjeta de transporte en la cuenta, a partir de la recomendación del profesor en la review del Sprint 3 (Sprint 4; US-027);
+  - el precio del billete, que detectó que faltaba y encargó a Íñigo (Sprint 6; US-034).
+- Épica de frontend EP-10, con US-019 a US-026 (Sprint 3).
+- Primera estimación de todas las historias, con prioridades P0, P1… y puntos Fibonacci (Sprint 3), y el paso a MoSCoW y tallas (Sprints 4 y 5).
+- US-033 y US-038 en el backlog y las decisiones sobre qué se terminaba, qué quedaba en Backlog y qué pasaba a `Won't` (Sprint 6).
 
 **Scrum y gestión**
-- Seguimiento de los plannings, reviews y retrospectivas de todos los sprints. Los documentos de los Sprints 3 y 4 los hizo enteros con Íñigo; los plannings de los Sprints 4, 5 y 6 los creó él; y, tras las revisiones técnicas, reescribió los de los Sprints 1, 2 y 4.
-- Sprint Backlogs con Íñigo. Pasó la definición de terminado a su propia página, la [Checklist de finalización](checklist_dod).
-- [Kanban](kanban): lo llevó desde que se empezó a usar hasta el cierre.
-- Recibió las dos revisiones técnicas formales internas, de los grupos Apuestas y Taller, las pasó a la wiki y se encargó de sus correcciones: hizo la mayoría y repartió y organizó el resto.
+- Seguimiento de los plannings, reviews y retrospectivas de todos los sprints:
+  - los documentos de los Sprints 3 y 4 los hizo enteros con Íñigo;
+  - creó los plannings de los Sprints 4, 5 y 6;
+  - tras las revisiones técnicas, reescribió los documentos de los Sprints 1, 2 y 4 (Sprint 5).
+- Pasó la definición de terminado a su propia página, la [Checklist de finalización](checklist_dod) (Sprint 5), y redactó los Sprint Backlogs con Íñigo (Sprint 6).
+- [Kanban](kanban): lo llevó desde el Sprint 5 hasta el cierre.
+- Recibió las dos revisiones técnicas formales internas, de los grupos Apuestas y Taller, las pasó a la wiki (Sprint 5) y se encargó de sus correcciones (Sprints 5 y 6): hizo la mayoría y repartió y organizó el resto.
 - Organizó el trabajo del Sprint 6.
-- Relación con los profesores: consultó al profesor sobre la licencia, escribió a la profesora de IS2 sobre la continuidad del proyecto e hizo la mitad de las exposiciones en clase.
+- Relación con los profesores: consultó al profesor sobre la licencia (Sprint 5), escribió a la profesora de IS2 sobre la continuidad del proyecto e hizo la mitad de las exposiciones en clase.
 
 **Repositorio y documentación**
-- Estructura inicial del repositorio y primer README; licencia MIT al principio y Apache 2.0 después.
-- Wiki: en los Sprints 5 y 6, navegación, portada, Archivo, Checklist de finalización, Fuentes de datos y orden general.
-- [Diario de trabajo](diario_de_trabajo) y recuento de commits.
-- Sprint 1 Backlog y las marcas de «primera vez» en los demás.
-- Memoria: la organizó, la dividió en apartados y repartió los apartados con el acuerdo de cada uno. Escribió [Historias de usuario](historias_de_usuario), [Product Backlog](backlog_del_producto), [Sprint Backlogs](backlogs_de_los_sprints), [Kanban](kanban) y esta página.
+- Estructura inicial del repositorio y primer README del repositorio actual (Sprint 2); licencia MIT (Sprint 2) y, después, Apache 2.0 (Sprint 5).
+- Wiki: navegación, portada, Archivo, Checklist de finalización, Fuentes de datos y orden general (Sprints 5 y 6).
+- [Diario de trabajo](diario_de_trabajo) desde el Sprint 3 y recuento de commits (Sprint 6).
+- Sprint 1 Backlog y las marcas de «primera vez» en los demás (Sprint 6).
+- Memoria (Sprint 6): la organizó, la dividió en apartados y repartió los apartados con el acuerdo de cada uno. Escribió [Historias de usuario](historias_de_usuario), [Product Backlog](backlog_del_producto), [Sprint Backlogs](backlogs_de_los_sprints), [Kanban](kanban) y esta página.
 
 **Reflexión**
 
