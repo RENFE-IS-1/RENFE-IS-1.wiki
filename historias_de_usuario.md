@@ -9,7 +9,7 @@ Las prioridades se expresan con **MoSCoW**: `Must`, `Should`, `Could` y `Won't` 
 
 El tamaño se estima con tallas de camiseta: **S, M, L y XL**. La equivalencia orientativa es S = 3, M = 5, L = 8 y XL = 13 puntos. Las horas son una referencia aproximada: S, menos de 2; M, de 2 a menos de 5; L, de 5 a 7; XL, más de 7 y hasta 14. Si una historia supera 14 horas o 13 puntos, se divide.
 
-Aunque la notación cambió a mitad de proyecto (en los Sprints 3 y 4 la talla se escribía en puntos Fibonacci y después se pasó a tallas de camiseta, como pidió el acta del grupo Taller), cada talla sigue valiendo un número de la serie: S = 3, M = 5, L = 8 y XL = 13. Por eso, para repartir el trabajo entre los cinco se siguieron usando esos puntos: lo que importa al repartir es cuánto pesa cada historia, no cómo se llama su talla.
+Aunque la notación cambió a mitad de proyecto (en los Sprints 3 y 4 la talla se escribía en puntos Fibonacci y después se pasó a tallas de camiseta, como pidió el acta del grupo Taller), cada talla sigue valiendo un número de la serie: S = 3, M = 5, L = 8 y XL = 13, y esos valores se siguieron usando para repartir el trabajo. El motivo original de elegir Fibonacci es que los puntos son aditivos: al planificar un sprint se pueden combinar historias de forma que el total se reparta a partes iguales entre los cinco miembros del equipo, y el hueco que quede se asigna a responsabilidades que no son historias de usuario, como la wiki o la documentación de los sprints.
 
 ## Índice
 
@@ -1967,4 +1967,6 @@ Las épicas eran solo encabezados que agrupaban historias. Apuestas pidió que t
 
 ### Lo que no se aplicó
 
-Se aplicó casi todo. Lo que no, se dejó porque cambiaba la estructura del proyecto a pocas semanas del final: dividir historias ya empezadas habría cambiado su número, sus tarjetas del Kanban, los commits que las citan y los sprint backlogs ya cerrados; y sustituir las historias del gestor y del analista por otras nuevas (US-035 a US-037, decisiones D-02 a D-04) cambiaba el alcance. También quedó sin hacer apuntar las horas de cada historia, que habría convertido la calibración en una medida. Todo esto se tendrá en cuenta en un trabajo futuro (ver [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro)).
+Se aplicó casi todo, y en poco más de una semana: las actas son del 26 y el 27/11/2026 y la versión 1.4 se publicó el 04/12. Que estas recomendaciones calaron en el equipo se aprecia también en las revisiones que hicimos nosotros a otros grupos: en la de SombrApp (30/11/2026) les recomendamos estimar todas sus historias e incorporar los elementos técnicos al Product Backlog.
+
+Lo que no se aplicó se dejó porque cambiaba la estructura del proyecto a pocas semanas del final: dividir historias ya empezadas habría cambiado su número, sus tarjetas del Kanban, los commits que las citan y los sprint backlogs ya cerrados; y sustituir las historias del gestor y del analista por otras nuevas (US-035 a US-037, decisiones D-02 a D-04) cambiaba el alcance. También quedó sin hacer apuntar las horas de cada historia, que habría convertido la calibración en una medida. Todo esto se tendrá en cuenta en un trabajo futuro (ver [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro)).
