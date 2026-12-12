@@ -8,7 +8,7 @@
 
 Establecer la estructura inicial del proyecto, preparar el entorno de desarrollo y procesar un archivo de datos de estaciones para poder consultarlo desde la terminal.
 
-### Sprint Goal (reconstruido a partir del objetivo original)
+### Sprint Goal
 
 > Dejar una primera base de la aplicación capaz de leer los datos disponibles de Cercanías y mostrarlos desde la terminal, con el repositorio y la documentación preparados para continuar el desarrollo.
 
@@ -37,7 +37,7 @@ El documento original no recoge prioridades, estimaciones ni criterios de acepta
 
 ### Asignación
 
-La planificación original enumera estas tareas, pero no asigna responsables individuales. El reparto que se puede reconstruir a partir del diario y de los commits se documenta en la Review, no se presenta como una asignación previa.
+El planning no asigna responsables individuales; el reparto que hubo se cuenta en la Review.
 
 ---
 

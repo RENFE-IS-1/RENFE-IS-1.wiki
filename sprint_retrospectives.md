@@ -40,8 +40,8 @@ Documento original: [Sprint 1 Retrospective](sprint_1_retrospective)
 - La planificación enumeraba tareas, pero no especificaba responsables, criterios de cierre ni una forma de comprobar al final si cada resultado estaba conseguido.
 - No se dejó constancia suficiente de cómo se eligieron el proyecto definitivo y los grupos de trabajo.
 - La presentación seguía siendo un borrador: la viabilidad de las fuentes de datos y la prioridad de las historias quedaban para una fase posterior.
-- La actividad del 29/09 al 02/10 se reconstruye mediante el diario del proyecto anterior. El historial disponible del repositorio actual empieza el 06/10, así que la trazabilidad de este sprint depende de conservar bien el diario y los materiales de revisión.
-- No hay feedback concreto de la review registrado en los artefactos consultados.
+- De la actividad del 29/09 al 02/10 solo queda el diario del proyecto anterior, porque el historial del repositorio actual empieza el 06/10.
+- No se registró feedback concreto en la review.
 
 #### Actualización de riesgos
 

@@ -33,7 +33,7 @@ Documento original: [Sprint 1 Planning](sprint_1_planning)
 
 Definir el proyecto y el modo de trabajo del equipo antes de comprometer funcionalidades: elegir el proyecto y los grupos de trabajo, empezar el Product Backlog y preparar una estructura inicial de repositorio y documentación.
 
-##### Sprint Goal (reconstruido a partir del objetivo original)
+##### Sprint Goal
 
 > Al terminar el sprint, el equipo habrá acordado una primera visión y alcance del proyecto, creado un borrador del Product Backlog y dejado preparado un repositorio con documentación inicial para comenzar el desarrollo en una iteración posterior.
 
@@ -60,7 +60,7 @@ La creación y revisión inicial de historias forma parte de las tareas de prepa
 
 ##### Asignación
 
-La planificación original no asigna responsables individuales a estas tareas. Por ello, se consideran trabajo del equipo y no se atribuyen retrospectivamente responsables que no constan en el planning.
+El planning no asigna responsables individuales: son tareas de todo el equipo.
 
 ---
 
@@ -101,7 +101,7 @@ Documento original: [Sprint 2 Planning](sprint_2_planning)
 
 Establecer la estructura inicial del proyecto, preparar el entorno de desarrollo y procesar un archivo de datos de estaciones para poder consultarlo desde la terminal.
 
-##### Sprint Goal (reconstruido a partir del objetivo original)
+##### Sprint Goal
 
 > Dejar una primera base de la aplicación capaz de leer los datos disponibles de Cercanías y mostrarlos desde la terminal, con el repositorio y la documentación preparados para continuar el desarrollo.
 
@@ -130,7 +130,7 @@ El documento original no recoge prioridades, estimaciones ni criterios de acepta
 
 ##### Asignación
 
-La planificación original enumera estas tareas, pero no asigna responsables individuales. El reparto que se puede reconstruir a partir del diario y de los commits se documenta en la Review, no se presenta como una asignación previa.
+El planning no asigna responsables individuales; el reparto que hubo se cuenta en la Review.
 
 ---
 

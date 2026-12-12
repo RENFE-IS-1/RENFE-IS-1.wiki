@@ -8,7 +8,7 @@
 
 Definir el proyecto y el modo de trabajo del equipo antes de comprometer funcionalidades: elegir el proyecto y los grupos de trabajo, empezar el Product Backlog y preparar una estructura inicial de repositorio y documentación.
 
-### Sprint Goal (reconstruido a partir del objetivo original)
+### Sprint Goal
 
 > Al terminar el sprint, el equipo habrá acordado una primera visión y alcance del proyecto, creado un borrador del Product Backlog y dejado preparado un repositorio con documentación inicial para comenzar el desarrollo en una iteración posterior.
 
@@ -35,7 +35,7 @@ La creación y revisión inicial de historias forma parte de las tareas de prepa
 
 ### Asignación
 
-La planificación original no asigna responsables individuales a estas tareas. Por ello, se consideran trabajo del equipo y no se atribuyen retrospectivamente responsables que no constan en el planning.
+El planning no asigna responsables individuales: son tareas de todo el equipo.
 
 ---
 
