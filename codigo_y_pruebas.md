@@ -134,7 +134,69 @@ Por ejemplo, cuando un viajero busca una ruta en la web:
 
 ## 3. Estrategia de pruebas
 
-*Pendiente: tipos de prueba con ejemplos, reglas que seguimos y cómo se ejecutan.*
+**A 08/12/2026: 404 pruebas automáticas en 35 clases, todas en verde y sin depender de Internet** (ver la [comprobación de cierre](checklist_dod)). Hay casi tantas líneas de pruebas (unas 7.900) como de código (unas 9.300).
+
+### Cómo se ejecutan
+
+Desde `files/backendAPI`:
+
+```
+mvnw.cmd test        (Windows)
+./mvnw test          (Linux o macOS)
+```
+
+Desde Eclipse: clic derecho en `src/test/java` → **Run As → Maven test**. Al final aparecen el número de pruebas ejecutadas y los fallos.
+
+### Tipos de prueba
+
+| Tipo | Qué comprueba | Cómo | Ejemplos (nº de pruebas) |
+|---|---|---|---|
+| **Unitarias de lógica** | Una clase sola, con datos de ejemplo creados en el propio test | JUnit 5 | `ServicioBuscadorRutasTest` (25), `ComprobadorTituloTransporteTest` (14), `ConsultaLlegadasTest` (13), `TarifasCercaniasTest` (12), `BuscadorEstacionesTest` (12) |
+| **Unitarias con dobles** | Servicios y controladores con sus dependencias simuladas (repositorios, otros servicios) | Mockito | `ServicioIncidenciasTest` (56), `ServicioAnalisisIncidenciasTest` (25), `ServicioAccesibilidadZonasTest` (18), `ServicioUsuariosTest` (14) |
+| **Renfe simulado** | Cómo reacciona la app a lo que devuelve Renfe: datos correctos, vacíos, errores HTTP, JSON roto, coordenadas imposibles | `MockRestServiceServer` | `ActualizadorHorariosTest` (20), `DescargadorGTFSTest` (10), `ClienteApiRenfeTest` (8) |
+| **Endpoints** | Peticiones HTTP a la API: respuesta, validaciones y permisos (401 sin sesión, 403 con otro rol) | MockMvc | `RutasControllerIntegrationTest` (28), `IncidenciasControllerTest` (20), `AnalisisControllerTest` (9) |
+| **Integración con Spring y la base de datos** | La app arranca y los repositorios guardan y consultan bien | `@SpringBootTest` con H2 en memoria | `IncidenciaRepositoryTest` (20), `LineaFrecuenteRepositoryTest` (5), `EliminarCuentaTest`, `BackendApiApplicationTests` |
+| **Concurrencia** | Cambiar los horarios mientras se calculan rutas sin que nada falle | JUnit con varios hilos | `CambioHorariosConcurrenteTest` (2) |
+
+Las clases de prueba siguen la estructura del código (`loader`, `servicio`, `controlador`, `repositorio`…), así que cada clase importante tiene al lado su `...Test`.
+
+### Reglas que seguimos
+
+**1. Ninguna prueba depende de Internet ni de Renfe.**
+Se acordó en la [retrospectiva del Sprint 4](sprint_4_retrospective) y está en la [Definition of Done](checklist_dod). Las respuestas de Renfe se simulan, y desde el 30/11 los tests usan un **GTFS inventado** (`src/test/resources/gtfs-pruebas`): tres líneas (C1, C3 y C5) que pasan por Atocha cada 10 minutos, menos de 300 líneas en total, en lugar de los 300 MB de horarios reales. Así las pruebas tardan poco, se pueden pasar sin conexión y siempre dan el mismo resultado.
+
+**2. Probar los casos límite, no solo el camino normal.** Algunos ejemplos reales de nombres de prueba:
+
+| Caso límite | Prueba |
+|---|---|
+| Trenes que pasan de medianoche (en GTFS, `24:05:00`) | `indicadores_trenesDespuesDeMedianoche` |
+| Ramales: C4 incluye C4a y C4b | `ramalConLetra_tripIdConocidoYDesconocido_cuentanEnLaMismaLinea` |
+| Buscar estaciones sin tildes y con erratas | `encuentraEstacionSinDistinguirTildes`, `endpointEstacionesDevuelveSugerenciasParcialesYConErratas` |
+| Una estación sin zona tarifaria no puede dar un precio más barato | `estacionSinZona_sinPrecio` |
+| Renfe devuelve un feed vacío | `feedVacioEsValidoYEliminaLaListaAnterior` |
+| Trenes con coordenadas imposibles | `getTrenesMapa_ignoraVehiculosSinCoordenadasOConCoordenadasInvalidas` |
+| Un horario descargado casi vacío no sustituye al bueno | `zipCasiVacioSeRechazaPorTenerPocasEstaciones` |
+| Registro con datos incorrectos | `registrarViajero_rechazaNombreVacioEmailInvalidoPasswordCortaYPrivacidadNoAceptada` |
+
+**3. Las pruebas van con el código.**
+Desde el Sprint 5, cada historia se sube con sus pruebas y el mensaje del commit dice cuántas pasan. Por ejemplo, US-030 añadió 29 pruebas (193/193 OK), US-008 añadió 21 (214/214) y US-033 añadió 44 (258/258).
+
+**4. Nombres que explican qué se prueba.**
+El nombre de cada prueba dice la situación y lo que se espera (`eliminarCuenta_borraUsuarioEInvalidaSesion`), así que cuando falla se sabe qué se ha roto sin abrir el código.
+
+### Comprobaciones con los datos reales
+
+Las pruebas automáticas usan datos inventados, así que además comprobamos a mano con los datos de Renfe:
+
+- **Llegadas (US-004):** las de Atocha se contrastaron con un cálculo hecho directamente sobre los archivos GTFS originales, y se revisaron Sol, Chamartín, Parla (estación terminal) y Villaverde Alto (trenes después de medianoche).
+- **Tiempo de cálculo de rutas (US-010):** se midieron 8.930 pares de estaciones, con una media de 0,026 s y un máximo de 0,27 s.
+
+### Pruebas manuales de la web
+
+La web (`index.html`) no tiene pruebas automáticas. Se revisó a mano:
+
+- **[Revisión de accesibilidad](revision_accesibilidad)** (US-026) con la herramienta axe en las seis pestañas, sin fallos al terminar; navegación con teclado y pantalla táctil.
+- **Conexión lenta:** búsqueda de rutas con el perfil «3G lenta» de Chrome, entre 2,1 y 4,5 s (el criterio pedía menos de 10 s).
 
 ## 4. Cobertura de las pruebas
 
