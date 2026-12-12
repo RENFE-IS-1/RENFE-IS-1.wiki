@@ -82,7 +82,7 @@ Mi papel ha sido doble: programar y, como Product Owner, decidir qué se hacía 
 
 He usado la IA como herramienta de trabajo, no para que pensara por mí: dedicaba mucho tiempo a decidir qué quería, lo hablaba con ella, le pedía que lo implementara y después probaba la web o leía la wiki para corregir lo que no se ajustaba a lo que buscaba.
 
-Lo que más me llevo es una lección sobre el reparto. Tiendo a hacer más de lo que me toca y a cubrir lo que queda sin hacer, y en este proyecto lo he hecho a menudo. A corto plazo ayuda, pero concentrar trabajo en una persona es justo el riesgo R03 que identificamos: si esa persona falla, nadie más sabe continuar. En el próximo proyecto quiero delegar antes y mejor, dejar que cada uno se haga cargo de su parte hasta el final y usar el Kanban para que el trabajo de todos se vea, no solo para seguirlo yo.
+Lo que más me llevo es una lección sobre mi propia forma de trabajar. Cuando un proyecto me importa, tiendo a implicarme en todo y a querer tenerlo todo controlado, y a veces eso me ha llevado a asumir más tareas de las necesarias. He aprendido que repartir bien es tan importante como hacer bien la parte propia: que cada uno lleve lo suyo de principio a fin hace al equipo más fuerte y reparte el conocimiento del proyecto. En el próximo proyecto quiero delegar antes, confiar más en el trabajo de los demás y usar el Kanban para que el trabajo de todos se vea, no solo para seguirlo yo.
 
 ## 3. Rodrigo Antequera Díaz
 
