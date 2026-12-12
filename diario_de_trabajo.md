@@ -2,13 +2,13 @@
 
 ## Criterio del diario
 
-Este diario resume los cambios relevantes identificados en los commits visibles. Para esta actualización se ha revisado el historial publicado del repositorio actual y de la wiki hasta el **08/12/2026**. Se conservan también las entradas anteriores basadas en:
+Este diario resume, día a día, los cambios relevantes de los commits del proyecto hasta el **08/12/2026**. Recoge:
 
 - El repositorio anterior `pedrovipo2007-design/proyectoIS1`, desde el 29/09/2026.
 - El repositorio actual `RENFE-IS-1/RENFE-IS-1`, desde el 06/10/2026.
 - La wiki del proyecto, desde el 24/10/2026.
 
-El diario agrupa cambios relacionados del mismo día, no enumera cada commit y omite correcciones triviales, pruebas temporales y cambios puramente mecánicos. Solo se incluyen commits visibles. No se infieren tareas o acuerdos que no aparezcan en el historial. Las asociaciones entre commits e historias de usuario son orientativas cuando el mensaje del commit no menciona una HU de forma explícita.
+El diario agrupa cambios relacionados del mismo día, no enumera cada commit y omite correcciones triviales, pruebas temporales y cambios puramente mecánicos. Las asociaciones entre commits e historias de usuario son orientativas cuando el mensaje del commit no menciona una HU de forma explícita.
 
 Al final del diario está el [recuento de commits y líneas](#recuento-de-commits-y-líneas) de cada miembro del equipo, sumando el repositorio y la wiki.
 
