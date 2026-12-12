@@ -282,7 +282,7 @@ Ver [Gestión de riesgos](gestion_de_riesgos). Los que más afectan a este sprin
 
 </details>
 
-**Comentario.** Es el planning que más cambia respecto al anterior, y se debe a la [retrospectiva 2](sprint_2_retrospective). Cada tarea tiene responsable y cada historia tiene prioridad (P0–P2) y tamaño en puntos Fibonacci, 44 en total. Hay también una Definición de terminado de cuatro puntos y una sección de riesgos, que aparece por primera vez porque ese sprint vimos la gestión de riesgos en clase. Las historias que venían del sprint 2 (US-002 y US-003) se limitan a un criterio concreto en vez de reabrirse enteras. Lo que no se corrigió fue el volumen: se comprometieron 8 historias y solo 2 se terminaron en el alcance del sprint. Tareas: [Sprint 3 Backlog](sprint_3_backlog).
+**Comentario.** Es el planning que más cambia respecto al anterior, y se debe a la [retrospectiva 2](sprint_2_retrospective). Cada tarea tiene responsable, como medida temporal contra el riesgo [R03](gestion_de_riesgos#33-r03--reparto-desigual-y-dependencia-de-personas-clave-h) que se mantuvo hasta el Sprint 5 ([Equipo y funcionamiento Scrum](equipo_y_scrum#5-lo-que-teníamos-que-mejorar-y-cuánto-hemos-mejorado)), y cada historia tiene prioridad (P0–P2) y tamaño en puntos Fibonacci, 44 en total. Hay también una Definición de terminado de cuatro puntos y una sección de riesgos, que aparece por primera vez porque ese sprint vimos la gestión de riesgos en clase. Las historias que venían del sprint 2 (US-002 y US-003) se limitan a un criterio concreto en vez de reabrirse enteras. Lo que no se corrigió fue el volumen: se comprometieron 8 historias y solo 2 se terminaron en el alcance del sprint. Tareas: [Sprint 3 Backlog](sprint_3_backlog).
 
 ---
 
