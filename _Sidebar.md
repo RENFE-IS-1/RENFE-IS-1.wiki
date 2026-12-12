@@ -7,6 +7,8 @@
 - [Equipo y funcionamiento Scrum](equipo_y_scrum)
 - [Uso de GitHub](uso_de_github)
 - [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro)
+- [Código y pruebas](codigo_y_pruebas)
+- [Uso de IA](uso_de_ia)
 
 </details>
 
