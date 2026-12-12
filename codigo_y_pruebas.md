@@ -207,7 +207,50 @@ La web (`index.html`) no tiene pruebas automáticas. Se revisó a mano:
 
 ## 4. Cobertura de las pruebas
 
-*Pendiente: qué partes del código tienen pruebas y cuáles no, y cómo lo comprobamos sin herramienta de cobertura.*
+No usamos ninguna herramienta que mida la cobertura (qué líneas del código ejecutan las pruebas). Para saber qué partes del código tienen pruebas y cuáles no, el 12/12/2026 revisamos las clases de prueba buscando qué clases y qué endpoints del código aparecen en ellas.
+
+### Clases
+
+De las **70 clases** del código, **64 aparecen en al menos una prueba**. Las 6 restantes:
+
+| Clase | Por qué no tiene prueba propia |
+|---|---|
+| `BackendApiApplication`, `ConfiguracionRed`, `WebConfig` | Arranque y configuración de Spring. No se prueban por separado, pero se ejecutan cada vez que una prueba con `@SpringBootTest` arranca la aplicación. |
+| `FuenteDatosExterna` | Es una interfaz, sin código que probar. La implementa `ClienteApiRenfe`, que sí tiene pruebas. |
+| `LlegadaDTO`, `MotivoSinLlegadas` | Se prueban de forma indirecta, a través del detalle de una estación (`/api/estaciones/{id}/detalle`). |
+
+Las clases con más lógica son también las que más pruebas tienen:
+
+| Clase | Líneas | Pruebas que la usan |
+|---|---:|---|
+| `ServicioBuscadorRutas` (rutas) | 1.029 | `ServicioBuscadorRutasTest` (25) y otras 6 clases de prueba |
+| `RedTransporte` (la red en memoria) | 745 | Aparece en 17 clases de prueba |
+| `ServicioIncidencias` | 568 | `ServicioIncidenciasTest` (56) y `ActualizadorTiempoRealTest`; también, a través de la API, `IncidenciasControllerTest` (20) |
+| `ServicioAnalisisIncidencias` | 430 | `ServicioAnalisisIncidenciasTest` (25) |
+| `ServicioAccesibilidadZonas` | 429 | `ServicioAccesibilidadZonasTest` (18) |
+| `ServicioComparacionPeriodos` | 412 | `ServicioComparacionPeriodosTest` (8) |
+| `ClienteApiRenfe` (tiempo real) | 324 | `ClienteApiRenfeTest` (8) y `ActualizadorTiempoRealTest` (9) |
+
+### Endpoints de la API
+
+De los **38 endpoints**, **34 se llaman desde alguna prueba**. Los 4 que no:
+
+| Endpoint | Qué hace | Situación |
+|---|---|---|
+| `GET /api/analisis/comparacion` | Comparar dos periodos (analistas) | El servicio que hay detrás sí tiene 8 pruebas; falta probar la llamada HTTP y los permisos. |
+| `GET /api/estado-tiempo-real` | Estado de la descarga del tiempo real | Sin prueba. |
+| `GET /api/trenes/posiciones` | Posiciones de Renfe sin procesar | Sin prueba. La web usa `/api/trenes/mapa`, que sí está probado. |
+| `GET /api/lineas/{linea}/ramales` | Ramales de una línea para el mapa | Sin prueba. |
+
+### Lo que no cubren las pruebas automáticas
+
+- **La web** (`index.html`, unas 5.150 líneas de HTML y JavaScript). No tiene ninguna prueba automática; se revisó a mano (ver el [apartado 3](#3-estrategia-de-pruebas)).
+- **La conexión real con Renfe.** Las pruebas simulan sus respuestas, así que si Renfe cambia el formato no lo detectarían.
+- **Los horarios reales.** Las pruebas usan un GTFS inventado y pequeño; los casos de la red completa se comprobaron a mano.
+
+### Límites de esta revisión
+
+Que una clase aparezca en una prueba no quiere decir que se prueben todos sus métodos ni todos sus `if`. Una herramienta de cobertura como JaCoCo lo mediría línea a línea, y es una de las mejoras que dejamos para el futuro (ver el [apartado 6](#6-problemas-y-qué-aprendimos)).
 
 ## 5. Evolución de las pruebas sprint a sprint
 
