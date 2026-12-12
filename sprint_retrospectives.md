@@ -325,7 +325,7 @@ Documento original: [Sprint 6 Retrospective](sprint_6_retrospective)
 #### Qué no ha funcionado bien
 
 - El commit `1fb7102` borró pruebas y comentarios y rompió un criterio de US-034; hubo que recuperarlos.
-- El Kanban y el código no coincidían a 04/12.
+- El Kanban y el código no coincidían a 04/12. Se corrigió antes del cierre: al terminar el sprint, el Kanban coincide con el código.
 - Siguen sin registrarse las horas.
 - Seis historias no se han empezado.
 
@@ -351,7 +351,7 @@ Siguen altos R03, R04, R07, R08 y R10.
 
 </details>
 
-**Comentario.** Es la última retrospectiva, así que muestra qué problemas siguieron abiertos hasta el final del proyecto: no se registraron horas y el Kanban no coincidía con el código. También recoge un error de este sprint que sí se corrigió: el commit `1fb7102` borró pruebas y hubo que recuperarlas. Sus acciones están pensadas para continuar el proyecto en la asignatura de Ingeniería del Software II.
+**Comentario.** Es la última retrospectiva, así que muestra qué problema siguió abierto hasta el final del proyecto: no se registraron horas. También recoge dos problemas de este sprint que sí se corrigieron: el Kanban no coincidía con el código el 04/12 y se puso al día antes del cierre, y el commit `1fb7102` borró pruebas y hubo que recuperarlas. Sus acciones están pensadas para continuar el proyecto en la asignatura de Ingeniería del Software II.
 
 ---
 
@@ -380,13 +380,13 @@ Las retrospectivas 2 y 3 no tienen sección de acciones. Sus acciones (marcadas 
 | 4 | Revisar riesgos en cada reunión y acordar los contratos de datos | Sí para los riesgos (v1.2); parcial para los contratos | Errores con la línea C8 y con líneas homónimas de otros núcleos |
 | 4 | Escribir las pruebas junto con cada funcionalidad | Sí | 260 pruebas |
 | 4 | Revisar el código asistido por IA | Sí, como acuerdo del planning 5 | La revisión de US-017 añadió casos límite |
-| [5](sprint_5_retrospective) | Registrar el corte del sprint en el tablero | Parcial: el Kanban recoge las tareas, pero el 04/12 no coincidía con el código | — |
+| [5](sprint_5_retrospective) | Registrar el corte del sprint en el tablero | Sí: el Kanban recoge las tareas; el 04/12 no coincidía con el código y se puso al día antes del cierre | Al cierre, el Kanban coincide con el código |
 | 5 | Cerrar las historias de extremo a extremo | Sí: se comprueba cada historia contra sus criterios | 6 HU a Done |
 | 5 | Pruebas con datos de varios núcleos, horarios caducados y arranque sin datos | Sí | 404 pruebas |
 | 5 | Tratar US-016 como dependencia de US-031 | Sí | US-016 en Done |
 | 5 | Mantener sincronizado el plan de riesgos | Sí: v1.3 (08/12) | R01, R02 y R06 bajan; R05 se cierra |
 
-**Cuántas acciones se aplicaron en el sprint siguiente:** 1 de 5 (S1→S2), 2 de 5 y 1 parcial (S2→S3), 4 de 5 (S3→S4), 3 de 4 y 1 parcial (S4→S5) y 4 de 5 y 1 parcial (S5→S6). El cambio coincide con dos prácticas: desde la retro 4 las acciones se escriben de forma explícita, y desde la retro 5 se revisan las de la retro anterior. Las acciones de la retro 6 son para continuar el proyecto el siguiente cuatrimestre, así que todavía no se puede medir si se aplican.
+**Cuántas acciones se aplicaron en el sprint siguiente:** 1 de 5 (S1→S2), 2 de 5 y 1 parcial (S2→S3), 4 de 5 (S3→S4), 3 de 4 y 1 parcial (S4→S5) y 5 de 5 (S5→S6). El cambio coincide con dos prácticas: desde la retro 4 las acciones se escriben de forma explícita, y desde la retro 5 se revisan las de la retro anterior. Las acciones de la retro 6 son para continuar el proyecto el siguiente cuatrimestre, así que todavía no se puede medir si se aplican.
 
 ---
 
@@ -398,11 +398,11 @@ Las retrospectivas 2 y 3 no tienen sección de acciones. Sus acciones (marcadas 
 | Falta de coordinación al trabajar en `main` | 2, 3, 4 | Resuelto en lo esencial desde el S4 ([detalle](equipo_y_scrum#5-lo-que-teníamos-que-mejorar-y-cuánto-hemos-mejorado)) |
 | Trabajo concentrado en pocos días | 2, 3 | Resuelto: de 3 días con commits en el S2 a 8 o 9 por sprint desde el S3, aunque en el S3 aún se concentraban en dos tandas ([detalle](equipo_y_scrum#5-lo-que-teníamos-que-mejorar-y-cuánto-hemos-mejorado)) |
 | Pruebas ausentes o hechas después | 2, 4, 6 | Mejorado: 0 → 41 → 48 → 260 → 404, con una regresión (`1fb7102`) |
-| Kanban desfasado y alcance sin registrar | 4, 5, 6 | No resuelto del todo |
+| Kanban desfasado y alcance sin registrar | 4, 5, 6 | Resuelto en el Sprint 6: al cierre, el Kanban coincide con el código |
 | Código de IA sin revisar | 2, 4 | Mejorado con el acuerdo de revisión del Sprint 5 |
 | Horas sin registrar | 6 | No resuelto: impide medir la velocidad |
 
-Los problemas de **comunicación y coordinación** se resolvieron porque se cambió la forma de trabajar (Daily, Kanban, Discord). Los de **medición** (horas, alcance en el Kanban) siguen abiertos al final: tenerlos al día no era tarea de nadie.
+Los problemas de **comunicación y coordinación** se resolvieron porque se cambió la forma de trabajar (Daily, Kanban, Discord). De los de **medición**, el Kanban se puso al día en el Sprint 6, cuando una persona se encargó de mantenerlo; las horas siguen sin registrarse.
 
 **Productividad.** No se registraron horas, así que solo se puede aproximar con el repositorio: historias y pruebas por sprint ([Sprint Reviews](sprint_reviews#7-evolución-del-resultado-de-los-sprints)) y regularidad de los commits ([Equipo y funcionamiento Scrum](equipo_y_scrum#5-lo-que-teníamos-que-mejorar-y-cuánto-hemos-mejorado)). Mejoró sobre todo porque se desperdició menos trabajo, no porque se trabajara más: en el Sprint 2 hubo trabajo fuera del sprint, una solución descartada por duplicada y pruebas que se quitaron; en los Sprints 5 y 6 el retrabajo fue limitado y se corrigió con pruebas. Aun así, de las historias comparadas el 08/12, 7 de 9 necesitaron correcciones después de darse por hechas, y en el conjunto de las 28 historias completadas el esfuerzo real superó en un 15 % al estimado ([calibración](historiasdeusuario#calibración-de-las-tallas)).
 
