@@ -238,6 +238,7 @@ US-005, US-006, US-007, US-009, US-018 y US-028 no tienen fechas porque no se em
 | 1.9 | 2026-12-08 | Talla estimada frente a esfuerzo real en las historias completadas («Estimada frente a real») y nueva sección [Calibración de las tallas](historias_de_usuario#calibración-de-las-tallas). Las tallas originales no cambian |
 | 1.10 | 2026-12-12 | «Estimada frente a real» y filas de la [Calibración de las tallas](historias_de_usuario#calibración-de-las-tallas) para las 17 historias y elementos técnicos completados después del 08/12 (US-001, 002, 003, 004, 010, 011, 016, 020 a 025, 027, 029, 030 y 034) |
 | 1.11 | 2026-12-12 | «Estado en el Kanban» de cada historia actualizado al Kanban a 12/12/2026 (antes, a 04/12/2026) |
+| 1.12 | 2026-12-12 | Cuestiones pendientes que ya responde el código o una decisión (D-06, D-09), marcadas como resueltas en 16 historias y elementos técnicos; las preguntas sobre funciones futuras siguen abiertas |
 
 ---
 

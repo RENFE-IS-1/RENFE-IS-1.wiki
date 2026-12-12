@@ -176,8 +176,8 @@ Como viajero, quiero indicar de dónde salgo y adónde voy para saber qué trene
 
 **Cuestiones pendientes**
 
-- ¿El punto se marcará tocando el mapa, con la ubicación del dispositivo o de las dos formas? (Basta una para cumplir el criterio 2.)
-- ¿Qué servicio gratuito de direcciones se usará y qué límite de consultas tiene?
+- ~~¿El punto se marcará tocando el mapa, con la ubicación del dispositivo o de las dos formas? (Basta una para cumplir el criterio 2.)~~ Ya no aplica: el criterio 2 pasó a `Won't` (D-06).
+- ~~¿Qué servicio gratuito de direcciones se usará y qué límite de consultas tiene?~~ Ya no aplica: las direcciones pasaron a `Won't` (D-06).
 
 **Se apoya en (backlog técnico):** 🔗 US-010 (calcular rutas con los horarios).
 
@@ -288,7 +288,7 @@ Como viajero, quiero decir a qué hora quiero salir o llegar para saber qué tre
 
 **Cuestiones pendientes**
 
-- ¿La planificación por hora y la comparación de alternativas (US-002) estarán siempre en la misma pantalla?
+- ~~¿La planificación por hora y la comparación de alternativas (US-002) estarán siempre en la misma pantalla?~~ Resuelta en el código: sí, la fecha, la hora y «salir / llegar» están en el mismo formulario de «Comparar Rutas» que las alternativas (T-011.3).
 
 **Se apoya en (backlog técnico):** 🔗 US-010.
 
@@ -540,7 +540,7 @@ Como analista de movilidad, quiero ver cuánto tiempo han estado afectadas las l
 
 **Cuestiones pendientes**
 
-- ¿Cuántos meses de historial de incidencias se conservan?
+- ~~¿Cuántos meses de historial de incidencias se conservan?~~ Resuelta en el código: no se borra ninguna; se conserva todo el historial desde que la app empezó a recibir datos.
 
 **Se apoya en (backlog técnico):** 🔗 US-017 (detectar incidencias).
 
@@ -609,7 +609,7 @@ Como viajero, quiero una pantalla de inicio con las funciones bien separadas par
 
 **Cuestiones pendientes**
 
-- ¿La pantalla inicial mostrará también las incidencias activas y las estaciones favoritas?
+- ~~¿La pantalla inicial mostrará también las incidencias activas y las estaciones favoritas?~~ Resuelta en el código: no. La pantalla inicial es «Comparar Rutas»; las incidencias de las líneas del usuario se avisan con un contador en la pestaña «Incidencias» y las favoritas están en «Mi cuenta».
 
 **Se apoya en (backlog técnico):** ninguno.
 
@@ -658,8 +658,8 @@ Como viajero, quiero buscar una estación o una dirección y que me salgan suger
 
 **Cuestiones pendientes**
 
-- ¿Hace falta un botón «✕» para borrar el campo, o basta con poder borrar escribiendo? (Criterio 6.)
-- ¿El dato que distingue estaciones parecidas deben ser sus líneas (por ejemplo, «C3, C4a»)? (Criterio 3.)
+- ~~¿Hace falta un botón «✕» para borrar el campo, o basta con poder borrar escribiendo? (Criterio 6.)~~ Resuelta: no se añade el botón; se borra o cambia escribiendo y el resto del formulario se conserva (D-09).
+- ~~¿El dato que distingue estaciones parecidas deben ser sus líneas (por ejemplo, «C3, C4a»)? (Criterio 3.)~~ Resuelta: no hace falta, porque no hay dos estaciones con el mismo nombre y cada sugerencia enseña el nombre completo (T-020.6).
 - ¿Se ofrecerá la ubicación actual del dispositivo como sugerencia si el usuario da permiso?
 - ¿Se guardarán búsquedas recientes? Si es así, ¿en la cuenta o en el navegador?
 
@@ -669,7 +669,7 @@ Como viajero, quiero buscar una estación o una dirección y que me salgan suger
 
 **Revisión del 04/12/2026**
 
-- **Ambigua:** «ordenadas por relevancia», «información suficiente para distinguirla», «fácilmente». Ahora: 2 letras, 8 sugerencias y ejemplo de errata. Si el dato que distingue estaciones y el botón «✕» se concretan como proponen las cuestiones pendientes, los criterios 3 y 6 serán más estrictos y pueden cambiar el estado.
+- **Ambigua:** «ordenadas por relevancia», «información suficiente para distinguirla», «fácilmente». Ahora: 2 letras, 8 sugerencias y ejemplo de errata. Las dudas sobre el dato que distingue estaciones y el botón «✕» se resolvieron el 07/12 sin hacer más estrictos los criterios 3 y 6 (T-020.6 y D-09).
 - **Técnica:** se quitó la pregunta sobre «distintas fuentes oficiales de Cercanías» (solo hay una).
 - **Decisión del 06/12/2026 (D-06):** buscar **direcciones** necesitaba un servicio externo de mapas; esa parte de los criterios 1 y 2 pasa a `Won't`. El buscador queda para estaciones.
 
@@ -680,7 +680,7 @@ Como viajero, quiero buscar una estación o una dirección y que me salgan suger
 - **V:** sí. Encontrar rápido el sitio.
 - **E:** con dudas en las direcciones (servicio externo sin decidir); el resto, sí.
 - **S:** sí. M, aunque con 8 criterios es justa.
-- **T:** casi. Números (2 letras, 8 sugerencias) y ejemplo de errata; los criterios 3 y 6 se cerrarán del todo al responder las cuestiones pendientes.
+- **T:** sí. Números (2 letras, 8 sugerencias) y ejemplo de errata; las dudas de los criterios 3 y 6 se resolvieron el 07/12 (T-020.6 y D-09).
 
 **Estimada frente a real (12/12/2026):** M → M, bien estimada. `BuscadorEstaciones` tiene 11 commits en 6 días desde el 18/10, pero son cambios pequeños (unas 440 líneas); el buscador común con sugerencias se hizo el 06–07/12 (`0532eba` y `73796b7`). La parte de direcciones pasó a `Won't` (D-06), lo que compensó el trabajo de unificar el buscador.
 
@@ -708,7 +708,7 @@ Como viajero, quiero un formulario sencillo para indicar origen, destino, hora y
 
 **Cuestiones pendientes**
 
-- ¿Se permitirá elegir el origen y el destino directamente sobre el mapa? (Ver US-001, criterio 2.)
+- ~~¿Se permitirá elegir el origen y el destino directamente sobre el mapa? (Ver US-001, criterio 2.)~~ Ya no aplica: elegir un punto en el mapa (criterio 2 de US-001) pasó a `Won't` (D-06).
 
 **Se apoya en (backlog técnico):** ninguno.
 
@@ -800,7 +800,7 @@ Como viajero, quiero moverme por un mapa de la red para encontrar estaciones, l�
 
 **Cuestiones pendientes**
 
-- ¿Qué líneas estarán visibles por defecto al abrir el mapa?
+- ~~¿Qué líneas estarán visibles por defecto al abrir el mapa?~~ Resuelta en el código: todas; después cada una se puede ocultar con su botón (T-023.5).
 
 **Se apoya en (backlog técnico):** 🔗 US-003.
 
@@ -851,8 +851,8 @@ Como viajero, quiero ver en el mapa dónde están ahora los trenes para decidir 
 
 **Cuestiones pendientes**
 
-- ¿Se animará el movimiento de los trenes o se cambiará su posición de golpe?
-- ¿Qué debe ocurrir si se pierde la conexión mientras se mira el mapa? (Hoy cubre el caso el criterio 4.)
+- ~~¿Se animará el movimiento de los trenes o se cambiará su posición de golpe?~~ Resuelta en el código: los trenes se desplazan con una transición de algo más de un segundo, y sin animación si el usuario pide reducir el movimiento.
+- ~~¿Qué debe ocurrir si se pierde la conexión mientras se mira el mapa? (Hoy cubre el caso el criterio 4.)~~ Resuelta: lo cubre el criterio 4 (los trenes con datos antiguos se atenúan) y el mapa vuelve a pedir las posiciones solo a los pocos segundos.
 
 **Se apoya en (backlog técnico):** 🔗 US-003.
 
@@ -990,7 +990,7 @@ Como viajero, quiero ver en la app las incidencias de mis líneas para decidir s
 
 **Cuestiones pendientes**
 
-- ¿Cómo se ordenarán las incidencias que afectan a varias líneas?
+- ~~¿Cómo se ordenarán las incidencias que afectan a varias líneas?~~ Resuelta en el código: un aviso que afecta a varias líneas se guarda una vez por línea, así que aparece en cada una; las listas van de la más reciente a la más antigua y, en la ficha de una estación, se juntan en una sola fila con todas sus líneas.
 
 **Se apoya en (backlog técnico):** 🔗 US-017 (detectar incidencias).
 
@@ -1037,8 +1037,8 @@ Como viajero, quiero entender qué pasa cuando una búsqueda no da resultados, f
 
 **Cuestiones pendientes**
 
-- ¿Qué errores se podrán reintentar automáticamente, sin pulsar el botón?
-- ¿Debe el indicador de tiempo real cambiar de color cuando el dato es antiguo (más de 2 minutos)?
+- ~~¿Qué errores se podrán reintentar automáticamente, sin pulsar el botón?~~ Resuelta en el código: solo la posición de los trenes del mapa se vuelve a pedir sola; en rutas y llegadas se usa el botón «Reintentar».
+- ~~¿Debe el indicador de tiempo real cambiar de color cuando el dato es antiguo (más de 2 minutos)?~~ Resuelta en el código: sí, pasa a ámbar con más de 2 minutos (T-032.5).
 
 **Se apoya en (backlog técnico):** 🔗 US-003.
 
@@ -1083,7 +1083,7 @@ Como viajero, quiero avisar de una incidencia que estoy viendo en una línea par
 
 **Cuestiones pendientes**
 
-- ¿Se cierran solas las declaraciones que nadie confirma en un tiempo?
+- ~~¿Se cierran solas las declaraciones que nadie confirma en un tiempo?~~ Resuelta en el código: no, solo las cierra un gestor (T-038.4).
 
 **Se apoya en (backlog técnico):** 🔗 US-017.
 
@@ -1185,7 +1185,7 @@ Como viajero, quiero marcar estaciones como favoritas para ver rápido sus próx
 
 **Cuestiones pendientes**
 
-- ¿Habrá un número máximo de favoritas?
+- ~~¿Habrá un número máximo de favoritas?~~ Resuelta en el código: no hay máximo.
 - ¿Se podrá guardar una línea o un sentido concreto dentro de una estación favorita?
 
 **Se apoya en (backlog técnico):** ninguno.
@@ -1284,8 +1284,8 @@ Como viajero, quiero guardar qué tarjeta y qué título de transporte uso para 
 **Cuestiones pendientes**
 
 - ¿El aviso se enviará también por email?
-- ¿Se permitirá guardar varios títulos para elegir uno distinto en cada consulta?
-- Con Bonotren o ida y vuelta, ¿es obligatorio guardar el trayecto? Si el formulario lo exige, la última parte del criterio 8 no hace falta.
+- ~~¿Se permitirá guardar varios títulos para elegir uno distinto en cada consulta?~~ Resuelta en el código: no, cada cuenta guarda un solo título.
+- ~~Con Bonotren o ida y vuelta, ¿es obligatorio guardar el trayecto? Si el formulario lo exige, la última parte del criterio 8 no hace falta.~~ Resuelta en el código: no es obligatorio; si falta el trayecto, la app avisa «No se puede comprobar tu título» (T-027.9), así que la última parte del criterio 8 sí hace falta.
 
 **Se apoya en (backlog técnico):** 🔗 US-010.
 
@@ -1748,7 +1748,7 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 
 **Cuestiones pendientes**
 
-- ¿Cómo se integrarán los tramos andando de US-001 (hasta la primera estación y desde la última)?
+- ~~¿Cómo se integrarán los tramos andando de US-001 (hasta la primera estación y desde la última)?~~ Ya no aplica: los tramos andando de US-001 pasaron a `Won't` (D-06).
 
 **Revisión del 04/12/2026**
 
@@ -1809,7 +1809,7 @@ Elemento técnico del Product Backlog: detectar solas las incidencias de cada l�
 
 **Cuestiones pendientes**
 
-- ¿Se pasarán los umbrales (3 trenes, 10 minutos) a la configuración?
+- ~~¿Se pasarán los umbrales (3 trenes, 10 minutos) a la configuración?~~ Resuelta en el código: sí, están en `application.properties` (`incidencias.min-trenes-retrasados` e `incidencias.min-retraso-segundos`).
 
 **Revisión del 04/12/2026**
 
@@ -1868,7 +1868,7 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 
 **Cuestiones pendientes**
 
-- ¿Qué se hará si Renfe cambia la dirección o el formato del archivo de horarios?
+- ~~¿Qué se hará si Renfe cambia la dirección o el formato del archivo de horarios?~~ Resuelta en el código: la dirección está en `application.properties` (`renfe.gtfs.url`) y se cambia sin tocar el código; si el archivo nuevo no pasa las comprobaciones, se descarta y se siguen usando los horarios anteriores.
 
 **Revisión del 04/12/2026**
 

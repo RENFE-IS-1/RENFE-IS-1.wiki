@@ -185,7 +185,7 @@ Elemento técnico del Product Backlog: calcular las rutas con los horarios de ca
 
 **Cuestiones pendientes**
 
-- ¿Cómo se integrarán los tramos andando de US-001 (hasta la primera estación y desde la última)?
+- ~~¿Cómo se integrarán los tramos andando de US-001 (hasta la primera estación y desde la última)?~~ Ya no aplica: los tramos andando de US-001 pasaron a `Won't` (D-06).
 
 **Revisión del 04/12/2026**
 
@@ -246,7 +246,7 @@ Elemento técnico del Product Backlog: detectar solas las incidencias de cada l�
 
 **Cuestiones pendientes**
 
-- ¿Se pasarán los umbrales (3 trenes, 10 minutos) a la configuración?
+- ~~¿Se pasarán los umbrales (3 trenes, 10 minutos) a la configuración?~~ Resuelta en el código: sí, están en `application.properties` (`incidencias.min-trenes-retrasados` e `incidencias.min-retraso-segundos`).
 
 **Revisión del 04/12/2026**
 
@@ -307,7 +307,7 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 
 **Cuestiones pendientes**
 
-- ¿Qué se hará si Renfe cambia la dirección o el formato del archivo de horarios?
+- ~~¿Qué se hará si Renfe cambia la dirección o el formato del archivo de horarios?~~ Resuelta en el código: la dirección está en `application.properties` (`renfe.gtfs.url`) y se cambia sin tocar el código; si el archivo nuevo no pasa las comprobaciones, se descarta y se siguen usando los horarios anteriores.
 
 **Revisión del 04/12/2026**
 
