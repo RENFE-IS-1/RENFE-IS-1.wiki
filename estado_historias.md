@@ -2,7 +2,7 @@
 
 **Fecha:** 2026-12-04 (actualizada el 2026-12-06: US-002, US-010, US-011, US-012, US-014, US-015, US-038, US-023, US-024, US-027 y US-034; el 2026-12-07: US-026)
 
-**Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) («Stats de las HU»), consultado el 04/12/2026. Es la fuente oficial del estado.
+**Fuente del estado:** el [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1), consultado el 04/12/2026. Es la fuente oficial del estado.
 
 **Fuente de las notas:** el código de la rama principal a 04/12/2026 (último commit `1fb7102`, «US-027 Indicar tarjeta o ámbito del título de transporte», 03/12). Las notas dicen qué criterios de [Historias de usuario](historiasdeusuario) (v1.4) cumple o no el código. **No cambian el estado:** sirven para revisar el Kanban en la reunión del Sprint 6.
 
