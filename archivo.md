@@ -4,6 +4,7 @@ Documentos que se conservan como historial y ya no están en el índice.
 
 ## Estado y notas
 
+- [Notas para fusionar la memoria](notas_fusion_memoria)
 - [Estado de las historias](estado_historias)
 - [Estado de las historias (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Estados-HU.pdf)
 - [Muy importante](importante)
