@@ -20,7 +20,7 @@ El [Kanban del proyecto](https://github.com/orgs/RENFE-IS-1/projects/1) es un ta
 | Columna | Estado en la wiki | Qué quiere decir |
 |---|---|---|
 | Backlog | Pendiente | Todavía no se ha empezado. |
-| Ready | — | Viene de la plantilla de GitHub; no la hemos usado. |
+| Ready | Planificada | Planificada para el sprint, todavía sin empezar. Al cierre está vacía porque no queda ningún sprint por planificar. |
 | In progress | En curso | Alguien está trabajando en ella. |
 | In review | En revisión | Hecha; falta que otro miembro la revise con sus criterios. |
 | Done | Completada | Cumple sus criterios y la [Checklist de finalización](checklist_dod). |
