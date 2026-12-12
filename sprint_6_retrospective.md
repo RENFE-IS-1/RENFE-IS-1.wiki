@@ -14,7 +14,6 @@
 
 - El commit `1fb7102` borró pruebas y comentarios y rompió un criterio de US-034; hubo que recuperarlos.
 - El Kanban y el código no coincidían a 04/12.
-- La retrospectiva era una copia del planning.
 - Siguen sin registrarse las horas.
 - Seis historias no se han empezado.
 
