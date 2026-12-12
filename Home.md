@@ -33,6 +33,9 @@ La wiki recoge la documentación del sistema: historias de usuario, backlog, dia
 | 📖 | [Guía de la wiki](guia_de_la_wiki) | Cómo funciona la wiki y qué actualizar |
 | 🚆 | [Introducción](introduccion) | Qué es la app, con capturas |
 | 👥 | [Equipo y funcionamiento Scrum](equipo_y_scrum) | Roles, sprints y cómo fuimos incorporando prácticas |
+| ✅ | [Sprint Reviews](sprint_reviews) | Las seis reviews y cómo mejoró el resultado de cada sprint |
+| 🔁 | [Sprint Retrospectives](sprint_retrospectives) | Las seis retrospectivas y el seguimiento de sus acciones de mejora |
+| 🏃 | [Sprint Plannings](sprint_plannings) | Los seis plannings y cómo se refinó la estimación |
 | 🔀 | [Uso de GitHub](uso_de_github) | Cómo hemos usado Git y GitHub |
 | 🚧 | [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro) | Lo que falta y lo que haríamos después |
 | 🚉 | [Product Goal](product_goal) | Objetivo del proyecto |

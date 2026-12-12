@@ -41,4 +41,4 @@ El porcentaje es la parte de los criterios de aceptación cumplidos (un criterio
 
 ## Feedback recibido en la review
 
-[Completar con los comentarios del profesor y del equipo en la review del 18/10.]
+No se registraron comentarios concretos en la review.
