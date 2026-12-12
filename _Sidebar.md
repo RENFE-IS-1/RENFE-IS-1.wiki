@@ -13,11 +13,14 @@
 - [Sprint Backlogs](backlogs_de_los_sprints)
 - [Kanban](kanban)
 - [Uso de GitHub](uso_de_github)
-- [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro)
 - [Código y pruebas](codigo_y_pruebas)
 - [Uso de IA](uso_de_ia)
+- [Trabajo de cada miembro](trabajo_de_cada_miembro)
+- [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro)
 
 </details>
+
+[Notas para fusionar la memoria](notas_fusion_memoria)
 
 **[📖 Guía de la wiki](guia_de_la_wiki)**
 
