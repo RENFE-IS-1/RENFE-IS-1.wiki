@@ -72,6 +72,17 @@
 
 Los criterios 1 y 3 quedaron sin hacer porque dependían de US-016 y del flujo de volver a los resultados de ruta.
 
+## US-038 — Avisar de una incidencia que estoy viendo · Could, S · fuera del planning
+
+Se hizo el 24/11 sin estar en el planning ni en las historias; la historia se escribió el 06/12 a partir de lo que ya hacía la app.
+
+| Criterio | Funcionalidad | Tarea | Cierre | Hoy |
+|:-:|---|---|:-:|:-:|
+| 1, 2 | Formulario «Declarar incidencia» solo para viajeros | T-038.1 | ✅ | ✅ |
+| 3 | Sumar declaraciones iguales y subir el nivel de confianza | T-038.2 | ✅ | ✅ |
+| 4 | Etiqueta «Declarada por viajeros» | T-038.3 | ✅ | ✅ |
+| 5 | Solo un gestor puede cerrarla | T-038.4 | ✅ | ✅ |
+
 ## Tareas técnicas sin historia
 
 | Tarea | Detalle | Cierre |
