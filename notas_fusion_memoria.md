@@ -3,12 +3,12 @@
 **Autor:** Sergio Vázquez Fernández
 **Fecha:** 12/12/2026
 
-La memoria final está repartida en las páginas de «El proyecto» del menú lateral. Antes de la entrega del 18/12 se juntan en un solo documento. Esta página recoge lo que hay que tener en cuenta al hacerlo. Cuando la fusión esté hecha, deja de usarse y se queda en [Archivo](archivo) como historial.
+La memoria final está repartida en las páginas del desplegable «Memoria» del menú lateral. Antes de la entrega del 18/12 se juntan en un solo documento, en la página [Memoria](memoria). Esta página recoge lo que hay que tener en cuenta al hacerlo. Cuando la fusión esté hecha, se quita del menú lateral y pasa a [Archivo](archivo) como historial.
 
 ## Índice
 
 - [1. Orden y estructura](#1-orden-y-estructura)
-- [2. Enlaces e imágenes](#2-enlaces-e-imágenes)
+- [2. Enlaces](#2-enlaces)
 - [3. Formato](#3-formato)
 - [4. Páginas que son copia de otras](#4-páginas-que-son-copia-de-otras)
 - [5. Antes de la release](#5-antes-de-la-release)
@@ -16,18 +16,36 @@ La memoria final está repartida en las páginas de «El proyecto» del menú la
 
 ## 1. Orden y estructura
 
-- **Orden de los apartados:** el del PDF de instrucciones de la entrega final. Por ejemplo, Historias de usuario va en el 2.2, Product Backlog en el 2.6, Sprint Backlogs en el 2.7, Uso de GitHub y Kanban en el 2.8, Gestión de riesgos y las actas en el 3, Código y pruebas en el 4 y Uso de IA en el 5. El orden del menú lateral no es el del PDF.
+- **Orden de los apartados:** se añaden en el orden del desplegable «Memoria» del menú lateral, que sigue el PDF de instrucciones de la entrega final:
+
+  | PDF | Páginas |
+  |---|---|
+  | 1 | Introducción |
+  | 2.1 | Equipo y funcionamiento Scrum |
+  | 2.2 | Historias de usuario |
+  | 2.3 | Sprint Reviews |
+  | 2.4 | Sprint Retrospectives |
+  | 2.5 | Sprint Plannings |
+  | 2.6 | Product Backlog |
+  | 2.7 | Sprint Backlogs |
+  | 2.8 | Kanban y Uso de GitHub |
+  | 3 | Gestión de riesgos y revisiones técnicas formales (todavía sin página en el desplegable; va entre Uso de GitHub y Código y pruebas) |
+  | 4 | Código y pruebas |
+  | 5 | Uso de IA |
+  | 6 | Trabajo de cada miembro |
+  | — | Limitaciones y trabajo futuro, como cierre |
 - **Niveles de encabezado:** cada página empieza con su título en `#`. En el documento fusionado solo hay un título, así que todos los encabezados de cada página bajan un nivel (`#` pasa a `##`, `##` a `###`, y así).
-- **Un solo índice:** se quitan los índices de cada página y se hace uno general.
+- **Índice general:** al principio, con los apartados y sus secciones principales. Es lo más importante para moverse por el documento, así que se titula «Índice general» para no confundirlo con los demás.
+- **Índices de cada apartado:** los apartados largos (Historias de usuario, Product Backlog, Sprint Backlogs, Plannings, Reviews y Retrospectives) conservan su propio índice justo debajo de su título, con todas sus secciones. Se renombran, por ejemplo «Índice de Historias de usuario», para que sus anclas no se repitan.
+- **Volver al índice:** al final de cada apartado, un enlace `[↑ Volver al índice general](#índice-general)`.
 - **Autor y fecha:** el autor de cada apartado se conserva, porque sirve para el apartado 6 (trabajo de cada miembro). La fecha se pone una vez, al principio.
 
-## 2. Enlaces e imágenes
+## 2. Enlaces
 
 - **Enlaces entre páginas de la memoria** (por ejemplo, `historias_de_usuario`, `backlog_del_producto#registro-de-cambios-de-las-historias`): pasan a ser anclas dentro del mismo documento (`#registro-de-cambios-de-las-historias`).
 - **Anclas repetidas:** varias páginas tienen encabezados con el mismo nombre («Índice», «Resumen», «Relación con el planning», «Épicas»…). En un solo documento, GitHub les añade `-1`, `-2`, etc., así que los enlaces que apunten a ellos se tienen que revisar uno por uno.
-- **Enlaces a páginas que no entran en la memoria** (diario de trabajo, estado de las historias, mejoras y decisiones, plannings sueltos, Checklist de finalización, actas…): si el documento final sale de la wiki, hay que cambiarlos por la dirección completa (`https://github.com/RENFE-IS-1/RENFE-IS-1/wiki/<página>`), porque la relativa deja de funcionar.
+- **Enlaces a páginas que no entran en la memoria** (diario de trabajo, estado de las historias, mejoras y decisiones, actas…): se dejan como están, porque la memoria se queda en la wiki.
 - **US-033 y el riesgo R01:** en Product Backlog, el enlace a R01 apunta a la página de [Gestión de riesgos](gestion_de_riesgos). Al fusionar, tiene que apuntar al apartado de riesgos de la memoria.
-- **Imágenes** (`./capturas/…`): lo mismo que los enlaces. Si el documento sale de la wiki, hay que usar la dirección completa de cada imagen.
 
 ## 3. Formato
 
@@ -60,4 +78,5 @@ La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 
 - **Dos formas de leer la memoria:** entera, en el documento fusionado, o por partes, en las páginas sueltas. Las páginas sueltas se quedan en el menú lateral, porque desde ahí es más fácil ir a una parte concreta.
 - **Dónde va:** el documento fusionado sustituye el contenido de la página [Memoria](memoria), que ahora tiene la memoria antigua de los Sprints 1 a 5. En el menú lateral, el título del desplegable «Memoria» ya enlaza a esa página: al pulsar el título se abre la memoria entera y al pulsar la flecha se despliegan las partes.
-- Esta página se queda en [Archivo](archivo).
+- **Kanban:** la tarjeta «Redactar la memoria final» ([issue #43](https://github.com/RENFE-IS-1/RENFE-IS-1/issues/43)) pasa de In progress a Done y se coloca en la segunda posición de la columna Done, justo debajo de «Hacer front-end» y encima de las tarjetas del acta del grupo Taller.
+- **Esta página:** se quita del menú lateral (está justo debajo del desplegable «Memoria») y se añade a [Archivo](archivo), en «Estado y notas».
