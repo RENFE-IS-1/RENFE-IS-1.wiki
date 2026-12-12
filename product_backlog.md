@@ -95,6 +95,8 @@ Se detectaron al revisar el código el 04/12/2026. Van antes que cualquier tarea
 | 4 | **T-027.10** y **TT-M.7** | US-027 no tiene ninguna prueba automática y el mismo commit borró el archivo de pruebas de favoritas y rutas guardadas (`referenciasControllerUnitTest.java`). La Definición de Hecho exige pruebas. **T-027.10 resuelta el 06/12/2026** (`aba945a`, 18 pruebas). **TT-M.7 resuelta el 06/12/2026** (`c1456a7`): pruebas recuperadas en `PreferenciasControllerUnitTest.java`. | US-027, US-014, US-015 |
 | 5 | **TT-M.6** | Los commits `1fb7102` y `0ac014e` borraron comentarios en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal`. La Definición de Hecho pide el código comentado. **Resuelta el 07/12/2026** (`2a493b8`). | Ninguna (calidad) |
 
+**A 07/12/2026 ya estaban todos corregidos.**
+
 ---
 
 ## 4. Elementos técnicos vinculados a historias
