@@ -184,6 +184,13 @@ Desde el Sprint 5, cada historia se sube con sus pruebas y el mensaje del commit
 **4. Nombres que explican qué se prueba.**
 El nombre de cada prueba dice la situación y lo que se espera (`eliminarCuenta_borraUsuarioEInvalidaSesion`), así que cuando falla se sabe qué se ha roto sin abrir el código.
 
+### Quién escribía las pruebas
+
+- **Al principio (Sprint 3):** Pedro escribió a mano las primeras pruebas para métodos que ya estaban implementados y no tenían ninguna: el cargador GTFS, el buscador de rutas y funciones básicas.
+- **Después:** cada integrante que implementaba un método o una funcionalidad nueva completa incluía sus propias pruebas en el mismo cambio.
+
+**No aplicamos TDD** (escribir primero la prueba y después el código). Las pruebas se escribían después de implementar, a veces bastante después. Ahora nos damos cuenta de que esto pudo causar errores: una prueba escrita sobre código que ya existe tiende a comprobar lo que el código hace, no lo que debería hacer según los criterios de aceptación, y los fallos se detectan más tarde.
+
 ### Comprobaciones con los datos reales
 
 Las pruebas automáticas usan datos inventados, así que además comprobamos a mano con los datos de Renfe:
