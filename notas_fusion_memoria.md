@@ -99,8 +99,8 @@ Antes de fusionar, comprobar que cada copia coincide 1:1 con su original. A 12/1
 La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 
 - **Diario de trabajo:** añadir los días que falten y **sustituir** el recuento de commits y líneas del final por uno nuevo. Solo hay un recuento, el del final; no se añade otro. Lo único que cambia de la cabecera es la línea «*Actualizado el …*» que hay debajo del título del recuento.
-- **Trabajo de cada miembro:** cada persona añade su reflexión al final de su sección (Rodrigo, Pit, Íñigo y Diego; la de Sergio ya está).
-- **Uso de IA (apartado 5):** Pit subió un primer borrador el 12/12. Quedan por rellenar los huecos marcados con «[COMPLETAR]» y «[CONFIRMAR]». Además, las instrucciones de la entrega piden expresamente **partes del código generado, cómo se diseñaron y refinaron los prompts y diálogos con la IA**: conviene añadir algún ejemplo real de cada cosa.
+- **Trabajo de cada miembro:** cada persona añade su reflexión al final de su sección. A 13/12 ya están las de Sergio, Pit y Diego; **faltan las de Rodrigo e Íñigo**. En la sección de Diego el título «**Reflexión**» sale dos veces: hay que dejar uno.
+- **Uso de IA (apartado 5):** Ya está redactada. Solo quedan las frases de **Rodrigo e Íñigo** en «Cada miembro» del apartado 6 (marcadas con «[COMPLETAR]»). Además, las instrucciones de la entrega piden expresamente **partes del código generado, cómo se diseñaron y refinaron los prompts y diálogos con la IA**: conviene añadir algún ejemplo real de cada cosa.
 - **Commits de código por sprint:** Uso de IA y [Uso de GitHub](uso_de_github) dan cifras distintas para los Sprints 3, 4 y 5 (36/31/31 frente a 37/30/33). Hay que contarlos igual en las dos páginas (mismas fechas de corte).
 - **Sprint 6 Backlog:** pasar la fila «Memoria final» de «En curso» a ✅ y quitar «(en curso)» de las fechas del sprint, en la página original y en Sprint Backlogs.
 
