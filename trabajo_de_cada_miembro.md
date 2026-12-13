@@ -154,6 +154,16 @@ Lo que más me llevo es una lección sobre mi propia forma de trabajar. Cuando u
 - Historial de la Checklist de finalización, decisiones D-07 y D-13 y la página Archivo.
 - RTF al grupo Planificador de Estudios, con Íñigo.
 
+**Reflexión**
+
+**Reflexión**
+
+Mi trabajo ha estado, sobre todo desde el tercer sprint, enfocado en el frontend (lo que ve el usuario). Anteriormente, como todos, habia empezado a crear el código sobre el que funciona la web y, en el sprint 3, hice el primer prototipo de la web para poder ver las cosas que íbamos implementando en el código, que luego fue ampliándose hasta la versión actual. En el Sprint 4 me encargué de las cuentas de usuario: registro, inicio de sesión, estaciones favoritas y rutas guardadas. Y en el sprint 5 realicé varias pruebas unitarias. En el Sprint 6 cerré varias historias: el aviso de la última actualización, la tarjeta de transporte y una búsqueda de estaciones más rápida, entre otras. Fuera del código, hice con mi compañero Íñigo la revisión técnica al grupo del Planificador de Estudios, la review y la retrospectiva del Sprint 6 y los apartados de gestión de riesgos y revisiones técnicas de esta memoria. También he cometido errores. Al principio no usaba bien Git: subía archivos desde la web de GitHub, con mensajes poco claros. Además, las pruebas de las cuentas de usuario las escribí un sprint después de programarlas, cuando lo correcto habría sido hacerlas a la vez.
+
+Como cuento en el apartado [Uso de IA](uso_de_ia#6-qué-aprendimos), he usado la IA para programar la práctica totalidad de mi código y los test, aunque no ha dejado de ser unas imple herramienta. Cada vez que la usaba para crear algo, después revisaba a mano y probaba lo que se acababa de implementar y sus posibles conflictos con partes anteriores.
+
+El hecho de hacer este trabajo en equipo ha sido una experiencia enriquecedora para mí, sobre todo al tratarse de una situación que posiblemente me sea útil en el futuro. Estaba acostumbrado a tener que hacer gran parte de los trabajos en grupo yo mismo, pero he de decir que en este caso no ha sido así, creo que el reparto, que al principio fue desigual, mejoró mucho a lo largo del proyecto., lo que me alegra bastante.
+
 ## 7. Cómo se repartió el trabajo
 
 - **Sprints 1 y 2:** no había reparto, y en el Sprint 2 dos personas rehicieron a la vez el buscador de rutas.
