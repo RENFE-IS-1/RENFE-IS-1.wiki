@@ -108,7 +108,7 @@ Creo que nuestro trabajo ha sido un éxito si nos fijamos en los objetivos cumpl
 
 Hemos aprendido mucho sobre gestión de proyectos, y hemos ido mejorando a lo largo de los Sprints. La comunicación, la gestión de riesgos, los tests, la documentación... han sido desafíos que hemos superado a lo largo de este cuatrimestre.
 
-Aún así, como he dicho en [Uso de IA](uso_de_ia#6-qué-aprendimos), hay cosas que desconocemos de nuestra propia aplicación. Sé que el objetivo no era aprender a programar una app, pero hay muchos cosas que he echado de menos, como que se nos guiase más (ya que es nuestro primer proyecto), se nos explicara más el cómo hacer tests o nos ayudaran con la estructura del código, aunque lo hiciera la IA.
+Aún así, como he dicho en [Uso de IA](uso_de_ia#6-qué-aprendimos), hay cosas que desconocemos de nuestra propia aplicación. Sé que el objetivo no era aprender a programar una app, pero hay muchas cosas que he echado de menos, como que se nos guiase más (ya que es nuestro primer proyecto), se nos explicara más el tema de los tests, el uso de Git o nos ayudaran con la estructura del código, aunque lo hiciera la IA.
 
 Personalmente he descubierto lo potente que es la IA, así como lo complicado que es trabajar en grupo cuando cada uno tiene unos objetivos y a veces la comunicación no es la mejor. También hemos sido muy optimistas con el tiempo, y dejábamos las cosas para los últimos días del sprint (yo el primero).
 
