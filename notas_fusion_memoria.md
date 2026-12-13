@@ -14,6 +14,7 @@ La memoria final está repartida en las páginas del desplegable «Memoria» del
   - [4.1 Comprobar que coinciden](#41-comprobar-que-coinciden)
   - [4.2 Si cambia algo antes de la entrega](#42-si-cambia-algo-antes-de-la-entrega)
 - [5. Antes de la release](#5-antes-de-la-release)
+  - [5.1 Cómo crear la release](#51-cómo-crear-la-release)
 - [6. Después de fusionar](#6-después-de-fusionar)
 
 ## 1. Orden y estructura
@@ -94,10 +95,57 @@ La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 
 - **Diario de trabajo:** añadir los días que falten y **sustituir** el recuento de commits y líneas del final por uno nuevo. Solo hay un recuento, el del final; no se añade otro. Lo único que cambia de la cabecera es la línea «*Actualizado el …*» que hay debajo del título del recuento.
 - **Trabajo de cada miembro:** cada persona añade su reflexión al final de su sección (Rodrigo, Pit, Íñigo y Diego; la de Sergio ya está).
-- **Uso de IA (apartado 5):** la página tiene el índice, pero sus seis secciones están todavía marcadas como «Pendiente». Hay que redactarlas.
+- **Uso de IA (apartado 5):** Pit subió un primer borrador el 12/12. Quedan por rellenar los huecos marcados con «[COMPLETAR]» y «[CONFIRMAR]». Además, las instrucciones de la entrega piden expresamente **partes del código generado, cómo se diseñaron y refinaron los prompts y diálogos con la IA**: conviene añadir algún ejemplo real de cada cosa.
+- **Commits de código por sprint:** Uso de IA y [Uso de GitHub](uso_de_github) dan cifras distintas para los Sprints 3, 4 y 5 (36/31/31 frente a 37/30/33). Hay que contarlos igual en las dos páginas (mismas fechas de corte).
 - **Gestión de riesgos y revisiones técnicas formales (apartado 3):** crear su página y añadirla al desplegable «Memoria», entre Uso de GitHub y Código y pruebas.
 - **Sprint 6 Backlog:** pasar la fila «Memoria final» de «En curso» a ✅ y quitar «(en curso)» de las fechas del sprint, en la página original y en Sprint Backlogs.
 - **Nota para la evaluación de IS1:** la nota de Product Backlog (en «Cuándo se hizo cada historia») es una reflexión académica. Si el repositorio se publica fuera de la asignatura, se quita.
+
+### 5.1 Cómo crear la release
+
+Las instrucciones piden una release en el repositorio de código ([RENFE-IS-1](https://github.com/RENFE-IS-1/RENFE-IS-1)) **como muy tarde el viernes 18/12**, y que la entrega sea **limpia**: nada que no sea relevante. El repositorio ya lo está (solo tiene el código, el `README.md`, la licencia y la configuración de Git). Se hace **después** de fusionar la memoria, porque la release enlaza a ella.
+
+1. Comprobar que todo está subido a `main` y que las pruebas pasan (`mvnw.cmd test` en `files/backendAPI`). Si cambia el número de pruebas, actualizarlo en el texto de abajo.
+2. En GitHub: **Releases → Draft a new release**.
+3. **Tag:** `v1.0`, creado sobre `main` («Create new tag on publish»).
+4. **Título:** `v1.0 · Entrega final de IS1`
+5. **Descripción:** copiar el texto de abajo.
+6. Dejar marcado **Set as the latest release** y pulsar **Publish release**. GitHub añade solo el código fuente en `.zip` y `.tar.gz`; no hace falta subir nada más.
+
+**Texto de la release:**
+
+```markdown
+Entrega final del proyecto de Ingeniería del Software I (curso 2026-2027): aplicación web de Cercanías Madrid hecha con Spring Boot.
+
+## Qué hace la aplicación
+- Buscar la mejor ruta entre dos estaciones, con transbordos y precio del billete.
+- Próximas llegadas a cada estación, con retrasos en tiempo real.
+- Mapa con los trenes en circulación e incidencias de cada línea.
+- Cuentas de usuario con estaciones favoritas y rutas guardadas.
+- Horarios GTFS que se descargan y se actualizan solos.
+
+## Documentación
+- **Memoria del proyecto:** https://github.com/RENFE-IS-1/RENFE-IS-1/wiki/memoria
+- **Wiki completa:** https://github.com/RENFE-IS-1/RENFE-IS-1/wiki
+- **Kanban:** https://github.com/orgs/RENFE-IS-1/projects/1
+- **Cómo instalar, ejecutar y probar:** ver el `README.md`.
+
+## Datos técnicos
+- Java 17 y Spring Boot 4.1.1.
+- 404 pruebas automáticas (JUnit), todas pasan.
+- 6 sprints, del 17/09 al 15/12/2026.
+
+## Equipo
+- Sergio Vázquez Fernández (Product Owner)
+- Rodrigo Antequera Díaz (Scrum Master)
+- Pedro Vicente Polo
+- Íñigo Cueto Hernández
+- Diego Bañares Díez
+
+Licencia Apache 2.0.
+```
+
+Antes de publicar, abrir los tres enlaces del texto para comprobar que funcionan.
 
 ## 6. Después de fusionar
 
