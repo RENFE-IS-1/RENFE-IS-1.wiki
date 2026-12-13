@@ -111,6 +111,15 @@ Calculan todo lo que tiene que ver con horarios y trenes. No guardan nada en bas
 | `com.backendapi.modelo` | Lo que se guarda en la base de datos (entidades JPA) | `Usuario`, `EstacionFavorita`, `RutaGuardada`, `LineaFrecuente`, `Incidencia`, `DeclaracionIncidencia` |
 | `com.backendapi.repositorio` | Acceso a la base de datos H2 | Un repositorio Spring Data por entidad (`UsuarioRepository`, `IncidenciaRepository`…) |
 
+### Diseño orientado a objetos
+
+Intentamos aplicar la **programación orientada a objetos** para que cada uno pudiera trabajar en su parte con los mínimos conflictos al juntar el código. Como todos subíamos a la misma rama (`main`), cuando dos personas tocaban el mismo archivo a la vez aparecían conflictos; repartir la lógica en clases con una sola responsabilidad lo reducía.
+
+- **Una clase para cada responsabilidad.** Cargar los datos (`loader`), representar la red (`modelo`), hacer los cálculos (`servicio`, `consultas`) y atender las peticiones (`controlador`) están separados. Una historia nueva solía añadir sus propias clases sin tocar las de los demás: por ejemplo, US-030 creó `ServicioAnalisisIncidencias` y `AnalisisController`.
+- **Encapsulación.** Las clases del modelo (`Estacion`, `Linea`, `Viaje`…) tienen sus atributos privados y se usan a través de sus métodos, así que cambiar cómo guardan los datos por dentro no obliga a cambiar el código que las usa.
+- **Interfaces.** `FuenteDatosExterna` define qué debe ofrecer una fuente de datos externa y `ClienteApiRenfe` la implementa; los repositorios de Spring Data también son interfaces. Se puede cambiar la implementación, o simularla en las pruebas, sin tocar las clases que la usan.
+- **Polimorfismo.** `ComparadoresRuta` ofrece un `Comparator` para cada criterio de ordenación de rutas (tiempo, precio, transbordos…), y añadir uno nuevo no obliga a modificar los que ya existen.
+
 ### Otros archivos
 
 | Ubicación | Qué contiene |
