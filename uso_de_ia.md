@@ -21,7 +21,7 @@ Usamos asistentes de IA durante todo el proyecto, tanto para el código como par
 | Herramienta | Quién la usó | Para qué |
 |---|---|---|
 | **Claude** (Anthropic), sobre todo el modelo Claude Opus 5.5 | Todo el equipo | Generar código a partir de los criterios de aceptación, escribir pruebas y redactar y ordenar páginas de la wiki. |
-| **Gemini** (Google) y después **jcode** [CONFIRMAR nombre] | Sergio | Gemini era la que tenía al principio. Más adelante pasó a jcode, que le ofrecía muchos más tokens para programar directamente sobre el repositorio. |
+| **Gemini** (Google) y después **Jcode** | Sergio | Gemini era la que tenía al principio. Más adelante pasó a Jcode, que le ofrecía muchos más tokens para programar directamente sobre el repositorio. |
 
 **Para qué la usamos:**
 
