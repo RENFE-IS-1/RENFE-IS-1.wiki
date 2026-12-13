@@ -61,10 +61,12 @@ Datos sacados del historial de Git a 11/12/2026.
 | Sprint | Commits |
 |---|---:|
 | 2 (desde el 06/10) | 23 |
-| 3 | 37 |
-| 4 | 30 |
-| 5 | 33 |
-| 6 (hasta el 08/12) | 58 |
+| 3 (con los del 18/10, entre los Sprints 2 y 3) | 36 |
+| 4 | 31 |
+| 5 | 31 |
+| 6 | 60 |
+
+Cada commit cuenta en el sprint que estaba en marcha ese día; el día de la review, en el sprint que empieza. El código no cambia desde el 08/12, así que estas cifras ya son las finales.
 
 El número de commits **no mide cuánto ha trabajado cada uno**: un commit puede ser una línea o una funcionalidad entera. Sirve para ver cuándo se trabajó y cómo mejoró la forma de trabajar (por ejemplo, el Sprint 6 tiene más commits porque son más pequeños y cada uno nombra su tarea).
 
