@@ -30,7 +30,7 @@ Usamos asistentes de IA durante todo el proyecto, tanto para el código como par
 - **Documentación:** redactar y ordenar páginas de la wiki, el diario y las actas.
 - [COMPLETAR: otros usos, por ejemplo entender errores de Eclipse o de Spring, o aprender cómo funciona GTFS.]
 
-Sergio lo resume así en su [reflexión personal](trabajo_de_cada_miembro): usó la IA «como herramienta de trabajo, no para que pensara por mí». Decidía qué quería, lo hablaba con ella, le pedía que lo implementara y después probaba la web o leía la wiki para corregir lo que no se ajustaba.
+Sergio lo resume así en su [reflexión personal](trabajo_de_cada_miembro): usamos la IA «como herramienta de trabajo, no para que pensara por nosotros». Decidíamos qué quería, lo hablabamos con ella, le pedíamos que lo implementara y después probabamos la web o leíamos la wiki para corregir lo que no se ajustaba a nuestras expectativas.
 
 ## 2. El uso en números
 
