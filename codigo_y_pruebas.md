@@ -254,7 +254,8 @@ Que una clase aparezca en una prueba no quiere decir que se prueben todos sus m�
 
 ## 5. Evolución de las pruebas sprint a sprint
 
-*(Aquí va la gráfica `evolucion_pruebas.png`.)*
+<img width="1500" height="720" alt="Evolución del número de pruebas a lo largo del proyecto" src="https://github.com/user-attachments/assets/2531c931-6f3f-4812-913b-470749e20594" />
+
 
 Los números son las pruebas que había en `main` en cada momento, contadas en el historial de commits. Pueden diferir en una o dos de las que dice algún mensaje de commit, porque esas se ejecutaron antes de juntar los cambios de otros compañeros.
 
