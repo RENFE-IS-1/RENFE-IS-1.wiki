@@ -54,6 +54,8 @@ La memoria final está repartida en las páginas del desplegable «Memoria» del
 
 ## 3. Formato
 
+- **Estado de las historias sin porcentajes:** una historia está completada, en curso, sin empezar, fusionada o propuesta. No se pone «al 50 %» ni nada parecido.
+- **Sin notas sobre cómo se redactó la memoria:** nada de «a posteriori», «reconstruido», «no sé dónde buscarlo» o similares. La memoria cuenta el proyecto, no cómo se escribió.
 - **Saltos de línea:** las páginas de la wiki usan CRLF. Mantenerlo en el documento fusionado para que los diffs no cambien todas las líneas.
 - **Tachado:** los criterios y tareas descartados (`Won't`) van tachados con `~~…~~`. Comprobar que se siguen viendo tachados en el formato final.
 - **Emojis:** las marcas de tipo (👤 historia, 🔗 elemento técnico vinculado, ⚙️ elemento técnico del backlog) y las de estado (✅, ◐, ❌, ⬜) se usan en títulos y tablas. Si el documento final es un PDF, comprobar que se ven; si no, cambiarlos por texto.
@@ -102,6 +104,11 @@ La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 - **Trabajo de cada miembro:** cada persona añade su reflexión al final de su sección. A 13/12 ya están las de Sergio, Pit y Diego; **faltan las de Rodrigo e Íñigo**. En la sección de Diego el título «**Reflexión**» sale dos veces: hay que dejar uno.
 - **Uso de IA (apartado 5):** Ya está redactada. Solo quedan las frases de **Rodrigo e Íñigo** en «Cada miembro» del apartado 6 (marcadas con «[COMPLETAR]»). Además, las instrucciones de la entrega piden expresamente **partes del código generado, cómo se diseñaron y refinaron los prompts y diálogos con la IA**: conviene añadir algún ejemplo real de cada cosa.
 - **Commits de código por sprint:** Uso de IA y [Uso de GitHub](uso_de_github) dan cifras distintas para los Sprints 3, 4 y 5 (36/31/31 frente a 37/30/33). Hay que contarlos igual en las dos páginas (mismas fechas de corte).
+- **Revisar con sus autores (opcional):** cosas que no cuadran del todo en páginas de otros y que no se han tocado:
+  - **R07** en [Gestión de riesgos](gestion_de_riesgos) y en [la página de la memoria](riesgos_del_proyecto): dice «US-003 quedó al 50 %» (porcentaje) y «Sprint 3: 65 puntos, con US-010 de 13», pero el [planning 3](sprint_3_planning) suma 44 puntos y US-010 no estaba.
+  - **R03** en Gestión de riesgos: «Cada historia tiene un responsable desde la planificación» no dice que el reparto se quitó en el Sprint 6.
+  - **Limitaciones y trabajo futuro:** remite a [Estado de las historias](estado_historias) para el estado de cada historia; esa página es la auditoría del 04/12. Mejor [Historias de usuario](historias_de_usuario).
+  - **Uso de GitHub:** dice que «algunas tareas» se crean como issues, pero todas las tarjetas del Kanban son issues.
 - **Sprint 6 Backlog:** pasar la fila «Memoria final» de «En curso» a ✅ y quitar «(en curso)» de las fechas del sprint, en la página original y en Sprint Backlogs.
 
 ### 5.1 Cómo crear la release
