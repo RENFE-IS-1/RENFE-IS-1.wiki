@@ -272,18 +272,18 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 
 *Actualizado el 09/12/2026.*
 
-Sacado del historial de git de los dos repositorios (código, último commit `9f36c1e`; wiki, `dd08ac5`). Incluye a Sergio, cuyas contribuciones no aparecen ahora en la página de estadísticas de GitHub. No cuenta los commits de fusión (*merge*) ni los archivos binarios.
+Sacado del historial de git de los dos repositorios (código, último commit `9f36c1e`; wiki, `dd08ac5`). Incluye a Sergio, cuyas contribuciones no aparecen ahora en la página de estadísticas de GitHub. Cuenta también los commits de fusión (*merge*), con el mismo criterio que [Uso de GitHub](uso_de_github) y [Uso de IA](uso_de_ia); las líneas no incluyen los archivos binarios.
 
 ### Commits
 
 | Persona | Código | Wiki | Total |
 |---|--:|--:|--:|
-| Sergio | 52 | 145 | 197 |
-| Rodrigo | 28 | 78 | 106 |
-| Pit | 34 | 27 | 61 |
-| Íñigo | 27 | 31 | 58 |
-| Diego | 25 | 12 | 37 |
-| **Total** | **166** | **293** | **459** |
+| Sergio | 56 | 147 | 203 |
+| Rodrigo | 30 | 81 | 111 |
+| Pit | 41 | 27 | 68 |
+| Íñigo | 28 | 32 | 60 |
+| Diego | 26 | 12 | 38 |
+| **Total** | **181** | **299** | **480** |
 
 ### Líneas añadidas y quitadas
 
