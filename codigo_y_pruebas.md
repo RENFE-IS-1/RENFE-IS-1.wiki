@@ -1,7 +1,5 @@
 # Código y pruebas
 
-> **Nota:** las capturas y fotos se irán añadiendo más adelante.
-
 **Autor:** Pit
 **Fecha:** 12/12/2026
 
@@ -30,6 +28,9 @@ La app es un **backend en Java con Spring Boot** que ofrece una API REST y una *
 | **Spring Security Crypto (BCrypt)** | Cifrar las contraseñas. Nunca se guardan en texto claro. |
 | **springdoc-openapi (Swagger UI)** | Documentar y probar los endpoints desde el navegador (`/swagger-ui.html`), sin necesitar la web. |
 | **Maven Wrapper** (`mvnw`) | Compilar, arrancar y probar sin instalar Maven: `mvnw.cmd spring-boot:run` y `mvnw.cmd test`. |
+
+
+<img width="1900" height="873" alt="Swagger UI con los endpoints de la API" src="https://github.com/user-attachments/assets/36c6643d-4173-419d-8ee1-6f0af8ee5d6e" />
 
 ### Frontend
 
@@ -88,6 +89,9 @@ Todo el código está en [`files/backendAPI`](https://github.com/RENFE-IS-1/RENF
 
 Por eso el código tiene **dos grupos de paquetes**: los que vienen de la versión de terminal (Java puro, sin Spring) y los que se añadieron con Spring Boot (`com.backendapi`).
 
+
+<img width="800" height="605" alt="Paquetes del backend en el Project Explorer de Eclipse" src="https://github.com/user-attachments/assets/643068d4-ad71-4490-b8e6-d959c008a8d6" />
+
 ### Paquetes que vienen de la terminal: la red de Cercanías
 
 Calculan todo lo que tiene que ver con horarios y trenes. No guardan nada en base de datos: la red se carga en memoria al arrancar.
@@ -144,6 +148,9 @@ Por ejemplo, cuando un viajero busca una ruta en la web:
 ## 3. Estrategia de pruebas
 
 **A 08/12/2026: 404 pruebas automáticas en 35 clases, todas en verde y sin depender de Internet** (ver la [comprobación de cierre](checklist_dod)). Hay casi tantas líneas de pruebas (unas 7.900) como de código (unas 9.300).
+
+
+<img width="1860" height="850" alt="Las 404 pruebas en verde en la vista JUnit de Eclipse" src="https://github.com/user-attachments/assets/9c3dbe51-cd0a-4dfc-bb98-53bd39e26d3b" />
 
 ### Cómo se ejecutan
 
