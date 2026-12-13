@@ -101,9 +101,11 @@ La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 - **Diario de trabajo:** añadir los días que falten y **sustituir** el recuento de commits y líneas del final por uno nuevo. Solo hay un recuento, el del final; no se añade otro. Lo único que cambia de la cabecera es la línea «*Actualizado el …*» que hay debajo del título del recuento.
 - **Trabajo de cada miembro:** cada persona añade su reflexión al final de su sección. A 13/12 ya están las de Sergio, Pit y Diego; **faltan las de Rodrigo e Íñigo**. En la sección de Diego el título «**Reflexión**» sale dos veces: hay que dejar uno.
 - **Uso de IA (apartado 5):** Ya está redactada. Solo quedan las frases de **Rodrigo e Íñigo** en «Cada miembro» del apartado 6 (marcadas con «[COMPLETAR]»). Además, las instrucciones de la entrega piden expresamente **partes del código generado, cómo se diseñaron y refinaron los prompts y diálogos con la IA**: conviene añadir algún ejemplo real de cada cosa.
-- **Commits de código por sprint:** Uso de IA y [Uso de GitHub](uso_de_github) dan cifras distintas para los Sprints 3, 4 y 5 (36/31/31 frente a 37/30/33). Hay que contarlos igual en las dos páginas (mismas fechas de corte).
+- **Recuentos de commits:** los del código ya son finales (no cambia desde el 08/12), pero los de la **wiki** siguen subiendo con cada cambio. Justo antes de la release, contarlos otra vez y poner la misma cifra y la misma fecha en todos los sitios:
+  - el recuento del final del [Diario de trabajo](diario_de_trabajo) (ver el punto anterior);
+  - [Uso de GitHub](uso_de_github), apartado 3: commits de la wiki y la fecha «Datos sacados del historial de Git a …»;
+  - [Uso de IA](uso_de_ia), apartado 2: commits de la wiki, con firma de IA, por persona y la fecha.
 - **Revisar con sus autores (opcional):** cosas que no cuadran del todo en páginas de otros y que no se han tocado:
-  - **R07** en [Gestión de riesgos](gestion_de_riesgos) y en [la página de la memoria](riesgos_del_proyecto): dice «Sprint 3: 65 puntos, con US-010 de 13», pero el [planning 3](sprint_3_planning) suma 44 puntos y US-010 no estaba.
   - **Limitaciones y trabajo futuro:** remite a [Estado de las historias](estado_historias) para el estado de cada historia; esa página es la auditoría del 04/12. Mejor [Historias de usuario](historias_de_usuario).
   - **Uso de GitHub:** dice que «algunas tareas» se crean como issues, pero todas las tarjetas del Kanban son issues.
 - **Sprint 6 Backlog:** pasar la fila «Memoria final» de «En curso» a ✅ y quitar «(en curso)» de las fechas del sprint, en la página original y en Sprint Backlogs.
