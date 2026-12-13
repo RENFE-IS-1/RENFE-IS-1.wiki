@@ -102,6 +102,19 @@ Lo que más me llevo es una lección sobre mi propia forma de trabajar. Cuando u
 - RTF al grupo SombrApp, con Pit.
 - Memoria: [Introducción](introduccion), [Equipo y funcionamiento Scrum](equipo_y_scrum), [Uso de GitHub](uso_de_github) y [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro), además de la Guía de la wiki.
 
+**Reflexión**
+Creo que nuestro trabajo ha sido un éxito si nos fijamos en los objetivos cumplidos. Hemos creado una aplicacion desde 0, hemos tratado con bases de datos enormes de RENFE y hemos implementado muchas funcionalidades para tratar de cubrir las necesidades de los viajeros.
+
+Hemos aprendido mucho sobre gestión de proyectos, y hemos ido mejorando a lo largo de los Sprints. Comunicación, gestión de riesgos, tests, documentación... Han sido desafíos que hemos superado a lo largo de este cuatrimestre.
+
+Aún así, como he dicho en [Uso de IA](uso_de_ia#6-qué-aprendimos), hay cosas que desconocemos de nuestra propia aplicación. Sé que el objetivo no era aprender a programar una app, pero hay muchos cosas que he echado de menos, como que se nos guiase más (ya que es nuestro primer proyecto), se nos explicara más el cómo hacer tests o nos ayudaran con la estructura del código, aunque lo hiciera la IA.
+
+Personalmente he descubierto lo potente que es la IA, así como lo complicado que es trabajar en grupo cuando cada uno tiene unos objetivos y a veces la comunicación no es la mejor. También hemos sido muy optimistas con el tiempo, y dejábamos las cosas para los últimos días del sprint (yo el primero).
+
+Sé que no he hecho demasiado código, en un primer momento me centré en la documentación (luego lo corregí) ya que pensé que era prioritario, al ser la IA la que desarrollaba el código. Aún así creo que tanto los commits como las lineas de código no son representativas del esfuerzo que hemos hecho ni de las horas dedicadas.
+
+A pesar de todo, mi experiencia ha sido positiva ya que nos acerca al mundo real.
+
 ## 4. Pit (Pedro Vicente Polo)
 
 **Rol:** Developer.
