@@ -1,83 +1,19 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Gestión de riesgos</h1>
-<p><strong>Autor:</strong> Diego Bañares Díez<br>
-<strong>Fecha:</strong> 13/12/2026</p>
-<p>Este apartado recoge cómo hemos gestionado los riesgos del proyecto, una de las tareas de gestión que no forman parte de Scrum (apartado 3 de las instrucciones de la entrega, junto con las <a href="https://claude.ai/chat/revisiones_tecnicas_formales">Revisiones técnicas formales</a>). Parte del <a href="https://claude.ai/chat/gestion_de_riesgos">Plan de Reducción, Supervisión y Gestión del Riesgo</a> (RSGR), cuya versión final (1.3) se incluye completa al final, y de su historial de versiones en la wiki.</p>
-<h2>Índice</h2>
-<ul>
-<li><a href="https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#1-c%C3%B3mo-se-identificaron-y-valoraron">1. Cómo se identificaron y valoraron</a></li>
-<li><a href="https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#2-gravedad-e-impacto-de-los-riesgos-principales">2. Gravedad e impacto de los riesgos principales</a></li>
-<li><a href="https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#3-planes-de-acci%C3%B3n">3. Planes de acción</a></li>
-<li><a href="https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#4-seguimiento-de-los-riesgos">4. Seguimiento de los riesgos</a></li>
-<li><a href="https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#5-riesgos-que-se-hicieron-reales">5. Riesgos que se hicieron reales</a></li>
-<li><a href="https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#6-qu%C3%A9-funcion%C3%B3-y-qu%C3%A9-no">6. Qué funcionó y qué no</a></li>
-<li><a href="https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#7-plan-de-riesgos-completo">7. Plan de riesgos completo</a></li>
-</ul>
-<hr>
-<h2>1. Cómo se identificaron y valoraron</h2>
-<p>Seguimos la <strong>estrategia proactiva</strong> y el proceso de <strong>Boehm</strong> visto en clase: primero la valoración del riesgo (identificación, análisis y priorización) y después su control (planificación, resolución y monitorización).</p>
-<ul>
-<li><strong>Identificación.</strong> Con dos técnicas: una lista de comprobación (el <em>Top 10</em> de Boehm y los tipos de riesgo del tema: de proyecto, técnicos y de negocio) y el análisis de lo que ya había pasado en los Sprints 1 a 3 (commits, retrospectivas y wiki). Así salieron <strong>17 riesgos</strong>, de R01 a R17, y para cada uno se anotó la <em>evidencia</em>: cuándo se había visto o por qué se esperaba.</li>
-<li><strong>Análisis.</strong> Con la tabla <strong>SQAS-SEI</strong>. Sus escalas están pensadas para proyectos de años, así que las adaptamos a un proyecto de unos cuatro meses en sprints de dos semanas. Por ejemplo, una severidad <strong>Crítica</strong> es «una sprint review sin producto demostrable o un sprint entero de retraso», y una <strong>Seria</strong>, «varios días de retraso o una historia comprometida a medias».</li>
-<li><strong>Priorización.</strong> Primero por nivel (IN, H, M, L, T) y, a igualdad, por <strong>exposición</strong> (probabilidad × severidad, de 1 a 25).</li>
-<li><strong>Línea de corte</strong> debajo de los riesgos <strong>H</strong>: los IN y H tienen un plan detallado de reducción, supervisión y gestión, y los demás, una estrategia breve.</li>
-</ul>
-<h2>2. Gravedad e impacto de los riesgos principales</h2>
-<p>Justificación de la probabilidad y la severidad de los riesgos que han estado por encima de la línea de corte en algún momento. Se indica el valor de la versión 1.1 (02/11, el primer plan completo) y, si cambió, el de la versión final 1.3 (08/12). La <a href="https://claude.ai/chat/gestion_de_riesgos">tabla completa de los 17 riesgos</a> está en el plan.</p>
-
-Riesgo | Probabilidad: por qué | Severidad (impacto si ocurre): por qué | Nivel y exposición
--- | -- | -- | --
-R01 Caducidad de los horarios GTFS | Frecuente al principio: los datos de Renfe solo cubren un mes y se actualizaban a mano, así que caducaban casi cada sprint (04/11, 21/11). Improbable desde US-033 (30/11): la app los descarga y valida sola, y los actuales valen hasta el 28/12, después del final del proyecto. | Crítica: sin horarios la aplicación no muestra ningún tren, así que una review se quedaría sin producto que enseñar. | IN (20) → L (4)
-R02 Fuente en tiempo real no disponible | Probable al final del Sprint 3, porque todavía no había ninguna fuente conectada. Ocasional desde el 10/11, con el GTFS-RT de Renfe funcionando, aunque es un servicio externo que puede caerse o cambiar. | Era Crítica porque US-003 y US-024 dependían de ella. Bajó a Seria porque, si la fuente falla, la app sigue con los horarios planificados y avisa de que los datos son antiguos: solo queda a medias la parte de tiempo real. | IN (16) → M (9)
-R03 Reparto desigual y dependencia de personas clave | Frecuente: la retrospectiva del Sprint 2 ya señaló una carga muy desigual. | Seria: si una persona concentra una parte y no puede seguir, nadie más sabe continuarla y la historia se queda a medias varios días. | H (15)
-R04 Integración conflictiva | Frecuente: dos versiones del buscador de rutas a la vez (07/10), historial de main reescrito (25/10) y un merge roto (02/11). Todos trabajábamos sobre main. | Seria: el trabajo duplicado y los conflictos cuestan días, aunque el merge roto se arregló el mismo día. | H (15)
-R05 Divergencia del código duplicado | Era Frecuente: entre el 22 y el 25/10, tres cambios se hicieron solo en files/backendAPI y no en files/Java. | Seria: dos versiones del mismo código que dan resultados distintos y hay que reconciliar. | H (15) → T (3), cerrado
-R07 Alcance infraestimado | Probable: en el Sprint 2, US-003 se quedó a la mitad, y en el Sprint 4 hubo que retirar US-024. | Seria: es justo la definición de esa severidad, una historia comprometida que se queda a medias. | H (12)
-R08 Menos disponibilidad de todo el equipo a la vez | Probable: los cinco cursamos el mismo grado, así que las entregas y los exámenes nos coinciden. | Seria: no falta una persona, baja la capacidad de todo el equipo en las mismas semanas, y eso son varios días de retraso. | H (12)
-R09 Agotar la cuota de Git LFS | Era Probable: el límite de descarga daba para unas dos descargas completas de los horarios al mes, y cada stop_times.txt nuevo (273 MB) lo descargaban los cinco. | Seria: nadie podría clonar ni hacer pull de los horarios. | H (12) → T (3), cerrado
-R10 Problemas del entorno y de versiones | Frecuente: errores del .classpath en el Sprint 1, springdoc incompatible con Spring Boot 4 y los problemas del 30/11. | Al principio era Menor (horas perdidas configurando Eclipse). Subió a Seria en la versión 1.2: el 30/11 varios miembros se quedaron sin horarios al hacer pull, la web estuvo hasta media hora sin mostrar nada y alguno ejecutaba una copia antigua del proyecto. | M (10) → H (15)
-
-
-<hr>
-<h4>5. Resumen</h4>
-<ul>
-<li>Se han identificado <strong>17 riesgos</strong>: ninguno intolerable, 5 altos, 6 medios, 4 bajos y 2 tolerables (R05 y R09, cerrados).</li>
-<li>Los más graves ya no son técnicos: son de <strong>organización del equipo</strong>, reparto desigual (R03), integración conflictiva (R04), alcance (R07) y disponibilidad (R08), y los <strong>problemas de entorno</strong> (R10). Los cinco H reúnen casi la mitad de la exposición (apartado 2.2).</li>
-<li>Las medidas con más efecto y menos coste son:
-<ul>
-<li>hacer <code>pull</code> antes de cada <code>push</code>, con commits pequeños y revisados por otra persona;</li>
-<li>avisar al grupo de los cambios que afectan al arranque o a la configuración, y trabajar siempre sobre el clon;</li>
-<li>ejecutar las pruebas antes de cada <code>push</code>;</li>
-<li>consultar <code>/api/estado-datos</code> y el indicador «En vivo».</li>
-</ul></li>
-<li>La monitorización ya ha tenido efecto:
-<ul>
-<li>con las pruebas JUnit añadidas el 31/10, R06 bajó de H a M, y con 404 pruebas (08/12), a L;</li>
-<li>al quitar <code>files/Java</code> (09/11), R05 se cierra;</li>
-<li>con el GTFS-RT conectado (10/11) y el aviso de datos antiguos, R02 deja de ser intolerable (de IN a M);</li>
-<li>con US-033 (30/11), R01 deja de ser intolerable (de IN a M, y a L el 08/12) y R09 se cierra al transferir el riesgo a Renfe.</li>
-</ul></li>
-<li>El plan es un documento vivo: se revisa en cada reunión semanal y se actualiza en cada review y retrospectiva.</li>
-</ul>
-<p>&lt;/details&gt;</p></body></html><!--EndFragment-->
-</body>
-</html># Gestión de riesgos
+# Gestión de riesgos
 
 **Autor:** Diego Bañares Díez
 **Fecha:** 13/12/2026
 
-Este apartado recoge cómo hemos gestionado los riesgos del proyecto, una de las tareas de gestión que no forman parte de Scrum (apartado 3 de las instrucciones de la entrega, junto con las [[Revisiones técnicas formales](https://claude.ai/chat/revisiones_tecnicas_formales)](revisiones_tecnicas_formales)). Parte del [[Plan de Reducción, Supervisión y Gestión del Riesgo](https://claude.ai/chat/gestion_de_riesgos)](gestion_de_riesgos) (RSGR), cuya versión final (1.3) se incluye completa al final, y de su historial de versiones en la wiki.
+Este apartado recoge cómo hemos gestionado los riesgos del proyecto, una de las tareas de gestión que no forman parte de Scrum (apartado 3 de las instrucciones de la entrega, junto con las [Revisiones técnicas formales](revisiones_tecnicas_formales)). Parte del [Plan de Reducción, Supervisión y Gestión del Riesgo](gestion_de_riesgos) (RSGR), cuya versión final (1.3) se incluye completa al final, y de su historial de versiones en la wiki.
 
 ## Índice
 
-- [[1. Cómo se identificaron y valoraron](https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#1-c%C3%B3mo-se-identificaron-y-valoraron)](#1-cómo-se-identificaron-y-valoraron)
-- [[2. Gravedad e impacto de los riesgos principales](https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#2-gravedad-e-impacto-de-los-riesgos-principales)](#2-gravedad-e-impacto-de-los-riesgos-principales)
-- [[3. Planes de acción](https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#3-planes-de-acci%C3%B3n)](#3-planes-de-acción)
-- [[4. Seguimiento de los riesgos](https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#4-seguimiento-de-los-riesgos)](#4-seguimiento-de-los-riesgos)
-- [[5. Riesgos que se hicieron reales](https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#5-riesgos-que-se-hicieron-reales)](#5-riesgos-que-se-hicieron-reales)
-- [[6. Qué funcionó y qué no](https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#6-qu%C3%A9-funcion%C3%B3-y-qu%C3%A9-no)](#6-qué-funcionó-y-qué-no)
-- [[7. Plan de riesgos completo](https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#7-plan-de-riesgos-completo)](#7-plan-de-riesgos-completo)
+- [1. Cómo se identificaron y valoraron](#1-cómo-se-identificaron-y-valoraron)
+- [2. Gravedad e impacto de los riesgos principales](#2-gravedad-e-impacto-de-los-riesgos-principales)
+- [3. Planes de acción](#3-planes-de-acción)
+- [4. Seguimiento de los riesgos](#4-seguimiento-de-los-riesgos)
+- [5. Riesgos que se hicieron reales](#5-riesgos-que-se-hicieron-reales)
+- [6. Qué funcionó y qué no](#6-qué-funcionó-y-qué-no)
+- [7. Plan de riesgos completo](#7-plan-de-riesgos-completo)
 
 ---
 
@@ -92,7 +28,7 @@ Seguimos la **estrategia proactiva** y el proceso de **Boehm** visto en clase: p
 
 ## 2. Gravedad e impacto de los riesgos principales
 
-Justificación de la probabilidad y la severidad de los riesgos que han estado por encima de la línea de corte en algún momento. Se indica el valor de la versión 1.1 (02/11, el primer plan completo) y, si cambió, el de la versión final 1.3 (08/12). La [[tabla completa de los 17 riesgos](https://claude.ai/chat/gestion_de_riesgos)](gestion_de_riesgos) está en el plan.
+Justificación de la probabilidad y la severidad de los riesgos que han estado por encima de la línea de corte en algún momento. Se indica el valor de la versión 1.1 (02/11, el primer plan completo) y, si cambió, el de la versión final 1.3 (08/12). La [tabla completa de los 17 riesgos](gestion_de_riesgos) está en el plan.
 
 | Riesgo | Probabilidad: por qué | Severidad (impacto si ocurre): por qué | Nivel y exposición |
 |---|---|---|---|
@@ -108,7 +44,7 @@ Justificación de la probabilidad y la severidad de los riesgos que han estado p
 
 ## 3. Planes de acción
 
-Cada riesgo por encima de la línea de corte tiene una **estrategia** (evitar, controlar, asumir o transferir) y tres planes: **reducción** (para que no ocurra), **supervisión** (cómo saber si está pasando) y **gestión** (qué hacer si ocurre). Resumen de los principales; el detalle está en el [[plan completo](https://claude.ai/chat/487108b3-3ed5-49cf-81c0-88ba4535b50a#7-plan-de-riesgos-completo)](#7-plan-de-riesgos-completo):
+Cada riesgo por encima de la línea de corte tiene una **estrategia** (evitar, controlar, asumir o transferir) y tres planes: **reducción** (para que no ocurra), **supervisión** (cómo saber si está pasando) y **gestión** (qué hacer si ocurre). Resumen de los principales; el detalle está en el [plan completo](#7-plan-de-riesgos-completo):
 
 | Riesgo | Estrategia | Reducción | Supervisión (alarma) | Gestión (contingencia) |
 |---|---|---|---|---|
@@ -188,7 +124,7 @@ Varios riesgos llegaron a ocurrir. Así reaccionamos:
 
 ## 7. Plan de riesgos completo
 
-Documento original: [[Gestión de riesgos](https://claude.ai/chat/gestion_de_riesgos)](gestion_de_riesgos)
+Documento original: [Gestión de riesgos](gestion_de_riesgos)
 
 <details>
 <summary><b>Ver el plan de riesgos completo (versión 1.3)</b></summary>
