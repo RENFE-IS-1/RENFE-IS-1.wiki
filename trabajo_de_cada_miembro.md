@@ -23,7 +23,7 @@ Todos hemos sido developers: todos hemos programado y documentado. Además, Serg
 |---|---|---|
 | Sergio | Developer y Product Owner | Base del proyecto, horarios y tiempo real de Renfe, rutas y búsqueda de estaciones; historias, backlog, Kanban, revisiones recibidas, wiki, diario y organización de la memoria |
 | Rodrigo | Developer y Scrum Master | Repositorio, README y UML; análisis de US-008 y US-030; actualización automática de horarios (US-033); riesgos y estimaciones |
-| Pit | Developer | Pruebas automáticas; incidencias (US-017, US-031, US-038); accesibilidad (US-026); versión 1.4 de las historias |
+| Pit | Developer | Pruebas automáticas; incidencias (US-017, US-031, US-038); líneas frecuentes (US-016); accesibilidad (US-026); versión 1.4 de las historias |
 | Íñigo | Developer | Backend Spring Boot; llegadas, mapa y tiempo real; precio del billete (US-034); plan de riesgos y Sprint Backlogs |
 | Diego | Developer | Primera web; cuentas de usuario (US-013, US-014, US-015); título de transporte (US-027); comparación de periodos (US-029); review y retrospectiva del Sprint 6 |
 
@@ -108,16 +108,35 @@ Lo que más me llevo es una lección sobre mi propia forma de trabajar. Cuando u
 
 **Código**
 - **Sprint 1:** base del primer repositorio, README y primer documento de historias de usuario.
-- **Sprint 3:** Git LFS para los horarios; las primeras pruebas automáticas que se quedaron en el proyecto (41 pruebas JUnit del cargador, estaciones, llegadas, rutas y API) y un cargador GTFS más robusto (US-003).
-- **Sprint 4:** validación de las posiciones de Renfe y pruebas de fallos de actualización; primeras mejoras de accesibilidad.
-- **Sprint 5:** todo el bloque de incidencias: detección (US-017), avisos oficiales de Renfe por línea, consulta en la app (US-031), declaración por los viajeros (US-038) y panel de incidencias; arreglo del arranque sin horarios.
-- **Sprint 6:** detalle de estación con sus llegadas (US-025), detalle de cada tramo de la ruta (US-022), criterios pendientes de varias historias y la accesibilidad completa con su revisión (US-026).
+- **Sprint 3:** Git LFS para los horarios; las primeras pruebas automáticas que se quedaron en el proyecto (41 pruebas JUnit del cargador, estaciones, llegadas, rutas y API), para lo que tuvo que preparar el entorno con el JDK 17 y Maven; y un cargador GTFS más robusto (US-003).
+- **Sprint 4:** arreglo de la compilación del backend y de la prueba de integración de llegadas antes de la review; validación de las posiciones de Renfe y pruebas de fallos de actualización; primeras mejoras de accesibilidad.
+- **Sprint 5:**
+  - todo el bloque de incidencias: detección (US-017), avisos oficiales de Renfe por línea, consulta en la app (US-031), declaración por los viajeros con un nivel de confianza (US-038), que propuso él mismo, y panel de incidencias;
+  - líneas frecuentes del usuario, con su controlador, su repositorio y sus pruebas (US-016);
+  - pantallas del analista para el impacto de las incidencias (US-030) y las zonas mal comunicadas (US-008);
+  - actualización del tiempo real con sus pruebas y arreglo del arranque sin horarios: la web dejó de quedarse vacía mientras se cargaban los datos.
+- **Sprint 6:** criterios de US-031 (incidencias de las líneas frecuentes, detalle desde los resultados de rutas y avisos sin datos); detalle de estación con sus llegadas (US-025) y corrección de los fallos al buscar Alcalá de Henares al arrancar; detalle de cada tramo de la ruta (US-022); criterios pendientes de varias historias; y la accesibilidad completa con su revisión y la prueba con conexión lenta (US-026).
 
 **Gestión y documentación**
+- **Sprint 1:** redactó gran parte de las historias de usuario en el primer repositorio del proyecto, del que después se migraron los primeros documentos porque su licencia no era la que pedía el profesor.
+- **Sprint 2:** reorganizó las carpetas, preparó la presentación e hizo gran parte de la Sprint Review.
+- **Sprint 3:** pasó la documentación del repositorio de código a la wiki, organizó la wiki de los sprints, creó en ella la Sprint 1 Review y el Sprint 2 Planning y la página de la presentación del Sprint 3.
 - Versión 1.4 de las historias de usuario (criterios sin ambigüedad, INVEST, razón de prioridad y talla) y el Product Backlog dividido en tareas técnicas, a partir de las actas.
 - Página «Mejoras y decisiones», evidencias de pruebas del Sprint 4 y gestión de riesgos versión 1.2.
 - RTF al grupo SombrApp, con Rodrigo.
 - Memoria: [Código y pruebas](codigo_y_pruebas) y [Uso de IA](uso_de_ia).
+
+**Reflexión**
+
+Mi trabajo en el proyecto ha girado en torno a dos ejes: la calidad del código, a través de las pruebas, y las incidencias. Empecé en el Sprint 1 redactando gran parte de las historias de usuario en el primer repositorio del proyecto, del que más tarde migramos esos documentos porque su licencia no era la que pedía el profesor. En el Sprint 2 reorganicé las carpetas, preparé la presentación e hice gran parte de una Sprint Review que, vista ahora, tenía muchos errores y reflejaba mi inexperiencia en la gestión de proyectos y en Scrum. En el Sprint 3, cuando el proyecto ya tenía mucho código y ninguna prueba, me encargué de escribir las primeras pruebas automáticas que se quedaron en el proyecto: 41 pruebas JUnit sobre métodos que ya estaban implementados. Para hacerlo tuve que preparar mi entorno con el JDK 17 y Maven y, sobre todo, entender a fondo partes del código que no había escrito yo. En el Sprint 4 arreglé la compilación del backend antes de la review, añadí validaciones a las posiciones de los trenes y di los primeros pasos en accesibilidad.
+
+El Sprint 5 fue el de más carga para mí. Desarrollé de principio a fin el bloque de incidencias: la detección automática, los avisos oficiales de Renfe por línea, la consulta en la app, el panel de gestión y la posibilidad de que los propios viajeros declaren incidencias. Esta última la propuse por mi cuenta, combinando las declaraciones con un nivel de confianza, y el equipo la acabó incorporando como US-038. Además hice las líneas frecuentes del usuario y las pantallas del analista. En el Sprint 6 cerré el detalle de cada estación y de cada tramo de la ruta, corregí los criterios pendientes de varias historias y terminé la accesibilidad con su revisión y la prueba con conexión lenta. En la documentación, reescribí las historias de usuario en su versión 1.4, dividí el Product Backlog en tareas técnicas, actualicé la gestión de riesgos y, en esta memoria, escribí los apartados de [Código y pruebas](codigo_y_pruebas) y [Uso de IA](uso_de_ia).
+
+Como cuento en [Uso de IA](uso_de_ia#6-qué-aprendimos), la IA multiplica la productividad, pero ese aumento trae consigo una pérdida de control: el proyecto puede avanzar más rápido de lo que uno tarda en entender lo que han hecho los demás. Lo que mejor nos funcionó para recuperar ese control fue llevar un diario de trabajo más claro y mejorar la comunicación dentro del equipo.
+
+También he cometido errores. En el Sprint 1 empecé a trabajar el último día, y eso me impidió hacer las cosas como era debido; desde entonces he aprendido a repartir mi trabajo a lo largo de todo el sprint. Escribí las pruebas siempre después del código, sin TDD, y ahora veo que eso pudo dejar pasar fallos que unas pruebas escritas antes habrían detectado. Pero el error que más me ha enseñado fue la comunicación, que también fue uno de los mayores problemas del grupo. Es en lo que más creo haber mejorado, y espero haber ayudado a que otros mejoraran también.
+
+Lo que más me llevo es cómo evolucionó el equipo. Al principio cada uno trabajaba por su cuenta y nos costaba hablar para repartir el trabajo. Con el tiempo, gracias a la Daily, a Discord y al Kanban, aprendimos a hablar antes de ponernos a programar, a decidir entre todos quién hacía qué y a avisar de lo que estábamos tocando. Esa mejora en la comunicación es, para mí, el mayor avance que hemos hecho como equipo y lo que más valoraré en mis próximos proyectos.
 
 ## 5. Íñigo Cueto Hernández
 
