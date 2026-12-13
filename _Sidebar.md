@@ -13,6 +13,8 @@
 - [Sprint Backlogs](backlogs_de_los_sprints)
 - [Kanban](kanban)
 - [Uso de GitHub](uso_de_github)
+- [Gestión de riesgos](riesgos_del_proyecto)
+- [Revisiones técnicas formales](revisiones_tecnicas_formales)
 - [Código y pruebas](codigo_y_pruebas)
 - [Uso de IA](uso_de_ia)
 - [Trabajo de cada miembro](trabajo_de_cada_miembro)
