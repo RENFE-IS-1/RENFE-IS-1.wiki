@@ -155,7 +155,13 @@ Lo que más me llevo es cómo evolucionó el equipo. Al principio cada uno traba
 - Decisiones sobre US-012, US-023 y US-002 en las historias.
 - RTF al grupo Planificador de Estudios, con Diego.
 - Memoria: [Sprint Plannings](sprint_plannings), [Sprint Reviews](sprint_reviews) y [Sprint Retrospectives](sprint_retrospectives).
+**Reflexión**
 
+Mi trabajo ha tenido dos partes: el backend y el seguimiento del proceso. En el Sprint 2 hice la consulta de próximas llegadas (US-004) y las alternativas de ruta, y en el Sprint 3 monté el backend con Spring Boot y su API REST, la base sobre la que se construyó toda la web. En el Sprint 4 me centré en el mapa de Cercanías y en el tiempo real. A partir del Sprint 5 mi papel cambió y pasé de construir a revisar: el código de cuentas y de incidencias, y el filtro del núcleo de Madrid. En el Sprint 6 cerré el precio del billete, el título de transporte y los datos reales de cada tren en el mapa. En la gestión, me encargué del plan de riesgos, de los Sprint Backlogs y, en la memoria, del análisis de los plannings, reviews y retrospectivas.
+
+Como cuento en [Uso de IA](uso_de_ia#6-qué-aprendimos), escribí casi todo mi código con IA. Me permitió aprender tecnologías que no conocía, como Spring Boot o la API de tiempo real de Renfe, pero también me enseñó que es fácil dejarse llevar por ella e implementar cosas que no estaban previstas.
+
+Mi mayor aprendizaje tiene que ver precisamente con eso. En el Sprint 2 trabajé en US-004 aunque no estaba en el sprint; salió bien, pero contribuyó a que lo que sí estaba comprometido se quedara a medias. Analizar todas las retrospectivas para la memoria me ha hecho ver ese patrón con perspectiva: lo que mejor nos funcionó no fue avanzar más rápido, sino comprometernos a menos, terminar lo comprometido y comprobar en cada retrospectiva si habíamos cumplido lo que nos propusimos. A partir de ahora intentaré ceñirme al sprint backlog, avisar antes de abrir trabajo nuevo y apuntar las horas para poder comparar lo estimado con lo real.
 ## 6. Diego Bañares Díez
 
 **Rol:** Developer.
