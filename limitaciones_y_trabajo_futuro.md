@@ -3,7 +3,7 @@
 **Autor:** Rodrigo Antequera Díaz
 **Fecha:** 11/12/2026
 
-Esta página recoge, de forma honesta, lo que la app **no hace o hace con límites** y lo que haríamos si el proyecto siguiera. El estado de cada historia está en el [Kanban](https://github.com/orgs/RENFE-IS-1/projects/1) y en [Estado de las historias](estado_historias); las decisiones, en [Mejoras y decisiones](mejoras_y_decisiones).
+Esta página recoge, de forma honesta, lo que la app **no hace o hace con límites** y lo que haríamos si el proyecto siguiera. El estado de cada historia está en el [Kanban](https://github.com/orgs/RENFE-IS-1/projects/1); las decisiones, en [Mejoras y decisiones](mejoras_y_decisiones).
 
 ## Índice
 
