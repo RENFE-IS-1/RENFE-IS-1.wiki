@@ -15,6 +15,7 @@ La memoria final está repartida en las páginas del desplegable «Memoria» del
   - [4.2 Si cambia algo antes de la entrega](#42-si-cambia-algo-antes-de-la-entrega)
 - [5. Antes de la release](#5-antes-de-la-release)
   - [5.1 Cómo crear la release](#51-cómo-crear-la-release)
+  - [5.2 Qué cambiar si se publica fuera de la asignatura](#52-qué-cambiar-si-se-publica-fuera-de-la-asignatura)
 - [6. Después de fusionar](#6-después-de-fusionar)
 
 ## 1. Orden y estructura
@@ -99,7 +100,6 @@ La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 - **Commits de código por sprint:** Uso de IA y [Uso de GitHub](uso_de_github) dan cifras distintas para los Sprints 3, 4 y 5 (36/31/31 frente a 37/30/33). Hay que contarlos igual en las dos páginas (mismas fechas de corte).
 - **Gestión de riesgos y revisiones técnicas formales (apartado 3):** crear su página y añadirla al desplegable «Memoria», entre Uso de GitHub y Código y pruebas.
 - **Sprint 6 Backlog:** pasar la fila «Memoria final» de «En curso» a ✅ y quitar «(en curso)» de las fechas del sprint, en la página original y en Sprint Backlogs.
-- **Nota para la evaluación de IS1:** la nota de Product Backlog (en «Cuándo se hizo cada historia») es una reflexión académica. Si el repositorio se publica fuera de la asignatura, se quita.
 
 ### 5.1 Cómo crear la release
 
@@ -143,9 +143,23 @@ Entrega final del proyecto de Ingeniería del Software I (curso 2026-2027): apli
 - Diego Bañares Díez
 
 Licencia Apache 2.0.
+
+---
+
+<sub>Nota: es una entrega académica y no está preparada para distribuirse fuera de la asignatura; por ejemplo, la documentación incluye imágenes con derechos de terceros.</sub>
 ```
 
 Antes de publicar, abrir los tres enlaces del texto para comprobar que funcionan.
+
+### 5.2 Qué cambiar si se publica fuera de la asignatura
+
+No hace falta para la entrega. Es lo que habría que cambiar si algún día la wiki o la app se publican fuera de IS1 (a esto se refiere la nota del final de la release):
+
+- **Fotos de la portada** ([Home](Home)): son de Cadena SER y del Museo del Ferrocarril de Madrid y tienen sus propios derechos. Hay que cambiarlas por fotos propias o con licencia libre. Lo dice también la nota del final de Home y [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro).
+- **Nota para la evaluación de IS1:** la nota de Product Backlog (en «Cuándo se hizo cada historia») es una reflexión académica. Se quita.
+- **El nombre «Renfe»:** el proyecto y la app usan el nombre de Renfe, que es una marca suya, y la app no es oficial. Habría que cambiar el nombre o dejar claro que no tiene relación con Renfe.
+
+Lo demás ya se puede distribuir: los datos son de Renfe Data con licencia CC BY 4.0 y se cita la fuente en el `README.md`; el plano de la red lo genera el propio proyecto a partir de esos datos, y las fuentes Fira Sans tienen licencia libre (OFL, incluida junto a ellas).
 
 ## 6. Después de fusionar
 
