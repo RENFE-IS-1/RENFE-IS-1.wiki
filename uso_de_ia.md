@@ -20,17 +20,17 @@ Usamos asistentes de IA durante todo el proyecto, tanto para el código como par
 
 | Herramienta | Quién la usó | Para qué |
 |---|---|---|
-| **Claude** (Anthropic), sobre todo el modelo Claude Opus 5.5 | [COMPLETAR: quién] | Generar código a partir de los criterios de aceptación, escribir pruebas y redactar y ordenar páginas de la wiki. |
-| [COMPLETAR: otras herramientas (ChatGPT, Copilot…)] | [COMPLETAR] | [COMPLETAR] |
+| **Claude** (Anthropic), sobre todo el modelo Claude Opus 5.5 | Todo el equipo | Generar código a partir de los criterios de aceptación, escribir pruebas y redactar y ordenar páginas de la wiki. |
+| **Gemini** (Google) y después **jcode** [CONFIRMAR nombre] | Sergio | Gemini era la que tenía al principio. Más adelante pasó a jcode, que le ofrecía muchos más tokens para programar directamente sobre el repositorio. |
 
 **Para qué la usamos:**
 
 - **Programar:** implementar historias a partir de sus criterios de aceptación (por ejemplo, US-004 en el Sprint 2).
 - **Pruebas:** escribir pruebas, sobre todo los casos límite.
 - **Documentación:** redactar y ordenar páginas de la wiki, el diario y las actas.
-- [COMPLETAR: otros usos, por ejemplo entender errores de Eclipse o de Spring, o aprender cómo funciona GTFS.]
+- **Buscador avanzado:** entender errores de Eclipse o de Spring y resolver dudas sobre el formato GTFS.
 
-Sergio lo resume así en su [reflexión personal](trabajo_de_cada_miembro): usamos la IA «como herramienta de trabajo, no para que pensara por nosotros». Decidíamos qué quería, lo hablabamos con ella, le pedíamos que lo implementara y después probabamos la web o leíamos la wiki para corregir lo que no se ajustaba a nuestras expectativas.
+Usamos la IA como herramienta de trabajo, no para que pensara por nosotros. Decidíamos qué queríamos, lo hablábamos con ella, le pedíamos que lo implementara y después probábamos la web o leíamos la wiki para corregir lo que no se ajustaba a nuestras expectativas.
 
 ## 2. El uso en números
 
@@ -61,7 +61,7 @@ Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Author
 | 5 | 31 | 5 |
 | 6 | 60 | 22 |
 
-**Estas cifras son un mínimo.** La firma solo aparece cuando la herramienta hace el commit. Si alguien copiaba código de un chat y lo subía él mismo, no queda rastro. Un 0 en la tabla no quiere decir que esa persona no usara IA. [COMPLETAR: cómo la usó cada uno de los que tienen 0.]
+**Estas cifras son un mínimo.** La firma solo aparece cuando la herramienta hace el commit. Si alguien copiaba código de un chat y lo subía él mismo, no queda rastro. Un 0 en la tabla no quiere decir que esa persona no usara IA: **todos la usamos en mayor o menor medida**, aunque algunos lo hacían desde el chat, copiando y pegando el código a mano.
 
 ## 3. Cómo cambió el uso sprint a sprint
 
@@ -86,23 +86,23 @@ Según el [resumen de retrospectivas](sprint_retrospectives), el problema «cód
 | **Comprobar con los datos reales** | Sprint 2 | Los resultados se contrastan con los horarios de Renfe y probando la web, no solo con lo que dice la herramienta. |
 | **Decidir nosotros** | Todo el proyecto | Las decisiones (qué se hace, cómo debe funcionar, criterios de aceptación) las toma el equipo; la IA implementa lo que se le pide. |
 
-[COMPLETAR: si hubo alguna norma más, por ejemplo no pegar datos personales o contraseñas en la herramienta.]
+No hubo ninguna norma explícita sobre qué información se podía compartir con la herramienta (contraseñas, datos personales…). Habría sido conveniente acordarla desde el principio.
 
 ## 5. Qué nos aportó y qué problemas dio
 
 **Lo que nos aportó:**
 
 - **Velocidad.** En seis sprints pasamos de una aplicación de terminal a una web con rutas, llegadas, mapa, tiempo real, cuentas, incidencias, análisis y precios.
-- **Aprender tecnologías nuevas** para el equipo, como Spring Boot, JPA o el formato GTFS-RT. [CONFIRMAR]
+- **Aprender tecnologías nuevas** para el equipo, como Spring Boot, JPA o el formato GTFS-RT.
 - **Pruebas y casos límite.** Pensar y escribir casos límite cuesta menos con ayuda.
 - **Documentación.** Una parte importante de la wiki se redactó y se ordenó con ayuda de IA.
 
 **Los problemas que dio:**
 
 - **Código que no todos entendían** (riesgo R11). Si una persona generaba mucho código de golpe, el resto no lo conocía y era difícil repartir el trabajo o corregirlo.
-- **Uso desigual.** Casi todo el uso registrado se concentra en dos personas (tabla del apartado 2).
+- **Uso desigual.** Todos la usamos, pero casi todos los commits con firma de IA son de dos personas (tabla del apartado 2).
 - **Exceso en algunos momentos.** La retrospectiva del Sprint 4 reconoce que en algunos casos se usó de forma excesiva.
-- **La IA también se equivoca.** [COMPLETAR: algún ejemplo concreto de un error de la IA que detectasteis con pruebas o revisando.]
+- **No sirve para todo.** Por ejemplo, no fue capaz de generar el plano SVG de Cercanías, así que tuvimos que hacerlo a mano.
 
 ## 6. Qué aprendimos
 
@@ -111,10 +111,10 @@ Según el [resumen de retrospectivas](sprint_retrospectives), el problema «cód
 - **Las normas tienen que llegar antes.** El problema se vio en el Sprint 2, pero las reglas de revisión no entraron en la DoD hasta el Sprint 5.
 - **La IA no sustituye a decidir.** Funciona mejor cuando el equipo tiene claro qué quiere (criterios de aceptación bien escritos) y la usa para hacerlo, no para decidirlo.
 
-**Cada miembro:**
+**Reflexiones de los miembros:**
 
 - **Sergio:** «He usado la IA como herramienta de trabajo, no para que pensara por mí» ([trabajo de cada miembro](trabajo_de_cada_miembro)).
 - **Rodrigo:** [COMPLETAR]
-- **Pit:** [COMPLETAR]
+- **Pit (Pedro):** La IA multiplica la productividad y, a primera vista, eso solo parece una ventaja. Pero ese aumento trae consigo una pérdida de control sobre el proyecto: el código puede avanzar más rápido de lo que cada uno tarda en entender lo que han hecho los demás. Lo que mejor nos funcionó para recuperar ese control fue llevar un diario de trabajo más claro y ordenado y mejorar la comunicación dentro del equipo.
 - **Íñigo:** [COMPLETAR]
 - **Diego:** [COMPLETAR]
