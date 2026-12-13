@@ -54,7 +54,7 @@ Las decisiones de gestión (qué historias entraban, sus prioridades, el reparto
 
 ### 2.3. Cuánto se usó
 
-Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Authored-By: Claude`). Contando esas firmas en el historial (a 12/12/2026):
+Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Authored-By: Claude`). Contando esas firmas en el historial hasta el 08/12/2026, fin del desarrollo, con el mismo criterio que [Uso de GitHub](uso_de_github) y el [diario](diario_de_trabajo#recuento-de-commits-y-líneas) (commits de fusión incluidos):
 
 <img width="1489" height="240" alt="Commit con la firma Co-Authored-By de Claude" src="https://github.com/user-attachments/assets/6b0db310-f52b-44fc-bde0-2cecb6052cd1" />
 
@@ -64,16 +64,16 @@ Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Author
 | Repositorio | Commits | Con firma de IA |
 |---|---:|---:|
 | Código | 181 | **44** (24 %) |
-| Wiki | 392 | **117** (30 %) |
+| Wiki | 299 | **46** (15 %) |
 
 **Por persona:**
 
 | Miembro | Código (con firma / total) | Wiki (con firma / total) |
 |---|---:|---:|
-| Íñigo | 26 / 28 | 16 / 34 |
-| Sergio | 17 / 56 | 99 / 218 |
-| Rodrigo | 1 / 30 | 2 / 90 |
-| Pit | 0 / 41 | 0 / 38 |
+| Íñigo | 26 / 28 | 16 / 32 |
+| Sergio | 17 / 56 | 28 / 147 |
+| Rodrigo | 1 / 30 | 2 / 81 |
+| Pit | 0 / 41 | 0 / 27 |
 | Diego | 0 / 26 | 0 / 12 |
 
 **Por sprint (solo código):**
@@ -86,7 +86,9 @@ Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Author
 | 5 | 31 | 5 |
 | 6 | 60 | 22 |
 
-*El reparto por sprint puede diferir en uno o dos commits del de [Uso de GitHub](uso_de_github), según a qué sprint se asignen los commits de los días de cambio (03/11 y 01/12); el total, 181, es el mismo. El recuento de la wiki depende de la fecha, porque la wiki siguió creciendo hasta la entrega.*
+*Cada commit cuenta en el sprint que estaba en marcha ese día; el día de la review, en el sprint que empieza (como en [Uso de GitHub](uso_de_github)).*
+
+**Después del desarrollo**, mientras redactábamos esta memoria, el uso de la IA en la wiki creció mucho: del 09/12 al 13/12 se añadieron 134 commits a la wiki, 80 de ellos con firma de IA (60 %).
 
 **Estas cifras son un mínimo.** La firma solo aparece cuando la herramienta hace el commit. Si alguien copiaba código de un chat y lo subía él mismo, no queda rastro. Un 0 en la tabla no quiere decir que esa persona no usara IA: **todos la usamos en mayor o menor medida**, aunque algunos lo hacían desde el chat, copiando y pegando el código a mano.
 
