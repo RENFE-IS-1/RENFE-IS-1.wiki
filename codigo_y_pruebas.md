@@ -207,6 +207,20 @@ El nombre de cada prueba dice la situación y lo que se espera (`eliminarCuenta_
 
 **No aplicamos TDD** (escribir primero la prueba y después el código). Las pruebas se escribían después de implementar, a veces bastante después. Ahora nos damos cuenta de que esto pudo causar errores: una prueba escrita sobre código que ya existe tiende a comprobar lo que el código hace, no lo que debería hacer según los criterios de aceptación, y los fallos se detectan más tarde.
 
+### Cómo usábamos las pruebas durante el desarrollo
+
+Las pruebas no se pasaban solo al final: formaban parte del día a día del desarrollo.
+
+| Momento | Qué hacíamos |
+|---|---|
+| **Mientras programábamos** | Cada uno lanzaba desde Eclipse las pruebas de la clase que estaba tocando (*Run As → JUnit Test*), para ver enseguida si el cambio funcionaba. |
+| **Antes de subir un cambio** | Pasábamos todas las pruebas con `mvnw.cmd test`. Desde el 03/12 quedó acordado hacerlo antes de cada `push` (ver [Uso de GitHub](uso_de_github)). |
+| **En el mensaje del commit** | Indicábamos cuántas pruebas pasaban, por ejemplo «193/193», «214/214» o «356 pruebas, todas en verde», para que el resto supiera en qué estado quedaba `main`. |
+| **Al cerrar una historia** | La [Definition of Done](checklist_dod) exige que sus pruebas automáticas pasen sin depender de servicios externos. |
+| **Antes de la Sprint Review** | Se ejecutaban sobre una copia limpia de `main`. En el Sprint 5, por ejemplo, pasaron 260 pruebas sin ningún fallo ([Sprint 5 Review](sprint_5_review)). |
+| **Cuando aparecía un fallo** | Se corregía y se añadía una prueba que lo reprodujera, para que no volviera a pasar (prueba de regresión). Por ejemplo, los trenes de otros núcleos o el precio de una estación sin zona. |
+| **Al cerrar el proyecto** | La comprobación de cierre registra 404 de 404 pruebas en verde. |
+
 ### Comprobaciones con los datos reales
 
 Las pruebas automáticas usan datos inventados, así que además comprobamos a mano con los datos de Renfe:
