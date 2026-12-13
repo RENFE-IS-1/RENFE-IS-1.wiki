@@ -33,7 +33,8 @@ La memoria final está repartida en las páginas del desplegable «Memoria» del
   | 2.6 | Product Backlog |
   | 2.7 | Sprint Backlogs |
   | 2.8 | Kanban y Uso de GitHub |
-  | 3 | Gestión de riesgos y revisiones técnicas formales (todavía sin página en el desplegable; va entre Uso de GitHub y Código y pruebas) |
+  | 3.1 | Gestión de riesgos |
+  | 3.2 | Revisiones técnicas formales |
   | 4 | Código y pruebas |
   | 5 | Uso de IA |
   | 6 | Trabajo de cada miembro |
@@ -77,6 +78,8 @@ Antes de fusionar, comprobar que cada copia coincide 1:1 con su original. A 12/1
 | [Sprint Backlogs](backlogs_de_los_sprints) (Sergio) | `sprint_1_backlog` a `sprint_6_backlog` | Cada original sin su título: la línea de fechas y la cita, a la vista, y el resto dentro del desplegable «Ver el Sprint Backlog completo del Sprint N» | Introducción, «Primeras veces», «Documento original», «Relación con el planning» de cada sprint y «Resumen» |
 | [Historias de usuario](historias_de_usuario) (Sergio) | [historiasdeusuario](historiasdeusuario) y secciones 4 y 5 de [product_backlog](product_backlog) | Actores y forma de las historias («Organización de las historias», sin numerar), épicas con sus historias, tallas, calibración y los elementos técnicos US-003, US-010, US-017 y US-033 («Historias solo en el Product Backlog», sin emojis en los títulos) | «Cómo han ido cambiando las historias», «Historias propuestas que no entraron» y «Lo que nos dijeron las revisiones». Las 6 historias sin empezar están agrupadas por épica en su propia sección, no dentro de cada épica |
 | [Product Backlog](backlog_del_producto) (Sergio) | [product_backlog](product_backlog) y el registro de cambios de [historiasdeusuario](historiasdeusuario) | Tipos de elemento, backlog ordenado, tareas de cada historia (sin emojis en los títulos y con `EP-xx · ` en vez de `EP-xx — `), mantenimiento, recuento, fallos, glosario y registro de cambios | «Evolución del backlog» (incluida «Cuándo se hizo cada historia») y «Resumen». En el backlog ordenado, los IDs de los elementos técnicos enlazan a su sección de Historias de usuario |
+| [Gestión de riesgos](riesgos_del_proyecto) (Diego) | [gestion_de_riesgos](gestion_de_riesgos) | El plan completo, versión 1.3, dentro del desplegable «Ver el plan de riesgos completo», con los encabezados dos niveles más abajo | Secciones 1 a 6 |
+| [Revisiones técnicas formales](revisiones_tecnicas_formales) (Diego) | [Acta_RTF_Grupo_Apuestas](Acta_RTF_Grupo_Apuestas) y [Acta_RTF_Grupo_Taller](Acta_RTF_Grupo_Taller) | Las dos actas, dentro de sus desplegables del apartado 5, con los encabezados dos niveles más abajo | Secciones 1 a 4 |
 
 **Los estados** de Historias de usuario y Product Backlog (y de sus originales) son los del **Kanban a 12/12/2026**, que es la fuente oficial. [Estado de las historias](estado_historias) es la auditoría del 04/12 y conserva los estados de ese día: no se toca.
 
@@ -89,6 +92,7 @@ Antes de fusionar, comprobar que cada copia coincide 1:1 con su original. A 12/1
 | Una historia, criterio o talla en `historiasdeusuario` | Historias de usuario; si cambia la talla, también la calibración y la suma de puntos de [Kanban](kanban) |
 | Una tarea o elemento técnico en `product_backlog` | Product Backlog y, si es US-003, US-010, US-017 o US-033, Historias de usuario |
 | El número de pruebas (hoy 404; el código está cerrado, así que no debería cambiar) | Todas las páginas que lo citan: buscar «404» en la wiki |
+| El plan de riesgos (`gestion_de_riesgos`) | Su copia en el desplegable de [Gestión de riesgos](riesgos_del_proyecto) y, si cambia el nivel de un riesgo, las tablas de las secciones 2 y 4 de esa página (Diego) |
 
 ## 5. Antes de la release
 
@@ -98,7 +102,6 @@ La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 - **Trabajo de cada miembro:** cada persona añade su reflexión al final de su sección (Rodrigo, Pit, Íñigo y Diego; la de Sergio ya está).
 - **Uso de IA (apartado 5):** Pit subió un primer borrador el 12/12. Quedan por rellenar los huecos marcados con «[COMPLETAR]» y «[CONFIRMAR]». Además, las instrucciones de la entrega piden expresamente **partes del código generado, cómo se diseñaron y refinaron los prompts y diálogos con la IA**: conviene añadir algún ejemplo real de cada cosa.
 - **Commits de código por sprint:** Uso de IA y [Uso de GitHub](uso_de_github) dan cifras distintas para los Sprints 3, 4 y 5 (36/31/31 frente a 37/30/33). Hay que contarlos igual en las dos páginas (mismas fechas de corte).
-- **Gestión de riesgos y revisiones técnicas formales (apartado 3):** crear su página y añadirla al desplegable «Memoria», entre Uso de GitHub y Código y pruebas.
 - **Sprint 6 Backlog:** pasar la fila «Memoria final» de «En curso» a ✅ y quitar «(en curso)» de las fechas del sprint, en la página original y en Sprint Backlogs.
 
 ### 5.1 Cómo crear la release
