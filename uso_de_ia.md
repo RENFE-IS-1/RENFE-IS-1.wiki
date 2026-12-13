@@ -36,6 +36,11 @@ Usamos la IA como herramienta de trabajo, no para que pensara por nosotros. Deci
 
 Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Authored-By: Claude`). Contando esas firmas en el historial (a 12/12/2026):
 
+<img width="1489" height="240" alt="Commit con la firma Co-Authored-By de Claude" src="https://github.com/user-attachments/assets/6b0db310-f52b-44fc-bde0-2cecb6052cd1" />
+
+
+*Ejemplo: el commit [`4c07462`](https://github.com/RENFE-IS-1/RENFE-IS-1/commit/4c07462) de US-013 lleva la firma de Claude en la última línea.*
+
 | Repositorio | Commits | Con firma de IA |
 |---|---:|---:|
 | Código | 181 | **44** (24 %) |
