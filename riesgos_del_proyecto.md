@@ -295,7 +295,7 @@ Para cada riesgo se indica:
 **Estrategia:** controlar.
 
 **3.3.1 Reducción**
-- Cada historia tiene un responsable desde la planificación. Ya se hace en el sprint 3, con 13 puntos por persona.
+- En los Sprints 3 a 5, cada historia tuvo un responsable desde la planificación. Fue una medida temporal: en el Sprint 6 se quitó y el equipo se autoorganiza cogiendo tareas del Kanban (ver [Equipo y funcionamiento Scrum](equipo_y_scrum)).
 - **Formación cruzada:** cada cambio lo revisa otra persona (punto 5 de la definición de terminado del sprint 3), y quien revisa debe poder explicarlo.
 - En la reunión semanal, cada uno explica brevemente lo que ha hecho.
 
