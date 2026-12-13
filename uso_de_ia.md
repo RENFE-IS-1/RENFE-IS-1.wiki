@@ -86,6 +86,8 @@ Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Author
 | 5 | 31 | 5 |
 | 6 | 60 | 22 |
 
+*El reparto por sprint puede diferir en uno o dos commits del de [Uso de GitHub](uso_de_github), según a qué sprint se asignen los commits de los días de cambio (03/11 y 01/12); el total, 181, es el mismo. El recuento de la wiki depende de la fecha, porque la wiki siguió creciendo hasta la entrega.*
+
 **Estas cifras son un mínimo.** La firma solo aparece cuando la herramienta hace el commit. Si alguien copiaba código de un chat y lo subía él mismo, no queda rastro. Un 0 en la tabla no quiere decir que esa persona no usara IA: **todos la usamos en mayor o menor medida**, aunque algunos lo hacían desde el chat, copiando y pegando el código a mano.
 
 ## 3. Partes del código generadas con IA
@@ -124,6 +126,52 @@ Los prompts no salían bien a la primera. Con el tiempo aprendimos a escribirlos
 | **Proteger lo que ya funciona** | «implementalo sin cambiar el funcionamiento del mapa de que cuando clicamos en la línea se muestra la línea entera» |
 | **Dar una referencia** | Una imagen del plano oficial de Renfe con «puedes hacer el mapa algo más parecido al de renfe real? algo así, con la misma tipología y símbolos» |
 | **Corregir con conocimiento del dominio** | «civis no empieza en guadalajara?» y «las zonas tarifarias están mal hechas […] Asegúrate de que las zonas que pones se corresponden con las zonas reales» |
+
+### Un prompt modelo
+
+Este es un prompt real que usamos (Rodrigo, 29/11/2026) para que la IA nos explicara el proyecto completo antes de trabajar sobre él. Sigue la estructura que acabamos usando en casi todos: contexto, tareas divididas y reglas.
+
+```text
+Soy estudiante y este es el proyecto de una asignatura de Ingeniería del Software I: un planificador de rutas para Cercanías Madrid hecho con Spring Boot y desarrollado con Scrum. No lo conozco, así que explícamelo como si partiera de cero: lenguaje sencillo, intuitivo y poco técnico, pero sin saltarte detalles importantes. Si usas un término técnico, explícalo con una frase o una analogía.
+
+Dónde está todo:
+- Código: C:\Users\radze\Desktop\Workspace\RENFE-IS-1 (backend en files/backendAPI)
+- Documentación (wiki): C:\Users\radze\Desktop\Workspace\RENFE-IS-1.wiki (historias de usuario, product backlog, product goal, sprints, riesgos, diario)
+
+Divide el trabajo en estos 6 temas. Trata cada uno en su propio hilo y no mezcles contenido entre ellos:
+
+1. Visión general y división del trabajo: qué hace la app, el product goal y cómo se reparten las historias de usuario por épicas, con su prioridad, tamaño y responsable si consta.
+2. Librerías y herramientas: cada librería, framework y herramienta que interviene (build, base de datos, testing, control de versiones, etc.), para qué sirve y dónde se usa.
+3. Jerarquía de archivos y clases: estructura de carpetas y un diagrama UML de las clases principales y sus relaciones, con una explicación de cada paquete.
+4. Errores y fallos: revisa el código, arranca la app, prueba los endpoints y contrasta lo implementado con los criterios de aceptación de la wiki. Para cada problema indica dónde está, cómo lo has comprobado (leído en el código, ejecutado o deducido de la wiki), su gravedad y una posible solución. No inventes fallos: separa lo confirmado de lo sospechoso.
+5. Historias que faltan en la documentación: qué historias de usuario no descritas harían falta para cumplir el product goal, y por qué.
+6. Estado de las historias: qué historias están completadas, cuáles parciales y cuáles pendientes, contrastando la wiki con el código real. Preséntalo en una tabla.
+
+Reglas:
+- Hazlo de uno en uno, en el orden indicado. Al terminar cada tema, resume en dos líneas lo esencial y espera a que yo diga "siguiente".
+- Responde en el chat, con diagramas inline cuando ayuden (el UML en el tema 3, y un esquema de flujo si te sirve en el 1).
+- Si algo no está claro en la wiki o en el código, dímelo en lugar de suponerlo.
+- No modifiques ningún archivo del proyecto: solo lectura, y solo ejecuta la app para probarla.
+```
+
+**Qué tiene este prompt y por qué funciona:**
+
+| Parte | En el prompt | Para qué sirve |
+|---|---|---|
+| **Contexto** | Quién lo pide, qué es el proyecto y con qué tecnologías está hecho | La IA ajusta la respuesta al proyecto real y no a uno genérico. |
+| **Nivel de la respuesta** | «Lenguaje sencillo […] Si usas un término técnico, explícalo» | Las respuestas se entienden sin conocer el código de antemano. |
+| **Dónde está todo** | Las carpetas del código y de la wiki | Trabaja sobre los archivos reales en lugar de suponerlos. |
+| **Tareas divididas** | 6 temas, cada uno en su hilo | Respuestas más profundas y ordenadas que una sola pregunta enorme. |
+| **Criterios de calidad** | «No inventes fallos: separa lo confirmado de lo sospechoso» e indicar cómo se comprobó cada cosa | Evita que la IA rellene huecos con suposiciones. |
+| **Control del ritmo** | Resumir en dos líneas y esperar a «siguiente» | Podemos revisar cada parte antes de seguir. |
+| **Que pregunte** | «Si algo no está claro […] dímelo en lugar de suponerlo» | Las dudas salen a la luz en lugar de convertirse en errores. |
+| **Límites** | «No modifiques ningún archivo del proyecto: solo lectura» | Nada se cambia sin que lo decidamos nosotros. |
+
+### Cómo mejorábamos los prompts
+
+- **Usábamos otros LLM para mejorar nuestros prompts.** Escribíamos una primera versión con lo que queríamos y le pedíamos a otro modelo que la revisara: que la ordenara, que añadiera lo que faltaba y que la hiciera más clara. El prompt resultante, ya estructurado como el del ejemplo, era el que le dábamos a la IA que iba a hacer el trabajo.
+- **Pedíamos a la IA que nos hiciera preguntas.** Antes de empezar una tarea, le pedíamos que nos preguntara todo lo que no tuviera claro sobre qué queríamos que hiciese, en lugar de suponerlo. Así detectábamos a tiempo lo que no habíamos explicado bien.
+- **Íbamos refinando sobre el resultado**, con las pautas de la tabla anterior, como se ve en el ejemplo del plano.
 
 ### El ejemplo del plano de Cercanías
 
