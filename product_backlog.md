@@ -107,7 +107,7 @@ Se detectaron al revisar el código el 04/12/2026. Van antes que cualquier tarea
 
 **Alias:** T-API.
 
-**Estado en el Kanban:** En curso.
+**Estado en el Kanban:** Completada.
 
 **Descripción**
 
@@ -165,7 +165,7 @@ Elemento técnico del Product Backlog: obtener los horarios oficiales y los dato
 
 **Da soporte a:** US-001, US-002, US-011, US-022, US-027, US-028 y US-034.
 
-**Estado en el Kanban:** En revisión.
+**Estado en el Kanban:** Completada.
 
 **Descripción**
 
