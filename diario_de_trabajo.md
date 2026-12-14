@@ -2,7 +2,7 @@
 
 ## Criterio del diario
 
-Este diario resume, día a día, los cambios relevantes de los commits del proyecto hasta el **08/12/2026**. Recoge:
+Este diario resume, día a día, los cambios relevantes de los commits del proyecto hasta el **13/12/2026**. Recoge:
 
 - El repositorio anterior `pedrovipo2007-design/proyectoIS1`, desde el 29/09/2026.
 - El repositorio actual `RENFE-IS-1/RENFE-IS-1`, desde el 06/10/2026.
@@ -257,6 +257,30 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 - **Rodrigo:** Reescribió el README del repositorio: nombre, requisitos (Java 17 y Spring Boot 4.1.1), comandos para arrancar y probar, pruebas, licencia y origen de los datos.
 - **Diego:** Escribió la Sprint 6 Review y la Sprint 6 Retrospective, con la actualización de riesgos; añadió a la checklist de finalización su historial y la comprobación al cierre; cerró las decisiones D-07 y D-13, y creó la página «Archivo» con los documentos que salen del índice.
 - **Sergio:** Completó el archivo y el índice de Home, pasó el diagrama de clases y el mapa SVG antiguo del repositorio a la wiki, limpió el repositorio (`.claude` y `.gitignore`) y actualizó este diario hasta el 08/12/2026.
+
+## 09/12/2026
+
+- **Sergio:** Añadió al final del diario el recuento de commits y líneas de cada persona, sumando el repositorio de código y la wiki.
+
+## 11/12/2026
+
+- **Rodrigo:** Actualizó la portada y la checklist de finalización, subió la respuesta del grupo Sombras y creó la «Guía de la wiki», enlazada en la barra lateral.
+- **Rodrigo:** Empezó la memoria final con las páginas de Introducción, Equipo y funcionamiento Scrum, Uso de GitHub y Limitaciones y trabajo futuro, enlazadas en la portada y en la barra lateral, y las completó con capturas de la app, los canales de Discord y lo que mejoró el equipo a lo largo del proyecto.
+
+## 12/12/2026
+
+- **Íñigo:** Escribió las páginas de Sprint Reviews, Sprint Retrospectives y Sprint Plannings de la memoria, con el contenido de cada sprint y su análisis, y las enlazó en la barra lateral y en la portada.
+- **Sergio:** Escribió las páginas de Historias de usuario, Product Backlog, Sprint Backlogs, Kanban y Trabajo de cada miembro de la memoria. Amplió la estimada frente a real con las historias completadas después del 08/12 (calibración con 28 historias) y puso los estados del Kanban a 12/12 en las historias de usuario y en el Product Backlog.
+- **Sergio:** Revisó los Sprint Plannings y los Sprint Backlogs originales, pasó a MoSCoW las prioridades de R07 y R08 en la gestión de riesgos, ordenó el menú lateral con el desplegable «Memoria» en el orden del PDF de la entrega y creó la página «Notas para fusionar la memoria».
+- **Pit:** Escribió la página Código y pruebas de la memoria (herramientas, organización del código, estrategia, cobertura y evolución de las pruebas, problemas y qué aprendimos) y el primer borrador de Uso de IA.
+
+## 13/12/2026
+
+- **Pit:** Completó Uso de IA con las respuestas del equipo y la reorganizó según las instrucciones de la entrega: modo de empleo, partes del código generadas con IA, diseño de los prompts y diálogos del plano de Cercanías. Añadió a Código y pruebas capturas, la gráfica de la evolución de las pruebas y cómo se usaban durante el desarrollo, completó su sección y su reflexión en Trabajo de cada miembro y unificó el recuento de commits del diario, Uso de GitHub y Uso de IA.
+- **Diego:** Escribió las páginas de Gestión de riesgos y Revisiones técnicas formales de la memoria, enlazadas en la barra lateral, y añadió su reflexión en Trabajo de cada miembro y en Uso de IA.
+- **Íñigo:** Añadió su reflexión en Trabajo de cada miembro y en Uso de IA.
+- **Rodrigo:** Añadió su reflexión en Trabajo de cada miembro y en Uso de IA y actualizó Limitaciones y trabajo futuro.
+- **Sergio:** Completó las notas para fusionar la memoria con los pasos y el texto de la release, ajustó en la gestión de riesgos las estrategias de R03 y R07 y contó los commits de código por sprint en Uso de GitHub con el mismo criterio que en Uso de IA.
 
 ---
 
