@@ -294,29 +294,29 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 
 ## Recuento de commits y líneas
 
-*Actualizado el 09/12/2026.*
+*Actualizado el 14/12/2026.*
 
-Sacado del historial de git de los dos repositorios (código, último commit `9f36c1e`; wiki, `dd08ac5`). Incluye a Sergio, cuyas contribuciones no aparecen ahora en la página de estadísticas de GitHub. Cuenta también los commits de fusión (*merge*), con el mismo criterio que [Uso de GitHub](uso_de_github) y [Uso de IA](uso_de_ia); las líneas no incluyen los archivos binarios.
+Sacado del historial de git de los dos repositorios (código, último commit `9f36c1e`; wiki, `5cf0aab`, del 13/12/2026). Incluye a Sergio, cuyas contribuciones no aparecen ahora en la página de estadísticas de GitHub. Cuenta también los commits de fusión (*merge*), con el mismo criterio que [Uso de GitHub](uso_de_github) y [Uso de IA](uso_de_ia); las líneas no incluyen los archivos binarios.
 
 ### Commits
 
 | Persona | Código | Wiki | Total |
 |---|--:|--:|--:|
-| Sergio | 56 | 147 | 203 |
-| Rodrigo | 30 | 81 | 111 |
-| Pit | 41 | 27 | 68 |
-| Íñigo | 28 | 32 | 60 |
-| Diego | 26 | 12 | 38 |
-| **Total** | **181** | **299** | **480** |
+| Sergio | 56 | 227 | 283 |
+| Rodrigo | 30 | 97 | 127 |
+| Pit | 41 | 55 | 96 |
+| Íñigo | 28 | 37 | 65 |
+| Diego | 26 | 20 | 46 |
+| **Total** | **181** | **436** | **617** |
 
 ### Líneas añadidas y quitadas
 
 | Persona | Código, todo (añadidas / quitadas) | Código sin datos GTFS ni CSV (añadidas / quitadas) | Wiki (añadidas / quitadas) |
 |---|--:|--:|--:|
-| Sergio | 456.116 / 411.886 | 5.199 / 578 | 4.946 / 1.606 |
-| Rodrigo | 254.354 / 264.540 | 5.037 / 1.336 | 2.219 / 1.333 |
-| Pit | 8.358 / 1.300 | 8.351 / 1.293 | 3.256 / 739 |
-| Íñigo | 8.214 / 3.582 | 7.071 / 2.876 | 1.136 / 468 |
-| Diego | 19.853 / 15.244 | 19.852 / 15.243 | 122 / 56 |
+| Sergio | 456.116 / 411.886 | 5.199 / 578 | 9.711 / 2.337 |
+| Rodrigo | 254.354 / 264.540 | 5.037 / 1.336 | 2.871 / 1.370 |
+| Pit | 8.358 / 1.300 | 8.351 / 1.293 | 4.015 / 821 |
+| Íñigo | 8.214 / 3.582 | 7.071 / 2.876 | 2.496 / 471 |
+| Diego | 19.853 / 15.244 | 19.852 / 15.243 | 1.317 / 407 |
 
 La columna «todo» es la que da GitHub: incluye los horarios GTFS (`.txt`), que se subían y se quitaban enteros con cada actualización, así que no mide trabajo. La columna sin datos es la más fiel al código escrito.
