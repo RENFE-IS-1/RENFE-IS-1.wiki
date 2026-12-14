@@ -56,7 +56,7 @@ Las decisiones de gestión (qué historias entraban, sus prioridades, el reparto
 
 Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Authored-By: Claude`). Contando esas firmas en el historial hasta el 14/12/2026 (el código no cambia desde el 08/12, fin del desarrollo), con el mismo criterio que [Uso de GitHub](uso_de_github) y el [diario](diario_de_trabajo#recuento-de-commits-y-líneas) (commits de fusión incluidos):
 
-<img width="1489" height="240" alt="Commit con la firma Co-Authored-By de Claude" src="https://github.com/user-attachments/assets/6b0db310-f52b-44fc-bde0-2cecb6052cd1" />
+<img width="1489" alt="Commit con la firma Co-Authored-By de Claude" src="https://github.com/user-attachments/assets/6b0db310-f52b-44fc-bde0-2cecb6052cd1" />
 
 
 *Ejemplo: el commit [`4c07462`](https://github.com/RENFE-IS-1/RENFE-IS-1/commit/4c07462) de US-013 lleva la firma de Claude en la última línea.*

@@ -30,7 +30,7 @@ La app es un **backend en Java con Spring Boot** que ofrece una API REST y una *
 | **Maven Wrapper** (`mvnw`) | Compilar, arrancar y probar sin instalar Maven: `mvnw.cmd spring-boot:run` y `mvnw.cmd test`. |
 
 
-<img width="1900" height="873" alt="Swagger UI con los endpoints de la API" src="https://github.com/user-attachments/assets/36c6643d-4173-419d-8ee1-6f0af8ee5d6e" />
+<img width="1900" alt="Swagger UI con los endpoints de la API" src="https://github.com/user-attachments/assets/36c6643d-4173-419d-8ee1-6f0af8ee5d6e" />
 
 ### Frontend
 
@@ -90,7 +90,7 @@ Todo el código está en [`files/backendAPI`](https://github.com/RENFE-IS-1/RENF
 Por eso el código tiene **dos grupos de paquetes**: los que vienen de la versión de terminal (Java puro, sin Spring) y los que se añadieron con Spring Boot (`com.backendapi`).
 
 
-<img width="800" height="605" alt="Paquetes del backend en el Project Explorer de Eclipse" src="https://github.com/user-attachments/assets/643068d4-ad71-4490-b8e6-d959c008a8d6" />
+<img width="800" alt="Paquetes del backend en el Project Explorer de Eclipse" src="https://github.com/user-attachments/assets/643068d4-ad71-4490-b8e6-d959c008a8d6" />
 
 ### Paquetes que vienen de la terminal: la red de Cercanías
 
@@ -150,7 +150,7 @@ Por ejemplo, cuando un viajero busca una ruta en la web:
 **A 08/12/2026: 404 pruebas automáticas en 35 clases, todas en verde y sin depender de Internet** (ver la [comprobación de cierre](checklist_dod)). Hay casi tantas líneas de pruebas (unas 7.900) como de código (unas 9.300).
 
 
-<img width="1860" height="850" alt="Las 404 pruebas en verde en la vista JUnit de Eclipse" src="https://github.com/user-attachments/assets/9c3dbe51-cd0a-4dfc-bb98-53bd39e26d3b" />
+<img width="1860" alt="Las 404 pruebas en verde en la vista JUnit de Eclipse" src="https://github.com/user-attachments/assets/9c3dbe51-cd0a-4dfc-bb98-53bd39e26d3b" />
 
 ### Cómo se ejecutan
 
@@ -284,7 +284,7 @@ Que una clase aparezca en una prueba no quiere decir que se prueben todos sus m�
 
 ## 5. Evolución de las pruebas sprint a sprint
 
-<img width="1500" height="720" alt="Evolución del número de pruebas a lo largo del proyecto" src="https://github.com/user-attachments/assets/2531c931-6f3f-4812-913b-470749e20594" />
+<img width="1500" alt="Evolución del número de pruebas a lo largo del proyecto" src="https://github.com/user-attachments/assets/2531c931-6f3f-4812-913b-470749e20594" />
 
 
 Los números son las pruebas que había en `main` en cada momento, contadas en el historial de commits. Pueden diferir en una o dos de las que dice algún mensaje de commit, porque esas se ejecutaron antes de juntar los cambios de otros compañeros.
