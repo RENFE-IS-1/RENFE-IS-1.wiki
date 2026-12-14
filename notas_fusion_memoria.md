@@ -99,7 +99,7 @@ Antes de fusionar, comprobar que cada copia coincide 1:1 con su original. A 12/1
 La entrega final es una release de GitHub el 18/12. Antes de hacerla:
 
 - **Diario de trabajo:** añadir los días que falten y **sustituir** el recuento de commits y líneas del final por uno nuevo. Solo hay un recuento, el del final; no se añade otro. Lo único que cambia de la cabecera es la línea «*Actualizado el …*» que hay debajo del título del recuento.
-- **Trabajo de cada miembro:** cada persona añade su reflexión al final de su sección. A 13/12 ya están las de Sergio, Pit y Diego; **faltan las de Rodrigo e Íñigo**. En la sección de Diego el título «**Reflexión**» sale dos veces: hay que dejar uno.
+- **Trabajo de cada miembro:** cada persona añade su reflexión al final de su sección. A 13/12 ya están las de Sergio, Pedro y Diego; **faltan las de Rodrigo e Íñigo**. En la sección de Diego el título «**Reflexión**» sale dos veces: hay que dejar uno.
 - **Uso de IA (apartado 5):** Ya está redactada. Solo quedan las frases de **Rodrigo e Íñigo** en «Cada miembro» del apartado 6 (marcadas con «[COMPLETAR]»). Además, las instrucciones de la entrega piden expresamente **partes del código generado, cómo se diseñaron y refinaron los prompts y diálogos con la IA**: conviene añadir algún ejemplo real de cada cosa.
 - **Recuentos de commits:** los del código ya son finales (no cambia desde el 08/12), pero los de la **wiki** siguen subiendo con cada cambio. Justo antes de la release, contarlos otra vez y poner la misma cifra y la misma fecha en todos los sitios:
   - el recuento del final del [Diario de trabajo](diario_de_trabajo) (ver el punto anterior);

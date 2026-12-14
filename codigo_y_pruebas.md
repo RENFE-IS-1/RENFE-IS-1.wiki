@@ -1,6 +1,6 @@
 # Código y pruebas
 
-**Autor:** Pit
+**Autor:** Pedro Vicente Polo
 **Fecha:** 12/12/2026
 
 ## Índice
@@ -295,8 +295,8 @@ Los números son las pruebas que había en `main` en cada momento, contadas en e
 | 2 | 02/10 – 16/10 | 0 | El 06/10 se subieron 18 pruebas JUnit de US-004 y se quitaron ese mismo día: Eclipse daba errores con el `.classpath` y la carpeta `data/`. La [retrospectiva](sprint_2_retrospective) lo recoge como uno de los problemas del sprint. |
 | 3 | 20/10 – 03/11 | 41 | Pedro recupera las pruebas automáticas: cargador GTFS, búsqueda de estaciones, próximas llegadas, buscador de rutas y la API. Se documenta cómo ejecutarlas. Llegan a `main` el 04/11. |
 | 4 | 03/11 – 17/11 | 48 | Pruebas del cliente de Renfe con respuestas simuladas, sin Internet. El backend llegó a no compilar y hubo que corregirlo junto con las pruebas de integración de llegadas ([evidencias](S4_Tests)). La [retrospectiva](sprint_4_retrospective) fija que ninguna prueba dependa de Internet. |
-| 5 | 17/11 – 01/12 | 297 | El gran salto: cada historia nueva llega con sus pruebas. Cuentas y preferencias (Diego, 22/11), incidencias (Pit, 22–29/11), análisis para analistas (Rodrigo, 29/11) y horarios automáticos con el GTFS de prueba (US-033, 30/11). |
-| 6 | 01/12 – 15/12 | 404 | Precio por zonas y título de transporte (Íñigo y Diego), criterios pendientes de las historias revisadas (Pit). El 03/12 se borraron pruebas de favoritas y rutas guardadas, que se recuperaron el 06/12. |
+| 5 | 17/11 – 01/12 | 297 | El gran salto: cada historia nueva llega con sus pruebas. Cuentas y preferencias (Diego, 22/11), incidencias (Pedro, 22–29/11), análisis para analistas (Rodrigo, 29/11) y horarios automáticos con el GTFS de prueba (US-033, 30/11). |
+| 6 | 01/12 – 15/12 | 404 | Precio por zonas y título de transporte (Íñigo y Diego), criterios pendientes de las historias revisadas (Pedro). El 03/12 se borraron pruebas de favoritas y rutas guardadas, que se recuperaron el 06/12. |
 
 ### Qué se ve en la evolución
 

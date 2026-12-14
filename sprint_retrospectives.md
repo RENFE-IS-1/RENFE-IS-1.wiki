@@ -273,7 +273,7 @@ El resultado global es **parcialmente satisfactorio**. Hay mejoras útiles y var
 
 #### Calidad, revisión y retrabajo observados
 
-Hubo retrabajo correctivo acotado y respaldado por commits, no evidencia de que se reescribiera una funcionalidad completa por otra persona. Íñigo corrigió la clasificación geográfica de incidencias y trenes, con pruebas de regresión; Pit resolvió el arranque sin datos y la frecuencia de refresco; después Íñigo retiró la opción C8 inválida del panel. Son defectos reales encontrados durante la integración, corregidos antes de cerrar esta documentación. La revisión de Íñigo a US-017 también añadió casos límite.
+Hubo retrabajo correctivo acotado y respaldado por commits, no evidencia de que se reescribiera una funcionalidad completa por otra persona. Íñigo corrigió la clasificación geográfica de incidencias y trenes, con pruebas de regresión; Pedro resolvió el arranque sin datos y la frecuencia de refresco; después Íñigo retiró la opción C8 inválida del panel. Son defectos reales encontrados durante la integración, corregidos antes de cerrar esta documentación. La revisión de Íñigo a US-017 también añadió casos límite.
 
 Los commits de las nuevas historias incluyen pruebas, y los cambios de GTFS y análisis informan resultados de suite. La existencia de pruebas no sustituye a verificar la experiencia completa: en particular, no hay evidencia registrada de una prueba de aceptación manual de US-031 ni de una interfaz para los informes de US-008/US-030. No se convierte esa ausencia de evidencia en una afirmación de que la aplicación haya fallado.
 

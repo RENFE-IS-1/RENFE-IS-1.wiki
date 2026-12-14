@@ -66,7 +66,7 @@ Los dos riesgos cerrados se resolvieron con su estrategia: **R05** se **evitó**
 |---|---|---|---|
 | 1.0 | 02/11/2026 (final del Sprint 3) | Íñigo | Primer plan: identificación, escalas SQAS-SEI adaptadas, línea de corte y planes para los riesgos IN y H. |
 | 1.1 | 02/11/2026 | Íñigo | R06 baja de H a M con las primeras pruebas JUnit (31/10–01/11); la planificación temporal pasa al Sprint 4. |
-| 1.2 | 30/11/2026 (final del Sprint 5) | Pit | R01 baja de IN a M con la descarga automática (US-033); R09 se cierra al quitar Git LFS; R10 sube de M a H por los problemas de entorno del 30/11. |
+| 1.2 | 30/11/2026 (final del Sprint 5) | Pedro | R01 baja de IN a M con la descarga automática (US-033); R09 se cierra al quitar Git LFS; R10 sube de M a H por los problemas de entorno del 30/11. |
 | 1.3 | 08/12/2026 (Sprint 6) | Rodrigo | R02 baja de IN a M con la fuente en tiempo real conectada; R01 y R06 bajan a L; R05 se cierra; se recalcula la proporción de Pareto y se enlazan al plan los riesgos del Sprint 5 Planning. Recoge lo que pidió el acta del grupo Taller. |
 | Ajustes | 06 y 12/12/2026 | Sergio | Criterios de US-010 actualizados y prioridades de las estrategias de R07 y R08 con MoSCoW, como el resto del backlog. |
 

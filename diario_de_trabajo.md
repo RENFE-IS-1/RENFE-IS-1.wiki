@@ -17,7 +17,7 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 ## 29/09/2026
 
 - **Pedro:** Creó la base del repositorio, el README y el primer documento de historias de usuario.
-- **Pit:** Revisó y reorganizó el contenido inicial de las historias de usuario.
+- **Pedro:** Revisó y reorganizó el contenido inicial de las historias de usuario.
 - **Íñigo:** Amplió el documento de historias de usuario hasta la versión 0.2.
 
 ## 30/09/2026
@@ -57,8 +57,8 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 
 - **Rodrigo:** Reorganizó la estructura del repositorio y separó los archivos Java y los datos para facilitar el mantenimiento.
 - **Rodrigo:** Ajustó el gitignore y corrigió la organización de archivos generados o propios del entorno de desarrollo.
-- **Pit:** Preparó el uso de Git LFS y documentó la descarga automática de datos y horarios.
-- **Pit:** Retiró del repositorio de código la documentación que ya se estaba trasladando a la wiki.
+- **Pedro:** Preparó el uso de Git LFS y documentó la descarga automática de datos y horarios.
+- **Pedro:** Retiró del repositorio de código la documentación que ya se estaba trasladando a la wiki.
 
 ## 22/10/2026
 
@@ -128,9 +128,9 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 
 ## 15/11/2026
 
-- **Pit:** Corrigió problemas de compilación del backend y actualizó la prueba de integración de llegadas.
-- **Pit:** Añadió validaciones de posiciones de Renfe y pruebas de fallos de actualización.
-- **Pit:** Mejoró la accesibilidad y los estados visibles de la interfaz.
+- **Pedro:** Corrigió problemas de compilación del backend y actualizó la prueba de integración de llegadas.
+- **Pedro:** Añadió validaciones de posiciones de Renfe y pruebas de fallos de actualización.
+- **Pedro:** Mejoró la accesibilidad y los estados visibles de la interfaz.
 
 ## 16/11/2026
 
@@ -140,7 +140,7 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 
 ## 17/11/2026
 
-- **Pit:** Añadió a la wiki una página de documentación de pruebas.
+- **Pedro:** Añadió a la wiki una página de documentación de pruebas.
 
 ## 20/11/2026
 
@@ -150,15 +150,15 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 
 - **Diego:** Añadió pruebas automatizadas para autenticación, gestión de usuarios, preferencias y mapa de trenes en tiempo real. Estos commits registran la incorporación de pruebas, no por sí solos su resultado de ejecución.
 - **Íñigo:** Revisó la gestión de cuentas **US-013** y casos límite.
-- **Pit:** Añadió modelos y repositorio para incidencias, una primera lista de incidencias, pruebas y documentación de evidencias del Sprint 4.
+- **Pedro:** Añadió modelos y repositorio para incidencias, una primera lista de incidencias, pruebas y documentación de evidencias del Sprint 4.
 
 ## 23/11/2026
 
-- **Pit:** Añadió servicios de detección y gestión de incidencias y sus pruebas.
+- **Pedro:** Añadió servicios de detección y gestión de incidencias y sus pruebas.
 
 ## 24/11/2026
 
-- **Pit:** Añadió una implementación inicial para que usuarios declaren incidencias y para combinar declaraciones mediante un nivel de confianza. El mensaje del commit la presenta como propuesta sujeta a aceptación del equipo.
+- **Pedro:** Añadió una implementación inicial para que usuarios declaren incidencias y para combinar declaraciones mediante un nivel de confianza. El mensaje del commit la presenta como propuesta sujeta a aceptación del equipo.
 
 ## 26/11/2026
 
@@ -169,18 +169,18 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 ## 27/11/2026
 
 - **Íñigo:** Revisó el servicio de incidencias **US-017** y añadió cobertura de casos límite.
-- **Pit:** Modificó el actualizador de tiempo real y añadió pruebas. El mensaje del commit pide a Íñigo dar seguimiento, pero el autor del cambio es Pit.
+- **Pedro:** Modificó el actualizador de tiempo real y añadió pruebas. El mensaje del commit pide a Íñigo dar seguimiento, pero el autor del cambio es Pedro.
 - **Sergio:** Sustituyó el archivo de licencia MIT por Apache License 2.0 y añadió `NOTICE`. También dejó de rastrear la carpeta de la wiki en el repositorio de código, que conserva su propio historial.
 - **Sergio:** Aplicó correcciones documentales según las actas: actualizó los documentos de Sprint 1, Sprint 2 y Sprint 4, hizo cambios mínimos en review y retrospective del Sprint 3 y dejó intacto su planning al no requerir cambios.
 - **Sergio:** Creó y actualizó el acta de revisión del Grupo Taller. También condensó el planning del Sprint 5 siguiendo la observación del acta de que era demasiado extenso, y actualizó este diario con los commits visibles hasta hoy.
 
 ## 28/11/2026
 
-- **Pit:** Registró los avisos oficiales de Renfe como incidencias de cada línea afectada, sin duplicarlas y cerrándolas cuando desaparecen del feed de alertas; añadió pruebas. **US-017.**
+- **Pedro:** Registró los avisos oficiales de Renfe como incidencias de cada línea afectada, sin duplicarlas y cerrándolas cuando desaparecen del feed de alertas; añadió pruebas. **US-017.**
 
 ## 29/11/2026
 
-- **Pit:** Añadió la consulta pública de incidencias activas, con filtro por línea que muestra también las finalizadas en las últimas 24 horas, y sus pruebas. **US-031.**
+- **Pedro:** Añadió la consulta pública de incidencias activas, con filtro por línea que muestra también las finalizadas en las últimas 24 horas, y sus pruebas. **US-031.**
 - **Rodrigo:** Incorporó los análisis de impacto de incidencias y de zonas mal comunicadas, con sus endpoints, informes y pruebas. Los mensajes de los commits indican 193/193 y 214/214 pruebas OK, respectivamente. **US-030 y US-008.**
 - **Rodrigo:** Retiró del repositorio los diagramas de clases antiguos (`.puml` y `.png`) y subió un nuevo diagrama UML en PDF.
 - **Rodrigo:** Retiró del repositorio de código el documento de evidencias de pruebas del Sprint 4; el mensaje del commit indica que pasa a la wiki. También añadió a la wiki una página de estado de historias y una página de evidencias de pruebas.
@@ -191,8 +191,8 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 - **Íñigo:** Unificó el filtrado del núcleo de Madrid en la detección y el análisis de incidencias para evitar falsos positivos de líneas homónimas de otros núcleos; añadió una prueba. También limitó el mapa de tiempo real a los trenes de Madrid y añadió una prueba de integración.
 - **Íñigo:** Corrigió el selector del panel de incidencias para retirar la línea C8, que no existe como tal en los horarios de Madrid (sí C8a y C8b).
 - **Rodrigo:** Implementó US-033 para descargar, validar y sustituir automáticamente el GTFS al arrancar y cada día, conservando la copia válida si falla la fuente; añadió endpoint y avisos de estado y retiró los horarios de Git LFS. El commit informa 258/258 pruebas.
-- **Pit:** Resolvió el estado vacío de la interfaz durante la carga inicial de horarios, reduciendo la consulta de refresco de 30 minutos a 10 segundos y recargando al estar listos los datos. Añadió a la web el panel de incidencias con lista, filtro, declaraciones de viajeros y cierre por gestor.
-- **Pit:** Actualizó el RSGR a la versión 1.2: redujo R01 por la renovación automática de GTFS, cerró R09 al retirar Git LFS y elevó R10 a alto por problemas de entorno y versiones documentados.
+- **Pedro:** Resolvió el estado vacío de la interfaz durante la carga inicial de horarios, reduciendo la consulta de refresco de 30 minutos a 10 segundos y recargando al estar listos los datos. Añadió a la web el panel de incidencias con lista, filtro, declaraciones de viajeros y cierre por gestor.
+- **Pedro:** Actualizó el RSGR a la versión 1.2: redujo R01 por la renovación automática de GTFS, cerró R09 al retirar Git LFS y elevó R10 a alto por problemas de entorno y versiones documentados.
 - **Íñigo y Diego:** realizaron una revisión técnica formal de Planificador de Estudios; el acta contrasta la versión `1654226` y la wiki, recoge 31 observaciones y reporta 203 pruebas correctas y comprobaciones en Chromium. El documento se identifica como borrador de posturas propuestas, sin registrar decisión final de aceptación.
 - **Pedro y Rodrigo:** revisaron SombrApp, probaron la versión web, ejecutaron la suite backend (45/45 según el informe) y redactaron recomendaciones sobre README y documentación, estimaciones del backlog, métricas/DoD y seguimiento de retrospectivas y riesgos.
 - **Sergio:** Cerró la actualización de la review y la retrospectiva del Sprint 5 con los cambios visibles del 30/11, y sincronizó la página de estado de historias y este diario. La evaluación distingue las historias implementadas en backend de las que tienen experiencia de usuario completa y no deja la valoración condicionada a actividad futura no registrada.
@@ -201,8 +201,8 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 
 ## 01/12/2026
 
-- **Pit:** Avanzó **US-031** con incidencias de las líneas frecuentes, acceso al detalle desde los resultados de rutas y avisos cuando no hay incidencias o los datos no están actualizados.
-- **Pit:** Ajustó la actualización de datos en tiempo real para consultar al arrancar sin esperar al primer intervalo y continuar después cada 60 segundos.
+- **Pedro:** Avanzó **US-031** con incidencias de las líneas frecuentes, acceso al detalle desde los resultados de rutas y avisos cuando no hay incidencias o los datos no están actualizados.
+- **Pedro:** Ajustó la actualización de datos en tiempo real para consultar al arrancar sin esperar al primer intervalo y continuar después cada 60 segundos.
 - **Sergio:** Creó el planning del Sprint 6 y su documento de retrospectiva, y actualizó la portada y la navegación de la wiki.
 
 ## 02/12/2026
@@ -217,15 +217,15 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 ## 03/12/2026
 
 - **Sergio:** Incorporó a la búsqueda de rutas los horarios en tiempo real de Renfe, permitió elegir la fecha y la hora de salida, añadió la búsqueda «llegar antes de» y un aviso para fechas pasadas, con pruebas. Trabajo relacionado con **US-011** y **US-022**.
-- **Pit:** Añadió el detalle de una estación con sus próximas llegadas y el motivo cuando no hay ninguna, con pruebas, y corrigió varios fallos al buscar Alcalá de Henares al iniciar la app. **US-025.**
-- **Pit:** Completó el detalle de cada tramo de la ruta (sentido del tren, paradas intermedias y si el dato es de tiempo real) y el motivo cuando no se encuentra ninguna ruta, con pruebas. **US-022.**
+- **Pedro:** Añadió el detalle de una estación con sus próximas llegadas y el motivo cuando no hay ninguna, con pruebas, y corrigió varios fallos al buscar Alcalá de Henares al iniciar la app. **US-025.**
+- **Pedro:** Completó el detalle de cada tramo de la ruta (sentido del tren, paradas intermedias y si el dato es de tiempo real) y el motivo cuando no se encuentra ninguna ruta, con pruebas. **US-022.**
 - **Diego:** Añadió el indicador de la última actualización del tiempo real y el reintento cuando falla la búsqueda de rutas. **US-032.** También añadió la tarjeta y el título de transporte del viajero con su ámbito zonal. **US-027.**
 - **Sergio:** Renumeró en la wiki la historia del precio como **US-034** y añadió la reflexión sobre la estimación a US-008, US-013, US-014, US-015, US-017, US-019, US-031, US-033 y US-034.
 
 ## 04/12/2026
 
 - **Sergio:** Actualizó la tabla de miembros y roles de la portada de la wiki.
-- **Pit:** Publicó la versión 1.4 de las historias de usuario, con todas las historias revisadas (criterios sin ambigüedad, épicas, razón de la prioridad y la talla, e INVEST). Rehízo el Product Backlog con las tareas técnicas de cada historia, actualizó el estado de las historias y creó la página «Mejoras y decisiones pendientes» con las decisiones D-01 a D-14.
+- **Pedro:** Publicó la versión 1.4 de las historias de usuario, con todas las historias revisadas (criterios sin ambigüedad, épicas, razón de la prioridad y la talla, e INVEST). Rehízo el Product Backlog con las tareas técnicas de cada historia, actualizó el estado de las historias y creó la página «Mejoras y decisiones pendientes» con las decisiones D-01 a D-14.
 
 ## 06/12/2026
 
@@ -243,10 +243,10 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 - **Sergio:** El mapa muestra la hora de los datos de Renfe en vez de la de la descarga, y la web cita «Origen de los datos: Renfe Operadora». **US-003.** El indicador «En vivo» pasa a ámbar con datos de más de 2 minutos. **US-032.**
 - **Sergio:** Pasó a archivos de configuración los umbrales de la detección de incidencias (**US-017**) y los precios del billete (**US-034**), y añadió la zona de Vallecas con su código nuevo en los horarios de diciembre, que dejaba sin precio las rutas de la C2 y la C7. Añadió una prueba de que al borrar la cuenta se borran también las líneas frecuentes y el título. **US-013.**
 - **Sergio:** Tareas de mantenimiento: las pruebas usan una base de datos en memoria, se borran dos clases sin uso y se recuperan los comentarios borrados el 03/12 (TT-M.2, TT-M.4 y TT-M.6).
-- **Pit:** Corrigió criterios pendientes de las historias revisadas: avisos de la C4 en rutas por C4a y C4b, búsqueda una hora más tarde, avisos junto a cada campo del formulario, origen y hora del dato en todos los tramos, posiciones del mapa cada 20 s y comparación con el periodo anterior en el análisis de incidencias, con pruebas. **US-002, US-011, US-021, US-022, US-024 y US-030**, entre otras.
-- **Pit:** Mejoró la accesibilidad: contraste de los colores, uso con teclado, enlace «Saltar al contenido» y respuestas comprimidas para conexiones lentas. **US-026.**
+- **Pedro:** Corrigió criterios pendientes de las historias revisadas: avisos de la C4 en rutas por C4a y C4b, búsqueda una hora más tarde, avisos junto a cada campo del formulario, origen y hora del dato en todos los tramos, posiciones del mapa cada 20 s y comparación con el periodo anterior en el análisis de incidencias, con pruebas. **US-002, US-011, US-021, US-022, US-024 y US-030**, entre otras.
+- **Pedro:** Mejoró la accesibilidad: contraste de los colores, uso con teclado, enlace «Saltar al contenido» y respuestas comprimidas para conexiones lentas. **US-026.**
 - **Sergio:** Puso al día en la wiki las tareas del Product Backlog y el recuento de tareas, creó la página «Fuentes de datos» y actualizó este diario con los commits visibles hasta el 07/12/2026.
-- **Pit:** Publicó la revisión de accesibilidad de la app y la prueba de rutas con conexión lenta, y dio por completada **US-026** (T-026.8 y T-026.9).
+- **Pedro:** Publicó la revisión de accesibilidad de la app y la prueba de rutas con conexión lenta, y dio por completada **US-026** (T-026.8 y T-026.9).
 - **Íñigo:** Redactó los Sprint Backlogs de los sprints 2 a 6: cada historia dividida en funcionalidades con sus criterios, su estado al cierre y hoy, y las tareas que no son historias.
 - **Sergio:** Creó el Sprint 1 Backlog y marcó en los demás cuándo aparecen por primera vez las pruebas, los riesgos, las estimaciones y la definición de terminado. Guardó en la wiki las imágenes de la portada, con su origen. Pasó a Done las tarjetas del acta del grupo Taller ya resueltas.
 
@@ -272,11 +272,11 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 - **Íñigo:** Escribió las páginas de Sprint Reviews, Sprint Retrospectives y Sprint Plannings de la memoria, con el contenido de cada sprint y su análisis, y las enlazó en la barra lateral y en la portada.
 - **Sergio:** Escribió las páginas de Historias de usuario, Product Backlog, Sprint Backlogs, Kanban y Trabajo de cada miembro de la memoria. Amplió la estimada frente a real con las historias completadas después del 08/12 (calibración con 28 historias) y puso los estados del Kanban a 12/12 en las historias de usuario y en el Product Backlog.
 - **Sergio:** Revisó los Sprint Plannings y los Sprint Backlogs originales, pasó a MoSCoW las prioridades de R07 y R08 en la gestión de riesgos, ordenó el menú lateral con el desplegable «Memoria» en el orden del PDF de la entrega y creó la página «Notas para fusionar la memoria».
-- **Pit:** Escribió la página Código y pruebas de la memoria (herramientas, organización del código, estrategia, cobertura y evolución de las pruebas, problemas y qué aprendimos) y el primer borrador de Uso de IA.
+- **Pedro:** Escribió la página Código y pruebas de la memoria (herramientas, organización del código, estrategia, cobertura y evolución de las pruebas, problemas y qué aprendimos) y el primer borrador de Uso de IA.
 
 ## 13/12/2026
 
-- **Pit:** Completó Uso de IA con las respuestas del equipo y la reorganizó según las instrucciones de la entrega: modo de empleo, partes del código generadas con IA, diseño de los prompts y diálogos del plano de Cercanías. Añadió a Código y pruebas capturas, la gráfica de la evolución de las pruebas y cómo se usaban durante el desarrollo, completó su sección y su reflexión en Trabajo de cada miembro y unificó el recuento de commits del diario, Uso de GitHub y Uso de IA.
+- **Pedro:** Completó Uso de IA con las respuestas del equipo y la reorganizó según las instrucciones de la entrega: modo de empleo, partes del código generadas con IA, diseño de los prompts y diálogos del plano de Cercanías. Añadió a Código y pruebas capturas, la gráfica de la evolución de las pruebas y cómo se usaban durante el desarrollo, completó su sección y su reflexión en Trabajo de cada miembro y unificó el recuento de commits del diario, Uso de GitHub y Uso de IA.
 - **Diego:** Escribió las páginas de Gestión de riesgos y Revisiones técnicas formales de la memoria, enlazadas en la barra lateral, y añadió su reflexión en Trabajo de cada miembro y en Uso de IA.
 - **Íñigo:** Añadió su reflexión en Trabajo de cada miembro y en Uso de IA.
 - **Rodrigo:** Añadió su reflexión en Trabajo de cada miembro y en Uso de IA y actualizó Limitaciones y trabajo futuro.
@@ -304,7 +304,7 @@ Sacado del historial de git de los dos repositorios (código, último commit `9f
 |---|--:|--:|--:|
 | Sergio | 56 | 227 | 283 |
 | Rodrigo | 30 | 97 | 127 |
-| Pit | 41 | 55 | 96 |
+| Pedro | 41 | 55 | 96 |
 | Íñigo | 28 | 37 | 65 |
 | Diego | 26 | 20 | 46 |
 | **Total** | **181** | **436** | **617** |
@@ -315,7 +315,7 @@ Sacado del historial de git de los dos repositorios (código, último commit `9f
 |---|--:|--:|--:|
 | Sergio | 456.116 / 411.886 | 5.199 / 578 | 9.711 / 2.337 |
 | Rodrigo | 254.354 / 264.540 | 5.037 / 1.336 | 2.871 / 1.370 |
-| Pit | 8.358 / 1.300 | 8.351 / 1.293 | 4.015 / 821 |
+| Pedro | 8.358 / 1.300 | 8.351 / 1.293 | 4.015 / 821 |
 | Íñigo | 8.214 / 3.582 | 7.071 / 2.876 | 2.496 / 471 |
 | Diego | 19.853 / 15.244 | 19.852 / 15.243 | 1.317 / 407 |
 

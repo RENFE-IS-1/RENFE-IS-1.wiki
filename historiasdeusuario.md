@@ -635,7 +635,7 @@ Como analista de movilidad, quiero ver qué zonas tienen poco tren o quedan lejo
 
 **Reflexión sobre la estimación:** La talla L (8 puntos) parece ajustada a la baja: `9dba111` añadió 925 líneas de backend y pruebas, incluidas 21 pruebas nuevas, y `819f3f8` incorporó una interfaz compartida con US-030. Las líneas no miden horas y no hay un registro horario suficiente para cuantificar el desvío.
 
-**Estimada frente a real (08/12/2026):** L → L, pero en el límite. Rodrigo hizo el cálculo en un día (`9dba111`, 925 líneas con 21 pruebas) y Pit hizo la pantalla al día siguiente (`819f3f8`, compartida con US-030). El 07/12 hubo correcciones (`3713661`). Son 3 días con commits y 2 personas, cerca del máximo de una L. La próxima vez conviene separar el cálculo de la pantalla del analista.
+**Estimada frente a real (08/12/2026):** L → L, pero en el límite. Rodrigo hizo el cálculo en un día (`9dba111`, 925 líneas con 21 pruebas) y Pedro hizo la pantalla al día siguiente (`819f3f8`, compartida con US-030). El 07/12 hubo correcciones (`3713661`). Son 3 días con commits y 2 personas, cerca del máximo de una L. La próxima vez conviene separar el cálculo de la pantalla del analista.
 
 ### US-009 — Estudiar una parada nueva
 
@@ -936,7 +936,7 @@ Como viajero, quiero un formulario sencillo para indicar origen, destino, hora y
 - **S:** sí. M.
 - **T:** sí. Cada criterio es un comportamiento visible.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. El formulario existía desde el prototipo del Sprint 3; los avisos junto a cada campo y el bloqueo mientras calcula se cerraron el 07/12 (`3713661`, Pit), en un commit compartido con US-022.
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. El formulario existía desde el prototipo del Sprint 3; los avisos junto a cada campo y el bloqueo mientras calcula se cerraron el 07/12 (`3713661`, Pedro), en un commit compartido con US-022.
 
 ### US-022 — Ver los resultados de una ruta de forma comprensible
 
@@ -1220,7 +1220,7 @@ Como viajero, quiero ver en la app las incidencias de mis líneas para decidir s
 
 **Reflexión sobre la estimación:** L (8 puntos) parece razonable, aunque ajustada, para integrar y presentar incidencias con sus estados. Los commits `ce9ca22`, `48336ac`, `6bdf0e1`, `1cdec49` y `051b479` suman 868 altas y 23 bajas en código, interfaz y pruebas; no hay horas registradas y las LOC no permiten medir por sí solas el esfuerzo.
 
-**Estimada frente a real (08/12/2026):** L → L, bien estimada. Pit la hizo en tres días (del 29/11 al 01/12), con un commit por criterio (`ce9ca22`, `48336ac`, `6bdf0e1` y `1cdec49`). Son unas 870 líneas, unas 350 de ellas de pruebas, y después solo hubo pequeñas correcciones (`051b479` y `3713661`).
+**Estimada frente a real (08/12/2026):** L → L, bien estimada. Pedro la hizo en tres días (del 29/11 al 01/12), con un commit por criterio (`ce9ca22`, `48336ac`, `6bdf0e1` y `1cdec49`). Son unas 870 líneas, unas 350 de ellas de pruebas, y después solo hubo pequeñas correcciones (`051b479` y `3713661`).
 
 ### US-032 — Entender los errores, los resultados vacíos y los datos antiguos
 
@@ -1298,7 +1298,7 @@ Como viajero, quiero avisar de una incidencia que estoy viendo en una línea par
 
 **Origen**
 
-- Se añadió el 06/12/2026. La función ya estaba hecha (commits de Pit del 29 y 30/11: declaraciones con nivel de confianza y panel de incidencias con cierre por gestor), pero no la cubría ninguna historia. Propuesta en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas).
+- Se añadió el 06/12/2026. La función ya estaba hecha (commits de Pedro del 29 y 30/11: declaraciones con nivel de confianza y panel de incidencias con cierre por gestor), pero no la cubría ninguna historia. Propuesta en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas).
 
 **INVEST**
 
@@ -1558,7 +1558,7 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 - **S:** sí. M.
 - **T:** sí. Todos son sí o no.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pit el 30/11 (`427a65b`: unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pedro el 30/11 (`427a65b`: unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
 
 ### US-018 — Recibir un email cuando hay una incidencia en mis líneas
 

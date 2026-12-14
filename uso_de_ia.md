@@ -1,6 +1,6 @@
 # Uso de IA
 
-**Autor:** Pit
+**Autor:** Pedro Vicente Polo
 **Fecha:** 13/12/2026
 
 ## Índice
@@ -73,7 +73,7 @@ Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Author
 | Íñigo | 26 / 28 | 16 / 37 |
 | Sergio | 17 / 56 | 108 / 227 |
 | Rodrigo | 1 / 30 | 2 / 97 |
-| Pit | 0 / 41 | 0 / 55 |
+| Pedro | 0 / 41 | 0 / 55 |
 | Diego | 0 / 26 | 0 / 20 |
 
 **Por sprint (solo código):**
@@ -109,12 +109,12 @@ Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Author
 | Mantenimiento: pruebas con base de datos en memoria, clases sin uso, comentarios y pruebas recuperados | TT-M, US-013, US-014, US-015 | Sergio | 6 |
 | README del repositorio | — | Rodrigo | 6 |
 
-A esto se suma el código generado desde el chat, que no deja firma: **Diego** generó con IA la práctica totalidad de su código y de sus pruebas (cuentas, favoritas, rutas guardadas, título de transporte, comparación de periodos), y **Pit**, la mayor parte del suyo (incidencias, líneas frecuentes, pantallas del analista, detalle de estaciones y tramos).
+A esto se suma el código generado desde el chat, que no deja firma: **Diego** generó con IA la práctica totalidad de su código y de sus pruebas (cuentas, favoritas, rutas guardadas, título de transporte, comparación de periodos), y **Pedro**, la mayor parte del suyo (incidencias, líneas frecuentes, pantallas del analista, detalle de estaciones y tramos).
 
 **Lo que no dejamos a la IA:**
 
 - **Las decisiones:** qué se hacía, cómo debía funcionar y los criterios de aceptación.
-- **Las primeras pruebas:** Pit escribió a mano las primeras pruebas JUnit que se quedaron en el proyecto, para entender bien cómo funcionaban antes de apoyarse en la herramienta.
+- **Las primeras pruebas:** Pedro escribió a mano las primeras pruebas JUnit que se quedaron en el proyecto, para entender bien cómo funcionaban antes de apoyarse en la herramienta.
 - **La revisión:** todo el código generado lo revisaba otro integrante, y la propia revisión encontraba casos límite que la IA no había tenido en cuenta.
 
 ## 4. Diseño y refinamiento de los prompts
@@ -314,6 +314,6 @@ No hubo ninguna norma explícita sobre qué información se podía compartir con
 
 - **Sergio:** «He usado la IA como herramienta de trabajo, no para que pensara por mí» ([trabajo de cada miembro](trabajo_de_cada_miembro)).
 - **Rodrigo:** Lo primero que he pensado al hacer la reflexión sobre la IA ha sido usar Claude. Al principio traté de hacer las cosas a mano, luego delegué en Claude las tareas más pesadas. El peligro es que la IA puede conllevar una pérdida de criterio propio, creatividad y que perdamos capacidad de pensar por nuestra cuenta. Nuestro resultado ha sido un trabajo (en mi opinión, bastante bueno) que habríamos sido totalmente incapaces de realizar en un cuatrimestre sin ayuda de la IA, tanto por falta de tiempo como de conocimientos. Pero el resultado también ha sido una aplicación que no entendemos totalmente y una documentación excesiva (según Scrum) que la mayoría ni siquiera hemos leído totalmente. Creo que la solución es en parte enseñar a usar correctamente la IA, para evitar depender de ella y aprovechar todo el potencial que ofrece. La IA tiene que ser una herramienta que facilite el desarrollo, no que haga todo por nosotros. Una herramienta que nos guíe, no que nos diga qué hacer. 
-- **Pit (Pedro):** La IA multiplica la productividad y, a primera vista, eso solo parece una ventaja. Pero ese aumento trae consigo una pérdida de control sobre el proyecto: el código puede avanzar más rápido de lo que cada uno tarda en entender lo que han hecho los demás. Lo que mejor nos funcionó para recuperar ese control fue llevar un diario de trabajo más claro y ordenado y mejorar la comunicación dentro del equipo.
+- **Pedro:** La IA multiplica la productividad y, a primera vista, eso solo parece una ventaja. Pero ese aumento trae consigo una pérdida de control sobre el proyecto: el código puede avanzar más rápido de lo que cada uno tarda en entender lo que han hecho los demás. Lo que mejor nos funcionó para recuperar ese control fue llevar un diario de trabajo más claro y ordenado y mejorar la comunicación dentro del equipo.
 - **Íñigo:** He usado la IA como una gran ayuda: prácticamente no escribí código a mano (26 de mis 28 commits de código llevan su firma). Me sirvió sobre todo para aprender a hacer cosas que nunca había hecho, como montar el backend con Spring Boot y su API REST o conectar la aplicación a la API de tiempo real de Renfe (GTFS-RT). Pero hasta una buena herramienta hay que saber usarla. Es fácil dejarse llevar y acabar trabajando tú para la IA en lugar de ella para ti: implementas cosas que no tenías previstas, te vas por las ramas y pierdes de vista la tarea en la que estabas.
 - **Diego:** He usado la IA para programar la práctica totalidad de mi código y de mis pruebas. No obstante, para mí ha sido una herramienta y no un sustituto: cada vez que creaba algo, lo revisaba a mano y lo probaba, pensando en posibles conflictos con partes anteriores del proyecto. Lo que he aprendido es que la IA te deja avanzar muy rápido, a veces demasiado. Lo único de lo que me arrepiento en parte es haberla usado para generar las pruebas unitarias, ya que te hace dudar sobre si verdaderamente crea un test sólido o uno que sale como correcto siempre. Por este motivo además de comprobar las pruebas, también hacía parte a mano.

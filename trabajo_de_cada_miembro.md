@@ -10,7 +10,7 @@ Esta página describe qué ha hecho cada miembro del equipo a lo largo del proye
 - [1. Resumen](#1-resumen)
 - [2. Sergio Vázquez Fernández](#2-sergio-vázquez-fernández)
 - [3. Rodrigo Antequera Díaz](#3-rodrigo-antequera-díaz)
-- [4. Pit (Pedro Vicente Polo)](#4-pit-pedro-vicente-polo)
+- [4. Pedro Vicente Polo](#4-pedro-vicente-polo)
 - [5. Íñigo Cueto Hernández](#5-íñigo-cueto-hernández)
 - [6. Diego Bañares Díez](#6-diego-bañares-díez)
 - [7. Cómo se repartió el trabajo](#7-cómo-se-repartió-el-trabajo)
@@ -23,7 +23,7 @@ Todos hemos sido developers: todos hemos programado y documentado. Además, Serg
 |---|---|---|
 | Sergio | Developer y Product Owner | Base del proyecto, horarios y tiempo real de Renfe, rutas y búsqueda de estaciones; historias, backlog, Kanban, revisiones recibidas, wiki, diario y organización de la memoria |
 | Rodrigo | Developer y Scrum Master | Repositorio, README y UML; análisis de US-008 y US-030; actualización automática de horarios (US-033); riesgos y estimaciones |
-| Pit | Developer | Pruebas automáticas; incidencias (US-017, US-031, US-038); líneas frecuentes (US-016); accesibilidad (US-026); versión 1.4 de las historias |
+| Pedro | Developer | Pruebas automáticas; incidencias (US-017, US-031, US-038); líneas frecuentes (US-016); accesibilidad (US-026); versión 1.4 de las historias |
 | Íñigo | Developer | Backend Spring Boot; llegadas, mapa y tiempo real; precio del billete (US-034); plan de riesgos y Sprint Backlogs |
 | Diego | Developer | Primera web; cuentas de usuario (US-013, US-014, US-015); título de transporte (US-027); comparación de periodos (US-029); review y retrospectiva del Sprint 6 |
 
@@ -99,7 +99,7 @@ Lo que más me llevo es una lección sobre mi propia forma de trabajar. Cuando u
 - Diagramas UML de clases del backend (Sprints 4 y 5).
 - Gestión de riesgos versión 1.3 (Sprint 6).
 - Estimada frente a real de las historias completadas y la calibración de las tallas.
-- RTF al grupo SombrApp, con Pit.
+- RTF al grupo SombrApp, con Pedro.
 - Memoria: [Introducción](introduccion), [Equipo y funcionamiento Scrum](equipo_y_scrum), [Uso de GitHub](uso_de_github) y [Limitaciones y trabajo futuro](limitaciones_y_trabajo_futuro), además de la Guía de la wiki.
 
 **Reflexión**
@@ -116,7 +116,7 @@ Sé que no he hecho demasiado código, en un primer momento me centré en la doc
 
 A pesar de todo, mi experiencia ha sido positiva ya que nos acerca al mundo real.
 
-## 4. Pit (Pedro Vicente Polo)
+## 4. Pedro Vicente Polo
 
 **Rol:** Developer.
 
@@ -208,4 +208,4 @@ El hecho de hacer este trabajo en equipo ha sido una experiencia enriquecedora p
 - **Sprints 3 a 5:** el planning asignaba tareas a cada persona, como medida temporal contra el riesgo [R03](gestion_de_riesgos#33-r03--reparto-desigual-y-dependencia-de-personas-clave-h) (reparto desigual del trabajo).
 - **Sprint 6:** el equipo se autoorganizó y cada uno cogió del Kanban lo pendiente.
 
-El código lo han escrito los cinco y cada parte grande de la app tiene más de un autor: las rutas son de Sergio, Íñigo y Diego; el mapa, de Sergio e Íñigo; las cuentas, de Diego, con revisión de Íñigo; las incidencias, de Pit, con revisión de Íñigo; y el análisis, de Rodrigo, Pit, Diego y Sergio. La memoria se repartió por apartados, y cada uno firma las páginas que ha escrito.
+El código lo han escrito los cinco y cada parte grande de la app tiene más de un autor: las rutas son de Sergio, Íñigo y Diego; el mapa, de Sergio e Íñigo; las cuentas, de Diego, con revisión de Íñigo; las incidencias, de Pedro, con revisión de Íñigo; y el análisis, de Rodrigo, Pedro, Diego y Sergio. La memoria se repartió por apartados, y cada uno firma las páginas que ha escrito.

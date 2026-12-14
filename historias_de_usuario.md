@@ -470,7 +470,7 @@ Como analista de movilidad, quiero ver qué zonas tienen poco tren o quedan lejo
 
 **Reflexión sobre la estimación:** La talla L (8 puntos) parece ajustada a la baja: `9dba111` añadió 925 líneas de backend y pruebas, incluidas 21 pruebas nuevas, y `819f3f8` incorporó una interfaz compartida con US-030. Las líneas no miden horas y no hay un registro horario suficiente para cuantificar el desvío.
 
-**Estimada frente a real (08/12/2026):** L → L, pero en el límite. Rodrigo hizo el cálculo en un día (`9dba111`, 925 líneas con 21 pruebas) y Pit hizo la pantalla al día siguiente (`819f3f8`, compartida con US-030). El 07/12 hubo correcciones (`3713661`). Son 3 días con commits y 2 personas, cerca del máximo de una L. La próxima vez conviene separar el cálculo de la pantalla del analista.
+**Estimada frente a real (08/12/2026):** L → L, pero en el límite. Rodrigo hizo el cálculo en un día (`9dba111`, 925 líneas con 21 pruebas) y Pedro hizo la pantalla al día siguiente (`819f3f8`, compartida con US-030). El 07/12 hubo correcciones (`3713661`). Son 3 días con commits y 2 personas, cerca del máximo de una L. La próxima vez conviene separar el cálculo de la pantalla del analista.
 
 ### US-029 — Comparar indicadores entre dos periodos
 
@@ -729,7 +729,7 @@ Como viajero, quiero un formulario sencillo para indicar origen, destino, hora y
 - **S:** sí. M.
 - **T:** sí. Cada criterio es un comportamiento visible.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. El formulario existía desde el prototipo del Sprint 3; los avisos junto a cada campo y el bloqueo mientras calcula se cerraron el 07/12 (`3713661`, Pit), en un commit compartido con US-022.
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. El formulario existía desde el prototipo del Sprint 3; los avisos junto a cada campo y el bloqueo mientras calcula se cerraron el 07/12 (`3713661`, Pedro), en un commit compartido con US-022.
 
 ### US-022 — Ver los resultados de una ruta de forma comprensible
 
@@ -1013,7 +1013,7 @@ Como viajero, quiero ver en la app las incidencias de mis líneas para decidir s
 
 **Reflexión sobre la estimación:** L (8 puntos) parece razonable, aunque ajustada, para integrar y presentar incidencias con sus estados. Los commits `ce9ca22`, `48336ac`, `6bdf0e1`, `1cdec49` y `051b479` suman 868 altas y 23 bajas en código, interfaz y pruebas; no hay horas registradas y las LOC no permiten medir por sí solas el esfuerzo.
 
-**Estimada frente a real (08/12/2026):** L → L, bien estimada. Pit la hizo en tres días (del 29/11 al 01/12), con un commit por criterio (`ce9ca22`, `48336ac`, `6bdf0e1` y `1cdec49`). Son unas 870 líneas, unas 350 de ellas de pruebas, y después solo hubo pequeñas correcciones (`051b479` y `3713661`).
+**Estimada frente a real (08/12/2026):** L → L, bien estimada. Pedro la hizo en tres días (del 29/11 al 01/12), con un commit por criterio (`ce9ca22`, `48336ac`, `6bdf0e1` y `1cdec49`). Son unas 870 líneas, unas 350 de ellas de pruebas, y después solo hubo pequeñas correcciones (`051b479` y `3713661`).
 
 ### US-032 — Entender los errores, los resultados vacíos y los datos antiguos
 
@@ -1091,7 +1091,7 @@ Como viajero, quiero avisar de una incidencia que estoy viendo en una línea par
 
 **Origen**
 
-- Se añadió el 06/12/2026. La función ya estaba hecha (commits de Pit del 29 y 30/11: declaraciones con nivel de confianza y panel de incidencias con cierre por gestor), pero no la cubría ninguna historia. Propuesta en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas).
+- Se añadió el 06/12/2026. La función ya estaba hecha (commits de Pedro del 29 y 30/11: declaraciones con nivel de confianza y panel de incidencias con cierre por gestor), pero no la cubría ninguna historia. Propuesta en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas).
 
 **INVEST**
 
@@ -1351,7 +1351,7 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 - **S:** sí. M.
 - **T:** sí. Todos son sí o no.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pit el 30/11 (`427a65b`: unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pedro el 30/11 (`427a65b`: unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
 
 ---
 
@@ -1839,7 +1839,7 @@ Elemento técnico del Product Backlog: detectar solas las incidencias de cada l�
 
 **Reflexión sobre la estimación:** L (8 puntos) parece ajustada a la baja para integrar avisos externos, detectar umbrales de retraso, evitar duplicados, cerrar incidencias y probar casos límite. `586a1f2`, `1e04b02` y `e750d57` suman 1.073 altas y 27 bajas en código/pruebas; no hay horas registradas y las LOC no permiten traducir ese volumen directamente a esfuerzo.
 
-**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Hubo siete commits de tres personas (Pit, Íñigo y Sergio) entre el 22/11 y el 07/12. A los tres de arriba se suman los dos primeros de incidencias del 22/11 (`3b8138b` y `7f5a4e7`) y dos ajustes: `ba22bbd` (contar solo trenes de Madrid) y `1182a7d` (umbrales en la configuración). La próxima vez conviene dividirla en avisos de Renfe y detección por retraso.
+**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Hubo siete commits de tres personas (Pedro, Íñigo y Sergio) entre el 22/11 y el 07/12. A los tres de arriba se suman los dos primeros de incidencias del 22/11 (`3b8138b` y `7f5a4e7`) y dos ajustes: `ba22bbd` (contar solo trenes de Madrid) y `1182a7d` (umbrales en la configuración). La próxima vez conviene dividirla en avisos de Renfe y detección por retraso.
 
 ---
 
@@ -1898,7 +1898,7 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 
 **Reflexión sobre la estimación:** L (8 puntos) parece baja para automatizar descarga y validación del GTFS, conservar una copia válida ante fallos, exponer su estado y cubrir los casos con pruebas. `a9e139e` incluye 1.826 altas y 42 bajas en código/pruebas, además de cambios en datos GTFS; hubo 44 pruebas nuevas. Las líneas no miden horas y parte del diff corresponde a datos, no a implementación.
 
-**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Es un solo commit grande (`a9e139e`: 1.842 líneas, 981 de ellas de pruebas), pero obligó a trabajar a otros: Pit tuvo que arreglar la web, que no se recargaba al terminar la descarga (`35a1ab6`, 30/11, y `9bddd05`, 01/12), y el `pull` dejó a cada miembro sin horarios (riesgo R10). La próxima vez hay que contar también el trabajo que el cambio da a los demás.
+**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Es un solo commit grande (`a9e139e`: 1.842 líneas, 981 de ellas de pruebas), pero obligó a trabajar a otros: Pedro tuvo que arreglar la web, que no se recargaba al terminar la descarga (`35a1ab6`, 30/11, y `9bddd05`, 01/12), y el `pull` dejó a cada miembro sin horarios (riesgo R10). La próxima vez hay que contar también el trabajo que el cambio da a los demás.
 
 ---
 

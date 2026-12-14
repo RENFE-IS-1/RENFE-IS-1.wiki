@@ -11,7 +11,7 @@ Este apartado recoge las revisiones técnicas formales (RTF) del proyecto, una d
 - [2. Revisiones que hicimos a otros grupos](#2-revisiones-que-hicimos-a-otros-grupos)
   - [2.1 Cómo las preparamos](#21-cómo-las-preparamos)
   - [2.2 Planificador de Estudios (Íñigo y Diego)](#22-planificador-de-estudios-íñigo-y-diego)
-  - [2.3 SombrApp (Pit y Rodrigo)](#23-sombrapp-pit-y-rodrigo)
+  - [2.3 SombrApp (Pedro y Rodrigo)](#23-sombrapp-pedro-y-rodrigo)
   - [2.4 Dos formas de hacer una revisión](#24-dos-formas-de-hacer-una-revisión)
 - [3. Revisiones que recibimos](#3-revisiones-que-recibimos)
   - [3.1 Qué revisaron y qué nos dijeron](#31-qué-revisaron-y-qué-nos-dijeron)
@@ -26,14 +26,14 @@ Este apartado recoge las revisiones técnicas formales (RTF) del proyecto, una d
 
 ## 1. Resumen
 
-Las cuatro revisiones se hicieron al final del Sprint 5. En el [Sprint 5 Planning](sprint_5_planning) se repartieron las dos que teníamos que hacer: Diego e Íñigo, al grupo del Planificador de Estudios, y Pit y Rodrigo, al grupo de SombrApp.
+Las cuatro revisiones se hicieron al final del Sprint 5. En el [Sprint 5 Planning](sprint_5_planning) se repartieron las dos que teníamos que hacer: Diego e Íñigo, al grupo del Planificador de Estudios, y Pedro y Rodrigo, al grupo de SombrApp.
 
 | Fecha | Quién revisa | Qué se revisa | Resultado | Acta |
 |---|---|---|---|---|
 | 26/11/2026 | Grupo Apuestas | Nuestro proyecto: historias, backlog, diario, riesgos, pruebas, equipo y documentos de los Sprints 1 a 5 | Objetivos cubiertos, con historias y backlog por revisar | [Acta del grupo Apuestas](Acta_RTF_Grupo_Apuestas) |
 | 27/11/2026 | Grupo Taller | Nuestro proyecto: wiki, riesgos, checklist y documentos de los Sprints 1 a 5 | Correcto con observaciones | [Acta del grupo Taller](Acta_RTF_Grupo_Taller) |
 | 22 y 30/11/2026 | Íñigo y Diego | Planificador de Estudios (Flask y SQLite) | 31 observaciones; se acepta con cambios y verificación posterior | [Acta (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Estudios.pdf) |
-| 30/11/2026 | Pit y Rodrigo | SombrApp (Expo, React Native y Node.js) | 8 propuestas priorizadas; el equipo respondió el 01/12 | [Revisión (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras.pdf) y [respuesta (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_sombras2.pdf) |
+| 30/11/2026 | Pedro y Rodrigo | SombrApp (Expo, React Native y Node.js) | 8 propuestas priorizadas; el equipo respondió el 01/12 | [Revisión (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras.pdf) y [respuesta (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_sombras2.pdf) |
 
 ---
 
@@ -79,7 +79,7 @@ La reunión, con dos representantes del grupo revisado, siguió una agenda de cu
 
 Los responsables y las fechas de esas acciones quedaron en el acta como «pendientes de acuerdo».
 
-### 2.3 SombrApp (Pit y Rodrigo)
+### 2.3 SombrApp (Pedro y Rodrigo)
 
 SombrApp es una aplicación móvil (Expo y React Native, con versión web) que calcula rutas para peatones y ciclistas con el menor tiempo posible al sol, y busca aparcamiento con sombra cerca de las facultades de la UCM. Tiene un backend en Node.js y un módulo nativo que calcula las sombras.
 
@@ -218,7 +218,7 @@ Las actas que recibimos están en la wiki como páginas y se reproducen aquí. L
 
 **Actas que hicimos a otros grupos (PDF):**
 - [Planificador de Estudios](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Estudios.pdf), de Íñigo y Diego (30/11/2026).
-- [SombrApp](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras.pdf), de Pit y Rodrigo (30/11/2026).
+- [SombrApp](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras.pdf), de Pedro y Rodrigo (30/11/2026).
 - [Respuesta de SombrApp a la revisión](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_sombras2.pdf) (01/12/2026).
 
 **Actas que recibimos:**

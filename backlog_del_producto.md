@@ -141,7 +141,7 @@ Las historias de usuario cambiaron mucho durante el proyecto, y con ellas el bac
 
 ### Sprint 1 (17/09 – 02/10): las historias originales
 
-El primer sprint consistió sobre todo en definir el proyecto y escribir las historias, sin implementar ninguna. En una primera discusión salieron las nueve primeras (US-001 a US-009: rutas, llegadas, datos de Renfe, administración de la red y análisis de la movilidad) y en una segunda otras nueve (US-010 a US-018: rutas por horario, planificar a una hora, mapa en tiempo real, cuentas, favoritos y alertas), con las que se cerraron las historias originales (versiones 0.1 y 0.2 del 29/09). Pit redactó y ordenó el primer documento, e Íñigo lo amplió.
+El primer sprint consistió sobre todo en definir el proyecto y escribir las historias, sin implementar ninguna. En una primera discusión salieron las nueve primeras (US-001 a US-009: rutas, llegadas, datos de Renfe, administración de la red y análisis de la movilidad) y en una segunda otras nueve (US-010 a US-018: rutas por horario, planificar a una hora, mapa en tiempo real, cuentas, favoritos y alertas), con las que se cerraron las historias originales (versiones 0.1 y 0.2 del 29/09). Pedro redactó y ordenó el primer documento, e Íñigo lo amplió.
 
 ### Sprint 2 (02/10 – 16/10): primeras historias en desarrollo
 

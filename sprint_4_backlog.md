@@ -89,7 +89,7 @@ El planning no la estimaba aparte porque se solapa con US-023 y US-024. Se fusio
 
 ## US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Must, L · fuera del planning
 
-El planning encargaba a Pit la accesibilidad, pero no seleccionaba la historia.
+El planning encargaba a Pedro la accesibilidad, pero no seleccionaba la historia.
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
 |:-:|---|---|:-:|:-:|

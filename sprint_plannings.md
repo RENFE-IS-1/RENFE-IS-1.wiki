@@ -221,7 +221,7 @@ US-002 y US-003 vienen del sprint 2, donde quedaron a medias. Aquí solo se abor
 - **Sergio:**
   - endpoint de estaciones por línea (US-023);
   - actualización de los horarios GTFS (US-003).
-- **Pit:** cargador GTFS más robusto (US-003, criterio 4):
+- **Pedro:** cargador GTFS más robusto (US-003, criterio 4):
   - lectura en UTF-8;
   - campos entre comillas;
   - columnas localizadas por la cabecera.
@@ -237,7 +237,7 @@ US-002 y US-003 vienen del sprint 2, donde quedaron a medias. Aquí solo se abor
 
 ##### Pruebas
 
-- **Pit:** primeras pruebas JUnit del backend:
+- **Pedro:** primeras pruebas JUnit del backend:
   - cargador GTFS;
   - búsqueda de estaciones y próximas llegadas;
   - buscador de rutas;
@@ -249,7 +249,7 @@ US-002 y US-003 vienen del sprint 2, donde quedaron a medias. Aquí solo se abor
   - reorganización del repositorio (`files/Java`, datos separados del código);
   - instrucciones de instalación en el README;
   - organización de la wiki y páginas de los sprints.
-- **Pit:**
+- **Pedro:**
   - Git LFS para los horarios;
   - paso de la documentación del repositorio a la wiki;
   - README con los requisitos (JDK 17, Maven).

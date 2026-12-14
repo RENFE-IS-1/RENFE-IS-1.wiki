@@ -56,7 +56,7 @@ Quedaron a medias la definición del proyecto y la presentación, que dependían
 |---|---|:-:|
 | Definir el proyecto | Elegir la propuesta y acordar el alcance: plataforma de movilidad para Madrid con planificación de rutas y análisis de cómo se conectan los servicios (presentación v0.2) | ◐ |
 | Organizar el equipo | Acordar los grupos de trabajo; el reparto de tareas no quedó documentado | ◐ |
-| Primeras historias de usuario | Documento de historias v0.2 (29/09): creado y revisado por Pit y ampliado por Íñigo. Ya agrupa el trabajo en nueve áreas, que serán las épicas EP-01 a EP-09, y cada historia tiene criterios de aceptación | ✅ |
+| Primeras historias de usuario | Documento de historias v0.2 (29/09): creado y revisado por Pedro y ampliado por Íñigo. Ya agrupa el trabajo en nueve áreas, que serán las épicas EP-01 a EP-09, y cada historia tiene criterios de aceptación | ✅ |
 | Repositorio inicial | Base del repositorio y README (29/09), primera subida completa (01/10) y carpetas con memoria y planificación del Sprint 1 (02/10) | ✅ |
 | Explorar los datos | Primeros horarios GTFS de Cercanías y un programa de prueba para consultarlos (30/09 y 01/10); exploración, no funcionalidad | ✅ |
 | Presentación del Sprint 1 | Presentación v0.2 en borrador, con la validación de las fuentes y la prioridad del backlog para más adelante | ◐ |
@@ -283,7 +283,7 @@ El [planning](sprint_4_planning) seleccionaba cuatro elementos (42 puntos): la i
 
 US-024 se retiró durante el sprint: dependía a la vez de la fuente, del formato común de los datos y del mapa, y su integración necesitaba más trabajo del previsto. La capa del mapa y el refresco quedaron preparados, y la historia se terminó en el Sprint 6.
 
-Las tareas sin historia salen del reparto del planning: lo que se encargó a Pit (pruebas, datos desactualizados, accesibilidad y evidencias para la review) y la persistencia que necesitaban las cuentas. Se añaden el paso a MoSCoW y el Kanban, que empiezan en este sprint. Fuera del planning se trabajó en cuatro historias, que aparecen con sus criterios como el resto: US-012, que el planning no estimaba aparte porque se solapa con el mapa y los trenes; US-014 y US-015, porque la persistencia de las cuentas ya incluía favoritas y rutas guardadas (por eso en el Sprint 5 aparecen como ya existentes), y US-026, la accesibilidad que el planning encargaba a Pit sin seleccionar la historia.
+Las tareas sin historia salen del reparto del planning: lo que se encargó a Pedro (pruebas, datos desactualizados, accesibilidad y evidencias para la review) y la persistencia que necesitaban las cuentas. Se añaden el paso a MoSCoW y el Kanban, que empiezan en este sprint. Fuera del planning se trabajó en cuatro historias, que aparecen con sus criterios como el resto: US-012, que el planning no estimaba aparte porque se solapa con el mapa y los trenes; US-014 y US-015, porque la persistencia de las cuentas ya incluía favoritas y rutas guardadas (por eso en el Sprint 5 aparecen como ya existentes), y US-026, la accesibilidad que el planning encargaba a Pedro sin seleccionar la historia.
 
 <details>
 <summary><b>Ver el Sprint Backlog completo del Sprint 4</b></summary>
@@ -373,7 +373,7 @@ El planning no la estimaba aparte porque se solapa con US-023 y US-024. Se fusio
 
 ### US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Must, L · fuera del planning
 
-El planning encargaba a Pit la accesibilidad, pero no seleccionaba la historia.
+El planning encargaba a Pedro la accesibilidad, pero no seleccionaba la historia.
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
 |:-:|---|---|:-:|:-:|
@@ -413,7 +413,7 @@ Documento original: [Sprint 5 Backlog](sprint_5_backlog)
 
 ### Relación con el planning
 
-El [planning](sprint_5_planning) no cerraba la selección: proponía un corte (US-014, US-015, US-016, US-017, US-031 y US-008 o, como alternativa, US-007, además de US-027 como otra alternativa) y encargaba a Pit y a Rodrigo confirmarlo en el Kanban. El backlog recoge el corte que se hizo: US-008 en lugar de US-007, sin US-027 y con US-030 añadida al bloque de incidencias.
+El [planning](sprint_5_planning) no cerraba la selección: proponía un corte (US-014, US-015, US-016, US-017, US-031 y US-008 o, como alternativa, US-007, además de US-027 como otra alternativa) y encargaba a Pedro y a Rodrigo confirmarlo en el Kanban. El backlog recoge el corte que se hizo: US-008 en lugar de US-007, sin US-027 y con US-030 añadida al bloque de incidencias.
 
 US-014 y US-015 ya existían antes del sprint, así que no cuentan como trabajo nuevo. US-016 no se implementó, y por eso US-031 quedó parcial: sus criterios 1 y 3 dependían de ella.
 

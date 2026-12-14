@@ -121,7 +121,7 @@
   - [1. Resumen](#1-resumen-1)
   - [2. Sergio Vázquez Fernández](#2-sergio-vázquez-fernández)
   - [3. Rodrigo Antequera Díaz](#3-rodrigo-antequera-díaz)
-  - [4. Pit (Pedro Vicente Polo)](#4-pit-pedro-vicente-polo)
+  - [4. Pedro Vicente Polo](#4-pedro-vicente-polo)
   - [5. Íñigo Cueto Hernández](#5-íñigo-cueto-hernández)
   - [6. Diego Bañares Díez](#6-diego-bañares-díez)
   - [7. Cómo se repartió el trabajo](#7-cómo-se-repartió-el-trabajo)
@@ -244,7 +244,7 @@ Con sesión iniciada, el perfil guarda estaciones favoritas, rutas habituales, l
 |---|---|---|
 | Sergio Vázquez Fernández | Product Owner y Developer | [@SergioVzFz](https://github.com/SergioVzFz) |
 | Rodrigo Antequera Díaz | Scrum Master y Developer | [@rodanteq](https://github.com/rodanteq) |
-| Pedro Vicente Polo (en Git y en el [diario](diario_de_trabajo) aparece como «Pit») | Developer | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
+| Pedro Vicente Polo (en Git aparece como «Pit») | Developer | [@pedrovipo2007-design](https://github.com/pedrovipo2007-design) |
 | Íñigo Cueto Hernández | Developer | [@icuetoh](https://github.com/icuetoh) |
 | Diego Bañares Díez | Developer | [@Guito-b](https://github.com/Guito-b) |
 
@@ -807,7 +807,7 @@ Como analista de movilidad, quiero ver qué zonas tienen poco tren o quedan lejo
 
 **Reflexión sobre la estimación:** La talla L (8 puntos) parece ajustada a la baja: `9dba111` añadió 925 líneas de backend y pruebas, incluidas 21 pruebas nuevas, y `819f3f8` incorporó una interfaz compartida con US-030. Las líneas no miden horas y no hay un registro horario suficiente para cuantificar el desvío.
 
-**Estimada frente a real (08/12/2026):** L → L, pero en el límite. Rodrigo hizo el cálculo en un día (`9dba111`, 925 líneas con 21 pruebas) y Pit hizo la pantalla al día siguiente (`819f3f8`, compartida con US-030). El 07/12 hubo correcciones (`3713661`). Son 3 días con commits y 2 personas, cerca del máximo de una L. La próxima vez conviene separar el cálculo de la pantalla del analista.
+**Estimada frente a real (08/12/2026):** L → L, pero en el límite. Rodrigo hizo el cálculo en un día (`9dba111`, 925 líneas con 21 pruebas) y Pedro hizo la pantalla al día siguiente (`819f3f8`, compartida con US-030). El 07/12 hubo correcciones (`3713661`). Son 3 días con commits y 2 personas, cerca del máximo de una L. La próxima vez conviene separar el cálculo de la pantalla del analista.
 
 #### US-029 — Comparar indicadores entre dos periodos
 
@@ -1065,7 +1065,7 @@ Como viajero, quiero un formulario sencillo para indicar origen, destino, hora y
 - **S:** sí. M.
 - **T:** sí. Cada criterio es un comportamiento visible.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. El formulario existía desde el prototipo del Sprint 3; los avisos junto a cada campo y el bloqueo mientras calcula se cerraron el 07/12 (`3713661`, Pit), en un commit compartido con US-022.
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. El formulario existía desde el prototipo del Sprint 3; los avisos junto a cada campo y el bloqueo mientras calcula se cerraron el 07/12 (`3713661`, Pedro), en un commit compartido con US-022.
 
 #### US-022 — Ver los resultados de una ruta de forma comprensible
 
@@ -1349,7 +1349,7 @@ Como viajero, quiero ver en la app las incidencias de mis líneas para decidir s
 
 **Reflexión sobre la estimación:** L (8 puntos) parece razonable, aunque ajustada, para integrar y presentar incidencias con sus estados. Los commits `ce9ca22`, `48336ac`, `6bdf0e1`, `1cdec49` y `051b479` suman 868 altas y 23 bajas en código, interfaz y pruebas; no hay horas registradas y las LOC no permiten medir por sí solas el esfuerzo.
 
-**Estimada frente a real (08/12/2026):** L → L, bien estimada. Pit la hizo en tres días (del 29/11 al 01/12), con un commit por criterio (`ce9ca22`, `48336ac`, `6bdf0e1` y `1cdec49`). Son unas 870 líneas, unas 350 de ellas de pruebas, y después solo hubo pequeñas correcciones (`051b479` y `3713661`).
+**Estimada frente a real (08/12/2026):** L → L, bien estimada. Pedro la hizo en tres días (del 29/11 al 01/12), con un commit por criterio (`ce9ca22`, `48336ac`, `6bdf0e1` y `1cdec49`). Son unas 870 líneas, unas 350 de ellas de pruebas, y después solo hubo pequeñas correcciones (`051b479` y `3713661`).
 
 #### US-032 — Entender los errores, los resultados vacíos y los datos antiguos
 
@@ -1427,7 +1427,7 @@ Como viajero, quiero avisar de una incidencia que estoy viendo en una línea par
 
 **Origen**
 
-- Se añadió el 06/12/2026. La función ya estaba hecha (commits de Pit del 29 y 30/11: declaraciones con nivel de confianza y panel de incidencias con cierre por gestor), pero no la cubría ninguna historia. Propuesta en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas).
+- Se añadió el 06/12/2026. La función ya estaba hecha (commits de Pedro del 29 y 30/11: declaraciones con nivel de confianza y panel de incidencias con cierre por gestor), pero no la cubría ninguna historia. Propuesta en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas).
 
 **INVEST**
 
@@ -1687,7 +1687,7 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 - **S:** sí. M.
 - **T:** sí. Todos son sí o no.
 
-**Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pit el 30/11 (`427a65b`: unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
+**Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pedro el 30/11 (`427a65b`: unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
 
 ---
 
@@ -2175,7 +2175,7 @@ Elemento técnico del Product Backlog: detectar solas las incidencias de cada l�
 
 **Reflexión sobre la estimación:** L (8 puntos) parece ajustada a la baja para integrar avisos externos, detectar umbrales de retraso, evitar duplicados, cerrar incidencias y probar casos límite. `586a1f2`, `1e04b02` y `e750d57` suman 1.073 altas y 27 bajas en código/pruebas; no hay horas registradas y las LOC no permiten traducir ese volumen directamente a esfuerzo.
 
-**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Hubo siete commits de tres personas (Pit, Íñigo y Sergio) entre el 22/11 y el 07/12. A los tres de arriba se suman los dos primeros de incidencias del 22/11 (`3b8138b` y `7f5a4e7`) y dos ajustes: `ba22bbd` (contar solo trenes de Madrid) y `1182a7d` (umbrales en la configuración). La próxima vez conviene dividirla en avisos de Renfe y detección por retraso.
+**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Hubo siete commits de tres personas (Pedro, Íñigo y Sergio) entre el 22/11 y el 07/12. A los tres de arriba se suman los dos primeros de incidencias del 22/11 (`3b8138b` y `7f5a4e7`) y dos ajustes: `ba22bbd` (contar solo trenes de Madrid) y `1182a7d` (umbrales en la configuración). La próxima vez conviene dividirla en avisos de Renfe y detección por retraso.
 
 ---
 
@@ -2234,7 +2234,7 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 
 **Reflexión sobre la estimación:** L (8 puntos) parece baja para automatizar descarga y validación del GTFS, conservar una copia válida ante fallos, exponer su estado y cubrir los casos con pruebas. `a9e139e` incluye 1.826 altas y 42 bajas en código/pruebas, además de cambios en datos GTFS; hubo 44 pruebas nuevas. Las líneas no miden horas y parte del diff corresponde a datos, no a implementación.
 
-**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Es un solo commit grande (`a9e139e`: 1.842 líneas, 981 de ellas de pruebas), pero obligó a trabajar a otros: Pit tuvo que arreglar la web, que no se recargaba al terminar la descarga (`35a1ab6`, 30/11, y `9bddd05`, 01/12), y el `pull` dejó a cada miembro sin horarios (riesgo R10). La próxima vez hay que contar también el trabajo que el cambio da a los demás.
+**Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Es un solo commit grande (`a9e139e`: 1.842 líneas, 981 de ellas de pruebas), pero obligó a trabajar a otros: Pedro tuvo que arreglar la web, que no se recargaba al terminar la descarga (`35a1ab6`, 30/11, y `9bddd05`, 01/12), y el `pull` dejó a cada miembro sin horarios (riesgo R10). La próxima vez hay que contar también el trabajo que el cambio da a los demás.
 
 ---
 
@@ -2377,7 +2377,7 @@ Documento original: [Sprint 1 Review](sprint_1_review)
 ##### Resultados observables
 
 - **Visión del proyecto:** la presentación v0.2 describe una plataforma de movilidad para Madrid, con planificación de rutas y análisis de cómo se conectan los servicios. Propone nueve grandes áreas de trabajo y cuatro perfiles implicados: viajeros, responsables de la red, analistas y sistemas que proporcionan datos.
-- **Historias y lista de trabajo:** el diario registra que Pedro creó el primer documento de historias de usuario, Pit lo revisó y reorganizó, e Íñigo lo amplió a la versión 0.2.
+- **Historias y lista de trabajo:** el diario registra que Pedro creó el primer documento de historias de usuario, Pedro lo revisó y reorganizó, e Íñigo lo amplió a la versión 0.2.
 - **Repositorio e instrucciones:** el diario registra la preparación del archivo de instrucciones (README) y de la estructura inicial del proyecto. Íñigo actualizó las instrucciones y preparó materiales para la presentación, y Sergio organizó las carpetas y la documentación del sprint.
 - **Exploración de datos:** el diario registra que Diego incorporó datos iniciales de horarios y preparó un programa sencillo de prueba. Fue una exploración inicial, no una funcionalidad terminada para los usuarios.
 
@@ -3035,7 +3035,7 @@ El resultado global es **parcialmente satisfactorio**. Hay mejoras útiles y var
 
 ##### Calidad, revisión y retrabajo observados
 
-Hubo retrabajo correctivo acotado y respaldado por commits, no evidencia de que se reescribiera una funcionalidad completa por otra persona. Íñigo corrigió la clasificación geográfica de incidencias y trenes, con pruebas de regresión; Pit resolvió el arranque sin datos y la frecuencia de refresco; después Íñigo retiró la opción C8 inválida del panel. Son defectos reales encontrados durante la integración, corregidos antes de cerrar esta documentación. La revisión de Íñigo a US-017 también añadió casos límite.
+Hubo retrabajo correctivo acotado y respaldado por commits, no evidencia de que se reescribiera una funcionalidad completa por otra persona. Íñigo corrigió la clasificación geográfica de incidencias y trenes, con pruebas de regresión; Pedro resolvió el arranque sin datos y la frecuencia de refresco; después Íñigo retiró la opción C8 inválida del panel. Son defectos reales encontrados durante la integración, corregidos antes de cerrar esta documentación. La revisión de Íñigo a US-017 también añadió casos límite.
 
 Los commits de las nuevas historias incluyen pruebas, y los cambios de GTFS y análisis informan resultados de suite. La existencia de pruebas no sustituye a verificar la experiencia completa: en particular, no hay evidencia registrada de una prueba de aceptación manual de US-031 ni de una interfaz para los informes de US-008/US-030. No se convierte esa ausencia de evidencia en una afirmación de que la aplicación haya fallado.
 
@@ -3402,7 +3402,7 @@ US-002 y US-003 vienen del sprint 2, donde quedaron a medias. Aquí solo se abor
 - **Sergio:**
   - endpoint de estaciones por línea (US-023);
   - actualización de los horarios GTFS (US-003).
-- **Pit:** cargador GTFS más robusto (US-003, criterio 4):
+- **Pedro:** cargador GTFS más robusto (US-003, criterio 4):
   - lectura en UTF-8;
   - campos entre comillas;
   - columnas localizadas por la cabecera.
@@ -3418,7 +3418,7 @@ US-002 y US-003 vienen del sprint 2, donde quedaron a medias. Aquí solo se abor
 
 ###### Pruebas
 
-- **Pit:** primeras pruebas JUnit del backend:
+- **Pedro:** primeras pruebas JUnit del backend:
   - cargador GTFS;
   - búsqueda de estaciones y próximas llegadas;
   - buscador de rutas;
@@ -3430,7 +3430,7 @@ US-002 y US-003 vienen del sprint 2, donde quedaron a medias. Aquí solo se abor
   - reorganización del repositorio (`files/Java`, datos separados del código);
   - instrucciones de instalación en el README;
   - organización de la wiki y páginas de los sprints.
-- **Pit:**
+- **Pedro:**
   - Git LFS para los horarios;
   - paso de la documentación del repositorio a la wiki;
   - README con los requisitos (JDK 17, Maven).
@@ -3835,7 +3835,7 @@ Las historias de usuario cambiaron mucho durante el proyecto, y con ellas el bac
 
 #### Sprint 1 (17/09 – 02/10): las historias originales
 
-El primer sprint consistió sobre todo en definir el proyecto y escribir las historias, sin implementar ninguna. En una primera discusión salieron las nueve primeras (US-001 a US-009: rutas, llegadas, datos de Renfe, administración de la red y análisis de la movilidad) y en una segunda otras nueve (US-010 a US-018: rutas por horario, planificar a una hora, mapa en tiempo real, cuentas, favoritos y alertas), con las que se cerraron las historias originales (versiones 0.1 y 0.2 del 29/09). Pit redactó y ordenó el primer documento, e Íñigo lo amplió.
+El primer sprint consistió sobre todo en definir el proyecto y escribir las historias, sin implementar ninguna. En una primera discusión salieron las nueve primeras (US-001 a US-009: rutas, llegadas, datos de Renfe, administración de la red y análisis de la movilidad) y en una segunda otras nueve (US-010 a US-018: rutas por horario, planificar a una hora, mapa en tiempo real, cuentas, favoritos y alertas), con las que se cerraron las historias originales (versiones 0.1 y 0.2 del 29/09). Pedro redactó y ordenó el primer documento, e Íñigo lo amplió.
 
 #### Sprint 2 (02/10 – 16/10): primeras historias en desarrollo
 
@@ -4483,7 +4483,7 @@ Quedaron a medias la definición del proyecto y la presentación, que dependían
 |---|---|:-:|
 | Definir el proyecto | Elegir la propuesta y acordar el alcance: plataforma de movilidad para Madrid con planificación de rutas y análisis de cómo se conectan los servicios (presentación v0.2) | ◐ |
 | Organizar el equipo | Acordar los grupos de trabajo; el reparto de tareas no quedó documentado | ◐ |
-| Primeras historias de usuario | Documento de historias v0.2 (29/09): creado y revisado por Pit y ampliado por Íñigo. Ya agrupa el trabajo en nueve áreas, que serán las épicas EP-01 a EP-09, y cada historia tiene criterios de aceptación | ✅ |
+| Primeras historias de usuario | Documento de historias v0.2 (29/09): creado y revisado por Pedro y ampliado por Íñigo. Ya agrupa el trabajo en nueve áreas, que serán las épicas EP-01 a EP-09, y cada historia tiene criterios de aceptación | ✅ |
 | Repositorio inicial | Base del repositorio y README (29/09), primera subida completa (01/10) y carpetas con memoria y planificación del Sprint 1 (02/10) | ✅ |
 | Explorar los datos | Primeros horarios GTFS de Cercanías y un programa de prueba para consultarlos (30/09 y 01/10); exploración, no funcionalidad | ✅ |
 | Presentación del Sprint 1 | Presentación v0.2 en borrador, con la validación de las fuentes y la prioridad del backlog para más adelante | ◐ |
@@ -4710,7 +4710,7 @@ El [planning](sprint_4_planning) seleccionaba cuatro elementos (42 puntos): la i
 
 US-024 se retiró durante el sprint: dependía a la vez de la fuente, del formato común de los datos y del mapa, y su integración necesitaba más trabajo del previsto. La capa del mapa y el refresco quedaron preparados, y la historia se terminó en el Sprint 6.
 
-Las tareas sin historia salen del reparto del planning: lo que se encargó a Pit (pruebas, datos desactualizados, accesibilidad y evidencias para la review) y la persistencia que necesitaban las cuentas. Se añaden el paso a MoSCoW y el Kanban, que empiezan en este sprint. Fuera del planning se trabajó en cuatro historias, que aparecen con sus criterios como el resto: US-012, que el planning no estimaba aparte porque se solapa con el mapa y los trenes; US-014 y US-015, porque la persistencia de las cuentas ya incluía favoritas y rutas guardadas (por eso en el Sprint 5 aparecen como ya existentes), y US-026, la accesibilidad que el planning encargaba a Pit sin seleccionar la historia.
+Las tareas sin historia salen del reparto del planning: lo que se encargó a Pedro (pruebas, datos desactualizados, accesibilidad y evidencias para la review) y la persistencia que necesitaban las cuentas. Se añaden el paso a MoSCoW y el Kanban, que empiezan en este sprint. Fuera del planning se trabajó en cuatro historias, que aparecen con sus criterios como el resto: US-012, que el planning no estimaba aparte porque se solapa con el mapa y los trenes; US-014 y US-015, porque la persistencia de las cuentas ya incluía favoritas y rutas guardadas (por eso en el Sprint 5 aparecen como ya existentes), y US-026, la accesibilidad que el planning encargaba a Pedro sin seleccionar la historia.
 
 <details>
 <summary><b>Ver el Sprint Backlog completo del Sprint 4</b></summary>
@@ -4800,7 +4800,7 @@ El planning no la estimaba aparte porque se solapa con US-023 y US-024. Se fusio
 
 #### US-026 — Usar la app en cualquier dispositivo y con ayudas de accesibilidad · Must, L · fuera del planning
 
-El planning encargaba a Pit la accesibilidad, pero no seleccionaba la historia.
+El planning encargaba a Pedro la accesibilidad, pero no seleccionaba la historia.
 
 | Criterio | Funcionalidad | Tarea | Cierre | Hoy |
 |:-:|---|---|:-:|:-:|
@@ -4840,7 +4840,7 @@ Documento original: [Sprint 5 Backlog](sprint_5_backlog)
 
 #### Relación con el planning
 
-El [planning](sprint_5_planning) no cerraba la selección: proponía un corte (US-014, US-015, US-016, US-017, US-031 y US-008 o, como alternativa, US-007, además de US-027 como otra alternativa) y encargaba a Pit y a Rodrigo confirmarlo en el Kanban. El backlog recoge el corte que se hizo: US-008 en lugar de US-007, sin US-027 y con US-030 añadida al bloque de incidencias.
+El [planning](sprint_5_planning) no cerraba la selección: proponía un corte (US-014, US-015, US-016, US-017, US-031 y US-008 o, como alternativa, US-007, además de US-027 como otra alternativa) y encargaba a Pedro y a Rodrigo confirmarlo en el Kanban. El backlog recoge el corte que se hizo: US-008 en lugar de US-007, sin US-027 y con US-030 añadida al bloque de incidencias.
 
 US-014 y US-015 ya existían antes del sprint, así que no cuentan como trabajo nuevo. US-016 no se implementó, y por eso US-031 quedó parcial: sus criterios 1 y 3 dependían de ella.
 
@@ -5331,7 +5331,7 @@ Los dos riesgos cerrados se resolvieron con su estrategia: **R05** se **evitó**
 |---|---|---|---|
 | 1.0 | 02/11/2026 (final del Sprint 3) | Íñigo | Primer plan: identificación, escalas SQAS-SEI adaptadas, línea de corte y planes para los riesgos IN y H. |
 | 1.1 | 02/11/2026 | Íñigo | R06 baja de H a M con las primeras pruebas JUnit (31/10–01/11); la planificación temporal pasa al Sprint 4. |
-| 1.2 | 30/11/2026 (final del Sprint 5) | Pit | R01 baja de IN a M con la descarga automática (US-033); R09 se cierra al quitar Git LFS; R10 sube de M a H por los problemas de entorno del 30/11. |
+| 1.2 | 30/11/2026 (final del Sprint 5) | Pedro | R01 baja de IN a M con la descarga automática (US-033); R09 se cierra al quitar Git LFS; R10 sube de M a H por los problemas de entorno del 30/11. |
 | 1.3 | 08/12/2026 (Sprint 6) | Rodrigo | R02 baja de IN a M con la fuente en tiempo real conectada; R01 y R06 bajan a L; R05 se cierra; se recalcula la proporción de Pareto y se enlazan al plan los riesgos del Sprint 5 Planning. Recoge lo que pidió el acta del grupo Taller. |
 | Ajustes | 06 y 12/12/2026 | Sergio | Criterios de US-010 actualizados y prioridades de las estrategias de R07 y R08 con MoSCoW, como el resto del backlog. |
 
@@ -5736,14 +5736,14 @@ Este apartado recoge las revisiones técnicas formales (RTF) del proyecto, una d
 
 ### 1. Resumen
 
-Las cuatro revisiones se hicieron al final del Sprint 5. En el [Sprint 5 Planning](sprint_5_planning) se repartieron las dos que teníamos que hacer: Diego e Íñigo, al grupo del Planificador de Estudios, y Pit y Rodrigo, al grupo de SombrApp.
+Las cuatro revisiones se hicieron al final del Sprint 5. En el [Sprint 5 Planning](sprint_5_planning) se repartieron las dos que teníamos que hacer: Diego e Íñigo, al grupo del Planificador de Estudios, y Pedro y Rodrigo, al grupo de SombrApp.
 
 | Fecha | Quién revisa | Qué se revisa | Resultado | Acta |
 |---|---|---|---|---|
 | 26/11/2026 | Grupo Apuestas | Nuestro proyecto: historias, backlog, diario, riesgos, pruebas, equipo y documentos de los Sprints 1 a 5 | Objetivos cubiertos, con historias y backlog por revisar | [Acta del grupo Apuestas](Acta_RTF_Grupo_Apuestas) |
 | 27/11/2026 | Grupo Taller | Nuestro proyecto: wiki, riesgos, checklist y documentos de los Sprints 1 a 5 | Correcto con observaciones | [Acta del grupo Taller](Acta_RTF_Grupo_Taller) |
 | 22 y 30/11/2026 | Íñigo y Diego | Planificador de Estudios (Flask y SQLite) | 31 observaciones; se acepta con cambios y verificación posterior | [Acta (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Estudios.pdf) |
-| 30/11/2026 | Pit y Rodrigo | SombrApp (Expo, React Native y Node.js) | 8 propuestas priorizadas; el equipo respondió el 01/12 | [Revisión (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras.pdf) y [respuesta (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_sombras2.pdf) |
+| 30/11/2026 | Pedro y Rodrigo | SombrApp (Expo, React Native y Node.js) | 8 propuestas priorizadas; el equipo respondió el 01/12 | [Revisión (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras.pdf) y [respuesta (PDF)](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_sombras2.pdf) |
 
 ---
 
@@ -5789,7 +5789,7 @@ La reunión, con dos representantes del grupo revisado, siguió una agenda de cu
 
 Los responsables y las fechas de esas acciones quedaron en el acta como «pendientes de acuerdo».
 
-#### 2.3 SombrApp (Pit y Rodrigo)
+#### 2.3 SombrApp (Pedro y Rodrigo)
 
 SombrApp es una aplicación móvil (Expo y React Native, con versión web) que calcula rutas para peatones y ciclistas con el menor tiempo posible al sol, y busca aparcamiento con sombra cerca de las facultades de la UCM. Tiene un backend en Node.js y un módulo nativo que calcula las sombras.
 
@@ -5928,7 +5928,7 @@ Las actas que recibimos están en la wiki como páginas y se reproducen aquí. L
 
 **Actas que hicimos a otros grupos (PDF):**
 - [Planificador de Estudios](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Estudios.pdf), de Íñigo y Diego (30/11/2026).
-- [SombrApp](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras.pdf), de Pit y Rodrigo (30/11/2026).
+- [SombrApp](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_Sombras.pdf), de Pedro y Rodrigo (30/11/2026).
 - [Respuesta de SombrApp a la revisión](https://raw.githubusercontent.com/wiki/RENFE-IS-1/RENFE-IS-1/Acta_RTF_Grupo_sombras2.pdf) (01/12/2026).
 
 **Actas que recibimos:**
@@ -6084,7 +6084,7 @@ Las actas que recibimos están en la wiki como páginas y se reproducen aquí. L
 
 ## Código y pruebas
 
-**Autor:** Pit
+**Autor:** Pedro Vicente Polo
 
 ### 1. Herramientas y tecnologías
 
@@ -6363,8 +6363,8 @@ Los números son las pruebas que había en `main` en cada momento, contadas en e
 | 2 | 02/10 – 16/10 | 0 | El 06/10 se subieron 18 pruebas JUnit de US-004 y se quitaron ese mismo día: Eclipse daba errores con el `.classpath` y la carpeta `data/`. La [retrospectiva](sprint_2_retrospective) lo recoge como uno de los problemas del sprint. |
 | 3 | 20/10 – 03/11 | 41 | Pedro recupera las pruebas automáticas: cargador GTFS, búsqueda de estaciones, próximas llegadas, buscador de rutas y la API. Se documenta cómo ejecutarlas. Llegan a `main` el 04/11. |
 | 4 | 03/11 – 17/11 | 48 | Pruebas del cliente de Renfe con respuestas simuladas, sin Internet. El backend llegó a no compilar y hubo que corregirlo junto con las pruebas de integración de llegadas ([evidencias](S4_Tests)). La [retrospectiva](sprint_4_retrospective) fija que ninguna prueba dependa de Internet. |
-| 5 | 17/11 – 01/12 | 297 | El gran salto: cada historia nueva llega con sus pruebas. Cuentas y preferencias (Diego, 22/11), incidencias (Pit, 22–29/11), análisis para analistas (Rodrigo, 29/11) y horarios automáticos con el GTFS de prueba (US-033, 30/11). |
-| 6 | 01/12 – 15/12 | 404 | Precio por zonas y título de transporte (Íñigo y Diego), criterios pendientes de las historias revisadas (Pit). El 03/12 se borraron pruebas de favoritas y rutas guardadas, que se recuperaron el 06/12. |
+| 5 | 17/11 – 01/12 | 297 | El gran salto: cada historia nueva llega con sus pruebas. Cuentas y preferencias (Diego, 22/11), incidencias (Pedro, 22–29/11), análisis para analistas (Rodrigo, 29/11) y horarios automáticos con el GTFS de prueba (US-033, 30/11). |
+| 6 | 01/12 – 15/12 | 404 | Precio por zonas y título de transporte (Íñigo y Diego), criterios pendientes de las historias revisadas (Pedro). El 03/12 se borraron pruebas de favoritas y rutas guardadas, que se recuperaron el 06/12. |
 
 #### Qué se ve en la evolución
 
@@ -6410,7 +6410,7 @@ Los números son las pruebas que había en `main` en cada momento, contadas en e
 
 ## Uso de IA
 
-**Autor:** Pit
+**Autor:** Pedro Vicente Polo
 
 ### 1. Herramientas utilizadas
 
@@ -6467,7 +6467,7 @@ Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Author
 | Íñigo | 26 / 28 | 16 / 37 |
 | Sergio | 17 / 56 | 108 / 227 |
 | Rodrigo | 1 / 30 | 2 / 97 |
-| Pit | 0 / 41 | 0 / 55 |
+| Pedro | 0 / 41 | 0 / 55 |
 | Diego | 0 / 26 | 0 / 20 |
 
 **Por sprint (solo código):**
@@ -6503,12 +6503,12 @@ Cuando la IA hace ella misma el commit, deja una firma en el mensaje (`Co-Author
 | Mantenimiento: pruebas con base de datos en memoria, clases sin uso, comentarios y pruebas recuperados | TT-M, US-013, US-014, US-015 | Sergio | 6 |
 | README del repositorio | — | Rodrigo | 6 |
 
-A esto se suma el código generado desde el chat, que no deja firma: **Diego** generó con IA la práctica totalidad de su código y de sus pruebas (cuentas, favoritas, rutas guardadas, título de transporte, comparación de periodos), y **Pit**, la mayor parte del suyo (incidencias, líneas frecuentes, pantallas del analista, detalle de estaciones y tramos).
+A esto se suma el código generado desde el chat, que no deja firma: **Diego** generó con IA la práctica totalidad de su código y de sus pruebas (cuentas, favoritas, rutas guardadas, título de transporte, comparación de periodos), y **Pedro**, la mayor parte del suyo (incidencias, líneas frecuentes, pantallas del analista, detalle de estaciones y tramos).
 
 **Lo que no dejamos a la IA:**
 
 - **Las decisiones:** qué se hacía, cómo debía funcionar y los criterios de aceptación.
-- **Las primeras pruebas:** Pit escribió a mano las primeras pruebas JUnit que se quedaron en el proyecto, para entender bien cómo funcionaban antes de apoyarse en la herramienta.
+- **Las primeras pruebas:** Pedro escribió a mano las primeras pruebas JUnit que se quedaron en el proyecto, para entender bien cómo funcionaban antes de apoyarse en la herramienta.
 - **La revisión:** todo el código generado lo revisaba otro integrante, y la propia revisión encontraba casos límite que la IA no había tenido en cuenta.
 
 ### 4. Diseño y refinamiento de los prompts
@@ -6708,7 +6708,7 @@ No hubo ninguna norma explícita sobre qué información se podía compartir con
 
 - **Sergio:** «He usado la IA como herramienta de trabajo, no para que pensara por mí» ([trabajo de cada miembro](#trabajo-de-cada-miembro)).
 - **Rodrigo:** Lo primero que he pensado al hacer la reflexión sobre la IA ha sido usar Claude. Al principio traté de hacer las cosas a mano, luego delegué en Claude las tareas más pesadas. El peligro es que la IA puede conllevar una pérdida de criterio propio, creatividad y que perdamos capacidad de pensar por nuestra cuenta. Nuestro resultado ha sido un trabajo (en mi opinión, bastante bueno) que habríamos sido totalmente incapaces de realizar en un cuatrimestre sin ayuda de la IA, tanto por falta de tiempo como de conocimientos. Pero el resultado también ha sido una aplicación que no entendemos totalmente y una documentación excesiva (según Scrum) que la mayoría ni siquiera hemos leído totalmente. Creo que la solución es en parte enseñar a usar correctamente la IA, para evitar depender de ella y aprovechar todo el potencial que ofrece. La IA tiene que ser una herramienta que facilite el desarrollo, no que haga todo por nosotros. Una herramienta que nos guíe, no que nos diga qué hacer. 
-- **Pit (Pedro):** La IA multiplica la productividad y, a primera vista, eso solo parece una ventaja. Pero ese aumento trae consigo una pérdida de control sobre el proyecto: el código puede avanzar más rápido de lo que cada uno tarda en entender lo que han hecho los demás. Lo que mejor nos funcionó para recuperar ese control fue llevar un diario de trabajo más claro y ordenado y mejorar la comunicación dentro del equipo.
+- **Pedro:** La IA multiplica la productividad y, a primera vista, eso solo parece una ventaja. Pero ese aumento trae consigo una pérdida de control sobre el proyecto: el código puede avanzar más rápido de lo que cada uno tarda en entender lo que han hecho los demás. Lo que mejor nos funcionó para recuperar ese control fue llevar un diario de trabajo más claro y ordenado y mejorar la comunicación dentro del equipo.
 - **Íñigo:** He usado la IA como una gran ayuda: prácticamente no escribí código a mano (26 de mis 28 commits de código llevan su firma). Me sirvió sobre todo para aprender a hacer cosas que nunca había hecho, como montar el backend con Spring Boot y su API REST o conectar la aplicación a la API de tiempo real de Renfe (GTFS-RT). Pero hasta una buena herramienta hay que saber usarla. Es fácil dejarse llevar y acabar trabajando tú para la IA en lugar de ella para ti: implementas cosas que no tenías previstas, te vas por las ramas y pierdes de vista la tarea en la que estabas.
 - **Diego:** He usado la IA para programar la práctica totalidad de mi código y de mis pruebas. No obstante, para mí ha sido una herramienta y no un sustituto: cada vez que creaba algo, lo revisaba a mano y lo probaba, pensando en posibles conflictos con partes anteriores del proyecto. Lo que he aprendido es que la IA te deja avanzar muy rápido, a veces demasiado. Lo único de lo que me arrepiento en parte es haberla usado para generar las pruebas unitarias, ya que te hace dudar sobre si verdaderamente crea un test sólido o uno que sale como correcto siempre. Por este motivo además de comprobar las pruebas, también hacía parte a mano.
 
@@ -6730,7 +6730,7 @@ Todos hemos sido developers: todos hemos programado y documentado. Además, Serg
 |---|---|---|
 | Sergio | Developer y Product Owner | Base del proyecto, horarios y tiempo real de Renfe, rutas y búsqueda de estaciones; historias, backlog, Kanban, revisiones recibidas, wiki, diario y organización de la memoria |
 | Rodrigo | Developer y Scrum Master | Repositorio, README y UML; análisis de US-008 y US-030; actualización automática de horarios (US-033); riesgos y estimaciones |
-| Pit | Developer | Pruebas automáticas; incidencias (US-017, US-031, US-038); líneas frecuentes (US-016); accesibilidad (US-026); versión 1.4 de las historias |
+| Pedro | Developer | Pruebas automáticas; incidencias (US-017, US-031, US-038); líneas frecuentes (US-016); accesibilidad (US-026); versión 1.4 de las historias |
 | Íñigo | Developer | Backend Spring Boot; llegadas, mapa y tiempo real; precio del billete (US-034); plan de riesgos y Sprint Backlogs |
 | Diego | Developer | Primera web; cuentas de usuario (US-013, US-014, US-015); título de transporte (US-027); comparación de periodos (US-029); review y retrospectiva del Sprint 6 |
 
@@ -6806,7 +6806,7 @@ Lo que más me llevo es una lección sobre mi propia forma de trabajar. Cuando u
 - Diagramas UML de clases del backend (Sprints 4 y 5).
 - Gestión de riesgos versión 1.3 (Sprint 6).
 - Estimada frente a real de las historias completadas y la calibración de las tallas.
-- RTF al grupo SombrApp, con Pit.
+- RTF al grupo SombrApp, con Pedro.
 - Memoria: [Introducción](#introducción-qué-es-la-app), [Equipo y funcionamiento Scrum](#equipo-y-funcionamiento-scrum), [Uso de GitHub](#uso-de-github) y [Limitaciones y trabajo futuro](#limitaciones-y-trabajo-futuro), además de la Guía de la wiki.
 
 **Reflexión**
@@ -6823,7 +6823,7 @@ Sé que no he hecho demasiado código, en un primer momento me centré en la doc
 
 A pesar de todo, mi experiencia ha sido positiva ya que nos acerca al mundo real.
 
-### 4. Pit (Pedro Vicente Polo)
+### 4. Pedro Vicente Polo
 
 **Rol:** Developer.
 
@@ -6915,7 +6915,7 @@ El hecho de hacer este trabajo en equipo ha sido una experiencia enriquecedora p
 - **Sprints 3 a 5:** el planning asignaba tareas a cada persona, como medida temporal contra el riesgo [R03](gestion_de_riesgos#33-r03--reparto-desigual-y-dependencia-de-personas-clave-h) (reparto desigual del trabajo).
 - **Sprint 6:** el equipo se autoorganizó y cada uno cogió del Kanban lo pendiente.
 
-El código lo han escrito los cinco y cada parte grande de la app tiene más de un autor: las rutas son de Sergio, Íñigo y Diego; el mapa, de Sergio e Íñigo; las cuentas, de Diego, con revisión de Íñigo; las incidencias, de Pit, con revisión de Íñigo; y el análisis, de Rodrigo, Pit, Diego y Sergio. La memoria se repartió por apartados, y cada uno firma las páginas que ha escrito.
+El código lo han escrito los cinco y cada parte grande de la app tiene más de un autor: las rutas son de Sergio, Íñigo y Diego; el mapa, de Sergio e Íñigo; las cuentas, de Diego, con revisión de Íñigo; las incidencias, de Pedro, con revisión de Íñigo; y el análisis, de Rodrigo, Pedro, Diego y Sergio. La memoria se repartió por apartados, y cada uno firma las páginas que ha escrito.
 
 [↑ Volver al índice general](#índice-general)
 
