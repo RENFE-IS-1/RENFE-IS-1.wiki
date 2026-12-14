@@ -196,8 +196,6 @@ Mi mayor aprendizaje tiene que ver precisamente con eso. En el Sprint 2 trabajé
 
 **Reflexión**
 
-**Reflexión**
-
 Mi trabajo ha estado, sobre todo desde el tercer sprint, enfocado en el frontend (lo que ve el usuario). Anteriormente, como todos, habia empezado a crear el código sobre el que funciona la web y, en el sprint 3, hice el primer prototipo de la web para poder ver las cosas que íbamos implementando en el código, que luego fue ampliándose hasta la versión actual. En el Sprint 4 me encargué de las cuentas de usuario: registro, inicio de sesión, estaciones favoritas y rutas guardadas. Y en el sprint 5 realicé varias pruebas unitarias. En el Sprint 6 cerré varias historias: el aviso de la última actualización, la tarjeta de transporte y una búsqueda de estaciones más rápida, entre otras. Fuera del código, hice con mi compañero Íñigo la revisión técnica al grupo del Planificador de Estudios, la review y la retrospectiva del Sprint 6 y los apartados de gestión de riesgos y revisiones técnicas de esta memoria. También he cometido errores. Al principio no usaba bien Git: subía archivos desde la web de GitHub, con mensajes poco claros. Además, las pruebas de las cuentas de usuario las escribí un sprint después de programarlas, cuando lo correcto habría sido hacerlas a la vez.
 
 Como cuento en el apartado [Uso de IA](uso_de_ia#6-qué-aprendimos), he usado la IA para programar la práctica totalidad de mi código y los test, aunque no ha dejado de ser unas imple herramienta. Cada vez que la usaba para crear algo, después revisaba a mano y probaba lo que se acababa de implementar y sus posibles conflictos con partes anteriores.
