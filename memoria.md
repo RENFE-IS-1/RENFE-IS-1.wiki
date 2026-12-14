@@ -5173,9 +5173,9 @@ Como los puntos se pueden sumar, GitHub enseña en la cabecera de cada columna c
 | Columna | Tarjetas | Puntos |
 |---|:-:|:-:|
 | Backlog | 6 | 52 |
-| Done | 35 | 192 |
+| Done | 36 | 192 |
 
-Las 6 tarjetas de Backlog son las historias sin empezar: US-005, US-006, US-007, US-009, US-018 y US-028 ([Limitaciones y trabajo futuro](#limitaciones-y-trabajo-futuro)). En Done están el resto de historias, las acciones del acta del grupo Taller y la tarjeta «Hacer front-end».
+Las 6 tarjetas de Backlog son las historias sin empezar: US-005, US-006, US-007, US-009, US-018 y US-028 ([Limitaciones y trabajo futuro](#limitaciones-y-trabajo-futuro)). En Done están el resto de historias, las acciones del acta del grupo Taller, la tarjeta «Hacer front-end» y la tarjeta «Redactar la memoria final».
 
 ### 5. Lo que mejoraríamos
 
