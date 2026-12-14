@@ -24,6 +24,8 @@
 | Íñigo Cueto Hernández | Developer | [@icuetoh](https://github.com/icuetoh) |
 | Diego Bañares Díez | Developer | [@Guito-b](https://github.com/Guito-b) |
 
+> **Nota:** «Pit» es Pedro Vicente Polo. Es el nombre con el que aparece en los commits de Git (`Pit` y `Pit-patatas`); en la wiki y en esta memoria lo llamamos Pedro.
+
 **Qué hace cada rol en nuestro equipo:**
 
 - **Product Owner:** decide qué se hace primero. Mantiene el [Product Backlog](product_backlog) ordenado, las [Historias de usuario](historiasdeusuario) y su prioridad.
