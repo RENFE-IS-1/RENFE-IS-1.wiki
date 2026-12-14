@@ -48,11 +48,11 @@ Qué hay que actualizar después de cada cambio: ver la [Guía de la wiki](guia_
 
 ## 3. El proyecto en números
 
-Datos sacados del historial de Git hasta el 13/12/2026 (último commit del código, `9f36c1e`, del 08/12, fin del desarrollo; de la wiki, `5cf0aab`), contando también los commits de fusión (*merge*). Es el mismo criterio que el [recuento por persona del diario](diario_de_trabajo#recuento-de-commits-y-líneas) y que [Uso de IA](uso_de_ia).
+Datos sacados del historial de Git hasta el 14/12/2026 (último commit del código, `9f36c1e`, del 08/12, fin del desarrollo; de la wiki, `012bc5f`), contando también los commits de fusión (*merge*). Es el mismo criterio que el [recuento por persona del diario](diario_de_trabajo#recuento-de-commits-y-líneas) y que [Uso de IA](uso_de_ia).
 
 | | Repositorio de código | Wiki |
 |---|---:|---:|
-| Commits | 181 | 436 |
+| Commits | 181 | 447 |
 | Primer commit | 06/10/2026 | 06/10/2026 |
 | Commits con la historia en el mensaje (`US-`, `T-`, `TT-`) | 29 | — |
 

@@ -296,7 +296,7 @@ Al final del diario está el [recuento de commits y líneas](#recuento-de-commit
 
 *Actualizado el 14/12/2026.*
 
-Sacado del historial de git de los dos repositorios (código, último commit `9f36c1e`; wiki, `5cf0aab`, del 13/12/2026). Incluye a Sergio, cuyas contribuciones no aparecen ahora en la página de estadísticas de GitHub. Cuenta también los commits de fusión (*merge*), con el mismo criterio que [Uso de GitHub](uso_de_github) y [Uso de IA](uso_de_ia); las líneas no incluyen los archivos binarios.
+Sacado del historial de git de los dos repositorios (código, último commit `9f36c1e`; wiki, `012bc5f`, del 14/12/2026). Incluye a Sergio, cuyas contribuciones no aparecen ahora en la página de estadísticas de GitHub. Cuenta también los commits de fusión (*merge*), con el mismo criterio que [Uso de GitHub](uso_de_github) y [Uso de IA](uso_de_ia); las líneas no incluyen los archivos binarios.
 
 ### Commits
 
@@ -305,9 +305,9 @@ Sacado del historial de git de los dos repositorios (código, último commit `9f
 | Sergio | 56 | 227 | 283 |
 | Rodrigo | 30 | 97 | 127 |
 | Pedro | 41 | 55 | 96 |
-| Íñigo | 28 | 37 | 65 |
+| Íñigo | 28 | 48 | 76 |
 | Diego | 26 | 20 | 46 |
-| **Total** | **181** | **436** | **617** |
+| **Total** | **181** | **447** | **628** |
 
 ### Líneas añadidas y quitadas
 
@@ -316,7 +316,7 @@ Sacado del historial de git de los dos repositorios (código, último commit `9f
 | Sergio | 456.116 / 411.886 | 5.199 / 578 | 9.711 / 2.337 |
 | Rodrigo | 254.354 / 264.540 | 5.037 / 1.336 | 2.871 / 1.370 |
 | Pedro | 8.358 / 1.300 | 8.351 / 1.293 | 4.015 / 821 |
-| Íñigo | 8.214 / 3.582 | 7.071 / 2.876 | 2.496 / 471 |
+| Íñigo | 8.214 / 3.582 | 7.071 / 2.876 | 9.604 / 778 |
 | Diego | 19.853 / 15.244 | 19.852 / 15.243 | 1.317 / 407 |
 
 La columna «todo» es la que da GitHub: incluye los horarios GTFS (`.txt`), que se subían y se quitaban enteros con cada actualización, así que no mide trabajo. La columna sin datos es la más fiel al código escrito.
