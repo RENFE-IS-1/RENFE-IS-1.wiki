@@ -654,6 +654,7 @@ Resultados en [Revisión de accesibilidad](revision_accesibilidad).
 | T-018.6 | Enlace de baja con un código único y `GET /api/avisos/baja?token=` sin sesión | 4 | ⬜ |
 | T-018.7 | Reintentar 3 veces y apuntar los fallos con su hora | 5 | ⬜ |
 | T-018.8 | Pruebas con un servidor de correo falso (GreenMail) y reloj simulado, sin Internet | 1–5 | ⬜ |
+</details>
 
 ---
 
@@ -671,7 +672,6 @@ Resultados en [Revisión de accesibilidad](revision_accesibilidad).
 | TT-M.6 | Recuperar los comentarios borrados en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal` | Los borraron los commits `1fb7102` y `0ac014e`; la Definición de Hecho pide el código comentado | ✅ 07/12 (`2a493b8`): solo los que siguen describiendo el código actual |
 | TT-M.7 | Recuperar o sustituir el archivo de pruebas borrado `referenciasControllerUnitTest.java` (y corregir el nombre, al que le falta la «P») | Lo borró el commit `1fb7102`; tenía las pruebas de favoritas y rutas guardadas | ✅ 06/12 (`c1456a7`): recuperado como `PreferenciasControllerUnitTest.java` (5 pruebas); se había borrado porque dejó de compilar al añadir `UsuarioRepository` al constructor |
 | TT-M.8 | Actualizar `ServicioRutasDePrueba` en `RutasControllerIntegrationTest` para que reescriba los métodos nuevos con título de transporte | Fallaban 2 pruebas; arreglado el 06/12 (`aba945a`) y la suite pasa entera | ✅ |
-</details>
 
 ---
 
