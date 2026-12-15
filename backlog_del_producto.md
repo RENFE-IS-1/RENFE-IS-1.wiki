@@ -249,6 +249,8 @@ Cada historia se divide en tareas técnicas con el criterio de aceptación que c
 Las tareas de una historia que el código ya cumple salen todas ✅. Las de una historia a la que le falta algo dejan ⬜ justo en lo que falta. Las de una historia pendiente son las mínimas para cumplir sus criterios. El estado de la historia lo marca el Kanban, no esta tabla.
 
 ### EP-01 · Planificación de viajes y consulta de horarios
+<details>
+<summary><b>Ver las historias de usuario de EP-01</b></summary>
 
 #### US-001 — Encontrar una ruta entre dos lugares · Kanban: Completada
 
@@ -328,8 +330,11 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-034.5 | Sin ninguna zona conocida, «Precio no disponible» y al final al ordenar por precio | 5 | ✅ | Prueba `sinZonasConocidas_laRutaNoTienePrecio` |
 | T-034.6 | *Mejora:* poner también los precios en un archivo de configuración (las zonas ya están en `zonas_cercanias.csv`) | — | ✅ | 07/12 (`c906d98`): `tarifas/precios_cercanias.csv`; prueba `preciosLeidosDelArchivo` |
 | T-034.7 | **Volver a devolver «Precio no disponible» cuando alguna estación del viaje no tiene zona** (fallo del 03/12) | 5 | ✅ | `TarifasCercanias.calcular` hace `if (zona == null) continue;`; arreglado el 06/12 (`aba945a`); pasa `TarifasCercaniasTest.estacionSinZona_sinPrecio` |
+</details>
 
 ### EP-04 · Administración de la red de transporte
+<details>
+<summary><b>Ver las historias de usuario de EP-04</b></summary>
 
 #### US-005 — Añadir líneas y estaciones · Kanban: Pendiente
 
@@ -353,8 +358,11 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-006.4 | Antes de retirar, contar líneas, conexiones y rutas guardadas afectadas y pedir confirmación | 4 | ⬜ |
 | T-006.5 | Tabla de cambios (quién, cuándo, valor anterior) y vista de los últimos 50 | 5 | ⬜ |
 | T-006.6 | Control de acceso solo para gestores y pruebas | 1–6 | ⬜ |
+</details>
 
 ### EP-05 · Análisis y mejora de la movilidad
+<details>
+<summary><b>Ver las historias de usuario de EP-05</b></summary>
 
 #### US-007 — Analizar los viajes más buscados · Kanban: Pendiente
 
@@ -410,8 +418,11 @@ Las tareas de una historia que el código ya cumple salen todas ✅. Las de una 
 | T-030.4 | Líneas y estaciones afectadas y cobertura de datos | 4 | ✅ | `InformeImpactoIncidencias` |
 | T-030.5 | Marcar OBSERVADO / ESTIMADO y escribir limitaciones | 5 | ✅ | |
 | T-030.6 | Pantalla del analista y pruebas | 1–5 | ✅ | Pestaña «Análisis»; `ServicioAnalisisIncidenciasTest` (29 pruebas) |
+</details>
 
 ### EP-07 · Interfaz de movilidad y seguimiento en tiempo real
+<details>
+<summary><b>Ver las historias de usuario de EP-07</b></summary>
 
 #### 👤 US-012 — Ver la red y los trenes en un mapa · Fusionada el 06/12/2026 en US-023 y US-024
 
@@ -562,8 +573,11 @@ Resultados en [Revisión de accesibilidad](revision_accesibilidad).
 | T-038.2 | `POST /api/incidencias` solo para viajeros; agrupar por línea y tipo y subir el nivel de confianza con cada viajero distinto | 2, 3 | ✅ | `ServicioIncidencias`, `NivelConfianza` |
 | T-038.3 | Etiqueta «Declarada por viajeros» en la lista | 4 | ✅ | `index.html` |
 | T-038.4 | `PUT /api/incidencias/{id}/finalizar` solo para gestores, y pruebas | 5 | ✅ | `IncidenciasControllerTest` (10) y `ServicioIncidenciasTest` (15) |
+</details>
 
 ### EP-08 · Cuentas, personalización y alertas
+<details>
+<summary><b>Ver las historias de usuario de EP-08</b></summary>
 
 #### US-013 — Crear una cuenta e iniciar sesión · Kanban: Completada
 
@@ -657,6 +671,7 @@ Resultados en [Revisión de accesibilidad](revision_accesibilidad).
 | TT-M.6 | Recuperar los comentarios borrados en `RutasController`, `ServicioBuscadorRutas` y `ActualizadorTiempoReal` | Los borraron los commits `1fb7102` y `0ac014e`; la Definición de Hecho pide el código comentado | ✅ 07/12 (`2a493b8`): solo los que siguen describiendo el código actual |
 | TT-M.7 | Recuperar o sustituir el archivo de pruebas borrado `referenciasControllerUnitTest.java` (y corregir el nombre, al que le falta la «P») | Lo borró el commit `1fb7102`; tenía las pruebas de favoritas y rutas guardadas | ✅ 06/12 (`c1456a7`): recuperado como `PreferenciasControllerUnitTest.java` (5 pruebas); se había borrado porque dejó de compilar al añadir `UsuarioRepository` al constructor |
 | TT-M.8 | Actualizar `ServicioRutasDePrueba` en `RutasControllerIntegrationTest` para que reescriba los métodos nuevos con título de transporte | Fallaban 2 pruebas; arreglado el 06/12 (`aba945a`) y la suite pasa entera | ✅ |
+</details>
 
 ---
 
