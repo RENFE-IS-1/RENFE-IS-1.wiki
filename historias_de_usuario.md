@@ -146,6 +146,8 @@ En la última semana se tomaron tres decisiones para cerrar el proyecto en condi
 ---
 
 ## EP-01 — Planificación de viajes y consulta de horarios
+<details>
+<summary><b>Ver las historias de usuario de EP-01</b></summary>
 
 ### US-001 — Encontrar una ruta entre dos lugares
 
@@ -415,10 +417,13 @@ Como viajero, quiero ver cuánto cuesta el billete sencillo de cada ruta para sa
 
 
 **Estimada frente a real (12/12/2026):** S → M, se quedó corta. 4 commits de 2 personas entre el 02/12 y el 07/12 (`4ad46b8`, `aba945a`, `c906d98` y `7096115`: unas 1.000 líneas, 470 de pruebas). Después de darla por hecha hubo tres arreglos: «Precio no disponible» sin zona (T-034.5), precios en un archivo de configuración (T-034.6, `c906d98`) y la zona de Vallecas con su código nuevo en los horarios de diciembre (`7096115`).
+</details>
 
 ---
 
 ## EP-05 — Análisis y mejora de la movilidad
+<details>
+<summary><b>Ver las historias de usuario de EP-05</b></summary>
 
 > En esta épica lo que más falla es la **E** de INVEST: varias historias no saben de dónde salen sus datos. Las que siguen pendientes llevan como primera tarea una investigación corta (2 horas como máximo). Hay propuestas para sustituir US-007 por US-037 («Ver la puntualidad de cada línea») y para pasar US-009 a `Won't`, pendientes de decisión en [Mejoras y decisiones pendientes](mejoras_y_decisiones).
 
@@ -563,10 +568,13 @@ Como analista de movilidad, quiero ver cuánto tiempo han estado afectadas las l
 
 
 **Estimada frente a real (12/12/2026):** M → L, se quedó corta. 6 commits de 3 personas entre el 29/11 y el 07/12 (de `ae4318e` a `3713661`: unas 2.400 líneas, 718 de pruebas) y una pantalla compartida con US-008; la comparación con el periodo anterior llegó al final.
+</details>
 
 ---
 
 ## EP-07 — Interfaz de movilidad y seguimiento en tiempo real
+<details>
+<summary><b>Ver las historias de usuario de EP-07</b></summary>
 
 ### US-012 — Ver la red y los trenes en un mapa *(fusionada)*
 
@@ -1105,10 +1113,13 @@ Como viajero, quiero avisar de una incidencia que estoy viendo en una línea par
 **Reflexión sobre la estimación:** se registra como S (3 puntos) por decisión del equipo. La propuesta inicial era M porque incluye la agrupación de declaraciones y el cierre por el gestor; como se estimó después de hacerla, la talla no sirve para medir la desviación.
 
 **Estimada frente a real (08/12/2026):** S → M, se quedó corta. La talla se puso después de hacerla: `394ba72` (24/11) añade 941 líneas, 539 de ellas de pruebas, y el 07/12 hubo correcciones (`3713661`). Por su volumen está entre una M y una L.
+</details>
 
 ---
 
 ## EP-08 — Cuentas, personalización y alertas
+<details>
+<summary><b>Ver las historias de usuario de EP-08</b></summary>
 
 ### US-013 — Crear una cuenta e iniciar sesión
 
