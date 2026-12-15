@@ -1676,6 +1676,8 @@ No se añadieron al Product Backlog porque en ningún momento hubo intención de
 ---
 
 ## Historias solo en el Product Backlog
+<details>
+<summary><b>Ver las historias de usuario del product backlog</b></summary>
 
 Estas cuatro no aparecen en [Historias de usuario](historiasdeusuario), solo en el [Product Backlog](product_backlog), porque son elementos técnicos: no las pide ningún usuario, pero hacen posibles otras historias (🔗 *técnico vinculado*) o evitan un riesgo (⚙️ *técnico solo de backlog*). Tienen la misma estructura que las demás. Las tareas de mantenimiento, que no son historias, están en el Product Backlog.
 
@@ -1914,6 +1916,7 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 **Reflexión sobre la estimación:** L (8 puntos) parece baja para automatizar descarga y validación del GTFS, conservar una copia válida ante fallos, exponer su estado y cubrir los casos con pruebas. `a9e139e` incluye 1.826 altas y 42 bajas en código/pruebas, además de cambios en datos GTFS; hubo 44 pruebas nuevas. Las líneas no miden horas y parte del diff corresponde a datos, no a implementación.
 
 **Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Es un solo commit grande (`a9e139e`: 1.842 líneas, 981 de ellas de pruebas), pero obligó a trabajar a otros: Pedro tuvo que arreglar la web, que no se recargaba al terminar la descarga (`35a1ab6`, 30/11, y `9bddd05`, 01/12), y el `pull` dejó a cada miembro sin horarios (riesgo R10). La próxima vez hay que contar también el trabajo que el cambio da a los demás.
+</details>
 
 ---
 
