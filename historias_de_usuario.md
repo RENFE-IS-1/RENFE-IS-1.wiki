@@ -1368,6 +1368,8 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 ---
 
 ## Historias sin empezar
+<details>
+<summary><b>Ver las historias de usuario sin empezar</b></summary>
 
 Seis historias no se llegaron a empezar por falta de tiempo y se quedan en el Backlog (decisiones D-02 a D-04 del 06/12/2026 en [Mejoras y decisiones](mejoras_y_decisiones)). Se agrupan aquí por la épica a la que pertenecen.
 
@@ -1654,6 +1656,7 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 - **E:** con dudas: falta decidir el servicio de correo.
 - **S:** sí. M.
 - **T:** sí. 10 minutos, un email por incidencia, 3 reintentos.
+</details>
 
 ---
 
