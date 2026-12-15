@@ -1363,6 +1363,7 @@ Como viajero, quiero elegir las líneas que uso a menudo para recibir solo los a
 - **T:** sí. Todos son sí o no.
 
 **Estimada frente a real (12/12/2026):** M → M, bien estimada. Un commit de Pedro el 30/11 (`427a65b`: unas 530 líneas, 309 de pruebas) con el modelo, el repositorio, el controlador y sus pruebas, sin correcciones posteriores salvo el borrado al eliminar la cuenta (T-013.8).
+</details>
 
 ---
 
