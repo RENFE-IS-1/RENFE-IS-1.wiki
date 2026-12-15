@@ -1660,21 +1660,6 @@ Como viajero, quiero recibir un email cuando una de mis líneas frecuentes tenga
 
 ---
 
-## Historias propuestas que no entraron
-
-Al revisar las historias para la versión 1.4 (justificar INVEST, reescribir los criterios, quitar las palabras técnicas y pasar todo al Product Backlog) aprovechamos para plantear algunas nuevas. Están descritas en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas):
-
-| Historia | Qué haría |
-|---|---|
-| US-035 | Gestionar las cuentas de gestores y analistas. |
-| US-036 | Revisar qué ha cambiado en los horarios nuevos (en lugar de US-005 y US-006). |
-| US-037 | Ver la puntualidad de cada línea por franja horaria (en lugar de US-007). |
-| TEC-001 | Guardar un resumen de los retrasos observados (elemento técnico de US-037). |
-
-No se añadieron al Product Backlog porque en ningún momento hubo intención de hacerlas antes del cierre. Si el proyecto continúa (por ejemplo, en IS2), se sumarán a las seis historias sin empezar.
-
----
-
 ## Historias solo en el Product Backlog
 <details>
 <summary><b>Ver las historias de usuario del product backlog</b></summary>
@@ -1917,6 +1902,21 @@ Elemento técnico del Product Backlog: comprobar, descargar, validar e instalar 
 
 **Estimada frente a real (08/12/2026):** L → XL, se quedó corta. Es un solo commit grande (`a9e139e`: 1.842 líneas, 981 de ellas de pruebas), pero obligó a trabajar a otros: Pedro tuvo que arreglar la web, que no se recargaba al terminar la descarga (`35a1ab6`, 30/11, y `9bddd05`, 01/12), y el `pull` dejó a cada miembro sin horarios (riesgo R10). La próxima vez hay que contar también el trabajo que el cambio da a los demás.
 </details>
+
+---
+
+## Historias propuestas que no entraron
+
+Al revisar las historias para la versión 1.4 (justificar INVEST, reescribir los criterios, quitar las palabras técnicas y pasar todo al Product Backlog) aprovechamos para plantear algunas nuevas. Están descritas en [Mejoras y decisiones](mejoras_y_decisiones#3-historias-nuevas-propuestas):
+
+| Historia | Qué haría |
+|---|---|
+| US-035 | Gestionar las cuentas de gestores y analistas. |
+| US-036 | Revisar qué ha cambiado en los horarios nuevos (en lugar de US-005 y US-006). |
+| US-037 | Ver la puntualidad de cada línea por franja horaria (en lugar de US-007). |
+| TEC-001 | Guardar un resumen de los retrasos observados (elemento técnico de US-037). |
+
+No se añadieron al Product Backlog porque en ningún momento hubo intención de hacerlas antes del cierre. Si el proyecto continúa (por ejemplo, en IS2), se sumarán a las seis historias sin empezar.
 
 ---
 
